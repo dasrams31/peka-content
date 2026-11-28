@@ -1,0 +1,6 @@
+SPILL #39 (2026-11-28) MODE LIBUR blog-only.
+Blog + channel tayang. IG / Threads / FB / TikTok DILEWATI (bukan ditunda ke 30 Nov).
+Blog: https://blog.peka.ai.id/p/spill-repo-skill-hermes-edisi-39
+Channel: https://t.me/peka_aichannel/344
+Repos: liustack/modlens, liustack/modsearch, yantrikos/yantrikdb-hermes-plugin, forcewake/hermes-conductor, TheAiSingularity/hermesclaw.
+Catatan: series.txt saat run mulai sudah 39 (finalisasi #36 di body sudah selesai sebelum run ini: 5 repo #36 ada di spill/repos/posted.log, #37 tayang 26 Nov, #38 tayang 27 Nov). Edisi hari ini #39 HERMES, next OPENCODE. 5 repo dari stok HERMES terverifikasi 28 Nov, cek ulang posted.log + verifikasi ulang via GitHub API sebelum posting. Shortlink admin-DB 5/5, terverifikasi 307 dan redirect ke repo yang benar. Slide repo-04 dan repo-05 pakai kartu fallback karena og image GitHub 429 saat render; visual dicek, bersih. Slide repo-02 dan repo-04 desc terpotong ellipsis standar generator (bukan overflow).
