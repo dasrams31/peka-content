@@ -1,0 +1,6 @@
+SPILL #40 (2026-11-29) MODE LIBUR blog-only.
+Blog + channel tayang. IG / Threads / FB / TikTok DILEWATI (bukan ditunda ke 30 Nov).
+Blog: https://blog.peka.ai.id/p/spill-repo-skill-opencode-edisi-40
+Channel: https://t.me/peka_aichannel/348
+Repos: backnotprop/pstack, lennney/stop-that-shit, ljagiello/ctf-skills, Weizhena/Deep-Research-skills, Besty0728/Unity-Skills.
+Catatan: series.txt saat run mulai sudah 40 (finalisasi #36 di body sudah selesai sebelum run ini: 5 repo #36 ada di spill/repos/posted.log, #37 tayang 26 Nov, #38 tayang 27 Nov, #39 tayang 28 Nov). Edisi hari ini #40 OPENCODE, next ANTIGRAVITY. Riset segar GitHub API jalan (search 10/10) tapi 9 kandidat teratas sudah semua tayang di posted.log; dipakai 5 repo stok cadangan OPENCODE yang disiapkan pagi 29 Nov (0 kemunculan di posted.log), verifikasi ulang via GitHub API sebelum posting. Shortlink admin-DB 5/5, terverifikasi redirect ke repo yang benar. Slide repo-02 (pstack) pakai kartu fallback karena og image GitHub 429 saat render; slide repo-06 (Unity-Skills) juga kartu fallback + install generik; visual dicek, bersih. Desc repo-02 terpotong ellipsis standar generator (bukan overflow). tools.json 257 ke 262.
