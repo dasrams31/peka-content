@@ -1,0 +1,21 @@
+BANSOS (2026-11-29) MODE LIBUR blog-only.
+Blog + arsip + channel tayang. IG / Threads / FB / TikTok DILEWATI (bukan ditunda ke 30 Nov).
+Reel TIDAK di-build, carousel sosial TIDAK di-posting, paket TikTok TIDAK disusun, caption sosial TIDAK ditulis.
+Blog: https://blog.peka.ai.id/p/digitalocean-kredit-200-dolar-60-hari (200, 3 cover 200)
+Arsip: https://bansos.peka.ai.id/bansos/digitalocean-kredit-200-dolar-60-hari (200, cover 200; peka-bansos-web restart 20:12 karena data dibaca saat startup)
+Channel: https://t.me/peka_aichannel/347 (type bansos)
+
+Tawaran: DigitalOcean Free Trial, kredit $200, 60 hari. Riset segar (antrean Caffeine 23 Nov + Altare 25 Nov sudah habis).
+Verifikasi angka (semua dibaca langsung di halaman resmi hari ini):
+- Kredit $200, berlaku 60 hari sejak daftar (try.digitalocean.com/cloud + deploy-laravel, FAQ trial).
+- Syarat: pelanggan baru, belum pernah jadi pelanggan berbayar DigitalOcean dan belum pernah daftar Free Trial; butuh kartu kredit valid.
+- Kartu wajib buat verifikasi identitas; tidak ada tagihan selama trial; pre-authorization sementara langsung dilepas DigitalOcean (bisa kelihatan beberapa hari di rekening koran).
+- Kredit bisa dipakai buat semua layanan infrastruktur: semua paket Droplet, Spaces Object Storage, Block Storage, Load Balancer.
+- Kalau pemakaian lewat $200, selisihnya ditagih ke kartu. Setelah 60 hari, layanan yang masih aktif ditagih harga normal.
+- Harga gambaran (halaman pricing resmi): Droplet Basic paling kecil 512 MiB / 1 vCPU / 10 GB SSD / 500 GB transfer = $4/bulan.
+- Bar seleksi: LOLOS (a) 60 hari dan (b) $200 nama besar. Belum pernah tayang di Bansos, tidak bentrok pilar 29 Nov.
+
+Perbaikan visual: render pertama gagal OVERFLOW field SUMBER (try.digitalocean.com/cloud, 25 karakter); sumber dipendekkan jadi try.digitalocean.com (20 karakter, sama panjang dengan cloud.google.com/free), langkah 1 ikut dipendekkan. Re-render bersih. Slide 1 + 2 + 3 QA bersih (judul besar, stempel tidak menabrak barcode, catch tercetak di slide 2 lewat 4 baris syarat, shortlink + baris arsip terbaca di slide 3).
+
+Shortlink admin (user_id 1, terverifikasi 307): haxvfb -> https://try.digitalocean.com/cloud/
+Blog 270 kata, tanpa em-dash/en-dash, semua tautan shortlink admin.
