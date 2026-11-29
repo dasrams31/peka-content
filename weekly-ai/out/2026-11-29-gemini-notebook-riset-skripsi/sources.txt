@@ -1,0 +1,51 @@
+AI Pekan Ini #03 — Gemini Notebook buat Riset Skripsi (TUTORIAL)
+Tanggal: 2026-11-29
+Semua fakta di bawah diverifikasi dari sumber resmi Google pada 29 Nov 2026.
+Topik dari bank #03 (NotebookLM buat riset skripsi). Catatan penting: produk
+ini sudah berganti nama jadi Gemini Notebook sejak 16 Juli 2026, jadi edisi
+ini memakai nama baru dan menyebut nama lama sekali di narasi supaya pembaca
+yang kenal NotebookLM tidak bingung.
+
+1. Google Workspace Help — Turn Gemini Notebook on or off for users
+   https://support.google.com/a/answer/15239506
+   (halaman resmi Google, terakhir diperbarui 2026-11-10 UTC; dibaca 29 Nov 2026)
+   - Gemini Notebook adalah asisten riset AI berbasis sumber yang lo upload:
+     PDF, website, video YouTube, file audio, Google Docs, atau Google Slides.
+   - Chat memberi jawaban yang berpijak pada sumber lo, dengan kutipan inline
+     yang jelas untuk akurasi dan transparansi.
+   - Sumber bisa diubah jadi study guide, briefing, audio overview, mind map,
+     dan format lain.
+   - Batas akses Standar (gratis): 100 notebook, 50 sumber per notebook,
+     50 chat per hari, 3 Audio Overview per hari, 3 Video Overview per hari,
+     10 Reports / Flashcards / Quizzes / Mind Maps per hari, Deep Research
+     10 per bulan.
+   - Data tidak dipakai buat melatih Gemini Notebook kecuali lo kirim feedback.
+   - Link "Learn more": notebook.google.com; "Get started": halaman bantuan
+     resmi Gemini Notebook.
+
+2. Google — NotebookLM is now Gemini Notebook (pengumuman resmi, Juli 2026)
+   - NotebookLM berganti nama jadi Gemini Notebook pada 16 Juli 2026;
+     produk yang sama, notebook dan link lama tetap jalan.
+   - Alamat baru: notebook.google.com (notebooklm.google.com redirect ke sana).
+
+3. Google Help — Create a notebook / Add sources / Audio Overview
+   (halaman bantuan resmi Gemini Notebook, dicek silang lewat panduan yang
+   mengutip langsung halaman-halaman ini, Nov 2026)
+   - Langkah: buka notebook.google.com, sign in akun Google, pilih
+     "Create new notebook", lalu "Upload a source".
+   - Jenis sumber: PDF, Word (docx), txt, Markdown, CSV, PowerPoint (pptx),
+     ePub, gambar, audio (MP3, WAV), Google Docs/Slides/Sheets, URL website,
+     video YouTube publik ber-caption, dan teks yang ditempel (Copied text).
+   - Batas per sumber: 500.000 kata atau 200 MB per file.
+   - Audio Overview: pilih di panel Studio; format Deep Dive (dua host),
+     The Brief (satu pembicara, di bawah 2 menit), The Critique, The Debate.
+     Bisa tambah prompt kustom buat fokus ke topik tertentu.
+   - Panel Studio juga berisi Slide Deck, Video Overview, Mind Map, Reports,
+     Flashcards, Quiz, Infographic, dan Data Table.
+
+Catatan: shortlink eksternal di edisi ini hanya satu, ke notebook.google.com
+(s.peka.ai.id/8GyRN2), tercetak di scene penutup reel + link di body blog.
+Shortlink blog: s.peka.ai.id/QR6fmO.
+MODE LIBUR 26-29 Nov: edisi ini BLOG-ONLY. Reel tidak di-render, tidak ada
+posting IG / Threads / FB / TikTok. Cover blog diambil dari satu still
+scene hook reel-v2 (render.py --still t=1), bukan dari full render.

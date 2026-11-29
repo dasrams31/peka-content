@@ -16,9 +16,12 @@ terverifikasi, lewati ke topik berikut dan tulis alasannya di sini.
   dan apa artinya buat kerjaan sehari-hari.
   Verifikasi: pengumuman resmi masing-masing vendor.
   TAYANG 2026-11-22 (edisi #02; FB gagal 403 gate, IG/Threads/blog/channel live).
-- [ ] #03 [TUTORIAL] NotebookLM buat riset skripsi — dari PDF jadi
+- [x] #03 [TUTORIAL] NotebookLM buat riset skripsi — dari PDF jadi
   ringkasan + audio overview, langkahnya dari nol sampai jadi.
   Verifikasi: notebooklm.google.com + halaman bantuan resmi.
+  TAYANG 2026-11-29 (edisi #03, BLOG-ONLY mode libur 26-29 Nov; IG/Threads/FB
+  DILEWATI, bukan ditunda). Catatan: produk sudah berganti nama jadi
+  Gemini Notebook sejak 16 Juli 2026, edisi pakai nama baru.
 - [ ] #04 [BERITA] AI video generator yang bisa dipakai sekarang —
   Veo vs Sora: mana yang sudah bisa diakses, harganya berapa.
   Verifikasi: halaman resmi Google / OpenAI saat minggu tayang.

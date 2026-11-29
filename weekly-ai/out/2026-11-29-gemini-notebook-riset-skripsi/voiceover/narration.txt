@@ -1,0 +1,18 @@
+[scene 0 - hook]
+Skripsi lo numpuk PDF puluhan file, dibaca satu-satu sampai begadang? Ada cara yang jauh lebih waras.
+
+[scene 1 - beat]
+Namanya Gemini Notebook, dulu NotebookLM. Buka notebook.google.com, bikin notebook baru, terus upload PDF jurnal sama catatan lo. Gratis, 50 sumber per notebook.
+
+[scene 2 - beat]
+Terus tanya apa aja di chat. Jawabannya cuma dari sumber lo, lengkap sama kutipan bernomor yang bisa lo klik buat cek aslinya.
+
+[scene 3 - beat]
+Di panel Studio ada Audio Overview, sumber lo diubah jadi podcast dua host yang ngobrolin materi lo. Gratis tiga kali sehari.
+
+[scene 4 - beat]
+Triknya buat skripsi: satu notebook per bab, upload jurnal plus catatan lo, terus tanya celah risetnya di mana. Hemat berjam-jam baca.
+
+[scene 5 - close]
+Jadi, lo tim baca PDF satu-satu atau tim tanya AI dulu baru baca? Follow Peka AI kalau kontennya kepakai.
+
