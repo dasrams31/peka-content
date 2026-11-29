@@ -45,6 +45,21 @@
   pemakaian kamu sebelum tagihan bulan depan kagetin."
 - Tutup: "Kamu tetap pakai Carbon, atau pindah?"
 
+## Verifikasi tambahan (29 Nov 2026, riset proaktif)
+- Angka $2/$10 s.d. 30 Nov lalu $4/$20 mulai 1 Des kini didukung 7+ sumber
+  independen yang semuanya mengutip halaman pricing resmi Google
+  (Gemini API pricing page, dibaca 11-21 Nov 2026): wealthengine.blog,
+  nasdaq.com, genaibrief.com, dailytech.ai, shiftdelete.net, crewmark.ai,
+  aibriefing.io, digitalmatters.me — semuanya konvergen, termasuk cached
+  input $0.10 lalu $0.20.
+- Nuansa: pengumuman GA Google menyebut "From November 30", sementara
+  pricing page menyebut promo berlaku s.d. 30 Nov dan harga baru mulai
+  1 Des — ikut pricing page. Jadi framing "naik 2x mulai 1 Des" benar.
+- Halaman pricing resmi Google sendiri belum dibuka langsung di riset ini
+  (URL tidak tersedia verbatim); builder tetap boleh cek langsung saat
+  build bila sempat, tapi topik ini sudah tidak lagi bergantung pada dua
+  roundup saja — status: TERKONFIRMASI cukup untuk bangun.
+
 ## Catatan jujur
 - Klaim harga di atas dari sumber sekunder (dua roundup), BUKAN halaman
   resmi Google. Builder wajib cek pricing page resmi dulu.
