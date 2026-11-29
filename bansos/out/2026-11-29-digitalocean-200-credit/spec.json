@@ -1,0 +1,29 @@
+{
+  "program": "DigitalOcean Free Trial",
+  "category": "VPS / CLOUD",
+  "stamp": "100% GRATIS",
+  "band": "DIGITALOCEAN - KREDIT $200 GRATIS 60 HARI",
+  "fields": {
+    "nilai": "$200 kredit gratis, 60 hari",
+    "deadline": "Kredit hangus 60 hari setelah daftar",
+    "untuk": "Buat yang mau coba cloud DigitalOcean",
+    "sumber": "try.digitalocean.com"
+  },
+  "syarat": [
+    "Belum pernah jadi pelanggan berbayar DigitalOcean",
+    "Siapin kartu buat verifikasi identitas",
+    "Lewat $200, selisihnya ditagih ke kartu",
+    "Setelah 60 hari, server aktif ditagih harga normal"
+  ],
+  "steps": [
+    "Buka try.digitalocean.com",
+    "Daftar pakai email, GitHub, atau Google",
+    "Verifikasi kartu (tidak ditagih selama trial)",
+    "Dapat $200 kredit, langsung bisa dipakai 60 hari"
+  ],
+  "catch": "Butuh kartu pas daftar, tapi tidak ada tagihan selama trial, cuma verifikasi identitas. Kredit $200 harus dipakai dalam 60 hari; kalau pemakaian lewat $200, selisihnya ditagih ke kartu. Setelah 60 hari, server yang masih jalan ditagih harga normal, jadi hapus yang tidak dipakai sebelum trial habis.",
+  "shortlink": "https://s.peka.ai.id/haxvfb",
+  "shortlink_label": "Link klaim: ",
+  "theme": "tiket",
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-11-29-digitalocean-200-credit"
+}
