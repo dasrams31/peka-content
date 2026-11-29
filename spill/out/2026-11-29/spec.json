@@ -1,0 +1,43 @@
+{
+ "agent": "OPENCODE",
+ "next": "ANTIGRAVITY",
+ "episode": 40,
+ "repos": [
+  {
+   "name": "backnotprop/pstack",
+   "stars": "5RB",
+   "desc": "pstack itu paket skill dan prinsip buat engineering bareng AI yang ketat dan disiplin. Isinya ngajarin agent kamu kerja kayak engineer senior: nulis rencana dulu sebelum ngoding, ngecek asumsi, sampai ngetes hasil kerjanya sendiri. Skill-nya jalan di Claude, Codex, dan Pi, jadi satu paket bisa kepakai di banyak agent. Kamu tinggal pasang, terus agent kamu ngikutin alur kerja yang rapi tiap kali nerima tugas. Hasilnya kode yang keluar lebih gampang dicek, lebih jarang ngawur, dan gampang dilanjutin orang lain.",
+   "cocok": "Kamu yang mau agent ngoding kamu kerja disiplin kayak engineer senior, bukan asal jadi.",
+   "shortlink": "https://s.peka.ai.id/MQx0KD"
+  },
+  {
+   "name": "lennney/stop-that-shit",
+   "stars": "4RB",
+   "desc": "Stop That Shit itu Hook plus Skill Guard buat AI coding agent di Codex dan GPT. Tugasnya satu: nyegah agent ngelakuin hal yang nggak kamu minta, kayak nambahin hash, checksum, atau ngelebarin tugas sendiri di luar perintah. Guard-nya jalan di banyak platform, jadi perilakunya keawasin tiap kali agent kerja. Kamu tinggal pasang, terus agent kamu tetap di jalurnya walau tugasnya panjang. Hasilnya kerja agent lebih hemat token, lebih jarang revisi, dan nggak ada lagi kejutan di luar scope.",
+   "cocok": "Kamu yang agent-nya sering nambah-nambahin kerjaan sendiri di luar perintah.",
+   "shortlink": "https://s.peka.ai.id/BENcPZ"
+  },
+  {
+   "name": "ljagiello/ctf-skills",
+   "stars": "4RB",
+   "desc": "CTF Skills itu kumpulan skill agent buat nyelesaiin tantangan CTF, dari web exploitation, binary pwn, crypto, reverse engineering, forensik, sampai OSINT. Tiap skill ngajarin agent langkah demi langkah cara nyerang satu kategori soal, jadi agent kamu nggak cuma nebak tapi ngikutin metode yang bener. Kamu tinggal panggil skill yang cocok sama kategorinya, terus agent kerja pakai tool yang tepat buat soal itu. Cocok buat latihan, lomba CTF, atau belajar keamanan sambil praktek langsung. Hasilnya agent kamu bisa bantu mecahin soal yang tadinya mentok berjam-jam.",
+   "cocok": "Kamu yang main CTF atau belajar keamanan dan mau agent yang ngerti cara mecahin soalnya.",
+   "shortlink": "https://s.peka.ai.id/6dZe3g"
+  },
+  {
+   "name": "Weizhena/Deep-Research-skills",
+   "stars": "3RB",
+   "desc": "Deep Research Skills itu skill riset mendalam yang terstruktur buat Claude Code, OpenCode, dan Codex, dengan kamu tetap pegang kendali di tiap langkah. Skill ini ngajarin agent cara nyusun pertanyaan riset, nyari sumber, ngecek kredibilitasnya, terus nyusun hasilnya jadi laporan yang rapi. Ada human-in-the-loop, jadi agent berhenti di titik penting buat nanya arah ke kamu sebelum lanjut. Kamu tinggal kasih topik, terus ikutin alurnya sampai laporan jadi. Hasilnya riset yang dalam tapi tetap sesuai maunya kamu, bukan laporan ngawur hasil sekali jalan.",
+   "cocok": "Kamu yang sering riset topik berat dan mau laporan rapi tanpa kehilangan kendali.",
+   "shortlink": "https://s.peka.ai.id/ObHMly"
+  },
+  {
+   "name": "Besty0728/Unity-Skills",
+   "stars": "2RB",
+   "desc": "Unity Skills itu skill automasi AI yang dirancang khusus buat Unity. Isinya ngajarin agent kamu cara kerja di proyek game Unity, dari nulis script, ngatur scene, sampai ngetes fitur di dalam engine. Kamu tinggal pasang skill-nya, terus agent kamu ngerti struktur proyek Unity dan bisa bantu tugas yang biasanya makan waktu lama. Cocok buat game dev solo atau tim kecil yang mau ngoding game lebih cepat tanpa kehilangan kendali. Hasilnya workflow Unity kamu lebih kencang, dan agent jadi partner ngoding yang ngerti dunia game.",
+   "cocok": "Kamu yang bikin game di Unity dan mau agent yang ngerti cara kerja engine-nya.",
+   "shortlink": "https://s.peka.ai.id/7u1YqW"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-11-29/carousel"
+}
