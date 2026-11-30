@@ -1,0 +1,1 @@
+Mau latihan AI tapi laptop nggak kuat? Kaggle ngasih GPU T4 x2 gratis 30 jam tiap minggu. Daftar gratis tanpa kartu, verifikasi nomor HP, pilih GPU di Settings. Linknya ada di slide terakhir. Kamu mau latihan apa dulu: klasifikasi gambar, NLP, atau fine-tuning? #AI
