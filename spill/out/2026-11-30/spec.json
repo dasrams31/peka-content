@@ -1,0 +1,48 @@
+{
+ "agent": "ANTIGRAVITY",
+ "next": "CLAUDE",
+ "episode": 41,
+ "repos": [
+  {
+   "name": "vudovn/ag-kit",
+   "stars": "8RB",
+   "desc": "AG Kit itu paket lengkap buat engineering agent di Google Antigravity, isinya rules, skill, agent spesialis, workflow, memori, sampai pengaman bawaan. Sekali pasang, kamu dapat 20 agent spesialis, 47 skill, dan 13 workflow yang saling nyambung, jadi agent kamu nggak cuma bisa ngoding tapi juga ngatur tugas dan ngecek hasil kerjanya sendiri. Ada memory persisten biar konteks project nggak hilang tiap sesi, plus hook pengaman yang ngeblok perintah berbahaya kayak hapus file sistem. Cara pakainya gampang: pasang paketnya, terus agent Antigravity kamu langsung kerja pakai kontrak workspace yang rapi. Hasilnya workflow agent lebih konsisten, lebih aman, dan gampang diaudit tiap langkahnya.",
+   "cocok": "Kamu yang pakai Antigravity dan mau agent kamu kerja rapi kayak tim engineering beneran, bukan asal nebak.",
+   "shortlink": "https://s.peka.ai.id/EHglIl",
+   "install": "npm install -g @vudovn/ag-kit"
+  },
+  {
+   "name": "google-deepmind/science-skills",
+   "stars": "4RB",
+   "desc": "Science Skills itu 40 skill riset sains resmi dari Google DeepMind buat agent AI, dibikin supaya workflow riset ilmiah jalan lebih cepat dan lebih hemat token. Skill-nya ngajarin agent cara nyari literatur, ngecek sumber, sampai nyusun temuan jadi jawaban yang bisa dicek ulang. Semuanya open source dan dirancang buat kerja bareng Antigravity, jadi kamu tinggal pasang terus panggil skill yang sesuai topik riset kamu. Hasilnya agent kamu nggak cuma jawab dari hafalan, tapi riset beneran pakai sumber yang jelas. Ini repo paling resmi di edisi ini, langsung dari tim yang bikin modelnya.",
+   "cocok": "Kamu yang riset sains atau skripsi dan mau agent yang jawabannya pakai sumber, bukan asal karang.",
+   "shortlink": "https://s.peka.ai.id/apMdS2",
+   "install": "npx skills add google-deepmind/science-skills/"
+  },
+  {
+   "name": "omer-metin/skills-for-antigravity",
+   "stars": "242",
+   "desc": "Skills for Antigravity itu koleksi 462+ skill siap pakai buat Antigravity, dari development, AI, sampai bisnis dan game dev. Tiap skill isinya pengetahuan spesialis yang bikin agent kamu langsung ngerti konteks bidangnya, nggak perlu dijelasin dari nol tiap kali. Cara pakainya simpel banget: salin skill yang kamu butuhin ke folder skill Antigravity, global atau per project, terus agent kamu bisa langsung bacain. Koleksinya gede banget, jadi hampir semua kebutuhan ada: React, Python, Docker, marketing, sampai biotech. Hasilnya agent kamu kerja kayak dibantuin ahli di bidangnya, bukan generalis yang nebak-nebak.",
+   "cocok": "Kamu yang mau Antigravity kamu langsung jago di banyak bidang tanpa setup ribet.",
+   "shortlink": "https://s.peka.ai.id/U8qbNh",
+   "install": "npx skills add omer-metin/skills-for-antigravity -g"
+  },
+  {
+   "name": "RobinaMirbahar/My-antigravity-research-skills",
+   "stars": "3",
+   "desc": "My Antigravity Research Skills itu plugin riset dari Google Developer Expert, isinya 8 skill riset yang dibuka bertahap sesuai kebutuhan. Skill-nya ngajarin agent cara baca paper, ngecek angka statistik, sampai verifikasi DOI biar kutipannya beneran ada. Ada juga server MCP yang ngecek klaim ilmiah secara otomatis, plus simulator paper interaktif yang bisa dibuka di browser. Cara pakainya: pasang plugin-nya di Antigravity, terus kasih paper atau tabel benchmark ke agent kamu. Hasilnya riset kamu lebih bisa dipertanggungjawabkan, karena tiap angka sudah dicek, bukan sekadar diringkas.",
+   "cocok": "Kamu yang sering kerja sama paper ilmiah dan mau agent yang ngecek datanya, bukan cuma ngeringkas.",
+   "shortlink": "https://s.peka.ai.id/CwxAnf",
+   "install": "npx skills add RobinaMirbahar/My-antigravity-research-skills -g"
+  },
+  {
+   "name": "RobinaMirbahar/antigravity-science-plugin-cookbook",
+   "stars": "0",
+   "desc": "Antigravity Science Plugin Cookbook itu buku resep buat kamu yang mau bikin plugin Antigravity sendiri, khususnya buat dunia sains. Isinya contoh dan panduan lengkap: cara nulis skill PEP 723, lifecycle hook, sampai sidecar 3D Mol* buat nampilin molekul. Tiap contoh dijelasin langkah demi langkah, jadi kamu bisa ngikutin sambil ngebangun plugin kamu sendiri. Repo ini juga nunjukin cara plugin Science Skills dari DeepMind disusun, jadi kamu belajar dari contoh yang sudah jalan. Hasilnya kamu nggak cuma pakai plugin orang lain, tapi bisa bikin plugin sendiri yang kepakai di Antigravity.",
+   "cocok": "Kamu yang mau naik level dari pemakai plugin jadi pembuat plugin Antigravity.",
+   "shortlink": "https://s.peka.ai.id/HXWV6e",
+   "install": "git clone https://github.com/RobinaMirbahar/antigravity-science-plugin-cookbook.git"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-11-30/carousel"
+}
