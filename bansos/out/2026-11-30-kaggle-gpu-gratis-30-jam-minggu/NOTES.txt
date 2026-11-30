@@ -1,0 +1,44 @@
+BANSOS (2026-11-30) — run harian pertama pasca-libur, alur normal penuh.
+Tayang: IG reel + blog + arsip + channel. Threads PENDING re-run dari chat.
+FB GAGAL 403. TikTok paket disiapkan buat user (manual).
+
+Tawaran: Kaggle Notebooks — GPU T4 x2 gratis 30 jam/minggu, kuota reset mingguan.
+Riset segar (antrean Caffeine 23 Nov + Altare 25 Nov sudah habis).
+DITOLAK saat riset: Google AI Plus 1 tahun mahasiswa (rekomendasi subagent riset)
+- sudah tayang Gratisan AI 11 Nov, dan disimpan buat debut Gratisan Mahasiswa 3 Des.
+Cursor Pro 1 tahun mahasiswa DITOLAK - program tutup pendaftaran baru 25 Jun 2026.
+Verifikasi angka (semua dibaca langsung di halaman resmi Kaggle 30 Nov 2026):
+- kaggle.com/docs/notebooks: "Adding a free GPU" gratis; T4 x2 = 2x NVIDIA T4,
+  4 CPU core, 29 GB RAM; sesi 12 jam GPU / 9 jam TPU; disk 20 GB /kaggle/working;
+  idle 20 menit sesi berhenti; antre saat ramai.
+- kaggle.com/docs/efficient-gpu-usage (kutipan resmi): "You can use up to 30 hours
+  per week of GPU" ("30 hours or sometimes higher", reset mingguan).
+- Verifikasi nomor HP: forum resmi Kaggle + 3 panduan Nov 2026 (GPU hanya buat akun
+  terverifikasi; tanpa nomor HP tidak bisa pakai GPU).
+- Tanpa kartu: seluruh notebook Kaggle gratis, tidak ada tier berbayar buat notebook.
+- Bar seleksi: LOLOS (a) gratis permanen, kuota mingguan berulang + (b) nama besar
+  (Google/Kaggle). Belum pernah tayang di Bansos, tidak bentrok pilar 30 Nov.
+
+Perbaikan visual: render pertama slide 2 OVERFLOW (syarat baris 4 dua baris);
+disingkat jadi "Sesi maks 12 jam, simpan file di /kaggle/working", re-render bersih.
+Slide 1 + 2 + 3 QA bersih (judul besar, stempel tidak menabrak barcode, catch
+tercetak di slide 2 lewat 4 baris syarat, shortlink + baris arsip terbaca di slide 3).
+Reel: 360 frame, 2160x3840 yuv420p 15 detik, cover detik 1 OK; scene penutup
+terverifikasi frame 14,6 dtk: LINK KLAIM s.peka.ai.id/yvXDhT + ARSIP SEMUA BANSOS:
+BANSOS.PEKA.AI.ID tercetak (muncul 13,55 dtk, frame 13,5 dtk terlalu awal).
+
+Shortlink admin (user_id 1, terverifikasi 307): yvXDhT -> https://www.kaggle.com/docs/notebooks
+Blog 300 kata, tanpa em-dash/en-dash, semua tautan shortlink admin.
+peka-blog.service sempat restart 13:22 UTC (bersamaan tulis JSON); blog publik
+sempat 502 sesaat, lalu 200 terverifikasi. Arsip: extract + restart peka-bansos-web,
+200 terverifikasi.
+
+Posting:
+- Threads: GAGAL dari worker ("Threads media must be stored inside the authenticated
+  Hatch workspace", deterministik, sama kayak Altare 25 Nov). post_bansos.py exit 3
+  sebelum posting apa pun. PENDING re-run dari chat (caption + 3 slide siap di out/).
+- IG reel: tayang https://www.instagram.com/reel/DgXfg6TOGzO/ (media 17914914483577055).
+- FB reel: GAGAL, service restart saat percobaan; verifikasi live pages posts list
+  (30 Nov 20:20 WIB): tidak ada postingan 30 Nov, konsisten gate 403 sejak 17 Nov.
+  Tanpa retry.
+- Channel: https://t.me/peka_aichannel/354 (type bansos, hanya link tayang).

@@ -1,0 +1,9 @@
+threads: https://www.threads.com/@peka.ai.id/post/DgXgpoSDuvB (re-run dari chat 30 Nov 2026, post_id 18124749512585536, caption terverifikasi via profile-threads)
+instagram: https://www.instagram.com/reel/DgXfg6TOGzO/
+instagram media: 17914914483577055
+facebook: FAILED (gate 403 sejak 17 Nov, tidak tayang, tanpa retry; service restart saat percobaan, verifikasi live pages posts list: tidak ada postingan 30 Nov)
+shortlink: https://s.peka.ai.id/yvXDhT
+blog: https://blog.peka.ai.id/p/kaggle-gpu-gratis-30-jam-minggu
+arsip: https://bansos.peka.ai.id/bansos/kaggle-gpu-gratis-30-jam-minggu
+channel: https://t.me/peka_aichannel/354
+musik: Electrodoodle by Kevin MacLeod

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Post one prepared bansos edition (ticket 3 slides + animated reel).
 
-Usage: post_bansos.py <out_dir> <official_url> <slug> <date YYYY-MM-DD>
+Usage: post_bansos.py <out_dir> <official_url> <slug> <date YYYY-MM-DD> [--no-threads]
 
 Order (locked rules):
 1. Use the pre-made admin shortlink in <out_dir>/preshortlink.txt when
@@ -10,13 +10,24 @@ Order (locked rules):
    via s.peka.ai.id. If shortening fails, STOP before posting
    anything. Never publish the long URL in a caption, comment, or
    blog post.
-2. Post Threads carousel (3 slides), IG reel, FB reel.
+2. Post IG reel + FB reel. Threads carousel is SKIPPED with
+   --no-threads (30 Nov 2026 fix, user order "jangan ada error kayak
+   gini": threads-cli media is rejected from cron-worker sessions,
+   "Threads media must be stored inside the authenticated Hatch
+   workspace", hit 25 + 30 Nov; Threads posts ONLY from the main chat
+   session, locked rule 20 Nov). The staged Threads package (3 slides
+   + caption-threads.txt in the out dir) is posted from chat by the
+   main agent right after this run; blog links.threads stays empty
+   until then. A failed Threads publish (without the flag) and a
+   failed FB publish (gate 403 since 17 Nov) are SOFT: record the
+   failure and continue, never kill IG/blog/logs.
 3. NO link reply/comment on ANY platform (no-link rule, 31 Okt 2026,
    extended to IG/FB/TikTok): the shortlink is printed ON the last
    slide and in the reel's closing scene, and the captions point to
    it. The comment text is kept only as a file record.
 4. Copy slides to peka-content/images/, write the blog JSON, append logs.
-Prints a summary for the cron report. Exits non-zero on any failure.
+Prints a summary for the cron report. Exits non-zero only on shortlink
+or IG failure.
 """
 import json
 import os
@@ -26,6 +37,7 @@ import sys
 import urllib.request
 
 OUT, OFFICIAL, SLUG, DATE = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
+NO_THREADS = len(sys.argv) > 5 and sys.argv[5] == "--no-threads"
 HOME = "/home/hatch"
 PC = f"{HOME}/workspace/peka-content"
 
@@ -35,6 +47,20 @@ def run(cmd, **kw):
     if r.returncode != 0:
         print(f"FAILED: {' '.join(cmd)}\n{r.stdout}\n{r.stderr}", file=sys.stderr)
         sys.exit(3)
+    return r.stdout.strip()
+
+
+def run_soft(cmd, label):
+    """Run cmd; return stdout on success, None on failure (warn, continue).
+
+    Used for Threads and FB: both fail in known, non-fatal ways from a
+    worker session (Threads media check, FB 403 gate). A soft failure
+    must never kill the rest of the edition (IG, blog, logs).
+    """
+    r = subprocess.run(cmd, capture_output=True, text=True)
+    if r.returncode != 0:
+        print(f"SOFT-FAILED {label}\n{r.stdout}\n{r.stderr}", file=sys.stderr)
+        return None
     return r.stdout.strip()
 
 
@@ -74,22 +100,37 @@ def main():
     ig_cap = open(f"{OUT}/caption-reel-ig.txt").read().strip()
     fb_cap = open(f"{OUT}/caption-reel-fb.txt").read().strip()
 
-    # Threads carousel
-    t_out = run([
-        "/opt/hatch/bin/threads-cli", "publish-post",
-        "--account-id", "17841417164011141",
-        "--media-item", f'{{"file":"{OUT}/bansos-01.png"}}',
-        "--media-item", f'{{"file":"{OUT}/bansos-02.png"}}',
-        "--media-item", f'{{"file":"{OUT}/bansos-03.png"}}',
-        "--text", threads_cap,
-    ])
-    t_id = json.loads(t_out)["post_id"]
-    t_url = run([
-        "/opt/hatch/bin/threads-cli", "post",
-        "--account-id", "17841417164011141", "--post-id", t_id,
-    ])
-    t_link = json.loads(t_url)["posts"][0]["url"]
-    print(f"threads: {t_link}")
+    # Threads carousel — skipped with --no-threads (worker sessions
+    # cannot post Threads media; posted from the main chat session
+    # instead). A failed publish without the flag is soft: record
+    # PENDING and continue, never kill IG/blog/logs.
+    t_link = ""
+    if NO_THREADS:
+        print("threads: SKIPPED (--no-threads, staged for main-chat post)")
+    else:
+        t_out = run_soft([
+            "/opt/hatch/bin/threads-cli", "publish-post",
+            "--account-id", "17841417164011141",
+            "--media-item", f'{{"file":"{OUT}/bansos-01.png"}}',
+            "--media-item", f'{{"file":"{OUT}/bansos-02.png"}}',
+            "--media-item", f'{{"file":"{OUT}/bansos-03.png"}}',
+            "--text", threads_cap,
+        ], "THREADS_PUBLISH")
+        if t_out:
+            try:
+                t_id = json.loads(t_out)["post_id"]
+                t_url = run_soft([
+                    "/opt/hatch/bin/threads-cli", "post",
+                    "--account-id", "17841417164011141", "--post-id", t_id,
+                ], "THREADS_RESOLVE")
+                t_link = json.loads(t_url)["posts"][0]["url"] if t_url else ""
+            except (ValueError, KeyError, IndexError, TypeError):
+                t_link = ""
+        if t_link:
+            print(f"threads: {t_link}")
+        else:
+            print("threads: FAILED in worker, PENDING re-run dari chat utama",
+                  file=sys.stderr)
 
     # IG reel
     ig_out = run([
@@ -102,16 +143,23 @@ def main():
     ig_media = json.loads(ig_out).get("media_fbid", "")
     print(f"instagram media: {ig_media} (shortcode not returned by CLI)")
 
-    # FB reel
-    fb_out = run([
+    # FB reel — soft-fail: the Page gate (HTTP 403 since 17 Nov) must
+    # never kill the rest of the edition (blog, logs).
+    fb_link = ""
+    fb_post_id = ""
+    fb_out = run_soft([
         "/opt/hatch/bin/facebook-cli", "pages", "posts", "create",
         "--page-id", "1399217353266190", "--privacy", "PUBLIC",
         "--text", fb_cap, "--file", f"{OUT}/bansos-reel.mp4",
-    ])
-    fb = json.loads(fb_out)
-    fb_link = fb.get("post_url", "")
-    fb_post_id = fb.get("post_id", "")
-    print(f"facebook: {fb_link}")
+    ], "FB_REEL")
+    if fb_out:
+        try:
+            fb = json.loads(fb_out)
+            fb_link = fb.get("post_url", "")
+            fb_post_id = fb.get("post_id", "")
+        except ValueError:
+            pass
+    print(f"facebook: {fb_link or 'FAILED (gate 403, tidak tayang, tanpa retry)'}")
 
     # No shortlink comment is posted anywhere (no-link rule, 31 Okt
     # 2026): the shortlink is printed on the last slide and in the
@@ -131,8 +179,9 @@ def main():
         f.write(f"{DATE}|bansos|{SLUG}|{short}\n")
     with open(f"{PC}/posted.log", "a") as f:
         f.write(f"{DATE} 19:00|bansos|{SLUG}\n")
+    threads_line = t_link if t_link else "PENDING re-run dari chat utama (Threads hanya diposting dari sesi chat)"
     with open(f"{OUT}/post-log.txt", "w") as f:
-        f.write(f"threads: {t_link}\ninstagram media: {ig_media}\nfacebook: {fb_link}\nshortlink: {short}\nblog: https://blog.peka.ai.id/p/{SLUG}\n")
+        f.write(f"threads: {threads_line}\ninstagram media: {ig_media}\nfacebook: {fb_link}\nshortlink: {short}\nblog: https://blog.peka.ai.id/p/{SLUG}\n")
     print("DONE")
 
 

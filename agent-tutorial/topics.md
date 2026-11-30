@@ -8,8 +8,8 @@ terverifikasi, lewati ke topik berikut dan tulis alasannya di sini.
 
 ## Antrean
 
-- [ ] #01 [HANDS-ON] Bikin Agen AI Pertamamu dengan Python - loop
-  think-act-observe, tool cuaca get_weather, 30 baris kode.
+- [x] #01 [HANDS-ON] Bikin Agen AI Pertamamu dengan Python - loop
+  think-act-observe, tool cuaca get_weather, 30 baris kode. (tayang 2026-11-30)
   DEBUT seri, edisi sudah disiapkan, tayang 16 Nov 19:00.
   Verifikasi: artikel ramadanadipa.com 24 Okt 2026.
   DIBANGUN, verifikasi ulang cron 16 Nov 19:00: lengkap, SIAP TAYANG
