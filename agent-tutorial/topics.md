@@ -16,6 +16,9 @@ terverifikasi, lewati ke topik berikut dan tulis alasannya di sini.
   (6 slide 4096, reel v2 53 dtk, blog 200, shortlink w9ejEU 307).
   Verifikasi ulang cron 23 Nov 19:00: lengkap, SIAP TAYANG (semua cek
   lolos; live Threads + IG dicek, edisi ini BELUM tayang di mana pun).
+  Verifikasi ulang cron 30 Nov 19:00: lengkap, SIAP TAYANG (semua cek
+  lolos; live Threads dicek, edisi ini BELUM tayang di mana pun;
+  blog 200, shortlink w9ejEU 307, reel v2 53 dtk).
   Tetap [ ] sampai tayang; [x] + tanggal tayang hanya setelah posting sukses.
 - [ ] #02 [CONCEPT] Research agent sederhana - apa itu loop
   think-act-observe, kenapa agent beda dari chatbot, satu contoh
