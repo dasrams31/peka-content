@@ -10,17 +10,17 @@ Order (locked rules):
    via s.peka.ai.id. If shortening fails, STOP before posting
    anything. Never publish the long URL in a caption, comment, or
    blog post.
-2. Post IG reel + FB reel. Threads carousel is SKIPPED with
-   --no-threads (30 Nov 2026 fix, user order "jangan ada error kayak
-   gini": threads-cli media is rejected from cron-worker sessions,
-   "Threads media must be stored inside the authenticated Hatch
-   workspace", hit 25 + 30 Nov; Threads posts ONLY from the main chat
-   session, locked rule 20 Nov). The staged Threads package (3 slides
-   + caption-threads.txt in the out dir) is posted from chat by the
-   main agent right after this run; blog links.threads stays empty
-   until then. A failed Threads publish (without the flag) and a
-   failed FB publish (gate 403 since 17 Nov) are SOFT: record the
-   failure and continue, never kill IG/blog/logs.
+2. Post Threads carousel (3 slides), IG reel, FB reel. The cron
+   attempts Threads from the worker first; a failed Threads publish
+   is SOFT (record PENDING, continue) and the worker retries once
+   after a live profile-threads check — if it still fails, the channel
+   broadcast is HELD and the main agent posts Threads from chat, then
+   broadcasts with the Threads link (user order 30 Nov 2026: the
+   broadcast must always carry the Threads link). --no-threads skips
+   the Threads step entirely (manual runs only); with the flag the
+   staged package (3 slides + caption-threads.txt) is posted from
+   chat. A failed FB publish (gate 403 since 17 Nov) is also SOFT:
+   record the failure and continue, never kill IG/blog/logs.
 3. NO link reply/comment on ANY platform (no-link rule, 31 Okt 2026,
    extended to IG/FB/TikTok): the shortlink is printed ON the last
    slide and in the reel's closing scene, and the captions point to
