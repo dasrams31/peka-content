@@ -1,0 +1,13 @@
+Foto produk 363 KB, sekali upload ke katalog lemot banget.
+
+Aku coba kompres pakai Squoosh, gratis tanpa daftar, tanpa install. 363 KB jadi 148 KB, 59 persen lebih ringan. Aku zoom dan bandingin, mataku nggak bisa bedain sama yang asli. Bonusnya, format WebP di kualitas yang sama cuma 90 KB, 75 persen lebih kecil.
+
+Jujur aja, kompres itu buang detail, jadi file hasil nggak bisa dibalikin lagi. Dan WebP tidak semua tempat terima, jadi buat katalog tetap pakai JPG.
+
+Langkah pertama: buka squoosh.app, drop satu fotomu, biarin kualitas 75, unduh hasilnya.
+
+Linknya ada di akhir video.
+
+Kamu mau coba kompres foto apa dulu, foto produk atau foto liburan? Share ke teman yang lagi butuh foto produk rapi.
+
+Music: Sneaky Adventure by Kevin MacLeod
