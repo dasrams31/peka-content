@@ -1,4 +1,4 @@
-threads: PENDING (re-run dari chat utama; threads-cli media gagal dari worker)
+threads: https://www.threads.com/@peka.ai.id/post/DgXdbc0jsN2 (re-run dari chat 30 Nov 2026, post_id 18137417539664824, caption terverifikasi via profile-threads)
 instagram media: 17895169956684487
 instagram: https://www.instagram.com/reel/DgKnG_rT_rG/
 facebook: FAILED (gate 403, "Facebook blocked this action", tidak tayang, tanpa retry)
