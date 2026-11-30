@@ -260,5 +260,15 @@
   "bot_id": 119,
   "removed_at": "2026-11-25",
   "reason": "sold out"
+ },
+ {
+  "dur": "14 Hari",
+  "name": "Wink",
+  "price": "9K",
+  "price_num": 9,
+  "sec": "WINK",
+  "bot_id": 69,
+  "removed_at": "2026-11-30",
+  "reason": "sold out"
  }
 ]
