@@ -1,0 +1,19 @@
+COBA DULU #04 (2026-11-30) Squoosh kompres foto produk. FULL FLOW (hari pertama pasca-libur, blok libur tidak berlaku lagi).
+IG reel + Threads carousel + blog + channel tayang. FB GAGAL 403 (gate sejak 17 Nov, tanpa retry, terverifikasi tidak tayang).
+IG https://www.instagram.com/reel/DgXSBpqPpMT/ | Threads https://www.threads.net/t/18111579842622045 | blog https://blog.peka.ai.id/p/squoosh-kompres-foto-produk (200, cover 200) | channel https://t.me/peka_aichannel/353
+
+Coba beneran (browser, squoosh.app, foto produk sepatu putih 1920x1280):
+- Asli: 363 KB (363366 byte). MozJPEG kualitas 75 (bawaan): 148 KB, 59 persen lebih ringan. WebP kualitas 75: 90,3 KB, 75 persen lebih kecil.
+- File hasil unduhan terverifikasi lokal: JPEG 1920x1280, 148225 byte, kualitas visual identik dengan aslinya.
+- Langkah: buka squoosh.app, drop foto ke lingkaran pink, panel kanan sudah MozJPEG kualitas 75, tombol unduh biru kanan bawah = hasil kompres (kiri bawah = foto asli). Ganti codec tidak me-reset kualitas.
+
+Temuan teknis (untuk run berikut):
+- Edge TTS id-ID-ArdiNeural NoAudioReceived deterministik pada token "WebP" di tengah kalimat ("WebP memang lebih kecil." gagal; "tidak semua tempat terima WebP." lolos; "webp" huruf kecil lolos). Narasi scene 3 ditulis ulang tanpa token WebP ("Format satunya memang lebih kecil, 90 KB..."). Jangan pakai "WebP" di narasi reel-v2.
+- JANGAN derivasi shortcode IG manual dari media_fbid. Kode BBNhsyEoo6 hasil hitung base64 dari fbid 18355363918285370 SALAH (browser: "Post isn't available"). Permalink benar diambil dari instagram-cli posts: DgXSBpqPpMT. Selalu ambil URL dari CLI, bukan hitung sendiri.
+- Threads publish pertama ter-interupsi tanpa hasil (status unknown); cek live profile-threads --since hari ini = 0 post, jadi aman retry. Retry kedua tayang (post_id 18111579842622045), terverifikasi live.
+- IG post-feed butuh approval, menunggu ~29 menit sampai user approve. Threads retry ~6 menit.
+
+Naskah 116 kata, reel 50,0 dtk, h264 2160x3840 yuv420p, musik Sneaky Adventure by Kevin MacLeod (lane light).
+Blog 947 kata (batas 800-1200), tanpa em-dash/en-dash, semua tautan shortlink admin (blog nft4mn, tool 4tmfAW, keduanya 307).
+Caption: Threads 409 karakter + #AI, IG + FB + TikTok sudah termasuk kredit musik.
+series.txt 4 ke 5. Paket TikTok disampaikan di laporan run (reel + caption-tiktok.txt).
