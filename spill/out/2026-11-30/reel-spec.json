@@ -1,0 +1,52 @@
+{
+  "agent": "ANTIGRAVITY",
+  "episode": 41,
+  "next": "CLAUDE",
+  "repos": [
+    {
+      "name": "vudovn/ag-kit",
+      "stars": "8RB",
+      "install": "npm install -g @vudovn/ag-kit",
+      "penjelasan": "AG Kit itu paket lengkap buat engineering agent di Antigravity: 20 agent spesialis, 47 skill, dan 13 workflow dalam satu paket. Ada memori persisten dan hook pengaman yang ngeblok perintah berbahaya.",
+      "cocok": "Kamu yang pakai Antigravity dan mau agent kamu kerja rapi kayak tim engineering beneran, bukan asal nebak.",
+      "shortlink": "https://s.peka.ai.id/EHglIl",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-11-30/shots/vudovn-ag-kit.png"
+    },
+    {
+      "name": "google-deepmind/science-skills",
+      "stars": "4RB",
+      "install": "npx skills add google-deepmind/science-skills/",
+      "penjelasan": "40 skill riset sains resmi dari Google DeepMind buat agent AI, bikin workflow riset lebih cepat dan hemat token. Agent kamu riset pakai sumber yang jelas, bukan jawab dari hafalan.",
+      "cocok": "Kamu yang riset sains atau skripsi dan mau agent yang jawabannya pakai sumber, bukan asal karang.",
+      "shortlink": "https://s.peka.ai.id/apMdS2",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-11-30/shots/google-deepmind-science-skills.png"
+    },
+    {
+      "name": "omer-metin/skills-for-antigravity",
+      "stars": "242",
+      "install": "npx skills add omer-metin/skills-for-antigravity -g",
+      "penjelasan": "Koleksi 462+ skill siap pakai buat Antigravity, dari development sampai bisnis dan game dev. Salin skill yang dibutuhin ke folder skill, agent kamu langsung ngerti konteks bidangnya.",
+      "cocok": "Kamu yang mau Antigravity kamu langsung jago di banyak bidang tanpa setup ribet.",
+      "shortlink": "https://s.peka.ai.id/U8qbNh",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-11-30/shots/omer-metin-skills-for-antigravity.png"
+    },
+    {
+      "name": "RobinaMirbahar/My-antigravity-research-skills",
+      "stars": "3",
+      "install": "npx skills add RobinaMirbahar/My-antigravity-research-skills -g",
+      "penjelasan": "Plugin riset dari Google Developer Expert: 8 skill yang dibuka bertahap, plus server MCP buat ngecek angka statistik dan DOI. Paper kamu dicek beneran, bukan sekadar diringkas.",
+      "cocok": "Kamu yang sering kerja sama paper ilmiah dan mau agent yang ngecek datanya, bukan cuma ngeringkas.",
+      "shortlink": "https://s.peka.ai.id/CwxAnf",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-11-30/shots/RobinaMirbahar-My-antigravity-research-skills.png"
+    },
+    {
+      "name": "RobinaMirbahar/antigravity-science-plugin-cookbook",
+      "stars": "0",
+      "install": "git clone https://github.com/RobinaMirbahar/antigravity-science-plugin-cookbook.git",
+      "penjelasan": "Buku resep buat bikin plugin Antigravity sendiri, khusus dunia sains: skill PEP 723, lifecycle hook, sampai sidecar 3D Mol*. Belajar dari contoh yang sudah jalan, terus bikin plugin kamu sendiri.",
+      "cocok": "Kamu yang mau naik level dari pemakai plugin jadi pembuat plugin Antigravity.",
+      "shortlink": "https://s.peka.ai.id/HXWV6e",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-11-30/shots/RobinaMirbahar-antigravity-science-plugin-cookbook.png"
+    }
+  ]
+}
