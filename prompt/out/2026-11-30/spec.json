@@ -1,0 +1,12 @@
+{
+  "episode": 35,
+  "category": "PRODUKTIVITAS",
+  "title": "Laporan kerja mingguan kelar dalam 10 menit",
+  "prompt": "Bertindaklah sebagai asisten produktivitas. Buatkan laporan kerja mingguan dari [daftar tugas yang selesai minggu ini]. Format: 3 pencapaian utama dengan angka, 2 kendala singkat, dan rencana minggu depan dalam 3 poin. Bahasa ringkas dan profesional, siap kirim ke [atasan atau tim]. Maksimal 200 kata.",
+  "tips": [
+    "Tempel daftar tugasmu apa adanya, biar AI yang merapikan.",
+    "Sertakan angka hasil biar laporanmu terlihat berdampak.",
+    "Minta versi singkat buat chat dan versi lengkap buat email."
+  ],
+  "out_dir": "/home/hatch/workspace/peka-content/prompt/out/2026-11-30"
+}
