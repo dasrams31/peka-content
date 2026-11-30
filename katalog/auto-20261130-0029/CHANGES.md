@@ -1,12 +1,11 @@
-# Katalog Peka — auto rebuild 25 Nov 2026 03:39 WIB
+# Katalog Peka — auto rebuild 30 Nov 2026 00:36 WIB
 
 Sumber: `prices.json` (pemicu = list harga berubah).
 Build-only: slide + story + reel + caption DRAF diantar ke chat, TIDAK diposting. Posting tetap lewat cron Selasa/Jumat 13:00.
 
 ## Yang berubah
 
-- DIHAPUS: Gemini Plus AI 6 Bulan 18K (GEMINI PLUS)
-- Total: 21 produk.
+- Total: 20 produk.
 
 ## Catatan caption
 

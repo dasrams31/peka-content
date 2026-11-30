@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-11-30
+
+- TOP (n=11): day-counter 0%, question 27%, story 27%, hashtags avg 0.8, words avg 30.
+- REST (n=36): day-counter 6%, question 44%, story 17%, hashtags avg 2.4, words avg 32.
+- Top posts today:
+  - #Belajar @ipootre (2945 likes): pengen belajar Claude dan GitHub mulai darimana ya?
+  - #Coding @iamsamsoneze (1338 likes): Dear beginner dev,  Don't rush to learn everything at once. Master the fundamentals, build on them, and grow into the ad
+  - #Teknologi @danjuf (1019 likes): Tampak mulai seru yang pakai Gemini di Antigravity. Boleh dong pamerin apa yang kalian buat dan apa feedback dari pakai 
+  - #Kuliah @alfiahnurhidayati (777 likes): Salah satu hal yg gw syukuri bangettt adalah bisa dikasih kesempatan kuliah di UGM
+  - #AI @heatherannecampbell (314 likes): my favorite flavor of modern panic is "AI has cracked cryptography" and the vague warnings that follow like, "get your d
+
 ## 2026-11-25
 
 - TOP (n=23): day-counter 0%, question 26%, story 22%, hashtags avg 1.7, words avg 38.
@@ -138,17 +149,6 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
 
 - TOP (n=21): day-counter 5%, question 5%, story 19%, hashtags avg 0.6, words avg 35.
 - REST (n=66): day-counter 6%, question 38%, story 32%, hashtags avg 1.5, words avg 40.
-- Top posts today:
-  - #AI @scottsmahon (4917 likes): My favourite unpaid intern right now 😉  #ai #automation
-  - #Kuliah @samuelkevin_97 (4512 likes): Jujur, keuntungan terbesar kuliah di top uni itu adalah koneksi dan opportunity. Misal, peraih nobel atau tokoh2 besar b
-  - #Kuliah @not_hdin (3891 likes): akhirnya aku bisa kuliah dengan uangku sendiriiii✌️💙😊  setelah beli motor dengan uang sendiri, beli HP dengan uang sendi
-  - #AI @coffeeheadddd (3888 likes): Sebagai pekerja kantoran full-time, sekarang mulai kepikiran buat seriusin freelance AI 😭  Lagi eksplor platform kayak O
-  - #Belajar @triwahyunilaihi (3180 likes): In this economy yaa, ada learning app yang bantu anak2 belajar english dengan fitur sebanyak ini, UDAHLAH GRATIS DAN KOK
-
-## 2026-11-12
-
-- TOP (n=20): day-counter 5%, question 5%, story 25%, hashtags avg 0.5, words avg 35.
-- REST (n=63): day-counter 5%, question 33%, story 32%, hashtags avg 1.2, words avg 40.
 - Top posts today:
   - #AI @scottsmahon (4917 likes): My favourite unpaid intern right now 😉  #ai #automation
   - #Kuliah @samuelkevin_97 (4512 likes): Jujur, keuntungan terbesar kuliah di top uni itu adalah koneksi dan opportunity. Misal, peraih nobel atau tokoh2 besar b
