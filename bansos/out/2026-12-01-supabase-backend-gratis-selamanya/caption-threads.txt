@@ -1,0 +1,1 @@
+Buat aplikasi tapi nggak punya server? Supabase ngasih backend gratis selamanya: Postgres, Auth, sama Storage, 2 proyek gratis, $0. Daftar gratis tanpa kartu. Linknya ada di slide terakhir. Kamu mau bikin apa dulu: aplikasi catatan, toko online, atau chatbot? #AI

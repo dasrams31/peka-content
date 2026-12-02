@@ -1,0 +1,1 @@
+Tambahan: jalur aman lainnya, pakai API key resmi dari AI Studio buat tool pihak ketiga. Itu diizinin Google secara eksplisit. Yang tetap dilarang: token OAuth di software pihak ketiga, proxy model mentah, dan berbagi jatah langganan. Cek jalur login kamu sekarang.

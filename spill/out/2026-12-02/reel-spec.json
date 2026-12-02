@@ -1,0 +1,52 @@
+{
+  "agent": "HERMES",
+  "episode": 43,
+  "next": "OPENCODE",
+  "repos": [
+    {
+      "name": "Stack-Cairn/LiveAgent",
+      "stars": "2RB",
+      "install": "npx skills add Stack-Cairn/LiveAgent -g",
+      "penjelasan": "LiveAgent itu aplikasi desktop buat menjalankan agent AI, lengkap dengan akses WebUI, jadi kamu bisa mengendalikan agent dari browser juga. Aplikasi ini dibangun di atas Tauri, ringan dan bisa diubah-ubah sesuka hati.",
+      "cocok": "Buat kamu yang mau menjalankan Hermes Agent dari aplikasi desktop yang rapi dan bisa diakses dari browser.",
+      "shortlink": "https://s.peka.ai.id/fju08j",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-02/shots/Stack-Cairn-LiveAgent.png"
+    },
+    {
+      "name": "thomasbek3/hermes-bot-kit",
+      "stars": "272",
+      "install": "npx skills add thomasbek3/hermes-bot-kit -g",
+      "penjelasan": "Hermes-bot-kit menambahkan Bot Mode ke Hermes Desktop, jadi agent kamu bisa dipakai lewat aplikasi chat seperti Slack. Ada juga tampilan live buat melihat apa yang sedang dikerjakan bot di komputernya.",
+      "cocok": "Buat kamu yang mau ngobrol dengan Hermes Agent lewat chat dan memantau kerjaannya secara live.",
+      "shortlink": "https://s.peka.ai.id/bCjs0I",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-02/shots/thomasbek3-hermes-bot-kit.png"
+    },
+    {
+      "name": "ReinaMacCredy/maestro",
+      "stars": "239",
+      "install": "npx skills add ReinaMacCredy/maestro -g",
+      "penjelasan": "Maestro itu sistem koordinasi local-first buat kerja bareng manusia dan agent, semua data tersimpan di laptop kamu sendiri. Isinya cara mengatur tugas, keputusan, dan bukti kerja agent supaya tidak hilang atau berantakan.",
+      "cocok": "Buat developer dan builder yang mau mengatur banyak agent Hermes dengan alur kerja yang rapi dan tersimpan lokal.",
+      "shortlink": "https://s.peka.ai.id/2yl2Nz",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-02/shots/ReinaMacCredy-maestro.png"
+    },
+    {
+      "name": "Cassette-Editor/oh-my-cassette",
+      "stars": "218",
+      "install": "claude plugin install oh-my-cassette@cassette-editor",
+      "penjelasan": "Oh-my-cassette itu teman editing video AI berupa plugin dan MCP server buat montase video. Kamu bisa minta agent memotong dan menyusun video lewat perintah biasa, tanpa membuka aplikasi editing yang berat.",
+      "cocok": "Buat kreator video yang mau agent Hermes-nya membantu memotong dan menyusun video.",
+      "shortlink": "https://s.peka.ai.id/O0cNbv",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-02/shots/Cassette-Editor-oh-my-cassette.png"
+    },
+    {
+      "name": "Humalike/hermes-humalike-plugin",
+      "stars": "215",
+      "install": "npx skills add Humalike/hermes-humalike-plugin -g",
+      "penjelasan": "Plugin Humalike bikin Hermes Agent kamu terasa seperti manusia saat ngobrol di chat, bukan seperti bot kaku. Plugin ini tersambung ke API Humalike, jadi agent tahu kapan harus bicara dan bagaimana menyampaikannya.",
+      "cocok": "Buat kamu yang mau Hermes Agent ngobrol lebih natural dan manusiawi di chat.",
+      "shortlink": "https://s.peka.ai.id/MJV6xd",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-02/shots/Humalike-hermes-humalike-plugin.png"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+1
+00:00:01,200 --> 00:00:04,550
+Gemini 4 Carbon itu lagi murah, dua dolar per sejuta token.
+
+2
+00:00:05,000 --> 00:00:08,131
+Tapi ingat, harga perkenalannya habis tiga puluh November.
+
+3
+00:00:08,581 --> 00:00:11,340
+Mulai satu Desember, harganya naik dua kali lipat.
+
+4
+00:00:12,840 --> 00:00:16,723
+Harga perkenalan habis, cek dulu pemakaian kamu sebelum tagihan kagetin.
+
+5
+00:00:17,173 --> 00:00:22,217
+Kalau cuma coba-coba, pindah ke Gemini 3.8 Flash, gratis di AI Studio.
+
+6
+00:00:22,667 --> 00:00:24,794
+Kamu tetap pakai Carbon, atau pindah?

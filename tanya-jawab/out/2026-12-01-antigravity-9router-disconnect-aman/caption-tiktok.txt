@@ -1,0 +1,1 @@
+9Router di Antigravity, disconnect dulu biar aman? Jawabannya iya, disconnect jalur OAuth-nya, balik pakai Antigravity langsung. Aturan baru 1 Des: kalaupun kena, cuma akses Antigravity yang dicabut, akun Google aman. Save dulu biar nggak hilang. Kamu tim disconnect dulu, atau tim pindah ke API key? Music: Marty Gots A Plan by Kevin MacLeod #fyp #AI #Antigravity #Gemini

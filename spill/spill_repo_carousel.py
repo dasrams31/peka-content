@@ -133,7 +133,12 @@ def clean_desc(text):
 
 def parse_spec_stars(s):
     m = re.match(r"(\d+)\s*RB", (s or "").upper())
-    return int(m.group(1)) * 1000 if m else 0
+    if m:
+        return int(m.group(1)) * 1000
+    # Plain numbers (sub-1000 star counts, e.g. "218") are valid too;
+    # without this the API-failure fallback drew "0 Stars" for them.
+    m = re.match(r"(\d+)$", (s or "").strip())
+    return int(m.group(1)) if m else 0
 
 
 LANG_COLORS = {
@@ -276,7 +281,9 @@ def enrich(repo, fetch_og=True):
         return _ENRICH[full]
     out = {"en_desc": clean_desc(repo["desc"]),
            "stars": fmt_count(parse_spec_stars(repo.get("stars"))),
-           "forks": None, "issues": None, "langs": [], "avatar": None, "og": None,
+           "forks": fmt_count(int(repo["forks"])) if str(repo.get("forks") or "").isdigit() else None,
+           "issues": fmt_count(int(repo["issues"])) if str(repo.get("issues") or "").isdigit() else None,
+           "langs": [], "avatar": None, "og": None,
            "install": repo.get("install") or f"npx skills add {full} -g"}
     try:
         data = _get_json(f"https://api.github.com/repos/{full}")

@@ -1,0 +1,391 @@
+{
+ "duration": 26.594,
+ "lead": 1.2,
+ "tail": 1.8,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Gemini 4 Carbon itu lagi murah, dua dolar per sejuta token.",
+   "t0": 1.2,
+   "t1": 4.55,
+   "take": "voice/l1.mp3",
+   "words": [
+    {
+     "w": "Gemini",
+     "t0": 1.2,
+     "t1": 1.604,
+     "est": true
+    },
+    {
+     "w": "4",
+     "t0": 1.604,
+     "t1": 1.72,
+     "est": true
+    },
+    {
+     "w": "Carbon",
+     "t0": 1.72,
+     "t1": 2.124,
+     "est": true
+    },
+    {
+     "w": "itu",
+     "t0": 2.124,
+     "t1": 2.355,
+     "est": true
+    },
+    {
+     "w": "lagi",
+     "t0": 2.355,
+     "t1": 2.644,
+     "est": true
+    },
+    {
+     "w": "murah,",
+     "t0": 2.644,
+     "t1": 2.991,
+     "est": true
+    },
+    {
+     "w": "dua",
+     "t0": 2.991,
+     "t1": 3.222,
+     "est": true
+    },
+    {
+     "w": "dolar",
+     "t0": 3.222,
+     "t1": 3.568,
+     "est": true
+    },
+    {
+     "w": "per",
+     "t0": 3.568,
+     "t1": 3.799,
+     "est": true
+    },
+    {
+     "w": "sejuta",
+     "t0": 3.799,
+     "t1": 4.203,
+     "est": true
+    },
+    {
+     "w": "token.",
+     "t0": 4.203,
+     "t1": 4.55,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "Tapi ingat, harga perkenalannya habis tiga puluh November.",
+   "t0": 5,
+   "t1": 8.131,
+   "take": "voice/l2.mp3",
+   "words": [
+    {
+     "w": "Tapi",
+     "t0": 5,
+     "t1": 5.275,
+     "est": true
+    },
+    {
+     "w": "ingat,",
+     "t0": 5.275,
+     "t1": 5.604,
+     "est": true
+    },
+    {
+     "w": "harga",
+     "t0": 5.604,
+     "t1": 5.934,
+     "est": true
+    },
+    {
+     "w": "perkenalannya",
+     "t0": 5.934,
+     "t1": 6.703,
+     "est": true
+    },
+    {
+     "w": "habis",
+     "t0": 6.703,
+     "t1": 7.032,
+     "est": true
+    },
+    {
+     "w": "tiga",
+     "t0": 7.032,
+     "t1": 7.307,
+     "est": true
+    },
+    {
+     "w": "puluh",
+     "t0": 7.307,
+     "t1": 7.637,
+     "est": true
+    },
+    {
+     "w": "November.",
+     "t0": 7.637,
+     "t1": 8.131,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Mulai satu Desember, harganya naik dua kali lipat.",
+   "t0": 8.581,
+   "t1": 11.34,
+   "take": "voice/l3.mp3",
+   "words": [
+    {
+     "w": "Mulai",
+     "t0": 8.581,
+     "t1": 8.919,
+     "est": true
+    },
+    {
+     "w": "satu",
+     "t0": 8.919,
+     "t1": 9.2,
+     "est": true
+    },
+    {
+     "w": "Desember,",
+     "t0": 9.2,
+     "t1": 9.707,
+     "est": true
+    },
+    {
+     "w": "harganya",
+     "t0": 9.707,
+     "t1": 10.214,
+     "est": true
+    },
+    {
+     "w": "naik",
+     "t0": 10.214,
+     "t1": 10.495,
+     "est": true
+    },
+    {
+     "w": "dua",
+     "t0": 10.495,
+     "t1": 10.721,
+     "est": true
+    },
+    {
+     "w": "kali",
+     "t0": 10.721,
+     "t1": 11.002,
+     "est": true
+    },
+    {
+     "w": "lipat.",
+     "t0": 11.002,
+     "t1": 11.34,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "Harga perkenalan habis, cek dulu pemakaian kamu sebelum tagihan kagetin.",
+   "t0": 12.84,
+   "t1": 16.723,
+   "take": "voice/l4.mp3",
+   "words": [
+    {
+     "w": "Harga",
+     "t0": 12.84,
+     "t1": 13.168,
+     "est": true
+    },
+    {
+     "w": "perkenalan",
+     "t0": 13.168,
+     "t1": 13.77,
+     "est": true
+    },
+    {
+     "w": "habis,",
+     "t0": 13.77,
+     "t1": 14.098,
+     "est": true
+    },
+    {
+     "w": "cek",
+     "t0": 14.098,
+     "t1": 14.317,
+     "est": true
+    },
+    {
+     "w": "dulu",
+     "t0": 14.317,
+     "t1": 14.59,
+     "est": true
+    },
+    {
+     "w": "pemakaian",
+     "t0": 14.59,
+     "t1": 15.137,
+     "est": true
+    },
+    {
+     "w": "kamu",
+     "t0": 15.137,
+     "t1": 15.41,
+     "est": true
+    },
+    {
+     "w": "sebelum",
+     "t0": 15.41,
+     "t1": 15.848,
+     "est": true
+    },
+    {
+     "w": "tagihan",
+     "t0": 15.848,
+     "t1": 16.285,
+     "est": true
+    },
+    {
+     "w": "kagetin.",
+     "t0": 16.285,
+     "t1": 16.723,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "Kalau cuma coba-coba, pindah ke Gemini 3.8 Flash, gratis di AI Studio.",
+   "t0": 17.173,
+   "t1": 22.217,
+   "take": "voice/l5.mp3",
+   "words": [
+    {
+     "w": "Kalau",
+     "t0": 17.173,
+     "t1": 17.632,
+     "est": true
+    },
+    {
+     "w": "cuma",
+     "t0": 17.632,
+     "t1": 18.014,
+     "est": true
+    },
+    {
+     "w": "coba-coba,",
+     "t0": 18.014,
+     "t1": 18.701,
+     "est": true
+    },
+    {
+     "w": "pindah",
+     "t0": 18.701,
+     "t1": 19.236,
+     "est": true
+    },
+    {
+     "w": "ke",
+     "t0": 19.236,
+     "t1": 19.466,
+     "est": true
+    },
+    {
+     "w": "Gemini",
+     "t0": 19.466,
+     "t1": 20.001,
+     "est": true
+    },
+    {
+     "w": "3.8",
+     "t0": 20.001,
+     "t1": 20.23,
+     "est": true
+    },
+    {
+     "w": "Flash,",
+     "t0": 20.23,
+     "t1": 20.689,
+     "est": true
+    },
+    {
+     "w": "gratis",
+     "t0": 20.689,
+     "t1": 21.223,
+     "est": true
+    },
+    {
+     "w": "di",
+     "t0": 21.223,
+     "t1": 21.453,
+     "est": true
+    },
+    {
+     "w": "AI",
+     "t0": 21.453,
+     "t1": 21.682,
+     "est": true
+    },
+    {
+     "w": "Studio.",
+     "t0": 21.682,
+     "t1": 22.217,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "Kamu tetap pakai Carbon, atau pindah?",
+   "t0": 22.667,
+   "t1": 24.794,
+   "take": "voice/l6.mp3",
+   "words": [
+    {
+     "w": "Kamu",
+     "t0": 22.667,
+     "t1": 22.962,
+     "est": true
+    },
+    {
+     "w": "tetap",
+     "t0": 22.962,
+     "t1": 23.317,
+     "est": true
+    },
+    {
+     "w": "pakai",
+     "t0": 23.317,
+     "t1": 23.671,
+     "est": true
+    },
+    {
+     "w": "Carbon,",
+     "t0": 23.671,
+     "t1": 24.085,
+     "est": true
+    },
+    {
+     "w": "atau",
+     "t0": 24.085,
+     "t1": 24.38,
+     "est": true
+    },
+    {
+     "w": "pindah?",
+     "t0": 24.38,
+     "t1": 24.794,
+     "est": true
+    }
+   ]
+  }
+ ]
+}

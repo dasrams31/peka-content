@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Kemarin ada yang nanya di Threads, dia pakai 9Router buat Gemini di Antigravity, terus denger Google mau razia tanggal 2 Desember. Katanya, biar aman di-disconnect dulu ya mas, biar nggak ke-banned?
+
+[scene 1 - beat]
+Jadi gini, yang diincar Google itu jalur OAuth pihak ketiga, yang nyolok login Antigravity ke tool lain. Bukan semua pengguna, cuma jalur yang nggak resmi.
+
+[scene 2 - beat]
+Jawabannya iya, disconnect dulu. Berhenti arahin login Antigravity lewat 9Router, balik pakai aplikasi atau IDE Antigravity langsung. Itu langkah paling aman buat sekarang.
+
+[scene 3 - beat]
+Kabar baiknya, Google baru ubah aturan tanggal 1 Desember. Kalaupun kena, yang dicabut cuma akses Antigravity, akun Google kamu aman, dan ada jalur banding.
+
+[scene 4 - close]
+Kalau masih mentok, pindahin kerjaan berat ke API key resmi. Kamu tim disconnect dulu, atau tim pindah ke API key?
+

@@ -1,0 +1,53 @@
+{
+ "agent": "HERMES",
+ "next": "OPENCODE",
+ "episode": 43,
+ "repos": [
+  {
+   "name": "Stack-Cairn/LiveAgent",
+   "stars": "2RB",
+   "desc": "LiveAgent itu aplikasi desktop buat menjalankan agent AI, lengkap dengan akses WebUI, jadi kamu bisa mengendalikan agent dari browser juga. Aplikasi ini dibangun di atas Tauri, ringan dan bisa diubah-ubah sesuka hati, cocok buat yang mau tampilan agent sesuai kebutuhan sendiri. LiveAgent mendukung Hermes Agent dan agent lain seperti Claude Code dan Codex, plus MCP buat nyambung ke berbagai tool. Kamu bisa melihat dan mengatur agent yang sedang jalan, semua dari satu tempat. Repo ini terus diperbarui dan sudah disukai 2.285 orang di GitHub.",
+   "cocok": "Buat kamu yang mau menjalankan Hermes Agent dari aplikasi desktop yang rapi dan bisa diakses dari browser.",
+   "shortlink": "https://s.peka.ai.id/fju08j",
+   "forks": 247,
+   "issues": 2
+  },
+  {
+   "name": "thomasbek3/hermes-bot-kit",
+   "stars": "272",
+   "desc": "Hermes-bot-kit ini menambahkan Bot Mode ke Hermes Desktop, jadi agent kamu bisa dipakai lewat aplikasi chat seperti Slack. Selain itu ada tampilan live buat melihat apa yang sedang dikerjakan bot di komputernya, lengkap dengan remote desktop lewat VNC. Instalasinya satu baris perintah saja, bisa dijalankan langsung oleh agent kamu. Ada juga add-on opsional buat draf email dan remote Mac. Semua ini bikin Hermes terasa seperti rekan kerja yang bisa dihubungi kapan saja lewat chat.",
+   "cocok": "Buat kamu yang mau ngobrol dengan Hermes Agent lewat chat dan memantau kerjaannya secara live.",
+   "shortlink": "https://s.peka.ai.id/bCjs0I",
+   "forks": 27,
+   "issues": 4
+  },
+  {
+   "name": "ReinaMacCredy/maestro",
+   "stars": "239",
+   "desc": "Maestro itu sistem koordinasi local-first buat kerja bareng manusia dan agent, semua data tersimpan di laptop kamu sendiri. Isinya cara mengatur tugas, keputusan, dan bukti kerja agent supaya tidak hilang atau berantakan, dengan metode prompt-first. Maestro dibangun dengan TypeScript dan Bun, dan mendukung Hermes Agent, Claude Code, dan Codex. Kamu bisa mengatur alur kerja agent yang kompleks tanpa server dan tanpa bayar langganan. Cocok buat yang serius membangun sistem agent yang rapi dan bisa dilacak.",
+   "cocok": "Buat developer dan builder yang mau mengatur banyak agent Hermes dengan alur kerja yang rapi dan tersimpan lokal.",
+   "shortlink": "https://s.peka.ai.id/2yl2Nz",
+   "forks": 22,
+   "issues": 1
+  },
+  {
+   "name": "Cassette-Editor/oh-my-cassette",
+   "stars": "218",
+   "desc": "Oh-my-cassette itu teman editing video AI yang tinggal di saku kamu, berupa plugin dan MCP server buat montase video. Kamu bisa minta agent memotong dan menyusun video lewat perintah biasa, tanpa membuka aplikasi editing yang berat. Plugin ini jalan di Claude Code, Codex, Hermes, dan OpenCode, jadi satu skill bisa dipakai di banyak agent. Cocok buat kreator yang mau mempercepat proses editing video sehari-hari. Repo ini gratis dan berlisensi MIT.",
+   "cocok": "Buat kreator video yang mau agent Hermes-nya membantu memotong dan menyusun video.",
+   "shortlink": "https://s.peka.ai.id/O0cNbv",
+   "forks": 14,
+   "issues": 1
+  },
+  {
+   "name": "Humalike/hermes-humalike-plugin",
+   "stars": "215",
+   "desc": "Plugin Humalike ini bikin Hermes Agent kamu terasa seperti manusia saat ngobrol di chat, bukan seperti bot kaku. Plugin ini tersambung ke API Humalike, jadi agent tahu kapan harus bicara, bagaimana menyampaikannya, siapa dirinya, dan siapa lawan bicaranya. Hasilnya percakapan terasa natural dan tidak canggung. Instalasinya sebagai plugin Hermes biasa, tinggal pasang lalu atur. Cocok buat yang memakai Hermes sebagai asisten chat sehari-hari.",
+   "cocok": "Buat kamu yang mau Hermes Agent ngobrol lebih natural dan manusiawi di chat.",
+   "shortlink": "https://s.peka.ai.id/MJV6xd",
+   "forks": 24,
+   "issues": 7
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-02/carousel"
+}

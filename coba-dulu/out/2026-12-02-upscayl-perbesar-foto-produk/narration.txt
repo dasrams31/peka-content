@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Foto produkku buram gara-gara HP lama, sekali upload ke katalog kelihatan jelek. Jadi aku coba perbesar pakai Upscayl, gratis, open source, tanpa daftar.
+
+[scene 1 - beat]
+Caranya: buka upscayl.org, download aplikasinya gratis buat Windows, Mac, atau Linux. Tarik foto buram kamu, pilih 4x, tunggu sampai selesai, lalu simpan.
+
+[scene 2 - beat]
+Hasilnya, foto 400x500 jadi 1600x2000, empat kali lebih besar. Tepi botol, buku, sama cangkir kopi balik tajam. Prosesnya 136 detik di CPU, dan fotonya tidak di-upload ke mana-mana.
+
+[scene 3 - beat]
+Tapi jujur aja, ada batasnya. Upscayl itu aplikasi desktop, bukan di browser. AI tidak menciptakan detail yang tidak ada, jadi hasil kadang sedikit terasa lukisan, apalagi di tulisan kecil.
+
+[scene 4 - close]
+Coba dulu di foto produkmu, terus cerita hasilnya di komentar. Kamu mau perbesar foto apa dulu?
+

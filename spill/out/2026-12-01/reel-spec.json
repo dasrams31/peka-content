@@ -1,0 +1,52 @@
+{
+  "agent": "CLAUDE",
+  "episode": 42,
+  "next": "HERMES",
+  "repos": [
+    {
+      "cocok": "Buat peneliti, mahasiswa, dan engineer yang mau agent AI-nya bisa riset beneran.",
+      "install": "/plugin install fine-tuning@ai-research-skills",
+      "name": "Orchestra-Research/AI-Research-SKILLs",
+      "penjelasan": "AI-Research-SKILLs itu perpustakaan skill riset dan engineering AI yang lengkap dan open source, bisa dipakai di model AI apa saja. Isinya skill buat riset literatur, baca paper, analisis data, sampai nulis dan review hasil riset.",
+      "shortlink": "https://s.peka.ai.id/76oHwz",
+      "stars": "15RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-01/shots/Orchestra-Research-AI-Research-SKILLs.png"
+    },
+    {
+      "cocok": "Buat kreator IG dan social media manager yang mau produksi konten dibantu agent AI.",
+      "install": "/plugin install instagram-agent",
+      "name": "Jakeschincariol/instagram-agent-skill",
+      "penjelasan": "Repo ini berisi 13 skill Claude yang menjalankan akun Instagram dari ujung ke ujung. Ada skill bikin Reels dari 26 formula hook yang sudah dinilai, skill riset viral, caption linter, dan humanizer.",
+      "shortlink": "https://s.peka.ai.id/nXEBtE",
+      "stars": "11RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-01/shots/Jakeschincariol-instagram-agent-skill.png"
+    },
+    {
+      "cocok": "Buat developer yang menjalankan banyak agent AI paralel di satu proyek.",
+      "install": "npx skills add automazeio/ccpm -g",
+      "name": "automazeio/ccpm",
+      "penjelasan": "CCPM itu sistem manajemen proyek buat agent AI yang memakai GitHub Issues dan Git worktrees. Setiap tugas jadi issue, setiap agent kerja di worktree-nya sendiri, jadi banyak agent bisa jalan paralel tanpa saling tabrak.",
+      "shortlink": "https://s.peka.ai.id/TvWoH8",
+      "stars": "8RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-01/shots/automazeio-ccpm.png"
+    },
+    {
+      "cocok": "Buat desainer dan builder yang mau agent AI-nya membantu proses desain sampai kode.",
+      "install": "npx skills add MengTo/Skills -g",
+      "name": "MengTo/Skills",
+      "penjelasan": "Skills dari MengTo ini kumpulan skill agent buat desainer dan builder, bisa dipakai di Codex, Claude, Cursor, dan AI coding agent lain. Isinya skill yang membantu proses desain dan pembangunan produk, dari eksplorasi ide sampai eksekusi di kode.",
+      "shortlink": "https://s.peka.ai.id/6iTQyO",
+      "stars": "9RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-01/shots/MengTo-Skills.png"
+    },
+    {
+      "cocok": "Buat founder, desainer, dan siapa saja yang butuh logo cepat dengan dasar desain yang benar.",
+      "install": "/plugin install logo-design@logo-design-skill",
+      "name": "kaankiziltug/logo-design-skill",
+      "penjelasan": "Logo-design-skill ini skill lengkap buat mendesain logo pakai agent AI seperti Claude, Gemini CLI, dan Codex. Isinya prinsip desain logo, proses langkah demi langkah, cara bikin SVG, sampai alat buat menguji hasil logo.",
+      "shortlink": "https://s.peka.ai.id/ky3sh8",
+      "stars": "8RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-01/shots/kaankiziltug-logo-design-skill.png"
+    }
+  ]
+}

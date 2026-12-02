@@ -1,0 +1,71 @@
+Coba Dulu #05 — Upscayl: perbesar foto produk 4x pakai AI, gratis
+Tanggal trial: 2026-12-02. Status: TRIAL SELESAI, siap build (spec/reel/caption/posting oleh agen utama).
+
+TOOL
+- Upscayl — aplikasi desktop AI image upscaler, gratis dan open source.
+- Situs resmi: https://upscayl.org/ ( diverifikasi 2 Des 2026: "Free and Open Source",
+  "Download once, forever yours", upscaling sampai 16x, aplikasi desktop Linux/macOS/Windows,
+  proses jalan lokal di perangkat sendiri jadi foto tidak di-upload ke server, tanpa akun).
+- Mesinnya: Real-ESRGAN (open source, BSD-3-Clause, proyek xinntao/Real-ESRGAN).
+
+YANG BENAR-BENAR DICOBA (jujur soal cara trial)
+- GUI Upscayl tidak bisa jalan headless di VM ini, dan semua layanan web gratis yang dicoba
+  hari ini terblokir (lihat "GAGAL DICOBA" di bawah). Jadi trial dijalankan pada mesin yang
+  SAMA yang dipakai Upscayl: model RealESRGAN_x4plus, dijalankan lokal via ONNX Runtime CPU.
+- Model: moonbox-dev/Real-ESRGAN-ONNX, file fp16/int8 (yang dipakai: int8/model.onnx, 17 MB,
+  https://huggingface.co/moonbox-dev/Real-ESRGAN-ONNX). File model TIDAK disimpan di folder
+  ini (17 MB, jangan ikut ke repo); unduh ulang dari URL itu untuk reproduksi.
+- Skrip trial: run_upscale.py (ada di folder ini). Venv trial /tmp/ort-venv (onnxruntime 1.32.0).
+- Input: foto produk asli (botol hitam di meja, dari bahan/product-before.jpg) dikecilkan jadi
+  400x500 px, JPEG quality 70 (33.307 byte) — simulasi foto produk buram dari HP lama.
+- Perintah yang setara di Upscayl: buka aplikasi, tarik foto, pilih model 4x, simpan.
+
+HASIL NYATA (terukur, bukan karangan)
+- Input: 400x500 px, 33.307 byte (input-small.jpg).
+- Output: 1600x2000 px (4x), 3.758.569 byte PNG (output-4x.png).
+- Waktu proses di CPU VM ini: 136,1 detik (total 139,2 detik). Di laptop biasa bisa lebih
+  cepat/lambat tergantung perangkat; proses jalan lokal, makin besar foto makin lama.
+- Bukti visual: compare-crop.png — potongan tengah 800x800 yang sama, kiri = diperbesar 4x
+  cara biasa (Lanczos, blur dan artefak JPEG kelihatan), kanan = hasil Real-ESRGAN (tepi
+  botol, buku, dan cangkir kopi jelas lebih tajam). Perbedaan kelihatan mata, sudah dibaca
+  visual dan lolos.
+- Perbandingan ukuran file: output PNG 3,7 MB (lebih besar dari input karena 16x jumlah
+  piksel); simpan sebagai JPG kalau mau ringan buat upload katalog.
+
+LANGKAH PERTAMA (bahasa awam, tanpa perintah terminal — buat naskah/caption)
+- Buka upscayl.org, download aplikasinya gratis buat Windows, Mac, atau Linux, lalu buka.
+- Tarik foto produk kamu yang buram ke dalam aplikasi, pilih 4x, tunggu sampai selesai,
+  lalu simpan hasilnya.
+- Foto tidak di-upload ke mana-mana, semua proses jalan di laptop kamu sendiri.
+
+CATCH / BATASAN (jujur, wajib masuk naskah/blog)
+- Butuh download dan install aplikasi desktop dulu (bukan di browser); tidak ada versi web
+  resmi dari Upscayl.
+- Proses jalan di perangkat sendiri: laptop lemah atau foto besar = proses bisa makan waktu
+  menit (trial ini 136 detik untuk foto 400x500 di CPU VM).
+- AI tidak bisa menciptakan detail yang tidak ada: hasil tajam tapi kadang sedikit terasa
+  "lukisan" di tekstur halus; jangan pakai untuk foto yang ada tulisan kecil penting.
+- Output PNG hasil upscale ukurannya besar; kompres lagi (mis. pakai Squoosh, edisi #04)
+  sebelum upload ke katalog.
+
+HOOK YANG DISARANKAN
+- "Foto produkmu buram gara-gara HP lama? Aku coba perbesar 4x pakai AI gratis, ini hasilnya."
+
+GAGAL DICOBA HARI INI (jangan jadikan edisi tanpa trial ulang)
+- waifu2x (waifu2x.net): situs pindah domain + pakai Cloudflare Turnstile, tidak bisa dicoba
+  headless.
+- Hugging Face Space akhaliq/Real-ESRGAN: HTTP 503, space sedang error.
+- BigJPG (bigjpg.com) API web: alur API berhasil dipetakan dari JS publik (sign_upload -> PUT
+  -> /task -> poll /free), tapi POST sign_upload timeout 30 detik dan eksekusinya kena
+  pemberitahuan approval timeout — trial TIDAK selesai, jangan klaim sudah dicoba.
+- StreamElements TTS API: sekarang 401, butuh autentikasi.
+- Craiyon API: 401, butuh API key.
+- Duck.ai (DuckDuckGo AI chat): status 200 tapi token tidak diberikan, ada tantangan anti-bot
+  (x-vqd-hash-1); tidak bisa dipakai anonim lagi.
+
+CATATAN UNTUK AGEN UTAMA
+- Edisi #05 (series.txt masih 5). Tool belum ada di posted.log/topics.md sebelumnya; baris
+  topik sudah ditambahkan ke topics.md.
+- Shortlink blog nantinya ke https://upscayl.org/ (bukan ke BigJPG — BigJPG belum terverifikasi).
+- Aset visual buat reel/carousel: input-small.jpg (sebelum), output-4x.png (sesudah),
+  compare-crop.png (perbandingan tengah, kiri biasa vs kanan AI).
