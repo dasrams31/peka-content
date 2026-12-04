@@ -1,0 +1,7 @@
+threads=https://www.threads.com/@peka.ai.id/post/DgfiQFsj8Vg
+threads_post_id=17918615274503635
+instagram=https://www.instagram.com/reel/18124056713276378/
+instagram_media_fbid=18124056713276378
+facebook=
+blog=https://blog.peka.ai.id/p/spill-repo-skill-opencode-edisi-44
+channel=https://t.me/peka_aichannel/369

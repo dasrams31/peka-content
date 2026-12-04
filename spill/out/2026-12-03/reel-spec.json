@@ -1,0 +1,52 @@
+{
+  "agent": "OPENCODE",
+  "episode": 44,
+  "next": "ANTIGRAVITY",
+  "repos": [
+    {
+      "cocok": "Buat kamu yang pakai OpenCode dan mau skill tetap nempel di sesi panjang plus pencocokan otomatis.",
+      "install": "npx skills add joshuadavidthomas/opencode-agent-skills -g",
+      "name": "joshuadavidthomas/opencode-agent-skills",
+      "penjelasan": "opencode-agent-skills itu plugin dinamis yang memuat agent skill ke OpenCode dan menyuntikkannya ke konteks. Skill tetap bertahan walau konteks terkompresi di sesi panjang.",
+      "shortlink": "https://s.peka.ai.id/3UcgYo",
+      "stars": "295",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-03/shots/joshuadavidthomas-opencode-agent-skills.png"
+    },
+    {
+      "cocok": "Buat kamu yang mau paham asal usul skill native OpenCode dan cara migrasinya.",
+      "install": "npx skills add malhashemi/opencode-skills -g",
+      "name": "malhashemi/opencode-skills",
+      "penjelasan": "opencode-skills itu bukti konsep pertama yang membawa skill ke OpenCode dan melahirkan dukungan native di v1.0.190. Kini deprecated, tapi panduan migrasinya tetap berguna.",
+      "shortlink": "https://s.peka.ai.id/evrwy2",
+      "stars": "492",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-03/shots/malhashemi-opencode-skills.png"
+    },
+    {
+      "cocok": "Buat kamu yang mau agent OpenCode memuat skill secukupnya tanpa membebani konteks.",
+      "install": "npx skills add zenobi-us/opencode-skillful -g",
+      "name": "zenobi-us/opencode-skillful",
+      "penjelasan": "opencode-skillful memuat prompt secara malas, hanya saat dibutuhkan, lewat skill_find, skill_use, dan skill_resource. Konteks tetap ringan karena hanya skill relevan yang dimuat.",
+      "shortlink": "https://s.peka.ai.id/75bGPy",
+      "stars": "315",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-03/shots/zenobi-us-opencode-skillful.png"
+    },
+    {
+      "cocok": "Buat kamu yang mau agent OpenCode ingat preferensi dan konteks proyekmu di tiap sesi.",
+      "install": "bunx opencode-supermemory@latest install",
+      "name": "supermemoryai/opencode-supermemory",
+      "penjelasan": "opencode-supermemory memberi agent coding memori jangka panjang lintas sesi dan proyek. Agent mengingat apa yang kamu sampaikan tanpa kamu ulang konteks yang sama.",
+      "shortlink": "https://s.peka.ai.id/QPNYRc",
+      "stars": "2RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-03/shots/supermemoryai-opencode-supermemory.png"
+    },
+    {
+      "cocok": "Buat kamu yang sudah langganan Claude Code dan mau memakainya langsung di OpenCode 2.",
+      "install": "npx skills add griffinmartin/opencode-claude-auth -g",
+      "name": "griffinmartin/opencode-claude-auth",
+      "penjelasan": "opencode-claude-auth memakai kredensial langganan Claude Code kamu di OpenCode 2 tanpa login terpisah. Token diperbarui otomatis tanpa memakan token LLM.",
+      "shortlink": "https://s.peka.ai.id/x1s2Ab",
+      "stars": "1RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-03/shots/griffinmartin-opencode-claude-auth.png"
+    }
+  ]
+}

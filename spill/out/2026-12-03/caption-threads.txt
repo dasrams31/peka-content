@@ -1,0 +1,1 @@
+SPILL REPO #44: SKILL OPENCODE. Agent OpenCode kamu lupa semua tiap ganti sesi? Supermemory ngasih memori permanen lintas sesi dan proyek. Pasang pluginnya, hubungkan akunmu sekali, lalu agent ingat konteks proyekmu terus. Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. #AI

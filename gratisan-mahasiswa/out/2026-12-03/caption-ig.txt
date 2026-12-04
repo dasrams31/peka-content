@@ -1,0 +1,10 @@
+Zed Pro gratis 1 tahun buat mahasiswa, tanpa kartu.
+Save dulu biar nggak hilang.
+Editor AI ini kasih $10 kredit AI tiap bulan, edit prediction tanpa batas, plus kolaborasi realtime di editornya. Cocok buat tugas kelompok, skripsi, sama hackathon.
+Langkah pertama: buka halaman Education di situs Zed, sign in pakai GitHub, verifikasi email kampus.
+Hati-hati satu hal: kredit $10/bulan cuma jalan di GPT Luna, model lain nggak ke-cover. Solusinya, pakai API key sendiri buat model lain, kreditnya tetap jalan buat GPT Luna.
+Habis 1 tahun, balik ke paket gratis, atau lanjut Pro $10/bulan.
+Link klaimnya ada di akhir video.
+Kamu tim GPT Luna aja, atau pakai API key sendiri?
+#fyp #mahasiswa #ngoding #ai #zed
+Music: Quirky Dog by Kevin MacLeod
