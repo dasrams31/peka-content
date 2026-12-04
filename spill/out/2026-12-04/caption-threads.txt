@@ -1,0 +1,1 @@
+SPILL REPO #45: SKILL ANTIGRAVITY. Antigravity kamu di Windows masih mentok proxy? Antigravity-Proxy dipakai 6.587 orang, bikin Antigravity jalan lewat proxy tanpa mode TUN. Pasang dari PowerShell, isi alamat proxymu, restart Antigravity. Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. #AI

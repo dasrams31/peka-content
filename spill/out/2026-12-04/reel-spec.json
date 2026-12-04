@@ -1,0 +1,52 @@
+{
+  "agent": "ANTIGRAVITY",
+  "episode": 45,
+  "next": "CLAUDE",
+  "repos": [
+    {
+      "name": "yuaotian/antigravity-proxy",
+      "stars": "7RB",
+      "install": "npx skills add yuaotian/antigravity-proxy -g",
+      "penjelasan": "Patch ini memaksa Antigravity jalan lewat proxy SOCKS5 atau HTTP tanpa mode TUN, cukup injeksi DLL ke prosesnya. Ada plugin IDE bawaan buat status proxy, pengaturan, log, dan ringkasan sesi.",
+      "cocok": "Buat kamu yang pakai Antigravity di Windows dan butuh proxy tanpa ribet mode TUN.",
+      "shortlink": "https://s.peka.ai.id/l1OUhD",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-04/shots/yuaotian-antigravity-proxy.png"
+    },
+    {
+      "name": "antigravity-cn-community/Antigravity-Chinese-Localization",
+      "stars": "5RB",
+      "install": "npx skills add antigravity-cn-community/Antigravity-Chinese-Localization -g",
+      "penjelasan": "Patch sekali klik ini menerjemahkan 5.806 kalimat antarmuka Antigravity ke Mandarin, dari pengaturan sampai Remote SSH. Nama model dan isi chat tetap Inggris, dan versi asli dicadangkan dulu sebelum dipasang.",
+      "cocok": "Buat kamu yang lebih nyaman membaca Antigravity dalam bahasa Mandarin.",
+      "shortlink": "https://s.peka.ai.id/ECVMrh",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-04/shots/antigravity-cn-community-Antigravity-Chinese-Localization.png"
+    },
+    {
+      "name": "badrisnarayanan/antigravity-claude-proxy",
+      "stars": "4RB",
+      "install": "npm install -g antigravity-claude-proxy@latest",
+      "penjelasan": "Proxy ini membuka model Claude dan Gemini dari Antigravity supaya bisa dipakai di Claude Code dan OpenClaw. Kuota modelmu tidak mentok di IDE, tapi kepakai juga di tool coding lain.",
+      "cocok": "Buat kamu yang mau memakai model Antigravity di Claude Code tanpa langganan tambahan.",
+      "shortlink": "https://s.peka.ai.id/mAwcRB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-04/shots/badrisnarayanan-antigravity-claude-proxy.png"
+    },
+    {
+      "name": "google-antigravity/antigravity-cli",
+      "stars": "3RB",
+      "install": "npx skills add google-antigravity/antigravity-cli -g",
+      "penjelasan": "CLI resmi Google ini membawa mesin agent Antigravity 2.0 ke terminal, lengkap dengan penalaran multi langkah dan edit banyak file. Ringan buat kerja keyboard dan sesi SSH, dan pengaturannya sinkron dengan Antigravity 2.0.",
+      "cocok": "Buat kamu yang lebih betah ngoding dari terminal daripada dari jendela IDE.",
+      "shortlink": "https://s.peka.ai.id/a2wMBL",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-04/shots/google-antigravity-antigravity-cli.png"
+    },
+    {
+      "name": "qqxpee/antigravity2-cn",
+      "stars": "3RB",
+      "install": "npx skills add qqxpee/antigravity2-cn -g",
+      "penjelasan": "Paket ini menghantarkan Antigravity 2.0 ke Mandarin lewat suntikan di lapisan file ASAR, dari menu sampai panel pengaturan. Sekali klik tanpa dependensi, dan bisa dikembalikan ke Inggris tanpa bekas.",
+      "cocok": "Buat kamu yang sudah pindah ke Antigravity 2.0 dan mau tampilannya berbahasa Mandarin.",
+      "shortlink": "https://s.peka.ai.id/2dE48A",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-04/shots/qqxpee-antigravity2-cn.png"
+    }
+  ]
+}

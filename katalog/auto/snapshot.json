@@ -67,14 +67,6 @@
    "bot_id": 44
   },
   {
-   "dur": "7 Hari",
-   "name": "CapCut Pro",
-   "price": "6K",
-   "price_num": 6,
-   "sec": "CAPCUT",
-   "bot_id": 88
-  },
-  {
    "dur": "1 Bulan",
    "name": "Canva Pro",
    "price": "2K",
@@ -137,14 +129,6 @@
    "price": "29K",
    "price_num": 29,
    "bot_id": 116
-  },
-  {
-   "sec": "MEITU",
-   "dur": "14 Hari",
-   "name": "Meitu",
-   "price": "10K",
-   "price_num": 10,
-   "bot_id": 117
   },
   {
    "dur": "1 Bulan",

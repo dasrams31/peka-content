@@ -1,0 +1,6 @@
+SPILL REPO #45: SKILL ANTIGRAVITY.
+Antigravity kamu di Windows masih mentok proxy? Antigravity-Proxy dipakai 6.587 orang, bikin Antigravity jalan lewat proxy SOCKS5 atau HTTP tanpa mode TUN.
+Edisi #45 ini jujur beda: bukan 5 koleksi skill, tapi 5 repo Antigravity paling relevan yang masih segar. Ada 2 proxy, 2 lokalisasi Mandarin, dan 1 CLI resmi Google. Repo paling kepakai edisi ini: Antigravity-Proxy. Langkah pertama: pasang dari PowerShell, isi alamat proxymu, lalu restart Antigravity.
+Link tiap repo ada di slide-nya masing-masing.
+Repo mana yang mau kamu coba duluan?
+Share ke teman yang lagi butuh skill AI.

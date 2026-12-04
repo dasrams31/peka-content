@@ -1,0 +1,43 @@
+{
+ "agent": "ANTIGRAVITY",
+ "next": "CLAUDE",
+ "episode": 45,
+ "repos": [
+  {
+   "name": "yuaotian/antigravity-proxy",
+   "stars": "7RB",
+   "desc": "Antigravity-Proxy itu patch buat Antigravity di Windows yang memaksa Antigravity jalan lewat proxy SOCKS5 atau HTTP tanpa mode TUN. Caranya injeksi DLL ke proses Antigravity, jadi cuma trafik Antigravity yang lewat proxy, trafik aplikasi lain tidak ikut. Kamu tidak butuh hak admin, dan patch ini mendukung Antigravity IDE, Antigravity desktop, sampai Antigravity CLI, plus pemakaian lewat ACP di JetBrains, Zed, dan VS Code. Ada juga plugin IDE bawaan yang menampilkan status proxy, pengaturan visual, log real time, IP keluar, sampai ringkasan sesi berisi token dan kuota. Patch ini dijaga otomatis, jadi kalau IDE diperbarui dan patch kehapus, patch dipulihkan sendiri saat start berikutnya. Repo ini sudah disukai 6.587 orang di GitHub.",
+   "cocok": "Buat kamu yang pakai Antigravity di Windows dan butuh proxy tanpa ribet mode TUN.",
+   "shortlink": "https://s.peka.ai.id/l1OUhD"
+  },
+  {
+   "name": "antigravity-cn-community/Antigravity-Chinese-Localization",
+   "stars": "5RB",
+   "desc": "Antigravity-Chinese-Localization itu patch lokalisasi Mandarin sekali klik buat Google Antigravity. Patch ini menerjemahkan 5.806 kalimat antarmuka, dari mode perencanaan, pengaturan, sandbox izin, Remote SSH, sampai Computer Use dan pasar plugin. Nama model, rantai berpikir, editor kode, dan isi chat dibiarkan tetap berbahasa Inggris supaya tidak ada salah arti. Sebelum dipasang, patch memeriksa versi klien dan membuat cadangan file asli, jadi kalau versi tidak cocok pemasangan berhenti sendiri. Ada pusat kendali visual di komputer kamu sendiri buat memasang, memperbarui, dan mengembalikan versi Inggris. Repo ini sudah disukai 4.789 orang di GitHub.",
+   "cocok": "Buat kamu yang lebih nyaman membaca Antigravity dalam bahasa Mandarin.",
+   "shortlink": "https://s.peka.ai.id/ECVMrh"
+  },
+  {
+   "name": "badrisnarayanan/antigravity-claude-proxy",
+   "stars": "4RB",
+   "desc": "Antigravity-Claude-Proxy itu proxy yang membuka model Claude dan Gemini dari Antigravity supaya bisa dipakai di Claude Code dan OpenClaw. Jadi kuota model yang kamu dapat dari Antigravity tidak cuma mentok di IDE-nya, tapi bisa dipakai juga di tool coding lain yang kamu suka. Proxy ini menerjemahkan permintaan antar format API, jadi Claude Code tinggal diarahkan ke proxy lokal seperti memakai API biasa. Repo ini dirawat aktif dan sudah di-fork 585 kali, tanda banyak orang ikut mengembangkan dan memakainya. Repo ini sudah disukai 4.126 orang di GitHub.",
+   "cocok": "Buat kamu yang mau memakai model Antigravity di Claude Code tanpa langganan tambahan.",
+   "shortlink": "https://s.peka.ai.id/mAwcRB"
+  },
+  {
+   "name": "google-antigravity/antigravity-cli",
+   "stars": "3RB",
+   "desc": "Antigravity CLI itu CLI resmi dari Google yang membawa kemampuan Antigravity langsung ke terminal kamu. Mesin agent yang sama dengan Antigravity 2.0 jalan di sini, lengkap dengan penalaran multi langkah, edit banyak file, pemanggilan tool, dan riwayat yang tersimpan. CLI ini cocok buat kerja cepat dari keyboard dan sesi remote lewat SSH, karena ringan dan tidak butuh jendela grafis. Pengaturan dan izin tersinkron dua arah dengan Antigravity 2.0, dan sesi terminal bisa diekspor ke GUI buat dilanjutkan di sana. Pasangnya satu perintah, lalu ketik agy buat mulai. Repo ini sudah disukai 3.471 orang di GitHub.",
+   "cocok": "Buat kamu yang lebih betah ngoding dari terminal daripada dari jendela IDE.",
+   "shortlink": "https://s.peka.ai.id/a2wMBL"
+  },
+  {
+   "name": "qqxpee/antigravity2-cn",
+   "stars": "3RB",
+   "desc": "Antigravity2-CN itu paket lokalisasi Mandarin buat Antigravity 2.0, lengkap dengan injector-nya sendiri. Paket ini menyuntikkan terjemahan di lapisan file ASAR, jadi antarmuka, menu sistem, baki tugas, dan panel pengaturan ikut berubah ke Mandarin. Pemasangannya sekali klik, tanpa dependensi tambahan, dan bisa dikembalikan ke versi Inggris tanpa bekas. Paket ini dibuat khusus buat arsitektur Electron baru di Antigravity 2.0, jadi bukan tambalan dari versi lama. Repo ini sudah disukai 3.386 orang di GitHub.",
+   "cocok": "Buat kamu yang sudah pindah ke Antigravity 2.0 dan mau tampilannya berbahasa Mandarin.",
+   "shortlink": "https://s.peka.ai.id/2dE48A"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-04/carousel"
+}
