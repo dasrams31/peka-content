@@ -116,14 +116,6 @@
     },
     {
       "sec": "CAPCUT",
-      "dur": "1 Bulan",
-      "name": "CapCut Pro",
-      "price": "25K",
-      "price_num": 25,
-      "bot_id": 38
-    },
-    {
-      "sec": "CAPCUT",
       "dur": "40 Hari",
       "name": "CapCut Pro Individu",
       "price": "29K",
