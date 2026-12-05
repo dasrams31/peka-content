@@ -1,0 +1,1 @@
+SPILL REPO #46: SKILL CLAUDE. Claude Code kamu masih boros token? GenericAgent numbuhin skill tree sendiri dari seed 3.300 baris dan klaimnya hemat token 6x lipat. Yang paling kepakai: GenericAgent, langkah pertamanya jalanin di satu proyek kecil dulu dan biarin dia belajar sendiri. Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. #AI

@@ -1,0 +1,43 @@
+{
+ "agent": "CLAUDE",
+ "next": "HERMES",
+ "episode": 46,
+ "repos": [
+  {
+   "name": "lsdefine/GenericAgent",
+   "stars": "15RB",
+   "desc": "GenericAgent itu agent yang bisa ngembangin skill tree-nya sendiri, berawal dari seed cuma 3.300 baris. Makin sering dipakai, makin banyak skill yang dia kumpulin sendiri, sampai akhirnya bisa ngendaliin sistem penuh tanpa harus diajarin satu satu. Klaimnya, cara ini bikin pemakaian token 6x lebih hemat dibanding agent biasa. Semua skill yang dia pelajari tersimpan rapi jadi pohon skill yang bisa dipakai ulang. Repo ini sudah disukai 14.513 orang di GitHub.",
+   "cocok": "Buat kamu yang pakai Claude Code dan pengin agent yang makin pinter sendiri tiap dipakai.",
+   "shortlink": "https://s.peka.ai.id/CtYd1o"
+  },
+  {
+   "name": "kajisho5/ffmpeg-skill",
+   "stars": "14RB",
+   "desc": "ffmpeg-skill itu skill video editor lokal buat coding agent, lengkap dengan 41 tool FFmpeg plus MCP server. Agent kamu bisa motong video, nambahin caption, ubah rasio buat tiap platform, sampai atur loudness audio, semuanya jalan di laptop sendiri tanpa cloud dan tanpa API key. Ada kontrak yang bisa dibaca mesin, jadi agent tahu persis tool mana yang dipakai buat tiap tugas. Skill ini jalan di Claude Code, Cursor, dan Codex. Repo ini sudah disukai 14.415 orang di GitHub.",
+   "cocok": "Buat kamu yang sering ngedit video dan pengin agent yang bisa ngerjain sendiri di laptop.",
+   "shortlink": "https://s.peka.ai.id/I6LOb1"
+  },
+  {
+   "name": "zubair-trabzada/geo-seo-claude",
+   "stars": "12RB",
+   "desc": "geo-seo-claude itu skill SEO buat Claude Code yang fokus ke GEO, optimasi supaya website kamu dikutip jawaban AI. Skill ini ngecek skor citability, analisis crawler AI, otoritas brand, sampai schema markup, lalu ngasih laporan PDF yang rapi. Ada optimasi khusus per platform, jadi saran yang dikasih nyambung sama cara tiap mesin AI nyari jawaban. Cocok buat yang ngurus website dan pengin kebaca AI, bukan cuma Google. Repo ini sudah disukai 12.137 orang di GitHub.",
+   "cocok": "Buat kamu yang ngurus website dan pengin websitenya dikutip jawaban AI.",
+   "shortlink": "https://s.peka.ai.id/RV8lwV"
+  },
+  {
+   "name": "Jakeschincariol/day-trader-skill",
+   "stars": "11RB",
+   "desc": "day-trader-skill itu paket 11 skill Claude buat day trading, dari scan ribuan chart sampai ngikutin berita yang lagi panas. Skill ini bantu nentuin waktu masuk dan keluar posisi, lalu semua hasil trading bisa di-replay buat dievaluasi sebelum kamu keluarin uang beneran. Semua analisis jalan lewat Claude Code, jadi kamu tinggal ngobrol buat minta screening saham atau cek setup. Skill ini tetap alat bantu, bukan jaminan cuan, dan keputusan akhir tetap di tangan kamu. Repo ini sudah disukai 11.042 orang di GitHub.",
+   "cocok": "Buat kamu yang main saham harian dan pengin screening chart dibantu agent.",
+   "shortlink": "https://s.peka.ai.id/RiMDSR"
+  },
+  {
+   "name": "diet103/claude-code-infrastructure-showcase",
+   "stars": "10RB",
+   "desc": "claude-code-infrastructure-showcase itu contoh nyata infrastruktur Claude Code yang sudah jalan, lengkap dengan skill auto-activation, hooks, dan agent. Kamu bisa lihat langsung gimana skill nyala otomatis pas dibutuhkan, hooks jalan di momen yang tepat, dan agent saling bagi tugas. Semua contohnya bisa ditiru buat ngebangun setup Claude Code kamu sendiri, bukan sekadar teori. Repo ini jadi referensi bagus buat yang mau setup-nya rapi dari awal. Repo ini sudah disukai 10.060 orang di GitHub.",
+   "cocok": "Buat kamu yang mau setup Claude Code yang rapi dan pengin contoh yang sudah terbukti jalan.",
+   "shortlink": "https://s.peka.ai.id/h8CCmq"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-05/carousel"
+}
