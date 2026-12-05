@@ -1,7 +1,7 @@
 # Bahan Bansos — ModelScope (Alibaba) Notebook Gratis: CPU 8 vCPU + 32GB RAM Jangka Panjang + GPU A10 36 Jam
 
 Sumber bahan: user (Dipa-kun), 5 Des 2026 12:11 WIB (slot Bansos 20:00).
-Slot rencana: Bansos 5 Des 2026 20:00 (gantiin AWS Free Tier, atau antre 6 Des — keputusan user).
+Slot: Bansos 5 Des 2026 20:00 (keputusan user 5 Des 15:51, pilihan 1: ModelScope malam ini, AWS besok).
 Status: TERVERIFIKASI DI HALAMAN RESMI — siap bangun. Halaman resmi
 modelscope.cn/docs/notebook/intro dibaca live 5 Des 2026 12:12 WIB
 ("Notebook介绍 · 文档中心"). Bukan ulangan: Alibaba Cloud / ModelScope

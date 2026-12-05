@@ -1,7 +1,7 @@
 # Bahan Bansos — AWS Free Tier, Kredit sampai $200 (6 Bulan)
 
 Sumber bahan: riset proaktif, 4 Des 2026 ~18:45 WIB (slot Bansos 20:00).
-Slot rencana: Bansos 4 Des 2026 20:00.
+Slot: Bansos 6 Des 2026 20:00 (keputusan user 5 Des 15:51, pilihan 1: ModelScope malam ini, AWS besok).
 Status: TERVERIFIKASI di halaman resmi — siap bangun. Bukan ulangan:
 AWS belum pernah tayang di Bansos (Google Cloud tayang 27 Nov, Azure
 mahasiswa 19 Nov, Oracle di arsip; AWS tidak ada di 27 edisi arsip
