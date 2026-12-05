@@ -1,0 +1,52 @@
+{
+  "agent": "CLAUDE",
+  "episode": 46,
+  "next": "HERMES",
+  "repos": [
+    {
+      "name": "lsdefine/GenericAgent",
+      "stars": "15RB",
+      "install": "npx skills add lsdefine/GenericAgent -g",
+      "penjelasan": "GenericAgent itu agent yang bisa ngembangin skill tree-nya sendiri, berawal dari seed cuma 3.300 baris. Klaimnya, cara ini bikin pemakaian token 6x lebih hemat dibanding agent biasa.",
+      "cocok": "Buat kamu yang pakai Claude Code dan pengin agent yang makin pinter sendiri tiap dipakai.",
+      "shortlink": "https://s.peka.ai.id/CtYd1o",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-05/shots/lsdefine-GenericAgent.png"
+    },
+    {
+      "name": "kajisho5/ffmpeg-skill",
+      "stars": "14RB",
+      "install": "/plugin install ffmpeg-skill --marketplace kajisho5/ffmpeg-skill",
+      "penjelasan": "ffmpeg-skill itu skill video editor lokal buat coding agent, lengkap dengan 41 tool FFmpeg plus MCP server. Agent kamu bisa motong video, nambahin caption, dan ubah rasio, semuanya jalan di laptop tanpa cloud.",
+      "cocok": "Buat kamu yang sering ngedit video dan pengin agent yang bisa ngerjain sendiri di laptop.",
+      "shortlink": "https://s.peka.ai.id/I6LOb1",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-05/shots/kajisho5-ffmpeg-skill.png"
+    },
+    {
+      "name": "zubair-trabzada/geo-seo-claude",
+      "stars": "12RB",
+      "install": "npx skills add zubair-trabzada/geo-seo-claude -g",
+      "penjelasan": "geo-seo-claude itu skill SEO buat Claude Code yang fokus ke GEO, optimasi supaya website kamu dikutip jawaban AI. Skill ini ngecek skor citability, analisis crawler AI, dan schema markup, lalu ngasih laporan PDF.",
+      "cocok": "Buat kamu yang ngurus website dan pengin websitenya dikutip jawaban AI.",
+      "shortlink": "https://s.peka.ai.id/RV8lwV",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-05/shots/zubair-trabzada-geo-seo-claude.png"
+    },
+    {
+      "name": "Jakeschincariol/day-trader-skill",
+      "stars": "11RB",
+      "install": "/plugin install day-trader-skill@day-trader-skill",
+      "penjelasan": "day-trader-skill itu paket 11 skill Claude buat day trading, dari scan ribuan chart sampai ngikutin berita yang lagi panas. Semua hasil trading bisa di-replay buat dievaluasi sebelum kamu keluarin uang beneran.",
+      "cocok": "Buat kamu yang main saham harian dan pengin screening chart dibantu agent.",
+      "shortlink": "https://s.peka.ai.id/RiMDSR",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-05/shots/Jakeschincariol-day-trader-skill.png"
+    },
+    {
+      "name": "diet103/claude-code-infrastructure-showcase",
+      "stars": "10RB",
+      "install": "npm i -g @openai/codex",
+      "penjelasan": "claude-code-infrastructure-showcase itu contoh nyata infrastruktur Claude Code yang sudah jalan, lengkap dengan skill auto-activation, hooks, dan agent. Semua contohnya bisa ditiru buat ngebangun setup Claude Code kamu sendiri.",
+      "cocok": "Buat kamu yang mau setup Claude Code yang rapi dan pengin contoh yang sudah terbukti jalan.",
+      "shortlink": "https://s.peka.ai.id/h8CCmq",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-05/shots/diet103-claude-code-infrastructure-showcase.png"
+    }
+  ]
+}
