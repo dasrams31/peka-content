@@ -1,0 +1,949 @@
+{
+  "edition": 2,
+  "kicker": "TANYA JAWAB NYATA",
+  "music_lane": "light",
+  "question_source": {
+    "asked_by": "fallen.one",
+    "asked_on": "2026-12-01",
+    "platform": "Instagram",
+    "post_id": "18113056109211694",
+    "post_url": "https://www.instagram.com/reel/DgXqGKauUdo/",
+    "question_id": "Antigravity boros Hydrogen Medium",
+    "question_text": "cara maksimalin antigravity gimana sih bang, gw make hidrogen medium only juga tetep boros, mana ga ada pilihan model lain, apa guanya yg dongo karna baru pake 4 hari dan ga tau settingannya"
+  },
+  "rate": "+15%",
+  "scenes": [
+    {
+      "badge": "TANYA JAWAB #02",
+      "headline": [
+        "ANTIGRAVITY",
+        "BOROS TERUS?"
+      ],
+      "kind": "hook",
+      "narration": "Kemarin ada yang nanya di IG, dia pakai Antigravity baru empat hari. Pakai Hydrogen Medium doang tapi tetap boros, mana nggak ada pilihan model lain. Cara maksimalinnya gimana sih bang?",
+      "sub": "Pertanyaan nyata dari @fallen.one di IG."
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Neon dan Carbon",
+        "cuma di Pro dan Ultra",
+        "berbayar"
+      ],
+      "narration": "Bukan kamu yang salah setting. Sejak 30 November, paket gratis cuma punya satu model, Hydrogen. Neon sama Carbon cuma ada di Pro dan Ultra berbayar.",
+      "stat": "30 NOV",
+      "stat_label": "Gratis cuma punya Hydrogen"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Turunin ke Low buat",
+        "tugas ringan",
+        "Buka percakapan baru",
+        "tiap ganti tugas"
+      ],
+      "narration": "Medium itu bawaan, bukan paling hemat. Buat tugas ringan, turunin ke Low di pemilih model bawah prompt. Tiap ganti tugas, buka percakapan baru, jangan numpuk satu chat panjang.",
+      "stat": "LOW",
+      "stat_label": "Level mikir paling hemat"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Cek sisa kuota di",
+        "View Usage",
+        "Kalau masih mentok,",
+        "pindah ke API key"
+      ],
+      "narration": "Cek sisa kuotamu di View Usage, biar ketahuan habisnya ke mana. Kalau masih mentok, pindahin tugas berat ke API key resmi di AI Studio.",
+      "stat": "/usage",
+      "stat_label": "Cek kuota di CLI"
+    },
+    {
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "headline": [
+        "Kamu tim Low,",
+        "atau tim chat",
+        "baru tiap tugas?"
+      ],
+      "kind": "close",
+      "narration": "Kamu tim turunin ke Low, atau tim bikin percakapan baru tiap tugas?",
+      "shortlink": "s.peka.ai.id/CBWWSe"
+    }
+  ],
+  "slug": "cara-maksimalin-antigravity-hydrogen-boros",
+  "theme": {
+    "accent": "#FF4D4D",
+    "accent2": "#FF8A5C",
+    "bar_other": "#6E6E7E",
+    "bar_track": "#23232F",
+    "bg": "#0A0A10",
+    "bg2": "#101019",
+    "card": "#14141D",
+    "card_border": "#2C2C3A",
+    "chip_bg": "#FF4D4D",
+    "chip_text": "#FFFFFF",
+    "description": "Closest to the reference reels: black textured grid, strong red accent, GitHub-style mockups.",
+    "dim": "#9C9CA8",
+    "glow": "rgba(229,72,77,0.30)",
+    "glow2": "rgba(255,138,92,0.14)",
+    "grid": "rgba(255,255,255,0.055)",
+    "label": "Dark Grid",
+    "mascot": "bottom-right",
+    "mono": "#FF8A5C",
+    "progress": "#FF4D4D",
+    "text": "#F5F5F0"
+  },
+  "title": "Tanya Jawab #02: Antigravity boros padahal cuma pakai Hydrogen Medium?",
+  "theme_name": "dark-grid",
+  "words": [
+    {
+      "text": "Kemarin",
+      "start": 0.104333,
+      "end": 0.376083,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "ada",
+      "start": 0.376083,
+      "end": 0.517374,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "yang",
+      "start": 0.517375,
+      "end": 0.626083,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "nanya",
+      "start": 0.626083,
+      "end": 0.821749,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "di",
+      "start": 0.82175,
+      "end": 0.952166,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "IG,",
+      "start": 0.952166,
+      "end": 1.365207,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "dia",
+      "start": 1.615208,
+      "end": 1.810874,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "pakai",
+      "start": 1.810875,
+      "end": 2.039125,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "Antigravity",
+      "start": 2.039125,
+      "end": 2.615208,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "baru",
+      "start": 2.615208,
+      "end": 2.789124,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "empat",
+      "start": 2.789125,
+      "end": 2.984791,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "hari.",
+      "start": 2.984791,
+      "end": 3.376082,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "Pakai",
+      "start": 4.108708,
+      "end": 4.336958,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Hydrogen",
+      "start": 4.336958,
+      "end": 4.706541,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Medium",
+      "start": 4.706541,
+      "end": 4.999999,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "doang",
+      "start": 5.0,
+      "end": 5.206541,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "tapi",
+      "start": 5.206541,
+      "end": 5.423916,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "tetap",
+      "start": 5.423916,
+      "end": 5.619582,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "boros,",
+      "start": 5.619583,
+      "end": 6.043499,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "mana",
+      "start": 6.282625,
+      "end": 6.489125,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "nggak",
+      "start": 6.489125,
+      "end": 6.586958,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "ada",
+      "start": 6.586958,
+      "end": 6.706541,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "pilihan",
+      "start": 6.706541,
+      "end": 6.978249,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "model",
+      "start": 6.97825,
+      "end": 7.173916,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "lain.",
+      "start": 7.173916,
+      "end": 7.554332,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "Cara",
+      "start": 8.285875,
+      "end": 8.514125,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "maksimalinnya",
+      "start": 8.514125,
+      "end": 9.079333,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "gimana",
+      "start": 9.079333,
+      "end": 9.361958,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "sih",
+      "start": 9.361958,
+      "end": 9.503249,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "bang?",
+      "start": 9.50325,
+      "end": 9.829333,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "Bukan",
+      "start": 10.96,
+      "end": 11.286083000000001,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "kamu",
+      "start": 11.286083000000001,
+      "end": 11.503458000000002,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "yang",
+      "start": 11.503458000000002,
+      "end": 11.623041,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "salah",
+      "start": 11.623041,
+      "end": 11.818707000000002,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "setting.",
+      "start": 11.818708,
+      "end": 12.318708,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Sejak",
+      "start": 13.037166000000001,
+      "end": 13.352374000000001,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "30 November,",
+      "start": 13.352375000000002,
+      "end": 14.200208000000002,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "paket",
+      "start": 14.461083000000002,
+      "end": 14.700208000000002,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "gratis",
+      "start": 14.700208000000002,
+      "end": 15.004541000000001,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "cuma",
+      "start": 15.004583,
+      "end": 15.189333000000001,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "punya",
+      "start": 15.189333000000001,
+      "end": 15.384999,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "satu",
+      "start": 15.385000000000002,
+      "end": 15.580666,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "model,",
+      "start": 15.580666,
+      "end": 16.026332,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Hydrogen.",
+      "start": 16.178458,
+      "end": 16.874124000000002,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Neon",
+      "start": 17.602375000000002,
+      "end": 17.8415,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "sama",
+      "start": 17.841541,
+      "end": 18.026291,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "Carbon",
+      "start": 18.026291,
+      "end": 18.406707,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "cuma",
+      "start": 18.406750000000002,
+      "end": 18.580666,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "ada",
+      "start": 18.580666,
+      "end": 18.743707,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "di",
+      "start": 18.743708,
+      "end": 18.830666,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "Pro",
+      "start": 18.830666,
+      "end": 19.026291,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "dan",
+      "start": 19.026291,
+      "end": 19.167582000000003,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "Ultra",
+      "start": 19.167625,
+      "end": 19.417625,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "berbayar.",
+      "start": 19.417625,
+      "end": 20.004583000000004,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "Medium",
+      "start": 21.144750000000002,
+      "end": 21.459958,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "itu",
+      "start": 21.459958,
+      "end": 21.612124,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "bawaan,",
+      "start": 21.612125000000002,
+      "end": 22.144750000000002,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "bukan",
+      "start": 22.362125000000002,
+      "end": 22.655583,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "paling",
+      "start": 22.655625,
+      "end": 22.862125000000002,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "hemat.",
+      "start": 22.862125000000002,
+      "end": 23.307791,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "Buat",
+      "start": 24.029541000000002,
+      "end": 24.246916000000002,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "tugas",
+      "start": 24.246916000000002,
+      "end": 24.486041,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "ringan,",
+      "start": 24.486041,
+      "end": 24.920832,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "turunin",
+      "start": 25.159958000000003,
+      "end": 25.464291000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "ke",
+      "start": 25.464291000000003,
+      "end": 25.529499,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "Low",
+      "start": 25.529541000000002,
+      "end": 25.725166,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "di",
+      "start": 25.725166,
+      "end": 25.801249000000002,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "pemilih",
+      "start": 25.801250000000003,
+      "end": 26.083875000000003,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "model",
+      "start": 26.083875000000003,
+      "end": 26.377333,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "bawah",
+      "start": 26.377333,
+      "end": 26.616458,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "prompt.",
+      "start": 26.616458,
+      "end": 27.018624000000003,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "Tiap",
+      "start": 27.754541000000003,
+      "end": 27.950166000000003,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "ganti",
+      "start": 27.950166000000003,
+      "end": 28.167541,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "tugas,",
+      "start": 28.167583,
+      "end": 28.656708000000002,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "buka",
+      "start": 28.874083000000002,
+      "end": 29.091458000000003,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "percakapan",
+      "start": 29.091458000000003,
+      "end": 29.515374,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "baru,",
+      "start": 29.515375000000002,
+      "end": 29.939291000000004,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "jangan",
+      "start": 30.178416000000002,
+      "end": 30.493624000000004,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "numpuk",
+      "start": 30.493666,
+      "end": 30.711041,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "satu",
+      "start": 30.711041,
+      "end": 30.917582000000003,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "chat",
+      "start": 30.917583,
+      "end": 31.080624,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "panjang.",
+      "start": 31.080625,
+      "end": 31.591500000000003,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "Cek",
+      "start": 32.732333,
+      "end": 32.862749,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "sisa",
+      "start": 32.862791,
+      "end": 33.101916,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "kuotamu",
+      "start": 33.101916,
+      "end": 33.438874,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "di",
+      "start": 33.438875,
+      "end": 33.525833,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "View",
+      "start": 33.525833,
+      "end": 33.656249,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "Usage,",
+      "start": 33.65625,
+      "end": 34.188875,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "biar",
+      "start": 34.417125,
+      "end": 34.65625,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "ketahuan",
+      "start": 34.65625,
+      "end": 34.993208,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "habisnya",
+      "start": 34.993208,
+      "end": 35.351916,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "ke",
+      "start": 35.351916,
+      "end": 35.417124,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "mana.",
+      "start": 35.417125,
+      "end": 35.830166,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "Kalau",
+      "start": 36.555166,
+      "end": 36.750832,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "masih",
+      "start": 36.750833,
+      "end": 36.946458,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "mentok,",
+      "start": 36.946458,
+      "end": 37.402999,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "pindahin",
+      "start": 37.642125,
+      "end": 37.979083,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "tugas",
+      "start": 37.979083,
+      "end": 38.196458,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "berat",
+      "start": 38.196458,
+      "end": 38.392124,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "ke",
+      "start": 38.392125,
+      "end": 38.457333,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "API",
+      "start": 38.457333,
+      "end": 38.631249,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "key",
+      "start": 38.63125,
+      "end": 38.729083,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "resmi",
+      "start": 38.729083,
+      "end": 39.011708,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "di",
+      "start": 39.011708,
+      "end": 39.120374,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "AI",
+      "start": 39.120375,
+      "end": 39.261666,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "Studio.",
+      "start": 39.261708,
+      "end": 39.794333,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "Kamu",
+      "start": 40.928332999999995,
+      "end": 41.145708,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "tim",
+      "start": 41.14575,
+      "end": 41.319666,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "turunin",
+      "start": 41.319666,
+      "end": 41.602249,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "ke",
+      "start": 41.60225,
+      "end": 41.667457999999996,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "Low,",
+      "start": 41.667457999999996,
+      "end": 42.004416,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "atau",
+      "start": 42.221833,
+      "end": 42.450083,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "tim",
+      "start": 42.450083,
+      "end": 42.613124,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "bikin",
+      "start": 42.613125,
+      "end": 42.797916,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "percakapan",
+      "start": 42.797916,
+      "end": 43.221832,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "baru",
+      "start": 43.221833,
+      "end": 43.373999,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "tiap",
+      "start": 43.373999999999995,
+      "end": 43.537040999999995,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "tugas?",
+      "start": 43.537040999999995,
+      "end": 44.026165999999996,
+      "scene": 4,
+      "line": 19
+    }
+  ],
+  "scene_spans": [
+    {
+      "start": 0.0,
+      "end": 10.56
+    },
+    {
+      "start": 10.56,
+      "end": 20.748
+    },
+    {
+      "start": 20.745,
+      "end": 32.328
+    },
+    {
+      "start": 32.332,
+      "end": 40.524
+    },
+    {
+      "start": 40.528,
+      "end": 44.76
+    }
+  ],
+  "total": 45.56
+}

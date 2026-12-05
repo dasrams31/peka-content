@@ -1,0 +1,1 @@
+Tambahan biar makin awet: tiap ganti tugas ketik /clear atau buka percakapan baru, kalau chat udah panjang ketik /compact. Tempel kode pakai @path, jangan di-paste. Matiin MCP yang lagi nggak dipakai, soalnya ikut kekirim tiap balasan.

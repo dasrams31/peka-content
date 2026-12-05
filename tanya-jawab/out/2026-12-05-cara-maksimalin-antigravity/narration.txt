@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Kemarin ada yang nanya di IG, dia pakai Antigravity baru empat hari. Pakai Hydrogen Medium doang tapi tetap boros, mana nggak ada pilihan model lain. Cara maksimalinnya gimana sih bang?
+
+[scene 1 - beat]
+Bukan kamu yang salah setting. Sejak 30 November, paket gratis cuma punya satu model, Hydrogen. Neon sama Carbon cuma ada di Pro dan Ultra berbayar.
+
+[scene 2 - beat]
+Medium itu bawaan, bukan paling hemat. Buat tugas ringan, turunin ke Low di pemilih model bawah prompt. Tiap ganti tugas, buka percakapan baru, jangan numpuk satu chat panjang.
+
+[scene 3 - beat]
+Cek sisa kuotamu di View Usage, biar ketahuan habisnya ke mana. Kalau masih mentok, pindahin tugas berat ke API key resmi di AI Studio.
+
+[scene 4 - close]
+Kamu tim turunin ke Low, atau tim bikin percakapan baru tiap tugas?
+
