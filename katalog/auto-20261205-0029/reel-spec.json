@@ -1,5 +1,5 @@
 {
-  "date": "27 November 2026",
+  "date": "5 Desember 2026",
   "products": [
     {
       "sec": "CANVA",
@@ -23,13 +23,7 @@
       "sec": "WINK",
       "name": "Wink",
       "dur": "7 Hari",
-      "price": "6K"
-    },
-    {
-      "sec": "WINK",
-      "name": "Wink",
-      "dur": "14 Hari",
-      "price": "9K"
+      "price": "9,2K"
     },
     {
       "sec": "ALIGHT MOTION",
@@ -54,12 +48,6 @@
       "name": "Scribd",
       "dur": "1 Bulan",
       "price": "7K"
-    },
-    {
-      "sec": "CAPCUT",
-      "name": "CapCut Pro",
-      "dur": "7 Hari",
-      "price": "6K"
     },
     {
       "sec": "CANVA",
@@ -108,12 +96,6 @@
       "name": "CapCut Pro Individu",
       "dur": "40 Hari",
       "price": "29K"
-    },
-    {
-      "sec": "MEITU",
-      "name": "Meitu",
-      "dur": "14 Hari",
-      "price": "10K"
     },
     {
       "sec": "PRIME VIDEO",
