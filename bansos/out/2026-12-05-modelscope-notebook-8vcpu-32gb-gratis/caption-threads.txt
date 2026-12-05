@@ -1,0 +1,4 @@
+Notebook 8 vCPU + 32GB RAM gratis, jangka panjang.
+ModelScope (Alibaba) ngasih Notebook CPU gratis buat ngoding dan latih model AI, bonus GPU 24GB 36 jam buat akun baru. Langkah pertama: daftar di ModelScope, terus bind akun Alibaba Cloud. Jujur: ini Notebook Jupyter, bukan server hosting, sesi maks 10 jam.
+Link klaimnya ada di slide terakhir.
+Kamu mau pakai Notebook-nya buat apa dulu: ngoding atau latih model? #AI

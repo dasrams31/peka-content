@@ -15,8 +15,8 @@ import edge_tts
 VOICE = "id-ID-ArdiNeural"
 TEXT = (
     "ModelScope ngasih Notebook CPU delapan vCPU, tiga puluh dua GB RAM, "
-    "gratis jangka panjang. Bonus GPU tiga puluh enam jam buat akun baru. "
-    "Daftar, bind akun Alibaba Cloud. Ini Notebook, bukan server hosting."
+    "gratis. Bonus GPU tiga puluh enam jam. "
+    "Bind akun Alibaba Cloud. Ini Notebook, bukan server hosting."
 )
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "narration.mp3")
 
