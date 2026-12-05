@@ -3,3 +3,4 @@ instagram media: 18136183939826531
 facebook: 
 shortlink: https://s.peka.ai.id/xAymAn
 blog: https://blog.peka.ai.id/p/modelscope-notebook-8vcpu-32gb-gratis
+channel: https://t.me/peka_aichannel/376
