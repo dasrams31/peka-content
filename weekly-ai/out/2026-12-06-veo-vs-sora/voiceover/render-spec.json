@@ -1,0 +1,1036 @@
+{
+  "character": {
+    "aspect_ratio": 1.6729,
+    "poses": {
+      "base": {
+        "closed": "assets/character/piko-anime-base-closed.png",
+        "open": "assets/character/piko-anime-base-open.png"
+      },
+      "present": {
+        "closed": "assets/character/piko-anime-present-closed.png",
+        "open": "assets/character/piko-anime-present-open.png"
+      },
+      "wave": {
+        "closed": "assets/character/piko-anime-wave-closed.png",
+        "open": "assets/character/piko-anime-wave-open.png"
+      }
+    }
+  },
+  "kicker": "VEO VS SORA",
+  "rate": "+25%",
+  "scenes": [
+    {
+      "badge": "BERITA",
+      "headline": [
+        "SORA UDAH",
+        "TUTUP."
+      ],
+      "kind": "hook",
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 260
+      },
+      "narration": "Lo masih nyari Sora buat bikin video AI? Berhenti dulu. Sora udah tutup.",
+      "pose": "wave",
+      "sub": "Lo masih nyari link-nya?"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "API nyusul 24 September 2026",
+        "Video lama masih bisa diekspor"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "narration": "OpenAI nutup aplikasi dan web Sora 26 April 2026, API-nya nyusul 24 September. Video lama masih bisa diekspor, bikin baru udah nggak bisa.",
+      "pose": "present",
+      "stat": "26 APR",
+      "stat_label": "2026, Sora web dan app ditutup"
+    },
+    {
+      "bars": [
+        {
+          "display": "$0,40",
+          "label": "Lite",
+          "max": 3.2,
+          "value": 0.4
+        },
+        {
+          "display": "$0,80",
+          "label": "Fast",
+          "max": 3.2,
+          "value": 0.8
+        },
+        {
+          "accent": true,
+          "display": "$3,20",
+          "label": "Quality",
+          "max": 3.2,
+          "tag": "KUALITAS PENUH",
+          "value": 3.2
+        }
+      ],
+      "kind": "beat",
+      "mascot": {
+        "bottom": 480,
+        "flip": true,
+        "side": "left",
+        "width": 160
+      },
+      "narration": "Yang masih jalan itu Veo 3.1 dari Google. Di Google Cloud, klip 8 detik bersuara harganya 3 dolar 20 sen. Lite cuma 40 sen, Fast 80 sen.",
+      "pose": "base",
+      "stat": "$3,20",
+      "stat_label": "per klip 8 detik bersuara, tier Quality"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "50 kredit gratis tiap hari",
+        "1 klip Lite cuma 10 kredit",
+        "Flow udah ada di Indonesia"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "narration": "Gratisnya lewat Google Flow. Tiap hari lo dikasih 50 kredit, satu klip Lite cuma 10 kredit. Jadi lima klip sehari, gratis, dan Flow udah ada di Indonesia.",
+      "pose": "base",
+      "stat": "5",
+      "stat_label": "klip Lite gratis per hari di Flow"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "5 Des 2026: Fast dan Quality pensiun",
+        "Di Flow tinggal Lite",
+        "Kualitas penuh lewat Google Cloud"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 170
+      },
+      "narration": "Tapi kemarin, 5 Desember, Flow pensiunkan Veo Fast sama Quality. Tinggal Lite. Mau kualitas penuh, jalurnya Google Cloud.",
+      "pose": "present"
+    },
+    {
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "headline": [
+        "Lo tim Veo",
+        "atau masih nyimpen",
+        "video Sora lama?"
+      ],
+      "kind": "close",
+      "mascot": {
+        "bottom": 620,
+        "side": "right",
+        "width": 180
+      },
+      "narration": "Jadi, lo tim Veo atau masih nyimpen video Sora lama? Follow Peka AI kalau kontennya kepakai.",
+      "pose": "wave",
+      "shortlink": "s.peka.ai.id/Di00jE",
+      "shortlink_label": "LINK: "
+    }
+  ],
+  "theme": {
+    "accent": "#FFD60A",
+    "accent2": "#FFFFFF",
+    "bar_other": "#6E6E68",
+    "bar_track": "#262626",
+    "bg": "#111111",
+    "bg2": "#181818",
+    "card": "#1C1C1C",
+    "card_border": "#36362E",
+    "chip_bg": "#FFD60A",
+    "chip_text": "#111111",
+    "description": "Current Peka brand identity: Peka yellow on black.",
+    "dim": "#A8A8A0",
+    "glow": "rgba(255,214,10,0.22)",
+    "glow2": "rgba(255,214,10,0.08)",
+    "grid": "rgba(255,214,10,0.07)",
+    "label": "Peka Yellow",
+    "mascot": "bottom-right",
+    "mono": "#FFD60A",
+    "progress": "#FFD60A",
+    "text": "#F5F5F0"
+  },
+  "title": "AI Pekan Ini #04: Veo vs Sora",
+  "music_lane": "cyberpunk",
+  "theme_name": "peka-yellow",
+  "words": [
+    {
+      "text": "Lo",
+      "start": 0.0975,
+      "end": 0.2475,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "masih",
+      "start": 0.2475,
+      "end": 0.4675,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "nyari",
+      "start": 0.4675,
+      "end": 0.6375,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Sora",
+      "start": 0.6375,
+      "end": 0.8075,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "buat",
+      "start": 0.8075,
+      "end": 0.9775,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "bikin",
+      "start": 0.9775,
+      "end": 1.1675,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "video",
+      "start": 1.1675,
+      "end": 1.4275,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "AI?",
+      "start": 1.4275,
+      "end": 1.7475,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Berhenti",
+      "start": 2.41,
+      "end": 2.8,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "dulu.",
+      "start": 2.8,
+      "end": 3.19,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "Sora",
+      "start": 3.86,
+      "end": 4.13,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "udah",
+      "start": 4.13,
+      "end": 4.32,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "tutup.",
+      "start": 4.32,
+      "end": 4.76,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "OpenAI",
+      "start": 5.848,
+      "end": 6.138,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "nutup",
+      "start": 6.138,
+      "end": 6.328,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "aplikasi",
+      "start": 6.328,
+      "end": 6.738,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "dan",
+      "start": 6.738,
+      "end": 6.888,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "web",
+      "start": 6.888,
+      "end": 7.0280000000000005,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "Sora",
+      "start": 7.0280000000000005,
+      "end": 7.248,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "26 April 2026,",
+      "start": 7.248,
+      "end": 8.668,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "API-nya",
+      "start": 8.928,
+      "end": 9.228,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "nyusul",
+      "start": 9.228,
+      "end": 9.488,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "24 September.",
+      "start": 9.488,
+      "end": 10.438,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Video",
+      "start": 11.108,
+      "end": 11.398,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "lama",
+      "start": 11.398,
+      "end": 11.568000000000001,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "masih",
+      "start": 11.568000000000001,
+      "end": 11.758,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "bisa",
+      "start": 11.758,
+      "end": 11.918,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "diekspor,",
+      "start": 11.918,
+      "end": 12.438,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "bikin",
+      "start": 12.648,
+      "end": 12.888,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "baru",
+      "start": 12.888,
+      "end": 13.038,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "udah",
+      "start": 13.038,
+      "end": 13.188,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "nggak",
+      "start": 13.188,
+      "end": 13.298,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "bisa.",
+      "start": 13.298,
+      "end": 13.678,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Yang",
+      "start": 14.759000000000002,
+      "end": 14.929000000000002,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "masih",
+      "start": 14.929000000000002,
+      "end": 15.129000000000001,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "jalan",
+      "start": 15.129000000000001,
+      "end": 15.319,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "itu",
+      "start": 15.319,
+      "end": 15.599000000000002,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "Veo",
+      "start": 15.599000000000002,
+      "end": 15.809000000000001,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "3.1",
+      "start": 15.809000000000001,
+      "end": 16.449,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "dari",
+      "start": 16.449,
+      "end": 16.599,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "Google.",
+      "start": 16.599,
+      "end": 17.019000000000002,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "Di",
+      "start": 17.679000000000002,
+      "end": 17.849,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "Google",
+      "start": 17.849,
+      "end": 18.079,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "Cloud,",
+      "start": 18.079,
+      "end": 18.439,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "klip",
+      "start": 18.679000000000002,
+      "end": 18.819000000000003,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "8",
+      "start": 18.819000000000003,
+      "end": 19.059,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "detik",
+      "start": 19.059,
+      "end": 19.229000000000003,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "bersuara",
+      "start": 19.229000000000003,
+      "end": 19.539,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "harganya",
+      "start": 19.539,
+      "end": 19.909000000000002,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "3",
+      "start": 19.909000000000002,
+      "end": 20.119,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "dolar",
+      "start": 20.119,
+      "end": 20.339000000000002,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "20",
+      "start": 20.339000000000002,
+      "end": 20.649,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "sen.",
+      "start": 20.649,
+      "end": 20.999000000000002,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "Lite",
+      "start": 21.669,
+      "end": 21.889000000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "cuma",
+      "start": 21.889000000000003,
+      "end": 22.049,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "40",
+      "start": 22.049,
+      "end": 22.369,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "sen,",
+      "start": 22.369,
+      "end": 22.669000000000004,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "Fast",
+      "start": 22.889000000000003,
+      "end": 23.129,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "80",
+      "start": 23.129,
+      "end": 23.509,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "sen.",
+      "start": 23.509,
+      "end": 23.849000000000004,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "Gratisnya",
+      "start": 24.928000000000004,
+      "end": 25.448000000000004,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "lewat",
+      "start": 25.448000000000004,
+      "end": 25.678000000000004,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "Google",
+      "start": 25.678000000000004,
+      "end": 25.938000000000002,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "Flow.",
+      "start": 25.938000000000002,
+      "end": 26.308000000000003,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "Tiap",
+      "start": 26.968000000000004,
+      "end": 27.128000000000004,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "hari",
+      "start": 27.128000000000004,
+      "end": 27.298000000000002,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "lo",
+      "start": 27.298000000000002,
+      "end": 27.418000000000003,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "dikasih",
+      "start": 27.418000000000003,
+      "end": 27.708000000000002,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "50",
+      "start": 27.708000000000002,
+      "end": 27.998000000000005,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "kredit,",
+      "start": 27.998000000000005,
+      "end": 28.418000000000003,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "satu",
+      "start": 28.608000000000004,
+      "end": 28.848000000000003,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "klip",
+      "start": 28.848000000000003,
+      "end": 29.028000000000002,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Lite",
+      "start": 29.028000000000002,
+      "end": 29.208000000000002,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "cuma",
+      "start": 29.208000000000002,
+      "end": 29.368000000000002,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "10",
+      "start": 29.368000000000002,
+      "end": 29.618000000000002,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "kredit.",
+      "start": 29.618000000000002,
+      "end": 30.048000000000002,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Jadi",
+      "start": 30.723000000000003,
+      "end": 31.003000000000004,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "lima",
+      "start": 31.003000000000004,
+      "end": 31.173000000000002,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "klip",
+      "start": 31.173000000000002,
+      "end": 31.303000000000004,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "sehari,",
+      "start": 31.303000000000004,
+      "end": 31.783,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "gratis,",
+      "start": 31.993000000000002,
+      "end": 32.533,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "dan",
+      "start": 32.743,
+      "end": 32.93300000000001,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "Flow",
+      "start": 32.93300000000001,
+      "end": 33.163000000000004,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "udah",
+      "start": 33.163000000000004,
+      "end": 33.343,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "ada",
+      "start": 33.343,
+      "end": 33.543000000000006,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "di",
+      "start": 33.543000000000006,
+      "end": 33.613,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "Indonesia.",
+      "start": 33.613,
+      "end": 34.193000000000005,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "Tapi",
+      "start": 35.284,
+      "end": 35.454,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "kemarin,",
+      "start": 35.454,
+      "end": 35.894,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "5 Desember,",
+      "start": 36.093999999999994,
+      "end": 36.774,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "Flow",
+      "start": 37.013999999999996,
+      "end": 37.214,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "pensiunkan",
+      "start": 37.214,
+      "end": 37.653999999999996,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "Veo",
+      "start": 37.653999999999996,
+      "end": 37.833999999999996,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "Fast",
+      "start": 37.833999999999996,
+      "end": 38.044,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "sama",
+      "start": 38.044,
+      "end": 38.224,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "Quality.",
+      "start": 38.224,
+      "end": 38.704,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "Tinggal",
+      "start": 39.373999999999995,
+      "end": 39.733999999999995,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "Lite.",
+      "start": 39.733999999999995,
+      "end": 40.104,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "Mau",
+      "start": 40.769,
+      "end": 41.019,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "kualitas",
+      "start": 41.019,
+      "end": 41.32899999999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "penuh,",
+      "start": 41.32899999999999,
+      "end": 41.699,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "jalurnya",
+      "start": 41.909,
+      "end": 42.339,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "Google",
+      "start": 42.339,
+      "end": 42.608999999999995,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "Cloud.",
+      "start": 42.608999999999995,
+      "end": 42.979,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "Jadi,",
+      "start": 44.050999999999995,
+      "end": 44.550999999999995,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "lo",
+      "start": 44.791,
+      "end": 44.931,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "tim",
+      "start": 44.931,
+      "end": 45.080999999999996,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "Veo",
+      "start": 45.080999999999996,
+      "end": 45.281,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "atau",
+      "start": 45.281,
+      "end": 45.421,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "masih",
+      "start": 45.421,
+      "end": 45.601,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "nyimpen",
+      "start": 45.601,
+      "end": 45.81099999999999,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "video",
+      "start": 45.81099999999999,
+      "end": 46.041,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "Sora",
+      "start": 46.041,
+      "end": 46.211,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "lama?",
+      "start": 46.211,
+      "end": 46.580999999999996,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "Follow",
+      "start": 47.2435,
+      "end": 47.543499999999995,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "Peka",
+      "start": 47.543499999999995,
+      "end": 47.76349999999999,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "AI",
+      "start": 47.76349999999999,
+      "end": 47.963499999999996,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "kalau",
+      "start": 47.963499999999996,
+      "end": 48.1335,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "kontennya",
+      "start": 48.1335,
+      "end": 48.433499999999995,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "kepakai.",
+      "start": 48.433499999999995,
+      "end": 48.9235,
+      "scene": 5,
+      "line": 21
+    }
+  ],
+  "scene_spans": [
+    {
+      "start": 0.0,
+      "end": 5.448
+    },
+    {
+      "start": 5.448,
+      "end": 14.364
+    },
+    {
+      "start": 14.359,
+      "end": 24.528
+    },
+    {
+      "start": 24.528,
+      "end": 34.884
+    },
+    {
+      "start": 34.884,
+      "end": 43.656
+    },
+    {
+      "start": 43.651,
+      "end": 49.596
+    }
+  ],
+  "total": 50.396
+}

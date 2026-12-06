@@ -1,0 +1,18 @@
+[scene 0 - hook]
+Lo masih nyari Sora buat bikin video AI? Berhenti dulu. Sora udah tutup.
+
+[scene 1 - beat]
+OpenAI nutup aplikasi dan web Sora 26 April 2026, API-nya nyusul 24 September. Video lama masih bisa diekspor, bikin baru udah nggak bisa.
+
+[scene 2 - beat]
+Yang masih jalan itu Veo 3.1 dari Google. Di Google Cloud, klip 8 detik bersuara harganya 3 dolar 20 sen. Lite cuma 40 sen, Fast 80 sen.
+
+[scene 3 - beat]
+Gratisnya lewat Google Flow. Tiap hari lo dikasih 50 kredit, satu klip Lite cuma 10 kredit. Jadi lima klip sehari, gratis, dan Flow udah ada di Indonesia.
+
+[scene 4 - beat]
+Tapi kemarin, 5 Desember, Flow pensiunkan Veo Fast sama Quality. Tinggal Lite. Mau kualitas penuh, jalurnya Google Cloud.
+
+[scene 5 - close]
+Jadi, lo tim Veo atau masih nyimpen video Sora lama? Follow Peka AI kalau kontennya kepakai.
+

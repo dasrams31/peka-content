@@ -1,0 +1,72 @@
+AI Pekan Ini #04 — Veo vs Sora (BERITA)
+Tanggal: 2026-12-06
+Topik dari bank #04 (AI video generator yang bisa dipakai sekarang: Veo vs Sora).
+Temuan utama saat verifikasi: Sora SUDAH TUTUP (bukan sekadar kalah bersaing).
+Edisi ini membingkainya sebagai kabar penutupan + pengganti yang masih jalan.
+
+1. OpenAI Help Center — "What to know about the Sora discontinuation"
+   https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation
+   (halaman resmi OpenAI, DIBUKA LANGSUNG 6 Des 2026)
+   - "The Sora web and app experiences were discontinued on April 26, 2026."
+   - "The Sora API was discontinued on September 24, 2026."
+   - Video lama bisa diekspor lewat sora.chatgpt.com/sunset (klik Export,
+     email pemberitahuan saat arsip siap). Setelah jendela ekspor terakhir,
+     OpenAI menghapus permanen data pemakaian Sora.
+   - Halaman ini tidak menyebut alasan penutupan, jadi edisi ini juga tidak
+     menebak alasan.
+
+2. Google Cloud — Agent Platform Pricing, bagian Veo
+   https://cloud.google.com/vertex-ai/generative-ai/pricing
+   (halaman resmi Google Cloud, DIBUKA LANGSUNG 6 Des 2026)
+   - Veo 3.1 Video + Audio: 720p/1080p $0.40 per detik, 4K $0.60 per detik.
+     Video saja (tanpa suara): $0.20 per detik, 4K $0.40.
+   - Veo 3.1 Fast Video + Audio: 720p $0.10, 1080p $0.12, 4K $0.30 per detik.
+   - Veo 3.1 Lite Video + Audio: 720p $0.05, 1080p $0.08 per detik.
+   - Harga per "1 count" = per detik video yang dihasilkan. Aritmetika edisi
+     (klip 8 detik, 720p, bersuara): Lite $0.40, Fast $0.80, Quality $3.20.
+   - Halaman yang sama: Gemini Omni 1.2 Flash video output $12.00 per 1 juta
+     token video (bukan harga per detik, jadi tidak dipakai di edisi ini).
+   - Veo 3.1 adalah model video Google saat ini; tidak ada Veo 4 di halaman
+     resmi mana pun yang dibaca.
+
+3. Google Flow Help — "Manage your Google Flow credits"
+   (halaman bantuan resmi Google, DIBACA LEWAT tracker independen yang
+   mengutip halaman ini dengan screenshot: aliteq, dibaca 18-19 Nov 2026
+   dan dicek ulang 5 Des 2026; saastrials, dicek 29 Nov 2026; ai-toolbox,
+   diuji 20 Nov 2026. Halaman support.google.com-nya tidak dibuka langsung
+   di run ini.)
+   - "With or without a subscription, you receive 50 Google Flow credits
+     per day." Kredit harian gratis tidak roll over.
+   - Biaya per klip (non-Ultra): Veo 3.1 Lite 10 kredit, Fast 20 kredit,
+     Quality 100 kredit. Jadi 50 kredit gratis = 5 klip Lite per hari.
+   - "On December 5, 2026, Veo 3.1 Fast, Veo 3.1 Quality, and Omni Flash 1.1
+     will be retired. Until then, you can generate with these models at
+     standard credit rates while transitioning your workflows to Omni Flash
+     1.2 or Veo 3.1 Lite." Setelah 5 Des 2026, satu-satunya Veo di Flow
+     adalah Veo 3.1 Lite (720p).
+   - Daftar negara Flow di halaman bantuan mencakup Indonesia, syarat usia
+     18+ dan verifikasi usia. VPN tidak membuka akses di wilayah yang belum
+     didukung.
+   - Video di aplikasi Gemini sekarang memakai Gemini Omni, bukan Veo
+     ("Gemini Omni will replace Veo in the Gemini app", bantuan Gemini).
+
+4. Google — halaman paket Google AI (US, dibaca 18-19 Nov 2026)
+   - Google AI Plus $4.99/bulan (200 kredit Flow), Pro $19.99/bulan
+     (1.000 kredit), Ultra $99.99/bulan (10.000) atau $199.99/bulan (25.000).
+   - Harga di atas harga US. Edisi ini tidak menyebut harga rupiah karena
+     harga Indonesia tidak diverifikasi dari halaman resmi di run ini.
+
+Fakta yang TIDAK dipakai (tidak terverifikasi di sumber resmi):
+- Harga Sora sebelum tutup ($0.10/detik API dkk) hanya dari tracker
+  pihak ketiga, jadi tidak disebut di narasi; blog hanya menyebut Sora
+  pernah gratis dengan batas di aplikasi (dari pengumuman peluncuran
+  OpenAI 30 Sep 2025, dikutip tracker) — ditulis sebagai konteks, bukan
+  angka harga.
+- Klaim "Veo 3.1 Fast paling hemat kualitas" tidak dipakai; edisi hanya
+  membandingkan angka resmi per detik.
+
+Shortlink edisi ini:
+- Blog: s.peka.ai.id/MaClRJ -> https://blog.peka.ai.id/p/ai-pekan-ini-veo-vs-sora
+  (dipakai di slide penutup carousel Threads --link + body blog; 307 terverifikasi)
+- Flow: s.peka.ai.id/Di00jE -> https://flow.google.com
+  (tercetak di scene penutup reel + link di body blog; 307 terverifikasi)
