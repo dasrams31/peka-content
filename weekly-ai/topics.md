@@ -22,9 +22,10 @@ terverifikasi, lewati ke topik berikut dan tulis alasannya di sini.
   TAYANG 2026-11-29 (edisi #03, BLOG-ONLY mode libur 26-29 Nov; IG/Threads/FB
   DILEWATI, bukan ditunda). Catatan: produk sudah berganti nama jadi
   Gemini Notebook sejak 16 Juli 2026, edisi pakai nama baru.
-- [ ] #04 [BERITA] AI video generator yang bisa dipakai sekarang —
+- [x] #04 [BERITA] AI video generator yang bisa dipakai sekarang —
   Veo vs Sora: mana yang sudah bisa diakses, harganya berapa.
   Verifikasi: halaman resmi Google / OpenAI saat minggu tayang.
+  TAYANG 2026-12-06 (edisi #04; FB gagal 403 gate, IG/Threads/blog/channel live).
 - [ ] #05 [TUTORIAL] Nano Banana Pro: edit foto produk jualan tanpa
   studio — ganti background, perbaiki pencahayaan, dari HP.
   Verifikasi: blog Google / docs Gemini saat minggu tayang.
