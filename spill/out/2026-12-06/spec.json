@@ -1,0 +1,43 @@
+{
+ "agent": "HERMES",
+ "next": "OPENCODE",
+ "episode": 47,
+ "repos": [
+  {
+   "name": "NVIDIA/NemoClaw",
+   "stars": "23RB",
+   "desc": "NemoClaw itu cara NVIDIA buat jalanin agent kayak Hermes, LangChain Deep Agents, dan OpenClaw dengan lebih aman di dalam NVIDIA OpenShell. Agent-nya jalan di lingkungan yang dikelola, dengan inference yang diatur, jadi perintah agent nggak bebas nyentuh sistem kamu tanpa pengawasan. Cocok buat yang udah sering pakai agent tapi khawatir soal keamanan, karena agent tetap produktif tanpa buka semua pintu ke laptopnya. Setup-nya dirancang buat developer yang mau agent-nya jalan aman dari awal. Repo ini sudah disukai 23.159 orang di GitHub.",
+   "cocok": "Buat kamu yang jalanin Hermes atau OpenClaw dan pengin agent-nya tetap aman di laptop sendiri.",
+   "shortlink": "https://s.peka.ai.id/rvHYRZ"
+  },
+  {
+   "name": "alchaincyf/hermes-agent-orange-book",
+   "stars": "5RB",
+   "desc": "Orange Book ini panduan Hermes Agent dari pemula sampai mahir, ditulis sebagai seri buku berbahasa Mandarin. Isinya ngebahas framework AI Agent open source dari Nous Research lewat contoh nyata, bukan cuma teori. Kamu bisa ikutin langkah demi langkah, dari kenalan sama Hermes Agent sampai ngebangun agent sendiri. Cocok buat yang pengin belajar Hermes secara runtut, walau materinya berbahasa Mandarin dan butuh terjemahan AI buat yang belum bisa. Repo ini sudah disukai 5.101 orang di GitHub.",
+   "cocok": "Buat kamu yang mau belajar Hermes Agent dari nol sampai bisa, langkah demi langkah.",
+   "shortlink": "https://s.peka.ai.id/F2Iz9y"
+  },
+  {
+   "name": "GarethManning/education-agent-skills",
+   "stars": "1RB",
+   "desc": "Repo ini bawa 165 skill agent open source yang bisa dipakai di Claude, Google Antigravity, OpenAI Codex, dan Hermes. Di dalamnya ada educator-toolkit, plugin pengajaran berbasis riset yang bantu agent nyusun kurikulum dan materi belajar. Skill-skillnya tinggal dipasang, lalu agent kamu bisa bantu bikin rencana belajar, kuis, sampai penjelasan materi. Cocok buat guru, tutor, atau siapa pun yang mau agent-nya bantu urusan belajar mengajar. Repo ini sudah disukai 1.100 orang di GitHub.",
+   "cocok": "Buat kamu yang ngajar atau belajar, dan mau agent-nya bantu nyusun materi.",
+   "shortlink": "https://s.peka.ai.id/mHm9aH"
+  },
+  {
+   "name": "ZeroPointRepo/youtube-skills",
+   "stars": "1RB",
+   "desc": "Repo ini kasih skill YouTube buat AI agent, berbasis YouTube Transcript API. Agent kamu bisa ambil transkrip video, cari video, sampai jelajah channel langsung dari prompt. Skill-nya jalan di OpenClaw, Hermes Agent, dan runtime agent lainnya. Cocok buat riset konten YouTube, karena agent bisa baca isi video tanpa kamu nonton satu-satu. Repo ini sudah disukai 1.258 orang di GitHub.",
+   "cocok": "Buat kamu yang sering riset YouTube dan mau agent yang bacain isi videonya.",
+   "shortlink": "https://s.peka.ai.id/3rBKpG"
+  },
+  {
+   "name": "NousResearch/hermes-labs-plugins",
+   "stars": "192",
+   "desc": "Ini kumpulan plugin eksperimental resmi buat Hermes Agent, langsung dari Nous Research. Plugin-pluginnya masih tahap percobaan dan belum didukung resmi, makanya masuk tier komunitas di katalog plugin dan terbuka buat diadopsi siapa pun. Kamu bisa coba fitur-fitur baru Hermes lebih dulu, sambil bantu kembangin pluginnya bareng komunitas. Cocok buat yang suka ngoprek dan pengin lihat arah baru Hermes sebelum jadi fitur resmi. Repo ini sudah disukai 192 orang di GitHub.",
+   "cocok": "Buat kamu yang suka ngoprek plugin Hermes dan pengin coba fitur eksperimental duluan.",
+   "shortlink": "https://s.peka.ai.id/5b8ove"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-06/carousel"
+}

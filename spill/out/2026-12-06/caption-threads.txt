@@ -1,0 +1,1 @@
+SPILL REPO #47: SKILL HERMES. Hermes kamu di laptop masih jalan tanpa pengaman? NemoClaw dari NVIDIA ngasih cara jalanin agent lebih aman, udah disukai 23 ribu orang. Paling kepakai: NemoClaw, pasang lewat OpenShell lalu agent kamu jalan di lingkungan yang dikelola. Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. #AI
