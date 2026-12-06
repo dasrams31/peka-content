@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-06
+
+- TOP (n=16): day-counter 0%, question 6%, story 19%, hashtags avg 2.0, words avg 39.
+- REST (n=50): day-counter 8%, question 24%, story 24%, hashtags avg 2.3, words avg 31.
+- Top posts today:
+  - #Kuliah @ddokiii (3025 likes): Salah satu percakapan traumatis dalam hidupku dengan orangtuaku (Ini terjadi waktu aku SMA kelas 12):  "Mak, Pak, aku ne
+  - #Gemini @zi.mimzy5 (2839 likes): Alhamdulillah yayyy! Mencoba life hack dari warga Threads dapat 400gb Google drive and Gemini AI hanya dengan Rp. 1,- sa
+  - #Belajar @aaudreysp (2685 likes): Habis nonton youtube nya Raymond Chin yang Belajar AI, langsung cek ailene.learn  Ternyata diajarin dari fundamental cod
+  - #Belajar @preferrizin (2611 likes): LIST KEGIATAN YANG WORTH IT DILAKUIN KETIMBANG DOOMSCROLLING:  1. Journaling 2. Baca buku 3. Belajar ngonten 4. Ikut cou
+  - #AI @obsdmd (2096 likes): Obsidian now has official connectors for every agent so you can give your agents access to a shared knowledge base, whil
+
 ## 2026-12-05
 
 - TOP (n=12): day-counter 0%, question 0%, story 17%, hashtags avg 1.7, words avg 39.
@@ -141,17 +152,6 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
 - Top posts today:
   - #Kuliah @not_hdin (3891 likes): akhirnya aku bisa kuliah dengan uangku sendiriiii✌️💙😊  setelah beli motor dengan uang sendiri, beli HP dengan uang sendi
   - #AI @notdeadlysins (3445 likes): DAY 1: Mecut AI
-  - #Belajar @triwahyunilaihi (3180 likes): In this economy yaa, ada learning app yang bantu anak2 belajar english dengan fitur sebanyak ini, UDAHLAH GRATIS DAN KOK
-  - #Mahasiswa @kagamadki (2078 likes): Kampus harus menjadi ruang aman, bukan ruang kekerasan!  KAGAMA DKI Jakarta mengecam tindakan represif terhadap mahasisw
-  - #AI @iniprompt (1876 likes): [PROMPT Food Photography] Tema : BOLD COLOR SURFACE FEATURE --- Coba prompt ini untuk produk makananmu, caranya: 1. Buka
-
-## 2026-11-15
-
-- TOP (n=23): day-counter 4%, question 9%, story 22%, hashtags avg 0.1, words avg 32.
-- REST (n=69): day-counter 4%, question 39%, story 29%, hashtags avg 1.5, words avg 39.
-- Top posts today:
-  - #Kuliah @not_hdin (3891 likes): akhirnya aku bisa kuliah dengan uangku sendiriiii✌️💙😊  setelah beli motor dengan uang sendiri, beli HP dengan uang sendi
-  - #AI @coffeeheadddd (3888 likes): Sebagai pekerja kantoran full-time, sekarang mulai kepikiran buat seriusin freelance AI 😭  Lagi eksplor platform kayak O
   - #Belajar @triwahyunilaihi (3180 likes): In this economy yaa, ada learning app yang bantu anak2 belajar english dengan fitur sebanyak ini, UDAHLAH GRATIS DAN KOK
   - #Mahasiswa @kagamadki (2078 likes): Kampus harus menjadi ruang aman, bukan ruang kekerasan!  KAGAMA DKI Jakarta mengecam tindakan represif terhadap mahasisw
   - #AI @iniprompt (1876 likes): [PROMPT Food Photography] Tema : BOLD COLOR SURFACE FEATURE --- Coba prompt ini untuk produk makananmu, caranya: 1. Buka
