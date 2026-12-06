@@ -124,6 +124,13 @@ terasa maksa. Perintah keras diganti ajakan bersyarat:
   edisi dengan sudut berita yang sama dalam seminggu (IPO 19 + 22 Nov
   sama-sama datar: 19 Nov carousel hilang dari IG, 22 Nov IG 1 like /
   48 views); sudut kedua ganti topik atau tidak tayang (gate selektif).
+  TOPIK ABSTRAK TANPA TARUHAN JANGAN TAYANG (review 2026-12-06): topik
+  abstrak tanpa taruhan langsung buat pembaca (uang, akun, kerjaan) jangan
+  tayang walau skor viral lolos dan walau ada langkah coba konkret. Bukti
+  6 Des: enkripsi/post-quantum (skor 51, langkah coba cek X25519MLKEM768 di
+  Chrome) cuma Threads 15 views, IG 1 like; Apollo 5 Des 25 views. Pilih
+  kandidat dengan taruhan konkret dulu; bila semuanya abstrak, lebih baik
+  tidak tayang (gated) daripada tayang datar.
   REEL BENCHMARK EKSTRA (menang, review 2026-11-15): bila berita membawa
   angka benchmark/perbandingan antar model, buat JUGA satu reel
   perbandingan (tabel angka + pertanyaan pilih model, format reel
@@ -151,6 +158,13 @@ terasa maksa. Perintah keras diganti ajakan bersyarat:
   terbesar sejak #11; edisi dengan hook generik "agent kamu" tanpa stack
   mentok 14-20 likes Threads (#22: 14, #24: 20). Hook generik tanpa stack
   jangan lagi jadi pembuka.
+  HOOK PAIN + PLATFORM (menang besar, review 2026-12-06): bila repo
+  memecahkan pain di satu platform, sebut platformnya di hook
+  ("Antigravity kamu di Windows masih mentok proxy?"). Bukti #45:
+  Threads 99 likes / 2.868 views (10x median pilar minggu ini 11/241),
+  IG 36 likes; #41 (Antigravity polosan): IG 106 likes, tertinggi IG
+  minggu ini. Dahulukan repo yang memecahkan pain konkret di satu
+  platform, dan sebut platformnya di baris pertama hook.
 - Bansos: tag a friend + save trigger (deadlines) + "Ada yang udah
   berhasil daftar?" experience ask.
 - Gratisan AI (menang, review 2026-11-01): utamakan edisi segmen mahasiswa
@@ -185,6 +199,12 @@ terasa maksa. Perintah keras diganti ajakan bersyarat:
   tapi TIDAK menggantikan seleksi tawaran: segmen mahasiswa + nama besar
   + tawaran besar tetap dipilih dulu (Figma 19 Nov: 22 likes / 873 views
   dengan caption standar).
+- Gratisan AI (KALAH, review 2026-12-06): garpu confusion-point sebagai
+  PEMBUKA caption GAGAL (Gratisan Mahasiswa 3 Des, Zed Pro, opener "Udah
+  verifikasi atau mentok di langkah berapa?": Threads 0 like / 189 views /
+  0 balasan vs target pilar 562 views). Garpu confusion-point tetap di
+  tengah/akhir caption (pola menang 7-11 Nov), BUKAN baris pertama. Baris
+  pertama tetap hook tawaran (nama + apa yang gratis + durasi).
 - Prompt Harian (menang, review 2026-11-08): buka caption Threads dengan
   1-2 kalimat cerita relatable pengalaman mencoba (edisi #14, #16, #17,
   #18: Threads views 111-260, median ~215, vs #11-#13 tanpa cerita

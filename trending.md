@@ -58,6 +58,50 @@ Format note, still winning: checklist and self-score formats keep winning in the
 
 ## Archive (experiments judged by Sunday review)
 
+Judged Sun 2026-12-06 (weekly review, fresh CLI metrics 6 Dec ~20:00 WIB;
+pillar medians this week: SPILL Threads 11 likes / 241 views, IG 36 likes;
+Prompt Threads 3 likes / 29 views; HM IG 1,5 likes, Threads 20 views;
+Bansos Threads 4 likes / 150 views; Gratisan Threads 2 likes / 196 views;
+FB: no posts aired all week, gate 403 day 20):
+
+- SPILL "mulai dari mana" opener (slot 30 Nov 21:30, edisi #41, marker
+  "exp: spill-mulai-dari-mana" in posted.log): VOID. Caption file
+  spill/out/2026-11-30/caption-threads.txt opens with the standard
+  SPILL #11 pattern ("SPILL REPO #41: SKILL ANTIGRAVITY. Agent
+  Antigravity kamu masih kerja polosan tanpa skill? ..."), not with a
+  "Mau belajar [stack] dari nol, mulai dari mana?" first line naming
+  the stack. Numbers (Threads 18 likes / 349 views, IG 106 likes) do
+  not test the hypothesis. Do not re-propose without a gate that greps
+  line 1 of caption-threads.txt before posting.
+- Tanya Jawab kutipan-asli v2 (slot 1 Des 17:00): NOT RUN. Slot
+  dibatalkan user ('ini gausah'); build 2026-12-01-antigravity-9router-
+  disconnect-aman exists but never aired. Edisi #02 (5 Des) aired with
+  a paraphrase + quote opener ("Kemarin ada yang nanya di IG: 'cara
+  maksimalin antigravity...'") and no exp marker: Threads 2 likes /
+  134 views, 0 viewer replies; IG reel 41 likes (best non-SPILL IG
+  this week). Not the experiment; variable still untested.
+- Gratisan Mahasiswa confusion-point opener (slot 3 Des 14:00, debut
+  seri, marker "exp: gratisan-mahasiswa-confusion-opener"): KALAH.
+  Ran as designed (line 1 = "Udah verifikasi atau mentok di langkah
+  berapa?"). Threads 0 likes / 189 views / 0 replies / 1 repost; IG 4
+  likes. Hypothesis FAILED on both sides (min 1 viewer reply, views
+  >= 562). Confusion-point fork stays mid/end caption (proven 7-11
+  Nov), never the opener. Guard added to playbook + peka-gratisan-
+  mahasiswa cron.
+- Komik Peka #03 pengakuan-opener (slot 25 Nov 19:00, from 23 Nov
+  refresh): KALAH. Ran as designed ("Piko pernah bingung milih AI buat
+  skripsi."). Threads 1 like / 40 views / 0 comments / 1 repost; IG 5
+  likes. Hypothesis FAILED on both sides (min 1 viewer reply, views
+  >= control #02 81 snapshot / 87 24j). Do not open Komik captions
+  with a character confession; guard added to peka-komik-peka cron.
+- Coba Dulu hook hasil-dulu (slot 23 Nov 17:00, edisi #01 Photopea):
+  VOID (confirmed, see archive 30 Nov). First line aired was a problem
+  statement, not a result; no exp marker. Variable still untested.
+- Tanya Jawab kutipan-asli (slot 24 Nov 17:00, edisi #01 Ollama):
+  VOID (confirmed, see archive 30 Nov). Opener aired was a paraphrase,
+  not a verbatim quote. Variable still untested; v2 slot 1 Dec was
+  cancelled (see above).
+
 Checked 2026-11-30 (trend watch refresh, from posted.log + performance.log + caption files; Sunday review 29 Nov TIDAK jalan karena libur, engagement-review cron off selama libur; verdict formal menunggu review Minggu 6 Des 20:00):
 
 - Coba Dulu hook hasil-dulu (slot 23 Nov 17:00, edisi #01 Photopea): VOID. Baris pertama caption-threads.txt yang tayang adalah pernyataan masalah ("Foto produk di meja berantakan, dipajang di katalog malah kayak barang hilang."), bukan hasil ("Aku coba X, hasilnya Y dalam Z menit"); hasil baru muncul di paragraf kedua. Tanpa marker exp di posted.log. Angka: IG reel 0 likes snapshot, 4 likes 24j; metrik Threads tidak tersedia (posted.log mencatat link Threads, tapi laporan harian 23 Nov tidak menemukan bukti tayang). Variabel belum teruji; jangan ajukan ulang tanpa gate grep baris 1 sebelum posting.

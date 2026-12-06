@@ -1,0 +1,5 @@
+AWS ngasih kredit sampai $200 buat akun baru, 6 bulan.
+$100 langsung masuk pas daftar, $100 lagi dari tugas eksplorasi di Console. Langkah pertama: buka halaman Free Tier, daftar, terus cek widget Explore AWS.
+Jujur: akun tutup sendiri setelah 6 bulan, Free plan cuma layanan tertentu.
+Link klaimnya ada di slide terakhir.
+Kamu mau coba layanan apa dulu: EC2, S3, atau Bedrock? #AI
