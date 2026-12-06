@@ -1,0 +1,52 @@
+{
+  "agent": "HERMES",
+  "episode": 47,
+  "next": "OPENCODE",
+  "repos": [
+    {
+      "cocok": "Buat kamu yang jalanin Hermes atau OpenClaw dan pengin agent-nya tetap aman di laptop sendiri.",
+      "install": "npx skills add NVIDIA/NemoClaw -g",
+      "name": "NVIDIA/NemoClaw",
+      "penjelasan": "NemoClaw itu cara NVIDIA buat jalanin agent kayak Hermes, LangChain Deep Agents, dan OpenClaw dengan lebih aman di dalam NVIDIA OpenShell. Agent-nya jalan di lingkungan yang dikelola, dengan inference yang diatur.",
+      "shortlink": "https://s.peka.ai.id/rvHYRZ",
+      "stars": "23RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-06/shots/NVIDIA-NemoClaw.png"
+    },
+    {
+      "cocok": "Buat kamu yang mau belajar Hermes Agent dari nol sampai bisa, langkah demi langkah.",
+      "install": "npx skills add alchaincyf/hermes-agent-orange-book -g",
+      "name": "alchaincyf/hermes-agent-orange-book",
+      "penjelasan": "Orange Book ini panduan Hermes Agent dari pemula sampai mahir, ditulis sebagai seri buku berbahasa Mandarin. Isinya ngebahas framework AI Agent open source dari Nous Research lewat contoh nyata, bukan cuma teori.",
+      "shortlink": "https://s.peka.ai.id/F2Iz9y",
+      "stars": "5RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-06/shots/alchaincyf-hermes-agent-orange-book.png"
+    },
+    {
+      "cocok": "Buat kamu yang ngajar atau belajar, dan mau agent-nya bantu nyusun materi.",
+      "install": "npx skills add GarethManning/education-agent-skills",
+      "name": "GarethManning/education-agent-skills",
+      "penjelasan": "Repo ini bawa 165 skill agent open source yang bisa dipakai di Claude, Google Antigravity, OpenAI Codex, dan Hermes. Di dalamnya ada educator-toolkit, plugin pengajaran berbasis riset yang bantu agent nyusun kurikulum dan materi belajar.",
+      "shortlink": "https://s.peka.ai.id/mHm9aH",
+      "stars": "1RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-06/shots/GarethManning-education-agent-skills.png"
+    },
+    {
+      "cocok": "Buat kamu yang sering riset YouTube dan mau agent yang bacain isi videonya.",
+      "install": "npx skills add ZeroPointRepo/youtube-skills",
+      "name": "ZeroPointRepo/youtube-skills",
+      "penjelasan": "Repo ini kasih skill YouTube buat AI agent, berbasis YouTube Transcript API. Agent kamu bisa ambil transkrip video, cari video, sampai jelajah channel langsung dari prompt.",
+      "shortlink": "https://s.peka.ai.id/3rBKpG",
+      "stars": "1RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-06/shots/ZeroPointRepo-youtube-skills.png"
+    },
+    {
+      "cocok": "Buat kamu yang suka ngoprek plugin Hermes dan pengin coba fitur eksperimental duluan.",
+      "install": "npx skills add NousResearch/hermes-labs-plugins -g",
+      "name": "NousResearch/hermes-labs-plugins",
+      "penjelasan": "Ini kumpulan plugin eksperimental resmi buat Hermes Agent, langsung dari Nous Research. Plugin-pluginnya masih tahap percobaan dan belum didukung resmi, makanya masuk tier komunitas di katalog plugin.",
+      "shortlink": "https://s.peka.ai.id/5b8ove",
+      "stars": "192",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-06/shots/NousResearch-hermes-labs-plugins.png"
+    }
+  ]
+}
