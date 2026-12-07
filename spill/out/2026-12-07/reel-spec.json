@@ -1,0 +1,52 @@
+{
+  "agent": "OPENCODE",
+  "episode": 48,
+  "next": "ANTIGRAVITY",
+  "repos": [
+    {
+      "name": "jenslys/opencode-gemini-auth",
+      "stars": "2RB",
+      "install": "npx skills add jenslys/opencode-gemini-auth -g",
+      "penjelasan": "Plugin ini nyambungin akun Gemini kamu ke OpenCode, jadi agent kamu bisa pakai model Gemini tanpa perlu API key berbayar. Pasang plugin-nya, login sekali pakai akun Google, dan OpenCode langsung bisa manggil Gemini.",
+      "cocok": "Buat kamu yang pakai OpenCode dan pengin pakai model Gemini gratis tanpa ribet API key.",
+      "shortlink": "https://s.peka.ai.id/TftBMC",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-07/shots/jenslys-opencode-gemini-auth.png"
+    },
+    {
+      "name": "openchamber/openchamber",
+      "stars": "14RB",
+      "install": "brew install --cask openchamber",
+      "penjelasan": "OpenChamber itu lingkungan kerja agent yang dibangun di atas OpenCode, lengkap dengan ruang kerja, terminal, dan alat kolaborasi. Di dalamnya kamu bisa jalanin banyak agent sekaligus, masing-masing dengan tugasnya sendiri.",
+      "cocok": "Buat kamu yang kerja bareng banyak agent OpenCode sekaligus dan butuh satu tempat buat ngawasin semuanya.",
+      "shortlink": "https://s.peka.ai.id/zeyCIY",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-07/shots/openchamber-openchamber.png"
+    },
+    {
+      "name": "kungfu-systems/kungfu",
+      "stars": "5RB",
+      "install": "npx skills add kungfu-systems/kungfu -g",
+      "penjelasan": "Kungfu bikin satu alur kerja agent yang sama bisa jalan lintas Codex, Claude, dan OpenCode, jadi kamu nggak perlu nulis ulang workflow tiap ganti agent. Satu pekerjaan yang sama terus bergerak, walau agent yang megang berganti.",
+      "cocok": "Buat kamu yang pakai Codex, Claude, dan OpenCode barengan dan pengin satu alur kerja yang sama di ketiganya.",
+      "shortlink": "https://s.peka.ai.id/7KP9Ht",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-07/shots/kungfu-systems-kungfu.png"
+    },
+    {
+      "name": "pbakaus/impeccable",
+      "stars": "123RB",
+      "install": "npx skills add pbakaus/impeccable -g",
+      "penjelasan": "Impeccable itu kosakata desain buat coding agent kamu, biar hasil kerja agent nggak cuma jalan, tapi juga rapi dan enak dilihat. Repo ini ngajarin agent cara mengarahkan desain dengan sentuhan polish yang lebih berani.",
+      "cocok": "Buat kamu yang sering minta coding agent bikin UI dan pengin hasilnya rapi, bukan asal jadi.",
+      "shortlink": "https://s.peka.ai.id/J5u4GF",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-07/shots/pbakaus-impeccable.png"
+    },
+    {
+      "name": "mastra-ai/mastra",
+      "stars": "30RB",
+      "install": "npx skills add mastra-ai/mastra -g",
+      "penjelasan": "Mastra itu framework TypeScript modern buat bangun aplikasi dan agent AI, dari yang sederhana sampai yang kompleks. Di dalamnya ada semua yang dibutuhin agent: alat buat manggil model, memori, workflow, sampai integrasi.",
+      "cocok": "Buat developer TypeScript yang mau bangun aplikasi dan agent AI yang siap produksi.",
+      "shortlink": "https://s.peka.ai.id/kRWsL1",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-07/shots/mastra-ai-mastra.png"
+    }
+  ]
+}
