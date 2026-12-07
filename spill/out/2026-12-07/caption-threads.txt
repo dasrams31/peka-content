@@ -1,0 +1,1 @@
+SPILL REPO #48: SKILL OPENCODE. OpenCode kamu masih bayar API key? Plugin auth Gemini ini nyambungin akun Google kamu ke OpenCode, gratis. Pasang plugin-nya, login sekali, langsung bisa pakai Gemini. Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. #AI

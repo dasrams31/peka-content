@@ -1,0 +1,43 @@
+{
+ "agent": "OPENCODE",
+ "next": "ANTIGRAVITY",
+ "episode": 48,
+ "repos": [
+  {
+   "name": "jenslys/opencode-gemini-auth",
+   "stars": "2RB",
+   "desc": "Plugin ini nyambungin akun Gemini kamu ke OpenCode, jadi agent kamu bisa pakai model Gemini tanpa perlu API key berbayar. Pasang plugin-nya, login sekali pakai akun Google, dan OpenCode langsung bisa manggil Gemini buat ngoding bareng kamu. Ini jalan pintas buat yang mau coba OpenCode pakai model gratis, karena Gemini punya kuota gratis yang cukup buat kerja harian. Setup-nya singkat, tinggal ikut langkah di README, dan kamu langsung bisa ganti-ganti model Gemini dari dalam OpenCode. Cocok buat yang baru mulai pakai OpenCode dan pengin otak AI yang kuat tanpa keluar uang. Repo ini sudah disukai 1.777 orang di GitHub.",
+   "cocok": "Buat kamu yang pakai OpenCode dan pengin pakai model Gemini gratis tanpa ribet API key.",
+   "shortlink": "https://s.peka.ai.id/TftBMC"
+  },
+  {
+   "name": "openchamber/openchamber",
+   "stars": "14RB",
+   "desc": "OpenChamber itu lingkungan kerja agent yang dibangun di atas OpenCode, lengkap dengan ruang kerja, terminal, dan alat kolaborasi buat agent AI. Di dalamnya kamu bisa jalanin banyak agent sekaligus, masing-masing dengan tugasnya sendiri, sambil tetap bisa ngawasin semuanya dari satu tempat. Cocok buat proyek yang butuh agent kerja paralel, misalnya satu agent nulis kode, satu lagi ngetes, dan satu lagi nulis dokumentasi. Tampilannya dibuat buat developer yang kerja bareng agent setiap hari, bukan sekadar coba-coba. Repo ini sudah disukai 13.577 orang di GitHub.",
+   "cocok": "Buat kamu yang kerja bareng banyak agent OpenCode sekaligus dan butuh satu tempat buat ngawasin semuanya.",
+   "shortlink": "https://s.peka.ai.id/zeyCIY"
+  },
+  {
+   "name": "kungfu-systems/kungfu",
+   "stars": "5RB",
+   "desc": "Kungfu bikin satu alur kerja agent yang sama bisa jalan lintas Codex, Claude, dan OpenCode, jadi kamu nggak perlu nulis ulang workflow tiap ganti agent. Satu pekerjaan yang sama terus bergerak, walau agent yang megang berganti di tengah jalan. Ini berguna banget buat tim yang pakai beberapa agent sekaligus, karena aturan dan langkah kerjanya tetap satu, bukan pecah-pecah per tool. Kamu cukup definisikan alurnya sekali, lalu Kungfu yang jagain supaya tiap agent ngikutin alur yang sama. Repo ini sudah disukai 4.546 orang di GitHub.",
+   "cocok": "Buat kamu yang pakai Codex, Claude, dan OpenCode barengan dan pengin satu alur kerja yang sama di ketiganya.",
+   "shortlink": "https://s.peka.ai.id/7KP9Ht"
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "stars": "123RB",
+   "desc": "Impeccable itu kosakata desain buat coding agent kamu, biar hasil kerja agent nggak cuma jalan, tapi juga rapi dan enak dilihat. Repo ini ngajarin agent cara mengarahkan desain dengan sentuhan polish yang lebih berani, lalu mereview hasilnya dengan kritik dan audit biar nggak ada AI slop yang lolos. Ada panduan buat nangkep desain yang asal-asalan sebelum masuk ke produk kamu. Cocok buat yang sering minta agent bikin UI, karena hasilnya langsung naik kelas tanpa kamu harus revisi berkali-kali. Repo ini sudah disukai 123.339 orang di GitHub.",
+   "cocok": "Buat kamu yang sering minta coding agent bikin UI dan pengin hasilnya rapi, bukan asal jadi.",
+   "shortlink": "https://s.peka.ai.id/J5u4GF"
+  },
+  {
+   "name": "mastra-ai/mastra",
+   "stars": "30RB",
+   "desc": "Mastra itu framework TypeScript modern buat bangun aplikasi dan agent AI, dari yang sederhana sampai yang kompleks. Di dalamnya ada semua yang dibutuhin agent: alat buat manggil model, memori, workflow, sampai integrasi ke berbagai layanan. Framework ini dirancang supaya kamu bisa bangun agent yang beneran produksi, bukan cuma demo, dengan kode yang tetap rapi dan gampang dirawat. Cocok buat developer TypeScript yang mau serius bangun produk berbasis agent. Repo ini sudah disukai 30.059 orang di GitHub.",
+   "cocok": "Buat developer TypeScript yang mau bangun aplikasi dan agent AI yang siap produksi.",
+   "shortlink": "https://s.peka.ai.id/kRWsL1"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-07/carousel"
+}
