@@ -1,0 +1,165 @@
+{
+  "carousel": {
+    "slides": [
+      {
+        "result": "HASIL AKHIR: laporan 3 provider VPS termurah, lengkap dengan sumbernya.",
+        "sub": "Paham loop think-act-observe lewat contoh riset harga VPS yang nyata.",
+        "title": [
+          "RESEARCH AGENT",
+          "KERJA SENDIRI"
+        ],
+        "try_now": "COBA SEKARANG: tulis satu tujuan riset, lalu bandingkan jawaban chatbot dan agent.",
+        "type": "cover"
+      },
+      {
+        "step": 1,
+        "type": "step"
+      },
+      {
+        "step": 2,
+        "type": "step"
+      },
+      {
+        "step": 3,
+        "type": "step"
+      },
+      {
+        "step": 4,
+        "type": "step"
+      },
+      {
+        "lines": [
+          "Chatbot nunggu ditanya, agent kerja sampai tujuannya tercapai.",
+          "Mulai dari satu pertanyaan riset yang kecil dan spesifik.",
+          "Edisi berikutnya: agent + tools, daftarin satu tool ke model."
+        ],
+        "title": [
+          "SEKARANG",
+          "GILIRANMU"
+        ],
+        "type": "closing"
+      }
+    ]
+  },
+  "date": "2026-12-07",
+  "episode": 2,
+  "excerpt": "Chatbot jawab sekali, research agent cari sendiri sampai beres. Pahami loop think-act-observe lewat contoh riset harga VPS yang nyata.",
+  "faq": [
+    [
+      "Apa beda research agent dan chatbot biasa?",
+      "Chatbot jawab satu pesan dengan satu jawaban. Research agent diberi tujuan, lalu ia cari sendiri, buka sumbernya satu per satu, saring yang tidak relevan, dan serahin laporan akhir."
+    ],
+    [
+      "Research agent butuh coding?",
+      "Tidak harus. Konsep loopnya sama di semua tools agent. Coding baru dibutuhkan kalau kamu mau bikin sendiri seperti edisi #01, dan contoh kodenya ada di blog."
+    ],
+    [
+      "Kenapa agent kadang ngaco atau muter tanpa hasil?",
+      "Biasanya karena tujuannya terlalu luas, tool yang dibutuhkan tidak ada, atau tidak ada batas iterasi. Tiga hal itu yang paling sering bikin agent muter tanpa hasil."
+    ],
+    [
+      "Kapan pakai agent, kapan cukup chatbot?",
+      "Pakai agent kalau jawabannya butuh banyak langkah: cari, bandingkan, rangkum. Cukup chatbot kalau jawabannya satu langkah dan datanya sudah kamu punya."
+    ]
+  ],
+  "goal": "Paham kenapa research agent beda dari chatbot dan cara kerja loop think-act-observe.",
+  "hook": "Chatbot jawab sekali. Agent riset sampai beres.",
+  "prerequisites": [
+    "Edisi #01 Tutorial Agent Peka",
+    "Satu pertanyaan riset contoh",
+    "Chatbot AI apa saja buat bandingin"
+  ],
+  "reel": {
+    "band": "RESEARCH AGENT: LOOP THINK-ACT-OBSERVE",
+    "code": "search_web(\"harga VPS termurah 2026\")",
+    "date": "7 DESEMBER 2026",
+    "headline": [
+      "RESEARCH",
+      "AGENT,",
+      "KERJA SENDIRI"
+    ],
+    "points": [
+      "Agent diberi tujuan, bukan pertanyaan. Ia yang susun langkahnya sendiri.",
+      "Loopnya sederhana: berpikir, bertindak, amati hasil, ulangi.",
+      "Hasil tiap tool masuk memori, jadi agent ingat yang sudah dicek."
+    ],
+    "question": "Kamu mau riset apa dulu, harga VPS atau tren AI?",
+    "source": "SUMBER: BLOG RAMADANADIPA",
+    "steps": [
+      "Kasih tujuan yang jelas dan bisa dicek.",
+      "Model susun rencana dan panggil tool pencarian.",
+      "Agent cari, buka hasil, saring, lalu serahin laporan."
+    ],
+    "sub": "Chatbot jawab sekali, agent riset sampai beres."
+  },
+  "slug": "research-agent-sederhana",
+  "sources": [
+    "ramadanadipa.com: AI Agent, 24 Okt 2026",
+    "arahi.ai: AI Agent Frameworks 2026",
+    "flobotics.io: Agentic AI Frameworks 2026"
+  ],
+  "steps": [
+    {
+      "cards": [
+        {
+          "desc": "bandingkan 3 VPS",
+          "hot": true,
+          "title": "TUJUAN"
+        },
+        {
+          "desc": "harga + spek",
+          "title": "KRITERIA"
+        },
+        {
+          "desc": "maks 5 putaran",
+          "title": "BATAS"
+        },
+        {
+          "desc": "tabel ringkas",
+          "title": "HASIL"
+        }
+      ],
+      "code": null,
+      "detail": "Agent butuh tujuan, bukan pertanyaan. Bandingkan 3 VPS termurah lebih jalan dari cari VPS murah.",
+      "n": 1,
+      "note": "Tujuan jelas berarti kriteria selesai yang bisa dicek agent sendiri.",
+      "title": "Kasih tujuan yang jelas"
+    },
+    {
+      "code": "search_web(\"harga VPS termurah 2026\")",
+      "detail": "Model baca tujuan lalu mutusin tool apa yang dipanggil dulu. Urutannya disusun model, bukan ditulis manual.",
+      "n": 2,
+      "note": "Ini bedanya dengan skrip biasa: langkahnya tidak di-hardcode.",
+      "title": "Think: model susun rencana"
+    },
+    {
+      "code": "for call in msg.tool_calls:\n    args = json.loads(call.function.arguments)\n    result = search_web(args[\"query\"])",
+      "detail": "Agent panggil pencarian, buka hasilnya satu per satu, buang yang tidak relevan, simpan yang penting ke memori.",
+      "n": 3,
+      "note": "Hasil tiap tool masuk memori, jadi agent ingat yang sudah dicek.",
+      "title": "Act + Observe: cari, buka, nilai"
+    },
+    {
+      "code": null,
+      "detail": "Model nilai: sudah cukup buat 3 provider? Belum, cari lagi. Sudah, serahin laporan akhir.",
+      "n": 4,
+      "note": "Tanpa batas iterasi, agent yang bingung bisa cari tanpa henti.",
+      "terminal": {
+        "label": "LANGKAH 4 · JALANKAN",
+        "lines": [
+          "$ python agent_riset.py",
+          "mencari harga VPS termurah...",
+          "3 provider ketemu, laporan siap."
+        ]
+      },
+      "title": "Cek hasil, ulangi atau selesai"
+    }
+  ],
+  "tags": [
+    "Tutorial",
+    "AI Agent",
+    "Research Agent"
+  ],
+  "tip": "Tujuan yang spesifik bikin agent lebih akurat daripada tujuan yang luas. Mulai dari satu pertanyaan riset yang kecil.",
+  "title": "Research Agent Sederhana, Pahami Cara Kerjanya"
+}

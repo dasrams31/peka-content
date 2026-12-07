@@ -1,0 +1,42 @@
+{
+ "lead": 1.2,
+ "lines": [
+  {
+   "after": 0.45,
+   "file": "l1.mp3",
+   "id": "l1",
+   "text": "Ada AI baru namanya Molmo 3, dia bisa ngelihat ruang tiga dimensi."
+  },
+  {
+   "after": 0.45,
+   "file": "l2.mp3",
+   "id": "l2",
+   "text": "Kasih dia foto meja berantakan, dia tahu mana yang dekat dan jauh."
+  },
+  {
+   "after": 1.5,
+   "file": "l3.mp3",
+   "id": "l3",
+   "text": "Rilis tiga Desember dan gratis diunduh."
+  },
+  {
+   "after": 0.45,
+   "file": "l4.mp3",
+   "id": "l4",
+   "text": "Cobanya gampang, tanpa install, langsung dari browser."
+  },
+  {
+   "after": 0.45,
+   "file": "l5.mp3",
+   "id": "l5",
+   "text": "Upload foto mejamu ke demonya, terus tanya jarak bendanya."
+  },
+  {
+   "after": 1.8,
+   "file": "l6.mp3",
+   "id": "l6",
+   "text": "Kamu coba foto apa duluan, meja atau kamarmu?"
+  }
+ ],
+ "tail": 1.8
+}

@@ -1,0 +1,9 @@
+AI baru bisa ngukur jarak dari foto.
+
+Molmo 3 rilis 3 Desember, dari Ai2. Kasih dia foto meja berantakan, dia tahu mana yang dekat, mana yang jauh. Gratis diunduh, ada ukuran 4B dan 8B.
+
+Cobanya gampang, tanpa install. Buka demo Ai2 Playground di browser, upload foto mejamu, terus tanya jarak bendanya.
+
+Kamu coba foto apa duluan, meja atau kamarmu?
+
+Share ke teman kamu yang lagi butuh AI buat ngukur jarak dari foto. Follow @peka.ai.id, terus gabung komunitasnya biar nggak ketinggalan kabar AI kayak gini.

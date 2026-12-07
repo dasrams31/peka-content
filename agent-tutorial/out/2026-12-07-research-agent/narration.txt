@@ -1,0 +1,15 @@
+[scene 0 - bigtype]
+Chatbot itu nunggu ditanya, lalu jawab sekali. Research agent beda, dia cari sendiri sampai beres. Edisi kedua ini, kamu paham loop think act observe lewat contoh riset nyata.
+
+[scene 1 - cards]
+Research agent cuma butuh empat hal. Tujuan yang jelas, tool pencarian, memori buat ingat hasil, dan loop yang ngatur putarannya.
+
+[scene 2 - steps]
+Caranya tiga langkah. Pertama, kasih tujuan yang jelas. Kedua, model susun sendiri rencananya. Ketiga, agent cari, buka hasilnya, dan nilai cukup atau belum.
+
+[scene 3 - terminal]
+Terakhir, jalanin risetnya. Agent manggil pencarian sendiri, buka hasilnya, saring yang tidak relevan, lalu serahin laporan akhirnya.
+
+[scene 4 - close]
+Contoh lengkapnya ada di blog Peka, linknya ada di akhir video. Kamu mau riset apa dulu? Follow Peka AI, dan gabung komunitas lewat link itu.
+

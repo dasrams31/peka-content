@@ -1,0 +1,9 @@
+Chatbot jawab sekali. Agent riset sampai beres.
+
+Kemarin aku minta chatbot carikan 5 artikel LangGraph, dijawab teks doang. Agent yang sama disuruh riset malah buka sumbernya satu-satu, buang yang nggak relevan, terus serahin laporan.
+
+Edisi #02 Tutorial Agent Peka: loop think-act-observe, contohnya riset harga VPS. Langkah pertama: tulis satu tujuan riset yang spesifik, misal bandingkan 3 VPS termurah.
+
+Link blognya ada di slide terakhir.
+
+Kamu mau riset apa dulu, harga VPS atau tren AI? #AI

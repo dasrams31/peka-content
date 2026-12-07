@@ -1,0 +1,13 @@
+Chatbot jawab sekali. Agent riset sampai beres.
+
+Research agent sederhana: kasih tujuan, model susun rencana, agent cari dan saring sendiri sampai laporan akhir. Contohnya riset harga VPS.
+
+Langkah pertama: tulis satu tujuan riset yang spesifik.
+
+Save dulu biar nggak hilang.
+
+Link blognya ada di akhir video.
+
+Kamu mau riset apa dulu, harga VPS atau tren AI?
+
+#fyp #AIAgent #Tutorial #ResearchAgent #Python

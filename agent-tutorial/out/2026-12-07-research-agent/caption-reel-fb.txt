@@ -1,0 +1,13 @@
+Chatbot jawab sekali. Agent riset sampai beres.
+
+Edisi #02 Tutorial Agent Peka: research agent sederhana. Kamu bakal paham loop think-act-observe lewat contoh riset harga VPS yang nyata, dari kasih tujuan sampai laporan akhir.
+
+Langkah pertama: tulis satu tujuan riset yang spesifik, misal bandingkan 3 VPS termurah.
+
+Save dulu biar nggak hilang pas butuh.
+
+Link blognya ada di akhir video.
+
+Kamu mau riset apa dulu, harga VPS atau tren AI?
+
+Share ke teman yang lagi butuh belajar AI agent.

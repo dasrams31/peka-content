@@ -1,0 +1,33 @@
+<p>Chatbot nunggu kamu bertanya, lalu menjawab sekali. Research agent diberi tujuan, lalu kerja sendiri sampai tujuan itu tercapai. Bedanya kelihatan sepele, tapi dampaknya besar: chatbot butuh kamu di setiap langkah, agent bisa menyelesaikan pekerjaan multi-langkah tanpa kamu pegangi.</p>
+
+<p>Contoh konkret. Kamu bilang ke chatbot: "carikan aku 5 artikel terbaru tentang LangGraph". Ia menjawab dengan teks. Kamu bilang ke AI agent hal yang sama: ia membuka pencarian, mengunjungi hasilnya satu per satu, membuang yang tidak relevan, merangkum yang penting, lalu menyerahkan laporan akhir. Ia yang merencanakan langkahnya, bukan kamu.</p>
+
+<p>Edisi kedua Tutorial Agent Peka ini menjelaskan kenapa research agent beda dari chatbot, cara kerja loop think-act-observe di baliknya, dan contoh riset nyata yang bisa kamu ikuti.</p>
+
+<h3>Research agent itu apa, dalam bahasa praktis</h3>
+
+<p>Research agent adalah AI agent yang tujuannya riset: mencari, membandingkan, dan merangkum informasi dari banyak sumber. Ia memakai empat komponen yang sama seperti semua agent. Pertama, model LLM sebagai otak. Ini yang memahami instruksi dan memutuskan langkah berikutnya. Kedua, tools sebagai tangan. Pencarian web, membuka halaman, query database, eksekusi kode. Tanpa tools, agent cuma bisa ngomong.</p>
+
+<p>Ketiga, memori atau state. Riwayat percakapan dan hasil tools sebelumnya, supaya agent tidak lupa apa yang sudah dicek dan sumber mana yang sudah dibuang. Keempat, loop kontrol. Orkestrator yang menjalankan siklus: berpikir, bertindak, mengamati hasil, lalu mengulang.</p>
+
+<p>Empat komponen itu saja. Tidak ada sihir. Framework seperti LangGraph atau CrewAI pada dasarnya cuma menyediakan cara rapi untuk mengatur keempat komponen ini, plus fitur tambahan seperti human approval dan observability.</p>
+
+<h3>Cara kerja: loop think, act, observe</h3>
+
+<p>Jantung setiap agent adalah satu loop sederhana: tujuan, berpikir untuk merencanakan langkah, bertindak dengan memanggil tool, mengamati hasilnya, lalu cek apakah sudah cukup. Kalau belum, ulangi.</p>
+
+<p>Misalnya agent riset harga VPS dengan tujuan "bandingkan 3 provider VPS termurah". Pertama, model memutuskan ia butuh data harga, jadi ia akan memanggil tool pencarian web. Kedua, ia memanggil pencarian itu. Ketiga, hasil pencarian masuk ke memori. Model menilai: sudah cukup untuk 3 provider? Belum? Ia panggil lagi dengan query berbeda. Loop berhenti saat model menilai jawabannya sudah lengkap, atau saat batas iterasi tercapai.</p>
+
+<p>Satu hal yang membedakan agent dari skrip biasa: alur langkahnya tidak ditulis manual oleh programmer. Kamu tidak menulis "pertama search A, lalu buka B, lalu rangkum C". Kamu memberi tujuan dan tools, model yang menyusun urutannya sendiri, termasuk memperbaiki diri saat satu langkah gagal.</p>
+
+<h3>Kenapa agent kadang ngaco</h3>
+
+<p>Tiga penyebab paling sering. Pertama, tujuan terlalu luas. "Riset AI" tidak bisa dicek selesai atau belum, agent akan terus cari. Bandingkan dengan "bandingkan 3 provider VPS termurah di Indonesia", yang punya kriteria selesai yang jelas. Kedua, tool yang dibutuhkan tidak ada. Agent tanpa tool pencarian tidak bisa riset, sama seperti agent tanpa tool cuaca tidak bisa menjawab soal cuaca di edisi #01.</p>
+
+<p>Ketiga, tidak ada batas iterasi. Agent yang bingung bisa memanggil tool ratusan kali sampai token habis. Selalu pasang batas iterasi, seperti MAX_ITERATIONS = 5 di contoh edisi #01, dan log setiap iterasi supaya kamu bisa audit tool apa yang dipanggil, dengan argumen apa, dan hasilnya apa.</p>
+
+<h3>Coba sendiri hari ini</h3>
+
+<p>Tulis satu tujuan riset yang spesifik, misalnya "bandingkan 3 provider VPS termurah". Lalu jalankan dua kali: sekali ke chatbot biasa, sekali ke agent atau tools agent yang kamu punya. Bandingkan hasilnya. Chatbot menjawab dari apa yang ia tahu. Agent mencari, membuka sumbernya, dan menyerahkan laporan yang bisa kamu cek sumbernya.</p>
+
+<p>Kalau kamu mau membangunnya sendiri, edisi #01 sudah menunjukkan loop dasarnya dalam 30 baris Python: satu tool, satu loop think-act-observe, dan batas 5 iterasi. Ganti tool cuaca dengan tool pencarian, dan kamu sudah punya research agent sederhana. Edisi berikutnya naik satu tingkat: agent + tools, daftarin satu tool ke model dengan validasi argumen dan log setiap tool call.</p>

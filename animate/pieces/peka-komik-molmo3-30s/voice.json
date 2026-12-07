@@ -1,0 +1,385 @@
+{
+ "duration": 24.676,
+ "lead": 1.2,
+ "tail": 1.8,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Ada AI baru namanya Molmo 3, dia bisa ngelihat ruang tiga dimensi.",
+   "t0": 1.2,
+   "t1": 4.917,
+   "take": "voice/l1.mp3",
+   "words": [
+    {
+     "w": "Ada",
+     "t0": 1.2,
+     "t1": 1.429,
+     "est": true
+    },
+    {
+     "w": "AI",
+     "t0": 1.429,
+     "t1": 1.6,
+     "est": true
+    },
+    {
+     "w": "baru",
+     "t0": 1.6,
+     "t1": 1.886,
+     "est": true
+    },
+    {
+     "w": "namanya",
+     "t0": 1.886,
+     "t1": 2.344,
+     "est": true
+    },
+    {
+     "w": "Molmo",
+     "t0": 2.344,
+     "t1": 2.687,
+     "est": true
+    },
+    {
+     "w": "3,",
+     "t0": 2.687,
+     "t1": 2.801,
+     "est": true
+    },
+    {
+     "w": "dia",
+     "t0": 2.801,
+     "t1": 3.03,
+     "est": true
+    },
+    {
+     "w": "bisa",
+     "t0": 3.03,
+     "t1": 3.316,
+     "est": true
+    },
+    {
+     "w": "ngelihat",
+     "t0": 3.316,
+     "t1": 3.83,
+     "est": true
+    },
+    {
+     "w": "ruang",
+     "t0": 3.83,
+     "t1": 4.174,
+     "est": true
+    },
+    {
+     "w": "tiga",
+     "t0": 4.174,
+     "t1": 4.46,
+     "est": true
+    },
+    {
+     "w": "dimensi.",
+     "t0": 4.46,
+     "t1": 4.917,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "Kasih dia foto meja berantakan, dia tahu mana yang dekat dan jauh.",
+   "t0": 5.367,
+   "t1": 8.813,
+   "take": "voice/l2.mp3",
+   "words": [
+    {
+     "w": "Kasih",
+     "t0": 5.367,
+     "t1": 5.685,
+     "est": true
+    },
+    {
+     "w": "dia",
+     "t0": 5.685,
+     "t1": 5.897,
+     "est": true
+    },
+    {
+     "w": "foto",
+     "t0": 5.897,
+     "t1": 6.162,
+     "est": true
+    },
+    {
+     "w": "meja",
+     "t0": 6.162,
+     "t1": 6.427,
+     "est": true
+    },
+    {
+     "w": "berantakan,",
+     "t0": 6.427,
+     "t1": 7.01,
+     "est": true
+    },
+    {
+     "w": "dia",
+     "t0": 7.01,
+     "t1": 7.223,
+     "est": true
+    },
+    {
+     "w": "tahu",
+     "t0": 7.223,
+     "t1": 7.488,
+     "est": true
+    },
+    {
+     "w": "mana",
+     "t0": 7.488,
+     "t1": 7.753,
+     "est": true
+    },
+    {
+     "w": "yang",
+     "t0": 7.753,
+     "t1": 8.018,
+     "est": true
+    },
+    {
+     "w": "dekat",
+     "t0": 8.018,
+     "t1": 8.336,
+     "est": true
+    },
+    {
+     "w": "dan",
+     "t0": 8.336,
+     "t1": 8.548,
+     "est": true
+    },
+    {
+     "w": "jauh.",
+     "t0": 8.548,
+     "t1": 8.813,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Rilis tiga Desember dan gratis diunduh.",
+   "t0": 9.263,
+   "t1": 11.345,
+   "take": "voice/l3.mp3",
+   "words": [
+    {
+     "w": "Rilis",
+     "t0": 9.263,
+     "t1": 9.583,
+     "est": true
+    },
+    {
+     "w": "tiga",
+     "t0": 9.583,
+     "t1": 9.85,
+     "est": true
+    },
+    {
+     "w": "Desember",
+     "t0": 9.85,
+     "t1": 10.331,
+     "est": true
+    },
+    {
+     "w": "dan",
+     "t0": 10.331,
+     "t1": 10.544,
+     "est": true
+    },
+    {
+     "w": "gratis",
+     "t0": 10.544,
+     "t1": 10.918,
+     "est": true
+    },
+    {
+     "w": "diunduh.",
+     "t0": 10.918,
+     "t1": 11.345,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "Cobanya gampang, tanpa install, langsung dari browser.",
+   "t0": 12.845,
+   "t1": 16.262,
+   "take": "voice/l4.mp3",
+   "words": [
+    {
+     "w": "Cobanya",
+     "t0": 12.845,
+     "t1": 13.371,
+     "est": true
+    },
+    {
+     "w": "gampang,",
+     "t0": 13.371,
+     "t1": 13.896,
+     "est": true
+    },
+    {
+     "w": "tanpa",
+     "t0": 13.896,
+     "t1": 14.291,
+     "est": true
+    },
+    {
+     "w": "install,",
+     "t0": 14.291,
+     "t1": 14.816,
+     "est": true
+    },
+    {
+     "w": "langsung",
+     "t0": 14.816,
+     "t1": 15.408,
+     "est": true
+    },
+    {
+     "w": "dari",
+     "t0": 15.408,
+     "t1": 15.736,
+     "est": true
+    },
+    {
+     "w": "browser.",
+     "t0": 15.736,
+     "t1": 16.262,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "Upload foto mejamu ke demonya, terus tanya jarak bendanya.",
+   "t0": 16.712,
+   "t1": 19.87,
+   "take": "voice/l5.mp3",
+   "words": [
+    {
+     "w": "Upload",
+     "t0": 16.712,
+     "t1": 17.1,
+     "est": true
+    },
+    {
+     "w": "foto",
+     "t0": 17.1,
+     "t1": 17.377,
+     "est": true
+    },
+    {
+     "w": "mejamu",
+     "t0": 17.377,
+     "t1": 17.765,
+     "est": true
+    },
+    {
+     "w": "ke",
+     "t0": 17.765,
+     "t1": 17.931,
+     "est": true
+    },
+    {
+     "w": "demonya,",
+     "t0": 17.931,
+     "t1": 18.374,
+     "est": true
+    },
+    {
+     "w": "terus",
+     "t0": 18.374,
+     "t1": 18.707,
+     "est": true
+    },
+    {
+     "w": "tanya",
+     "t0": 18.707,
+     "t1": 19.039,
+     "est": true
+    },
+    {
+     "w": "jarak",
+     "t0": 19.039,
+     "t1": 19.371,
+     "est": true
+    },
+    {
+     "w": "bendanya.",
+     "t0": 19.371,
+     "t1": 19.87,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "Kamu coba foto apa duluan, meja atau kamarmu?",
+   "t0": 20.32,
+   "t1": 22.876,
+   "take": "voice/l6.mp3",
+   "words": [
+    {
+     "w": "Kamu",
+     "t0": 20.32,
+     "t1": 20.61,
+     "est": true
+    },
+    {
+     "w": "coba",
+     "t0": 20.61,
+     "t1": 20.901,
+     "est": true
+    },
+    {
+     "w": "foto",
+     "t0": 20.901,
+     "t1": 21.191,
+     "est": true
+    },
+    {
+     "w": "apa",
+     "t0": 21.191,
+     "t1": 21.424,
+     "est": true
+    },
+    {
+     "w": "duluan,",
+     "t0": 21.424,
+     "t1": 21.83,
+     "est": true
+    },
+    {
+     "w": "meja",
+     "t0": 21.83,
+     "t1": 22.121,
+     "est": true
+    },
+    {
+     "w": "atau",
+     "t0": 22.121,
+     "t1": 22.411,
+     "est": true
+    },
+    {
+     "w": "kamarmu?",
+     "t0": 22.411,
+     "t1": 22.876,
+     "est": true
+    }
+   ]
+  }
+ ]
+}
