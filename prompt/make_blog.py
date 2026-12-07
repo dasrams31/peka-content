@@ -64,7 +64,7 @@ def main():
 <pre>{prompt}</pre>
 
 <h2>Cara pakainya</h2>
-<p>Prompt di atas punya dua bagian dalam kurung siku yang wajib kamu ganti. Isi [TOPIK] dengan satu topik spesifik, jangan topik umum. Misalnya "cara hemat kuota internet", bukan cuma "tips internet". Terus isi [PLATFORM] dengan tempat kamu mau posting, misalnya Reels, TikTok, atau Shorts.</p>
+<p>Prompt di atas punya bagian dalam kurung siku yang wajib kamu ganti. Isi dengan detail yang spesifik, jangan umum. Misalnya topiknya "cara hemat kuota internet", bukan cuma "tips internet".</p>
 <p>Semakin spesifik topiknya, semakin nyambung hasilnya sama yang kamu mau. Kalau hasilnya masih terlalu umum, tambahin satu kalimat konteks di akhir prompt, misalnya siapa penontonnya atau gaya bahasa yang kamu mau.</p>
 
 <h2>3 tips biar hasilnya maksimal</h2>
@@ -73,7 +73,7 @@ def main():
 </ul>
 
 <h2>Penutup</h2>
-<p>Prompt Harian tayang tiap hari jam 12.30 WIB di Instagram, Threads, dan Facebook Peka. Follow @peka.ai.id biar tidak ketinggalan, dan simpan artikel ini buat dipakai lagi pas butuh.</p>
+<p>Prompt Harian tayang Senin, Rabu, dan Jumat jam 12.30 WIB di Instagram, Threads, dan Facebook Peka. Follow @peka.ai.id biar tidak ketinggalan, dan simpan artikel ini buat dipakai lagi pas butuh.</p>
 """.strip()
 
     post = {
