@@ -1,5 +1,6 @@
-threads: PENDING re-run dari chat utama (Threads hanya diposting dari sesi chat)
-instagram media: 
-facebook: 
+threads: https://www.threads.net/t/18103937150536428 (live, carousel, verified 00:21 WIB 8 Des)
+instagram media: https://www.instagram.com/reel/DgpgYnput8C/ (live, verified 00:21 WIB 8 Des)
+facebook: GAGAL gate 403 hari ke-21 (tidak tayang)
 shortlink: https://s.peka.ai.id/J9qIYa
 blog: https://blog.peka.ai.id/p/google-ai-mahasiswa-gratis-1-tahun
+archive: https://bansos.peka.ai.id/bansos/google-ai-mahasiswa-gratis-1-tahun
