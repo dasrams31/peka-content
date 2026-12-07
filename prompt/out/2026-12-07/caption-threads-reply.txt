@@ -1,0 +1,3 @@
+Prompt-nya, tinggal salin:
+
+Bantu aku menulis artikel opini 800 kata tentang [TOPIK], dengan sudut pandang [POSISIMU: setuju atau tidak setuju]. Buat pembuka yang memancing rasa penasaran, 3 argumen dengan contoh nyata, lalu penutup berisi ajakan bertindak. Gunakan bahasa lugas yang mudah dipahami pembaca awam.

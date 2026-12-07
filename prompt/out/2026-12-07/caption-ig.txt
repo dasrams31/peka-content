@@ -1,0 +1,17 @@
+PROMPT HARIAN #36: salin prompt ini buat opini 800 kata yang dimuat media online
+
+Hasilnya: opini 800 kata yang rapi, 3 argumen plus contoh nyata, siap kirim ke media.
+
+Promptnya:
+Bantu aku menulis artikel opini 800 kata tentang [TOPIK], dengan sudut pandang [POSISIMU: setuju atau tidak setuju]. Buat pembuka yang memancing rasa penasaran, 3 argumen dengan contoh nyata, lalu penutup berisi ajakan bertindak. Gunakan bahasa lugas yang mudah dipahami pembaca awam.
+
+Isi [TOPIK] sama [POSISIMU], terus tempel ke AI favoritmu.
+
+Kamu mau nulis opini soal apa dulu, isu kampus atau isu kerjaan?
+
+Save dulu biar nggak nyari lagi pas butuh.
+Prompt baru Senin, Rabu, Jumat jam 12:30.
+
+#PromptHarian #AI #Menulis #Opini #ChatGPT #BelajarAI #TipsMenulis #PekaAI
+
+Music: Carefree by Kevin MacLeod

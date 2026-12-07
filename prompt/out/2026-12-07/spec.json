@@ -1,0 +1,12 @@
+{
+  "episode": 36,
+  "category": "NULIS",
+  "title": "Opini 800 kata yang dimuat media online",
+  "prompt": "Bantu aku menulis artikel opini 800 kata tentang [TOPIK], dengan sudut pandang [POSISIMU: setuju atau tidak setuju]. Buat pembuka yang memancing rasa penasaran, 3 argumen dengan contoh nyata, lalu penutup berisi ajakan bertindak. Gunakan bahasa lugas yang mudah dipahami pembaca awam.",
+  "tips": [
+    "Isi [TOPIK] dengan isu yang lagi hangat dibicarakan.",
+    "Tulis posisimu dengan jelas, jangan netral di tengah.",
+    "Minta AI revisi sampai nadanya terasa seperti tulisanmu."
+  ],
+  "out_dir": "/home/hatch/workspace/peka-content/prompt/out/2026-12-07"
+}
