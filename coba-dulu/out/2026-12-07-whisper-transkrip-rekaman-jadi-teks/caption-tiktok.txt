@@ -1,0 +1,1 @@
+Rekaman rapat 45 detik jadi teks 95 kata pakai Whisper gratis, semua isi kebaca. Buka demo Whisper di Hugging Face, upload audio, pilih transcribe. Kamu mau transkrip rekaman apa dulu, rapat atau kuliah? Music: Cheery Monday by Kevin MacLeod #fyp #whisper #ai

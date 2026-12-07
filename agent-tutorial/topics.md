@@ -24,6 +24,9 @@ terverifikasi, lewati ke topik berikut dan tulis alasannya di sini.
   think-act-observe, kenapa agent beda dari chatbot, satu contoh
   nyata yang bisa diikuti.
   Verifikasi: artikel ramadanadipa.com 24 Okt 2026 + docs framework.
+  DIBANGUN, cron 7 Des 19:00: lengkap, SIAP TAYANG (6 slide 4096,
+  reel v2 47 dtk, blog 200, shortlink CROQGM 307).
+  Tetap [ ] sampai tayang; [x] + tanggal tayang hanya setelah posting sukses.
 - [ ] #03 [HANDS-ON] Agent + tools / function calling - daftarin satu
   tool ke model, validasi argumen, log setiap tool call.
   Verifikasi: docs OpenAI function calling / Anthropic tool use.

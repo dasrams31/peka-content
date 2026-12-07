@@ -1,0 +1,14 @@
+{
+  "shortlinks": [
+    {
+      "code": "QL5Fog",
+      "target": "https://blog.peka.ai.id/p/whisper-transkrip-rekaman-jadi-teks",
+      "use": "blog"
+    },
+    {
+      "code": "5avSvQ",
+      "target": "https://huggingface.co/spaces/openai/whisper",
+      "use": "demo-whisper-hf"
+    }
+  ]
+}

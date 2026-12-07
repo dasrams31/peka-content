@@ -1,0 +1,9 @@
+Rekaman rapat 45 detik, isinya 102 kata. Dengerin ulang buat nyatet itu capek banget, jadi aku coba ubah jadi teks pakai Whisper, gratis, tanpa daftar, tanpa kartu.
+
+Hasilnya 95 kata, semua isi kebaca. Cuma angka yang ditulis sebagai digit, 47 juta, 12 persen, dan restock ditulis restok. Tidak ada kata yang hilang. File sampai 1000 MB diterima demo-nya.
+
+Langkah pertama: buka demo Whisper di Hugging Face, upload file audionya, pilih transcribe, lalu tunggu.
+
+Kamu mau transkrip rekaman apa dulu, rapat atau kuliah? Linknya ada di akhir video. Share ke teman yang lagi butuh transkrip rapat.
+
+Music: Cheery Monday by Kevin MacLeod

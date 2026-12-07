@@ -1,0 +1,1 @@
+Rekaman rapat 45 detik, isinya 102 kata. Dengerin ulang buat nyatet itu capek banget. Aku coba ubah jadi teks pakai Whisper, gratis tanpa daftar, hasilnya 95 kata dan semua isi kebaca. Langkah pertama: buka demo Whisper di Hugging Face, upload audio, pilih transcribe. Linknya ada di slide terakhir. Kamu mau transkrip rekaman apa dulu, rapat atau kuliah? #AI

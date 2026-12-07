@@ -5,3 +5,4 @@ Cleanup.pictures — hapus objek pengganggu (kabel, orang lewat, noda) dari foto
 Pollinations — bikin ilustrasi dari satu kalimat teks, gambar AI gratis tanpa daftar tanpa kartu, lewat URL di browser (gratis, batas 1 gambar per 45 detik per IP, tanpa akun)
 Squoosh — kompres foto produk yang berat jadi ringan buat upload katalog, foto tetap di browser tidak di-upload ke server (gratis, tanpa akun, tanpa kartu, di browser, proses lokal, satu gambar sekali proses)
 Upscayl — perbesar foto produk buram jadi 4x lebih tajam pakai AI, foto tidak di-upload ke server (gratis, open source, aplikasi desktop Windows/Mac/Linux, tanpa akun, tanpa kartu)
+Whisper — ubah rekaman rapat/kuliah jadi transkrip teks, AI open source, demo gratis di Hugging Face tanpa daftar tanpa kartu (file sampai 1000 MB)
