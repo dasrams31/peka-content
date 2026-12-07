@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-07
+
+- TOP (n=14): day-counter 0%, question 0%, story 14%, hashtags avg 1.8, words avg 35.
+- REST (n=44): day-counter 7%, question 18%, story 18%, hashtags avg 2.3, words avg 29.
+- Top posts today:
+  - #AI @faisalaliabdullah (22690 likes): GAES,DEMI ALLAH BANYAK PENIPU DI THREADS.
+  - #Kuliah @ddokiii (3025 likes): Salah satu percakapan traumatis dalam hidupku dengan orangtuaku (Ini terjadi waktu aku SMA kelas 12):  "Mak, Pak, aku ne
+  - #Gemini @zi.mimzy5 (2839 likes): Alhamdulillah yayyy! Mencoba life hack dari warga Threads dapat 400gb Google drive and Gemini AI hanya dengan Rp. 1,- sa
+  - #Belajar @aaudreysp (2685 likes): Habis nonton youtube nya Raymond Chin yang Belajar AI, langsung cek ailene.learn  Ternyata diajarin dari fundamental cod
+  - #Belajar @preferrizin (2611 likes): LIST KEGIATAN YANG WORTH IT DILAKUIN KETIMBANG DOOMSCROLLING:  1. Journaling 2. Baca buku 3. Belajar ngonten 4. Ikut cou
+
 ## 2026-12-06
 
 - TOP (n=16): day-counter 0%, question 6%, story 19%, hashtags avg 2.0, words avg 39.
@@ -144,14 +155,3 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
   - #Belajar @triwahyunilaihi (3180 likes): In this economy yaa, ada learning app yang bantu anak2 belajar english dengan fitur sebanyak ini, UDAHLAH GRATIS DAN KOK
   - #Mahasiswa @kagamadki (2078 likes): Kampus harus menjadi ruang aman, bukan ruang kekerasan!  KAGAMA DKI Jakarta mengecam tindakan represif terhadap mahasisw
   - #Kuliah @movien1028 (1882 likes): sbg seorang fresh graduate, ternyata lebih cape cari kerja dibanding kuliah. padahal niatnya mulia ingin memperbaiki eko
-
-## 2026-11-16
-
-- TOP (n=24): day-counter 8%, question 12%, story 21%, hashtags avg 0.1, words avg 31.
-- REST (n=73): day-counter 4%, question 41%, story 25%, hashtags avg 1.7, words avg 39.
-- Top posts today:
-  - #Kuliah @not_hdin (3891 likes): akhirnya aku bisa kuliah dengan uangku sendiriiii✌️💙😊  setelah beli motor dengan uang sendiri, beli HP dengan uang sendi
-  - #AI @notdeadlysins (3445 likes): DAY 1: Mecut AI
-  - #Belajar @triwahyunilaihi (3180 likes): In this economy yaa, ada learning app yang bantu anak2 belajar english dengan fitur sebanyak ini, UDAHLAH GRATIS DAN KOK
-  - #Mahasiswa @kagamadki (2078 likes): Kampus harus menjadi ruang aman, bukan ruang kekerasan!  KAGAMA DKI Jakarta mengecam tindakan represif terhadap mahasisw
-  - #AI @iniprompt (1876 likes): [PROMPT Food Photography] Tema : BOLD COLOR SURFACE FEATURE --- Coba prompt ini untuk produk makananmu, caranya: 1. Buka
