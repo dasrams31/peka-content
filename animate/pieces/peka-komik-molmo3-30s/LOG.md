@@ -33,6 +33,41 @@
   stem + detached D-bowl, solid eye, no outline on yellow); sweat drop
   sits slightly detached right of the head — kit standard, same as #04.
 - Export renders/share.mp4 RUNNING (started ~12:05).
+- Export DONE ~12:18 (12 min): 720/720 frames in 117.2s, audio.wav +
+  stems, voice over score at -60 dB, loudness -14 LUFS; wrote
+  final.mp4 (30.0s), final-captions.mp4, share.mp4.
+- ffprobe PASS: share.mp4 1080x1920, yuv420p, h264, 24fps, 30.016s,
+  AAC 48kHz stereo; final.mp4 30.000s.
+- review.mjs PASS: cuts on grid, morphs on grid, narration density
+  PASS (54 words, <= 3.5 w/s, no overlaps), story arc PASS (gift act
+  p90 -13.9 vs build -17.1), TEXT PASS (0 cut-off/overlap, 0 in safe
+  zone), dead beats PASS, loudness -14.1 LUFS, true peak -2.5 dBFS.
+  SOUND diagnostic only: loudest 100ms window of the score-only stem
+  is the wake motif at 1.0s (-11.7 dBFS), not the morph — same score
+  recipe as #03/#04 (wake plucks 0.2 vs morph arpeggio 0.08), score
+  inaudible at -60 dB under the voice; act-level arc still passes.
+  Phone sheet eyeballed: all 30 frames read clean, no cut text.
+- Cover (renders/cover.jpg, frame 1s) + 6 Threads stills
+  (threads-carousel/komik-still-01..06.png, detik 1/6/11/16/21/26,
+  all 1080x1920) extracted from share.mp4 and eyeballed via contact
+  sheet: no blur, no mid-morph capture, burst fits the star and clears
+  the strip, depth lines + tags readable on stills 05-06. No retake
+  needed. NOTE: cover at 1s shows the caption strip mid-write-on
+  ("...tiga dime") and no bubble yet — same as #04's aired cover
+  ("Dua dolar per sejuta tok", no bubble); series standard per body
+  (frame detik ke-1), kept as prescribed.
+- Captions written (caption-{threads,ig,fb,tiktok}.txt): hook topik +
+  angka, caption mandiri, langkah coba konkret (demo Ai2 Playground),
+  pertanyaan pilihan paksa, follow + gabung komunitas, tanpa link,
+  tanpa perintah install, tanpa em-dash, Threads tepat 1 #AI (41 kata),
+  FB 509 karakter. posted.log: episode #05 not present (anti-dobel OK).
+- POSTING PENDING (worker rule: posting HANYA dari chat interaktif,
+  kartu approval): IG reel + Threads carousel 6 still + FB reel belum
+  tayang. series.txt stays 5; posted.log NOT written. Package handed
+  to main agent with exact commands + TikTok package.
+  FB warning: gate 403 day 21 (6 Des) — #01-#03 FB FAILED, #04 FB
+  PENDING approval expired; expect the FB attempt to hit the gate,
+  verify live before any retry.
 
 ## Checks to pass before posting
 - [ ] review.mjs PASS (text, sound, story arc)

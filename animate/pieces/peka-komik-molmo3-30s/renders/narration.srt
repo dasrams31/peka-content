@@ -1,0 +1,23 @@
+1
+00:00:01,200 --> 00:00:04,917
+Ada AI baru namanya Molmo 3, dia bisa ngelihat ruang tiga dimensi.
+
+2
+00:00:05,367 --> 00:00:08,813
+Kasih dia foto meja berantakan, dia tahu mana yang dekat dan jauh.
+
+3
+00:00:09,263 --> 00:00:11,345
+Rilis tiga Desember dan gratis diunduh.
+
+4
+00:00:12,845 --> 00:00:16,262
+Cobanya gampang, tanpa install, langsung dari browser.
+
+5
+00:00:16,712 --> 00:00:19,870
+Upload foto mejamu ke demonya, terus tanya jarak bendanya.
+
+6
+00:00:20,320 --> 00:00:22,876
+Kamu coba foto apa duluan, meja atau kamarmu?
