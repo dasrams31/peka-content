@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-08
+
+- TOP (n=14): day-counter 0%, question 0%, story 7%, hashtags avg 2.8, words avg 25.
+- REST (n=43): day-counter 7%, question 16%, story 14%, hashtags avg 2.7, words avg 26.
+- Top posts today:
+  - #AI @faisalaliabdullah (22690 likes): GAES,DEMI ALLAH BANYAK PENIPU DI THREADS.
+  - #Mahasiswa @nurazhuu (3507 likes): Masya Allah, Alhamdulillah, terima kasih banyak @ipbofficial ipbprestasi 💙✨ *berat banget bawa 900 juta  #mahasiswa #ipb
+  - #Mahasiswa @ganjar_pranowo (1972 likes): Diundang kawan-kawan diskusi di acara Saksi UII Desak Politisi dan Akademisi. Temanya ngeri, Republik yang Diragukan. Da
+  - #ChatGPT @nusabaktiprayogi (1902 likes): Ai rendering workflow #workflow💰 #rendering #geminiai #chatgpt #architecture
+  - #Belajar @nadiyaqy_ (1366 likes): Pengajar juga harus belajar 🫶🏻
+
 ## 2026-12-07
 
 - TOP (n=14): day-counter 0%, question 0%, story 14%, hashtags avg 1.8, words avg 35.
@@ -144,14 +155,3 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
   - #Kuliah @movien1028 (1882 likes): sbg seorang fresh graduate, ternyata lebih cape cari kerja dibanding kuliah. padahal niatnya mulia ingin memperbaiki eko
   - #AI @memorablepoto (1809 likes): BIG THANKS BUAT KAKAK” YG SHARE SKILLS CLAUDE BUAT HUMANIZER VERSI INDO🥹🙏🏻
   - #Coding @rizkiifebriaann (1300 likes): nemu web learn coding gratis 1000%🥹, nyangka ga lo pada. thanks to @ivqonsanada udah menciptakan web ini😭
-
-## 2026-11-17
-
-- TOP (n=24): day-counter 8%, question 12%, story 25%, hashtags avg 0.2, words avg 32.
-- REST (n=74): day-counter 5%, question 42%, story 23%, hashtags avg 1.7, words avg 38.
-- Top posts today:
-  - #Kuliah @not_hdin (3891 likes): akhirnya aku bisa kuliah dengan uangku sendiriiii✌️💙😊  setelah beli motor dengan uang sendiri, beli HP dengan uang sendi
-  - #AI @notdeadlysins (3445 likes): DAY 1: Mecut AI
-  - #Belajar @triwahyunilaihi (3180 likes): In this economy yaa, ada learning app yang bantu anak2 belajar english dengan fitur sebanyak ini, UDAHLAH GRATIS DAN KOK
-  - #Mahasiswa @kagamadki (2078 likes): Kampus harus menjadi ruang aman, bukan ruang kekerasan!  KAGAMA DKI Jakarta mengecam tindakan represif terhadap mahasisw
-  - #Kuliah @movien1028 (1882 likes): sbg seorang fresh graduate, ternyata lebih cape cari kerja dibanding kuliah. padahal niatnya mulia ingin memperbaiki eko
