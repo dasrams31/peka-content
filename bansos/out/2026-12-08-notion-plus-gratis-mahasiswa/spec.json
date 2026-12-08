@@ -1,0 +1,29 @@
+{
+  "band": "NOTION PLUS - GRATIS BUAT MAHASISWA",
+  "catch": "Notion AI full TIDAK termasuk, yang ada cuma trial AI. Satu email kampus cuma bisa klaim sekali, buat 1 workspace 1 member. K-12 tidak bisa. Lulus atau email kampus mati, workspace balik ke Free Plan. Verifikasi ulang tiap tahun.",
+  "category": "Produktivitas / Mahasiswa",
+  "fields": {
+    "deadline": "Tanpa tanggal akhir, selama masih mahasiswa",
+    "nilai": "Notion Plus gratis, senilai $10/bulan",
+    "sumber": "notion.com",
+    "untuk": "Mahasiswa + dosen kampus terakreditasi"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-08-notion-plus-gratis-mahasiswa",
+  "program": "Notion Plus Gratis buat Mahasiswa",
+  "shortlink": "https://s.peka.ai.id/kKMMtd",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Daftar/login Notion pakai email kampus",
+    "Pastikan workspace Free Plan + 1 member",
+    "Buka Settings di desktop/web, pilih Upgrade plan",
+    "Pilih Get free Education Plan, langsung aktif"
+  ],
+  "syarat": [
+    "Mahasiswa/dosen kampus terakreditasi (WHED)",
+    "Email kampus jadi email utama akun",
+    "Workspace Free Plan, cuma 1 member",
+    "AI full tidak termasuk, cuma trial"
+  ],
+  "theme": "tiket"
+}
