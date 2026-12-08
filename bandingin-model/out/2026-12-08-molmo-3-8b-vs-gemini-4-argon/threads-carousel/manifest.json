@@ -1,0 +1,14 @@
+{
+  "spec": "/home/hatch/workspace/peka-content/bandingin-model/out/2026-12-08-molmo-3-8b-vs-gemini-4-argon/spec.json",
+  "theme": "navy-tech",
+  "title": "Bandingin Model: Molmo 3 8B vs Gemini 4 Argon",
+  "link": "S.PEKA.AI.ID/RkxhnS",
+  "slides": [
+    "threads-carousel-01.png",
+    "threads-carousel-02.png",
+    "threads-carousel-03.png",
+    "threads-carousel-04.png",
+    "threads-carousel-05.png",
+    "threads-carousel-06.png"
+  ]
+}

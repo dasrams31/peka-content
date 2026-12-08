@@ -1,0 +1,8 @@
+83,0 lawan 62,0. Itu skor Depth-Eval, Molmo 3 8B lawan Gemini 4 Argon.
+Molmo 3 8B: 83,0 Depth-Eval, 76,0% Distance-Eval, 74,7% Normal-Eval, bobot open 4B/8B
+Gemini 4 Argon: 62,0 Depth-Eval, 58,3% Distance-Eval, 56,6% Normal-Eval, tertutup
+Verdict jujur: pilih Molmo 3 buat kerja 3D, robot, dan AR. Pilih Argon kalau kerja kamu banyak nunjuk objek, di situ Argon masih menang 89,0 lawan 86,8. Angka-angka ini dari Ai2 sendiri, jadi jangan ditelan mentah-mentah.
+Linknya ada di akhir video.
+Kamu tim Molmo 3 atau tetap Gemini 4 Argon?
+Share ke teman yang lagi butuh bandingin model AI.
+Music: Darkling by Kevin MacLeod

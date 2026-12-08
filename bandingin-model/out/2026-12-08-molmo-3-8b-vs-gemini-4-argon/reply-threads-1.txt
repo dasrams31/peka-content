@@ -1,0 +1,1 @@
+Tambahan angka dari tabel yang sama: varian 4B malah lebih tinggi di Depth-Eval, 83,6 lawan 83,0 yang 8B. Di NYUv2, Molmo 3 juga menang 67,8 persen lawan 55,9 persen. Semua angka dari pengumuman resmi Ai2, 3 Desember 2026. Catatan jujur: ini angka vendor sendiri, belum ada verifikasi independen.

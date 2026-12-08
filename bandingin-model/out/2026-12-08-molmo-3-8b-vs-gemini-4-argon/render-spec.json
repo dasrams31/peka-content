@@ -1,0 +1,1066 @@
+{
+  "character": {
+    "aspect_ratio": 1.6729,
+    "poses": {
+      "base": {
+        "closed": "assets/character/piko-anime-base-closed.png",
+        "open": "assets/character/piko-anime-base-open.png"
+      },
+      "present": {
+        "closed": "assets/character/piko-anime-present-closed.png",
+        "open": "assets/character/piko-anime-present-open.png"
+      },
+      "wave": {
+        "closed": "assets/character/piko-anime-wave-closed.png",
+        "open": "assets/character/piko-anime-wave-open.png"
+      }
+    }
+  },
+  "kicker": "MOLMO 3 8B VS GEMINI 4 ARGON",
+  "rate": "+15%",
+  "scenes": [
+    {
+      "badge": "BARU RILIS 3 DES 2026",
+      "headline": [
+        "MOLMO 3 8B",
+        "VS ARGON"
+      ],
+      "kind": "hook",
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 260
+      },
+      "narration": "Ai2 baru aja rilis Molmo 3, model open 8 miliar parameter, dan angkanya bikin Gemini 4 Argon dari Google jadi kelihatan ketinggalan di soal jarak 3D.",
+      "pose": "wave",
+      "sub": "Model open 8B lawan raksasa Google."
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Gemini 4 Argon cuma <b>62,0</b>",
+        "selisih 21 poin"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "narration": "Di Depth-Eval, tes nebak seberapa jauh benda di foto, Molmo 3 cetak 83,0. Gemini 4 Argon cuma 62,0. Selisihnya 21 poin.",
+      "pose": "present",
+      "stat": "83,0",
+      "stat_label": "Depth-Eval, nebak jarak benda di foto"
+    },
+    {
+      "bars": [
+        {
+          "accent": true,
+          "label": "Molmo 3 8B",
+          "tag": "MENANG",
+          "value": 76.0
+        },
+        {
+          "label": "Gemini 4 Argon",
+          "value": 58.3
+        }
+      ],
+      "kind": "beat",
+      "mascot": {
+        "bottom": 480,
+        "flip": true,
+        "side": "left",
+        "width": 160
+      },
+      "narration": "Di Distance-Eval juga sama, 76 persen lawan 58,3 persen. Buat robot sama AR, selisih segini kerasa banget.",
+      "pose": "base",
+      "stat": "76,0%",
+      "stat_label": "Distance-Eval, jarak antar dua titik di foto"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Gemini 4 Argon cuma <b>56,6%</b>",
+        "bobot open, jalan di laptop sendiri"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "narration": "Soal arah permukaan, Molmo 3 juga menang, 74,7 persen lawan 56,6 persen di Normal-Eval. Dan bobotnya open, bisa jalan di laptop sendiri.",
+      "pose": "present",
+      "stat": "74,7%",
+      "stat_label": "Normal-Eval, arah permukaan benda"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Molmo 3: <b>86,8</b>",
+        "angka dari Ai2 sendiri,",
+        "belum diverifikasi independen."
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "narration": "Tapi jujur aja, Molmo 3 kalah di nunjuk objek: 86,8 lawan 89,0. Dan semua angka ini dari Ai2 sendiri, belum ada yang verifikasi independen.",
+      "pose": "base",
+      "stat": "89,0",
+      "stat_label": "PixMoPoints-Eval2 pointing F1, Argon masih di depan"
+    },
+    {
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "headline": [
+        "Kamu tim Molmo 3",
+        "atau tetap",
+        "Gemini 4 Argon?"
+      ],
+      "kind": "close",
+      "mascot": {
+        "bottom": 620,
+        "side": "right",
+        "width": 180
+      },
+      "narration": "Kamu tim Molmo 3 atau tetap Gemini 4 Argon? Follow Peka AI kalau kontennya kepakai.",
+      "pose": "wave",
+      "shortlink": "s.peka.ai.id/RkxhnS"
+    }
+  ],
+  "sources": [
+    "Ai2, Molmo 3: Bringing 3D understanding and grounding to an open vision-language model, 3 Dec 2026 (Depth-Eval 83.0 vs 62.0, Distance-Eval 76.0% vs 58.3%, NYUv2 surface normals 67.8% vs 55.9%, Normal-Eval 74.7% vs 56.6%, PixMoPoints-Eval2 pointing F1 86.8 vs 89.0, 2D MVP-Eval 83.0 vs 63.7)",
+    "Semua angka di atas dilaporkan Ai2 sendiri di pengumuman resminya; benchmark -Eval sebagian besar dibuat Ai2 sendiri, belum ada reproduksi independen, dan kode training belum diposting saat rilis (3 Des 2026)."
+  ],
+  "theme": {
+    "accent": "#FF4D4D",
+    "accent2": "#FF8A5C",
+    "bar_other": "#6E6E7E",
+    "bar_track": "#23232F",
+    "bg": "#0A0A10",
+    "bg2": "#101019",
+    "card": "#14141D",
+    "card_border": "#2C2C3A",
+    "chip_bg": "#FF4D4D",
+    "chip_text": "#FFFFFF",
+    "description": "Closest to the reference reels: black textured grid, strong red accent, GitHub-style mockups.",
+    "dim": "#9C9CA8",
+    "glow": "rgba(229,72,77,0.30)",
+    "glow2": "rgba(255,138,92,0.14)",
+    "grid": "rgba(255,255,255,0.055)",
+    "label": "Dark Grid",
+    "mascot": "bottom-right",
+    "mono": "#FF8A5C",
+    "progress": "#FF4D4D",
+    "text": "#F5F5F0"
+  },
+  "title": "Bandingin Model: Molmo 3 8B vs Gemini 4 Argon",
+  "music_lane": "cyberpunk",
+  "theme_name": "dark-grid",
+  "words": [
+    {
+      "text": "Ai2",
+      "start": 0.104333,
+      "end": 0.4304159,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "baru",
+      "start": 0.430416,
+      "end": 0.593457,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "aja",
+      "start": 0.593458,
+      "end": 0.799999,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "rilis",
+      "start": 0.8,
+      "end": 1.02825,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Molmo",
+      "start": 1.02825,
+      "end": 1.245625,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "3,",
+      "start": 1.245666,
+      "end": 1.713041,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "model",
+      "start": 1.952166,
+      "end": 2.223916,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "open",
+      "start": 2.223916,
+      "end": 2.430416,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "8",
+      "start": 2.430416,
+      "end": 2.669541,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "miliar",
+      "start": 2.669583,
+      "end": 2.908708,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "parameter,",
+      "start": 2.908708,
+      "end": 3.484791,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "dan",
+      "start": 3.723916,
+      "end": 3.897832,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "angkanya",
+      "start": 3.897833,
+      "end": 4.213041,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "bikin",
+      "start": 4.213041,
+      "end": 4.430416,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Gemini",
+      "start": 4.430416,
+      "end": 4.658666,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "4",
+      "start": 4.658708,
+      "end": 4.854333,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Argon",
+      "start": 4.854333,
+      "end": 5.158666,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "dari",
+      "start": 5.158708,
+      "end": 5.299999,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Google",
+      "start": 5.3,
+      "end": 5.593458,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "jadi",
+      "start": 5.593458,
+      "end": 5.799999,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "kelihatan",
+      "start": 5.8,
+      "end": 6.147833,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "ketinggalan",
+      "start": 6.147833,
+      "end": 6.604333,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "di",
+      "start": 6.604333,
+      "end": 6.669541,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "soal",
+      "start": 6.669583,
+      "end": 6.908708,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "jarak",
+      "start": 6.908708,
+      "end": 7.169583,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "3D.",
+      "start": 7.169583,
+      "end": 7.723874,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "Di",
+      "start": 8.876333,
+      "end": 9.039374,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Depth-Eval,",
+      "start": 9.039375,
+      "end": 9.669791,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "tes",
+      "start": 9.908958,
+      "end": 10.093749,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "nebak",
+      "start": 10.09375,
+      "end": 10.34375,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "seberapa",
+      "start": 10.34375,
+      "end": 10.658958,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "jauh",
+      "start": 10.658958,
+      "end": 10.908958,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "benda",
+      "start": 10.908958,
+      "end": 11.115458,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "di",
+      "start": 11.115458,
+      "end": 11.191541,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "foto,",
+      "start": 11.191583,
+      "end": 11.648124,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Molmo",
+      "start": 11.898083,
+      "end": 12.169833,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "3",
+      "start": 12.169833,
+      "end": 12.398083,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "cetak",
+      "start": 12.398083,
+      "end": 12.680708,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "83,0.",
+      "start": 12.680708,
+      "end": 13.919833,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Gemini",
+      "start": 14.644833,
+      "end": 14.981791000000001,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "4",
+      "start": 14.981791000000001,
+      "end": 15.177416000000001,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Argon",
+      "start": 15.177416000000001,
+      "end": 15.546999,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "cuma",
+      "start": 15.547,
+      "end": 15.764375000000001,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "62,0.",
+      "start": 15.764375000000001,
+      "end": 16.786124,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Selisihnya",
+      "start": 17.514375,
+      "end": 18.090457999999998,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "21",
+      "start": 18.090457999999998,
+      "end": 18.6447909,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "poin.",
+      "start": 18.644833,
+      "end": 19.068749,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "Di",
+      "start": 20.216333,
+      "end": 20.357623999999998,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "Distance-Eval",
+      "start": 20.357666,
+      "end": 20.901124,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "juga",
+      "start": 20.901124999999997,
+      "end": 21.096791,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "sama,",
+      "start": 21.096791,
+      "end": 21.564166,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "76",
+      "start": 21.846791,
+      "end": 22.379374,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "persen",
+      "start": 22.379375,
+      "end": 22.640249999999998,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "lawan",
+      "start": 22.640249999999998,
+      "end": 22.879375,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "58,3",
+      "start": 22.879375,
+      "end": 23.879375,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "persen.",
+      "start": 23.879375,
+      "end": 24.368499999999997,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "Buat",
+      "start": 25.093541,
+      "end": 25.332665999999996,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "robot",
+      "start": 25.332665999999996,
+      "end": 25.560916,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "sama",
+      "start": 25.560916,
+      "end": 25.778291,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "AR,",
+      "start": 25.778291,
+      "end": 26.104374,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "selisih",
+      "start": 26.321790999999997,
+      "end": 26.658749,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "segini",
+      "start": 26.658749999999998,
+      "end": 26.930457999999998,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "kerasa",
+      "start": 26.930457999999998,
+      "end": 27.169583,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "banget.",
+      "start": 27.169624999999996,
+      "end": 27.604416,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "Soal",
+      "start": 28.748333,
+      "end": 28.987457999999997,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "arah",
+      "start": 28.987457999999997,
+      "end": 29.139623999999998,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "permukaan,",
+      "start": 29.139666,
+      "end": 29.759248999999997,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "Molmo",
+      "start": 29.998333,
+      "end": 30.259207999999997,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "3",
+      "start": 30.259207999999997,
+      "end": 30.498333,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "juga",
+      "start": 30.498333,
+      "end": 30.693998999999998,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "menang,",
+      "start": 30.694,
+      "end": 31.085290999999998,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "74,7",
+      "start": 31.346165999999997,
+      "end": 32.313541,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "persen",
+      "start": 32.313583,
+      "end": 32.574416,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "lawan",
+      "start": 32.574416,
+      "end": 32.802666,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "56,6",
+      "start": 32.802707999999996,
+      "end": 33.704874,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "persen",
+      "start": 33.704875,
+      "end": 33.998332999999995,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "di",
+      "start": 33.998332999999995,
+      "end": 34.085291,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Normal-Eval.",
+      "start": 34.085291,
+      "end": 34.791832,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Dan",
+      "start": 35.524416,
+      "end": 35.720082,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "bobotnya",
+      "start": 35.720082999999995,
+      "end": 36.078790999999995,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "open,",
+      "start": 36.078790999999995,
+      "end": 36.535332,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "bisa",
+      "start": 36.752708,
+      "end": 37.002708,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "jalan",
+      "start": 37.002708,
+      "end": 37.263583,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "di",
+      "start": 37.263583,
+      "end": 37.339665999999994,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "laptop",
+      "start": 37.339665999999994,
+      "end": 37.589665999999994,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "sendiri.",
+      "start": 37.589665999999994,
+      "end": 38.089665999999994,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "Tapi",
+      "start": 39.24833299999999,
+      "end": 39.46570799999999,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "jujur",
+      "start": 39.46574999999999,
+      "end": 39.704874999999994,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "aja,",
+      "start": 39.704874999999994,
+      "end": 40.17224999999999,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "Molmo",
+      "start": 40.43312499999999,
+      "end": 40.704874999999994,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "3",
+      "start": 40.704874999999994,
+      "end": 40.93312499999999,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "kalah",
+      "start": 40.93312499999999,
+      "end": 41.13966599999999,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "di",
+      "start": 41.13966599999999,
+      "end": 41.21574899999999,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "nunjuk",
+      "start": 41.21574999999999,
+      "end": 41.454874999999994,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "objek:",
+      "start": 41.454874999999994,
+      "end": 41.91141599999999,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "86,8",
+      "start": 42.117915999999994,
+      "end": 43.23745799999999,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "lawan",
+      "start": 43.23745799999999,
+      "end": 43.48745799999999,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "89,0.",
+      "start": 43.48745799999999,
+      "end": 44.726623999999994,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "Dan",
+      "start": 45.45920799999999,
+      "end": 45.633123999999995,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "semua",
+      "start": 45.63312499999999,
+      "end": 45.872249999999994,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "angka",
+      "start": 45.872249999999994,
+      "end": 46.02441599999999,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "ini",
+      "start": 46.02441599999999,
+      "end": 46.24179099999999,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "dari",
+      "start": 46.24183299999999,
+      "end": 46.40487399999999,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "Ai2",
+      "start": 46.40487499999999,
+      "end": 46.687456999999995,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "sendiri,",
+      "start": 46.68745799999999,
+      "end": 47.20920799999999,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "belum",
+      "start": 47.45920799999999,
+      "end": 47.643998999999994,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "ada",
+      "start": 47.64399999999999,
+      "end": 47.828790999999995,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "yang",
+      "start": 47.828790999999995,
+      "end": 47.95920699999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "verifikasi",
+      "start": 47.95920799999999,
+      "end": 48.44833299999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "independen.",
+      "start": 48.44833299999999,
+      "end": 49.04616599999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "Kamu",
+      "start": 50.19674999999999,
+      "end": 50.43587499999999,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "tim",
+      "start": 50.43587499999999,
+      "end": 50.577165999999984,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "Molmo",
+      "start": 50.577165999999984,
+      "end": 50.80541599999999,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "3",
+      "start": 50.80541599999999,
+      "end": 51.10974899999999,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "atau",
+      "start": 51.10979099999999,
+      "end": 51.30541599999999,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "tetap",
+      "start": 51.30541599999999,
+      "end": 51.51195699999999,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "Gemini",
+      "start": 51.511957999999986,
+      "end": 51.78370799999999,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "4",
+      "start": 51.78370799999999,
+      "end": 51.97933299999999,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "Argon?",
+      "start": 51.97933299999999,
+      "end": 52.41412399999999,
+      "scene": 5,
+      "line": 19
+    },
+    {
+      "text": "Follow",
+      "start": 53.13749999999999,
+      "end": 53.463582999999986,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "Peka",
+      "start": 53.463582999999986,
+      "end": 53.70270799999999,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "AI",
+      "start": 53.70270799999999,
+      "end": 53.94183299999999,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "kalau",
+      "start": 53.94183299999999,
+      "end": 54.126623999999985,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "kontennya",
+      "start": 54.12662499999999,
+      "end": 54.474457999999984,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "kepakai.",
+      "start": 54.474457999999984,
+      "end": 55.00708299999999,
+      "scene": 5,
+      "line": 20
+    }
+  ],
+  "scene_spans": [
+    {
+      "start": 0.0,
+      "end": 8.472
+    },
+    {
+      "start": 8.476,
+      "end": 19.812
+    },
+    {
+      "start": 19.816,
+      "end": 28.344
+    },
+    {
+      "start": 28.348,
+      "end": 38.844
+    },
+    {
+      "start": 38.848,
+      "end": 49.8
+    },
+    {
+      "start": 49.797,
+      "end": 55.74
+    }
+  ],
+  "total": 56.54
+}

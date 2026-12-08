@@ -1,0 +1,18 @@
+[scene 0 - hook]
+Ai2 baru aja rilis Molmo 3, model open 8 miliar parameter, dan angkanya bikin Gemini 4 Argon dari Google jadi kelihatan ketinggalan di soal jarak 3D.
+
+[scene 1 - beat]
+Di Depth-Eval, tes nebak seberapa jauh benda di foto, Molmo 3 cetak 83,0. Gemini 4 Argon cuma 62,0. Selisihnya 21 poin.
+
+[scene 2 - beat]
+Di Distance-Eval juga sama, 76 persen lawan 58,3 persen. Buat robot sama AR, selisih segini kerasa banget.
+
+[scene 3 - beat]
+Soal arah permukaan, Molmo 3 juga menang, 74,7 persen lawan 56,6 persen di Normal-Eval. Dan bobotnya open, bisa jalan di laptop sendiri.
+
+[scene 4 - beat]
+Tapi jujur aja, Molmo 3 kalah di nunjuk objek: 86,8 lawan 89,0. Dan semua angka ini dari Ai2 sendiri, belum ada yang verifikasi independen.
+
+[scene 5 - close]
+Kamu tim Molmo 3 atau tetap Gemini 4 Argon? Follow Peka AI kalau kontennya kepakai.
+
