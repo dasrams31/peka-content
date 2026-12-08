@@ -1,0 +1,9 @@
+Tim kamu cuma 3 orang tapi PR numpuk terus?
+
+AI review gratis bisa jadi reviewer kedua kamu, tanpa bayar. Ada 3 jalur yang beneran jalan: Qodo Merge 30 review/bulan gratis, PR-Agent self-host, sama OpenRouter gratis.
+
+Langkah pertama: pasang Qodo Merge paket Developer di repo kamu hari ini, biarin jalan 2 minggu.
+
+Versi lengkap di blog Peka, linknya ada di slide terakhir.
+
+Kamu tim Qodo Merge atau tim PR-Agent self-host? #AI

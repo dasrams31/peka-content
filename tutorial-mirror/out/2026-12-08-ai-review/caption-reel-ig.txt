@@ -1,0 +1,13 @@
+Tim kamu cuma 3 orang tapi PR numpuk terus?
+
+AI review gratis bisa jadi reviewer kedua kamu, tanpa bayar. Qodo Merge kasih 30 review/bulan gratis, PR-Agent self-host tanpa batas review, dan OpenRouter gratis bikin biaya model nol. Di video ini ada 3 jalurnya plus workflow yang bisa kamu salin hari ini.
+
+Link blognya ada di akhir video.
+
+Save dulu, biar gampang dicari pas butuh.
+
+Kamu tim Qodo Merge atau tim PR-Agent self-host?
+
+Music: Faster Does It by Kevin MacLeod
+
+#AI #CodeReview #GitHub #Developer #Programming #OpenSource #TechTips #BelajarCoding #TimKecil

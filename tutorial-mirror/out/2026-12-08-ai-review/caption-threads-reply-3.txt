@@ -1,0 +1,3 @@
+Jalur 3, model gratis OpenRouter: Robin Review plus tiga secret di repo, atau Ollama lokal di VPS nganggur. Model 7B muat di 8 GB VRAM, diff tidak pernah keluar dari jaringanmu sendiri.
+
+Hati-hati satu hal: jangan kirim repo berisi secret ke model gratis. Jalanin Gitleaks dulu sebelum reviewer AI baca diff.

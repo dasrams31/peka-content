@@ -1,0 +1,3 @@
+Langkah minggu ini: pasang Qodo Merge hari ini, catat 2 minggu berapa PR direview dan berapa komentar yang di-address. Kalau 30 review habis sebelum bulan berakhir, pindah ke PR-Agent self-host.
+
+Follow @peka.ai.id, save dulu biar gampang dicari pas butuh.

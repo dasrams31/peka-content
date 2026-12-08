@@ -1,0 +1,24 @@
+{
+ "band": "AI REVIEW GRATIS",
+ "date": "8 DESEMBER 2026",
+ "headline": [
+  "AI REVIEW GRATIS",
+  "BUAT TIM KECIL,",
+  "TANPA BAYAR MAHAL"
+ ],
+ "points": [
+  "Qodo Merge paket Developer gratis 30 review per bulan, tinggal install GitHub App dan review jalan tiap PR dibuka.",
+  "PR-Agent self-host: satu file workflow, tanpa batas review, biaya API cuma 0,02 sampai 0,05 dolar per PR kecil.",
+  "OpenRouter gratis atau Ollama lokal: biaya model bisa nol, dan dengan Ollama diff tidak pernah keluar dari jaringanmu."
+ ],
+ "question": "Tim kamu pakai jalur yang mana, Qodo Merge atau PR-Agent self-host?",
+ "source": "TUTORIAL PEKA",
+ "steps": [
+  "Install Qodo Merge paket Developer di repo kamu hari ini dan biarkan jalan selama dua minggu.",
+  "Kalau 30 review per bulan habis, buat .github/workflows/pr-agent.yml dan .pr_agent.toml dengan model gpt-4o-mini.",
+  "Catat berapa komentar AI yang di-address selama dua minggu. Di bawah 20 persen berarti konfigurasinya yang salah."
+ ],
+ "sub": "Tiga jalur yang beneran jalan, lengkap sama workflow yang bisa kamu salin hari ini.",
+ "hero": "file:///home/hatch/workspace/blog/static/img/covers/ai-review-untuk-tim-kecil-indonesia-setup-gratis-repo-open-source.jpg",
+ "shortlink": "https://s.peka.ai.id/CIUoBA"
+}

@@ -1,0 +1,3 @@
+Jalur 1, Qodo Merge paket Developer: pasang GitHub App-nya, hubungkan repo, review jalan otomatis tiap PR dibuka. Jatahnya 30 review per bulan per organisasi. Tim 3 orang dengan 20 sampai 25 PR per bulan masih muat.
+
+Di baliknya ada agen khusus yang bekerja paralel buat deteksi bug, keamanan, kualitas kode, dan cakupan test, skor F1 60,1 persen.

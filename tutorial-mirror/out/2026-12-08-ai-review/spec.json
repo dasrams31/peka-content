@@ -1,0 +1,134 @@
+{
+ "carousel": {
+  "slides": [
+   {
+    "sub": "Tiga jalur yang beneran jalan buat repo open source, lengkap sama workflow yang bisa kamu salin hari ini.",
+    "title": [
+     "AI Review Gratis",
+     "buat Tim Kecil,",
+     "Tanpa Bayar Mahal"
+    ],
+    "type": "cover"
+   },
+   {
+    "items": [
+     {
+      "body": "Paket gratis kebanyakan SaaS AI review cuma berlaku buat repo publik. Repo privat, yang dipakai hampir semua tim kecil, masuk paket berbayar.",
+      "head": "Gratis cuma buat repo publik"
+     },
+     {
+      "body": "Satu-satunya jalan ke nol dolar yang sesungguhnya di repo privat adalah BYOK: bawa API key sendiri, review jalan di CI milikmu sendiri.",
+      "head": "BYOK jalan keluarnya"
+     },
+     {
+      "body": "Survei Stack Overflow 2025: 84 persen developer memakai atau berencana memakai tool AI, tapi cuma 33 persen yang percaya akurasi outputnya.",
+      "head": "84 persen pakai, 33 persen percaya"
+     }
+    ],
+    "title": "Kenapa gratis punya tanda bintang",
+    "type": "points"
+   },
+   {
+    "body": "Qodo Merge paket Developer gratis dan memberi 30 review per bulan per organisasi, memakai arsitektur multi-agent yang sama dengan paket berbayar. Agen khusus bekerja paralel buat deteksi bug, analisis keamanan, kualitas kode, dan cakupan test, dengan skor F1 60,1 persen dalam benchmark delapan tool AI review. Install GitHub App-nya, hubungkan repo, review jalan otomatis tiap PR dibuka.",
+    "code": "Qodo Merge: 30 review/bulan, gratis",
+    "title": "Jalur 1: Qodo Merge Developer",
+    "type": "text"
+   },
+   {
+    "items": [
+     {
+      "body": "Satu file workflow, tanpa batas jumlah review, tanpa biaya langganan. Biaya API cuma 0,02 sampai 0,05 dolar per PR kecil. Jalan di GitHub, GitLab, Bitbucket, Azure DevOps, dan Gitea.",
+      "head": "PR-Agent self-host"
+     },
+     {
+      "body": "Robin Review plus model gratis di OpenRouter, cukup simpan tiga secret di repo. Atau AI Code Reviewer dengan Ollama lokal, diff tidak pernah keluar dari jaringanmu sendiri.",
+      "head": "OpenRouter gratis atau Ollama lokal"
+     },
+     {
+      "body": "Model 7B muat di sekitar 8 GB VRAM, 13B butuh sekitar 16 GB. Laptop tanpa GPU tetap bisa jalan dengan model kecil, hanya lebih lambat.",
+      "head": "Patokan hardware Ollama"
+     }
+    ],
+    "title": "Jalur 2 dan 3: nol dolar sampai ke token",
+    "type": "points"
+   },
+   {
+    "code": [
+     "name: PR-Agent Review",
+     "on: [pull_request]",
+     "uses: Codium-ai/pr-agent@main",
+     "auto_review: true",
+     "auto_describe: true",
+     "auto_improve: true"
+    ],
+    "note": "Satu file .github/workflows/pr-agent.yml plus .pr_agent.toml, model gpt-4o-mini. Salin, isi secret, review jalan tiap PR dibuka.",
+    "title": "Satu file workflow, review jalan",
+    "type": "code"
+   },
+   {
+    "lines": [
+     "Workflow lengkap plus config .pr_agent.toml plus 5 kesalahan umum tim kecil, semuanya ada di blog Peka.",
+     "Follow @peka.ai.id, save dulu biar gampang dicari pas butuh."
+    ],
+    "shortlink": "https://s.peka.ai.id/CIUoBA",
+    "title": "Baca versi lengkapnya",
+    "type": "closing"
+   }
+  ]
+ },
+ "date": "2026-12-08",
+ "excerpt": "Tim kecil tidak perlu bayar mahal untuk AI code review. Ada tiga jalur gratis yang beneran jalan: Qodo Merge paket Developer dengan 30 review per bulan, PR-Agent self-host tanpa batas review, dan model gratis OpenRouter atau Ollama lokal. Lengkap dengan workflow GitHub Actions yang bisa kamu salin hari ini.",
+ "faq": [
+  [
+   "Apakah ada AI code review yang benar-benar gratis untuk tim kecil?",
+   "Ada, tapi jalurnya bukan paket berbayar. Pakai PR-Agent open source yang di-host sendiri, GitHub Action gratis dengan model OpenRouter gratis, atau paket gratis Qodo Merge yang memberi 30 review per bulan."
+  ],
+  [
+   "Berapa biaya AI code review per pull request?",
+   "Dengan model cloud berbayar, sekitar 0,02 sampai 0,20 dolar per PR tergantung ukuran diff dan model. Dengan model gratis OpenRouter atau Ollama lokal, biaya modelnya nol, tinggal biaya compute GitHub Actions."
+  ],
+  [
+   "Apakah AI reviewer gratis aman untuk repo privat?",
+   "Aman kalau review berjalan di GitHub Actions repo sendiri dan diff hanya dikirim ke endpoint model yang kamu pilih. Jangan pakai SaaS gratis yang mengharuskan repo publik kalau kodenya sensitif."
+  ],
+  [
+   "Tool AI code review gratis apa yang paling mudah dipasang?",
+   "Untuk tim yang baru mulai, Qodo Merge paket Developer karena tinggal install GitHub App. Untuk kontrol penuh tanpa biaya bulanan, PR-Agent lewat GitHub Actions dengan satu file workflow."
+  ]
+ ],
+ "hero": "file:///home/hatch/workspace/blog/static/img/covers/ai-review-untuk-tim-kecil-indonesia-setup-gratis-repo-open-source.jpg",
+ "reel": {
+  "band": "AI REVIEW GRATIS",
+  "date": "8 DESEMBER 2026",
+  "headline": [
+   "AI REVIEW GRATIS",
+   "BUAT TIM KECIL,",
+   "TANPA BAYAR MAHAL"
+  ],
+  "points": [
+   "Qodo Merge paket Developer gratis 30 review per bulan, tinggal install GitHub App dan review jalan tiap PR dibuka.",
+   "PR-Agent self-host: satu file workflow, tanpa batas review, biaya API cuma 0,02 sampai 0,05 dolar per PR kecil.",
+   "OpenRouter gratis atau Ollama lokal: biaya model bisa nol, dan dengan Ollama diff tidak pernah keluar dari jaringanmu."
+  ],
+  "question": "Tim kamu pakai jalur yang mana, Qodo Merge atau PR-Agent self-host?",
+  "source": "TUTORIAL PEKA",
+  "steps": [
+   "Install Qodo Merge paket Developer di repo kamu hari ini dan biarkan jalan selama dua minggu.",
+   "Kalau 30 review per bulan habis, buat .github/workflows/pr-agent.yml dan .pr_agent.toml dengan model gpt-4o-mini.",
+   "Catat berapa komentar AI yang di-address selama dua minggu. Di bawah 20 persen berarti konfigurasinya yang salah."
+  ],
+  "sub": "Tiga jalur yang beneran jalan, lengkap sama workflow yang bisa kamu salin hari ini."
+ },
+ "shortlink": "https://s.peka.ai.id/CIUoBA",
+ "slug": "ai-review-untuk-tim-kecil-indonesia-setup-gratis-repo-open-source",
+ "source_file": "2026-12-08-ai-review-untuk-tim-kecil-indonesia-setup-gratis-repo-open-source.md",
+ "source_title": "AI Review untuk Tim Kecil: Setup Gratis Repo Open Source",
+ "tags": [
+  "Tutorial",
+  "AI",
+  "AI Code Review",
+  "PR-Agent",
+  "GitHub Actions"
+ ],
+ "title": "AI Review untuk Tim Kecil: Setup Gratis Repo Open Source"
+}

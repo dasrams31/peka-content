@@ -1,0 +1,65 @@
+<p>Tim kami cuma tiga orang. Satu orang menulis fitur, satu orang mereview, satu orang lagi sedang cuti dan tetap kena mention di pull request. Review menumpuk, merge telat, dan bug kecil yang seharusnya ketangkap di review malah ketangkap user di production. Situasi ini familiar buat banyak tim kecil di Indonesia: butuh reviewer kedua, tapi anggaran tool nyaris nol.</p>
+<p>Kabar baiknya, AI code review gratis untuk tim kecil itu nyata. Kabar buruknya, kata gratis di halaman pricing hampir selalu punya tanda bintang. Ini tiga jalur yang bisa jalan dengan biaya nol atau nyaris nol, lengkap dengan setup yang bisa kamu salin hari ini.</p>
+<h2>Kenapa gratis biasanya punya tanda bintang</h2>
+<p>Sebagian besar tool AI review komersial memberi paket gratis hanya untuk repo publik. Repo privat, yang dipakai hampir semua tim kecil untuk produk komersial, masuk paket berbayar. Artikel Robin Review yang diperbarui awal Desember 2026 merangkumnya dengan jujur: gratis pada kebanyakan SaaS AI review berarti gratis untuk repo publik saja, dan satu-satunya jalan ke nol dolar yang sesungguhnya di repo privat adalah BYOK, bring your own key, dengan model gratis.</p>
+<p>BYOK mengubah persamaan biaya. Kamu membawa API key sendiri dan menjalankan reviewer di CI milikmu sendiri, jadi vendor tidak punya biaya infrastruktur yang harus ditutup dari kantongmu. Kode dikirim hanya ke endpoint model yang kamu pilih, bukan ke server vendor.</p>
+<p>Data survei Stack Overflow 2025 menjelaskan kenapa jalur ini makin dicari: 84 persen developer memakai atau berencana memakai tool AI, tapi hanya 33 persen yang percaya akurasi output AI. Laporan Perforce State of Open Source 2025 mencatat organisasi yang menjadikan penghematan biaya sebagai alasan utama memilih open source melonjak dari 37 persen pada 2024 menjadi 53 persen pada 2025. Reviewer gratis yang bisa diaudit dan dijalankan sendiri duduk tepat di persimpangan dua angka itu.</p>
+<h2>Jalur 1: Qodo Merge paket Developer, paling cepat dipasang</h2>
+<p>Qodo Merge adalah produk review pull request dari Qodo, dibangun di atas PR-Agent open source. Paket Developer-nya gratis dan memberi 30 review per bulan per organisasi, memakai arsitektur multi-agent yang sama dengan paket berbayar. Menurut ulasan di dev.to, Qodo 2.0 yang rilis Februari 2026 memakai agen khusus yang bekerja paralel untuk deteksi bug, analisis keamanan, kualitas kode, dan cakupan test, dan meraih skor F1 60,1 persen dalam benchmark komparatif delapan tool AI review.</p>
+<p>Jalur ini paling cocok kalau timmu mau hasil cepat tanpa mengurus server. Install GitHub App-nya, hubungkan repo, review jalan otomatis tiap PR dibuka. Batasnya jelas: 30 review per bulan, tim tiga orang dengan 20 sampai 25 PR per bulan masih muat. Kalau PR-mu lebih banyak, kamu perlu jalur self-host.</p>
+<h2>Jalur 2: self-host PR-Agent, nol biaya langganan</h2>
+<p>PR-Agent adalah kode open source di balik Qodo Merge, berlisensi Apache 2.0, dan bisa di-host sendiri secara gratis. Kamu menjalankan review di GitHub Actions repo sendiri dengan API key model milikmu. Tidak ada batas jumlah review dan tidak ada biaya langganan. Satu-satunya biaya adalah pemakaian API model, yang untuk PR kecil berkisar 0,02 sampai 0,05 dolar, dan PR sedang 0,05 sampai 0,10 dolar menurut panduan harga Qodo di dev.to.</p>
+<p>Setup-nya satu file workflow. Buat <code>.github/workflows/pr-agent.yml</code>:</p>
+<pre><code>name: PR-Agent Review
+on:
+  pull_request:
+    types: [opened, synchronize]
+  issue_comment:
+    types: [created]
+
+permissions:
+  pull-requests: write
+  contents: read
+
+jobs:
+  pr_agent:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run PR-Agent
+        uses: Codium-ai/pr-agent@main
+        env:
+          OPENAI_KEY: ${{ secrets.OPENAI_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          github_action: |
+            auto_review: true
+            auto_describe: true
+            auto_improve: true</code></pre>
+<p>Perilaku review diatur lewat file <code>.pr_agent.toml</code> di root repo:</p>
+<pre><code>[config]
+model = "gpt-4o-mini"
+max_model_tokens = 8000
+
+[pr_reviewer]
+extra_instructions = """
+Fokus pada bug logika dan keamanan.
+Abaikan masalah gaya penulisan, itu urusan linter.
+Tulis komentar dalam Bahasa Indonesia.
+"""</code></pre>
+<p>Tiga baris konfigurasi di atas menyelesaikan masalah paling umum: reviewer yang berkomentar soal spasi dan lupa soal bug. Model <code>gpt-4o-mini</code> dipilih karena murah dan cukup untuk review diff kecil sampai sedang. Kalau PR-mu besar, naikkan ke model yang lebih kuat dengan mengganti satu baris itu.</p>
+<p>PR-Agent mendukung GitHub, GitLab, Bitbucket, Azure DevOps, dan Gitea, dan bisa jalan lewat GitHub Actions, Docker, CLI, atau webhook. Buat tim Indonesia yang repo-nya tersebar di GitHub dan GitLab, satu tool yang sama bisa dipakai di dua platform tanpa belajar ulang.</p>
+<h2>Jalur 3: model gratis OpenRouter, nol dolar sampai ke token</h2>
+<p>Kalau bahkan biaya API per PR terasa berat, ada jalur ketiga: pasangkan GitHub Action open source dengan model gratis di OpenRouter. Robin Review, GitHub Action berlisensi MIT, dirancang persis untuk ini. Kamu simpan tiga secret di repo, yaitu <code>OPENROUTER_API_KEY</code>, nama model gratis, dan token GitHub, lalu review berjalan di Actions dan kode hanya dikirim ke endpoint model yang kamu tentukan.</p>
+<p>Komprominya nyata: model gratis punya rate limit dan kedalaman review yang bervariasi. Untuk tim kecil dengan belasan PR per minggu, rate limit itu jarang jadi masalah. Kalau volume naik, ganti model cukup dengan mengganti satu secret, tanpa mengubah workflow.</p>
+<p>Alternatif lain di jalur yang sama adalah AI Code Reviewer, GitHub Action MIT yang mendukung Anthropic, OpenAI, Ollama lokal, dan endpoint OpenAI-compatible seperti DeepSeek, Groq, dan Together. Estimasi dari dokumentasinya: sekitar 0,05 sampai 0,20 dolar per PR dengan Claude Sonnet, beberapa sen dengan Haiku, dan nol biaya model dengan Ollama lokal di luar biaya compute. Dengan Ollama di self-hosted runner, diff tidak pernah keluar dari jaringanmu sendiri, yang menyelesaikan kekhawatiran keamanan data sekaligus.</p>
+<p>Buat tim yang punya VPS nganggur, kombinasi Ollama plus model coding 7B sampai 14B adalah setup paling hemat. Patokan hardware dari SpecPicks: model 7B muat di sekitar 8 GB VRAM, 13B butuh sekitar 16 GB, dan 30B ke atas butuh kartu 24 GB atau lebih. Tanpa GPU tetap bisa jalan dengan model kecil, hanya lebih lambat.</p>
+<h2>Lima kesalahan umum tim kecil</h2>
+<p><strong>Pertama, memasang review di semua PR tanpa filter.</strong> Reviewer AI yang jalan di PR berisi 200 file akan menghabiskan token dan memberi komentar generik. Batasi review ke PR di bawah 50 file, dan minta penulis PR memecah perubahan besar sebelum minta review.</p>
+<p><strong>Kedua, memakai model gratis untuk repo yang berisi secret.</strong> Ini bukan soal tool-nya, ini soal kebiasaan. Secret yang tidak sengaja ter-commit akan terkirim ke endpoint model bersama diff. Jalankan secret scanning, misalnya Gitleaks di workflow yang sama, sebelum reviewer AI membaca diff.</p>
+<p><strong>Ketiga, percaya semua komentar reviewer.</strong> Ingat angka Stack Overflow tadi: hanya sepertiga developer yang percaya akurasi output AI. Reviewer gratis bukan pengganti reviewer manusia. Aturan tim yang kupakai: komentar AI bersifat saran, merge tetap butuh approve satu manusia.</p>
+<p><strong>Keempat, membiarkan reviewer dan linter saling tumpang tindih.</strong> Reviewer AI yang berkomentar soal format bikin tim mengabaikan semua komentarnya, termasuk yang soal bug. Matikan komentar gaya di konfigurasi reviewer, serahkan ke linter, dan biarkan AI fokus pada logika.</p>
+<p><strong>Kelima, tidak mengukur apakah reviewnya berguna.</strong> Catat berapa komentar AI yang benar-benar di-address penulis PR. Kalau angkanya di bawah 20 persen setelah sebulan, konfigurasi atau modelnya yang salah, bukan konsepnya.</p>
+<h2>Langkah praktis minggu ini</h2>
+<p>Mulailah dari yang paling murah secara waktu. Pasang Qodo Merge paket Developer hari ini dan biarkan jalan selama dua minggu. Selama itu, catat tiga hal: berapa PR yang direview, berapa komentar yang di-address, dan apakah ada bug yang ketangkap sebelum merge.</p>
+<p>Kalau 30 review per bulan habis sebelum bulan berakhir, pindah ke PR-Agent self-host dengan model <code>gpt-4o-mini</code>. Biaya bulanannya untuk tim tiga orang biasanya di bawah 5 dolar, dan kamu mendapat review tanpa batas. Kalau bahkan itu terasa mahal, ganti model ke jalur OpenRouter gratis atau Ollama lokal, dan biaya modelnya kembali ke nol.</p>
+<p>Satu hal terakhir: pasangkan reviewer AI dengan scanner deterministik seperti Semgrep atau CodeQL. Reviewer AI bagus menangkap bug logika dan masalah desain, scanner aturan bagus menangkap pola yang pasti salah. Keduanya gratis untuk repo open source, dan keduanya saling menutup lubang.</p>
+<p>Tim kecil tidak kalah tool dengan tim besar. Yang membedakan hanya siapa yang mau meluangkan satu sore untuk memasang pipeline yang benar.</p>

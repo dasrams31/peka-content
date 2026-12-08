@@ -1,0 +1,3 @@
+Jalur 2, PR-Agent self-host: satu file .github/workflows/pr-agent.yml plus .pr_agent.toml, model gpt-4o-mini. Tanpa batas review, tanpa biaya langganan. Biaya API cuma 0,02 sampai 0,05 dolar per PR kecil.
+
+Atur extra_instructions biar AI fokus ke bug logika dan keamanan, bukan komentar soal spasi. Itu urusan linter.
