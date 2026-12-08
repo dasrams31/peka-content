@@ -1,3 +1,9 @@
 IG_OK https://www.instagram.com/reel/Dgrm08Wps0p/
 IG_MEDIA 17977970871176604
 FB_HELD 2026-12-08 gate-hang timeout-240s live-checked-not-posted
+THREADS_ROOT_OK https://www.threads.com/@peka.ai.id/post/Dgr-pEvD3F9
+THREADS_ROOT_ID 18138478120661426
+THREADS_REPLY_1_OK https://www.threads.com/@peka.ai.id/post/Dgr-rpzD5CG
+THREADS_REPLY_1_ID 18173471848476277
+THREADS_REPLY_2_OK https://www.threads.com/@peka.ai.id/post/Dgr_GxTj1cO
+THREADS_REPLY_2_ID 18032658830877081
