@@ -1,0 +1,11 @@
+Kemarin ada yang nanya di IG: kalo buka chat baru, gimana cara AI-nya paham konteks sepenuhnya? Soalnya di chat lama dia udah ngasih instruksi sampai AI-nya paham.
+
+Jawaban jujur dulu: chat baru itu mulai dari nol. Dokumentasi Google bilang, agent tidak ingat percakapan.
+
+Yang kebawa ke chat baru itu file, bukan chat. Tulis instruksi tetapmu di AGENTS.md di root folder proyek, file itu dibaca tiap chat baru. Di akhir chat yang bagus, ketik /learn biar pelajarannya kesimpan jadi rule.
+
+Save dulu, biar gampang dicari lagi.
+
+Kamu tim tulis AGENTS.md sekali, atau tim @ file tiap buka chat baru?
+Music: Digital Lemonade by Kevin MacLeod
+#AI #Antigravity #Gemini #BelajarAI #Coding

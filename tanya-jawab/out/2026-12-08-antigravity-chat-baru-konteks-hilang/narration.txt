@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Kemarin ada yang nanya di IG, dia ngikutin saran edisi kemarin, buka chat baru tiap ganti tugas. Terus dia nanya, kalau buka chat baru, gimana AI-nya paham konteks sepenuhnya? Soalnya di chat lama dia udah ngasih instruksi sampai AI-nya paham.
+
+[scene 1 - beat]
+Jawaban jujur dulu, chat baru itu mulai dari nol. Dokumentasi Google bilang, agent tidak ingat percakapan.
+
+[scene 2 - beat]
+Yang kebawa ke chat baru itu file, bukan chat. Tulis instruksi tetapmu di AGENTS.md di root folder proyek. File itu dibaca tiap chat baru.
+
+[scene 3 - beat]
+Di akhir chat yang bagus, ketik slash learn. Antigravity meninjau sesinya, lalu mengusulkan jadi rule, kamu setujui dulu baru file-nya ditulis. Buat konteks sekali pakai, ketik at lalu pilih file atau percakapan lama.
+
+[scene 4 - close]
+Jadi konteksmu tinggal di file, bukan di chat. Kamu tim tulis AGENTS.md sekali, atau tim ketik at tiap buka chat baru?
+

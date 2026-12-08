@@ -1,0 +1,1076 @@
+{
+  "edition": 3,
+  "kicker": "TANYA JAWAB NYATA",
+  "music_lane": "light",
+  "question_source": {
+    "asked_by": "Fauzan",
+    "asked_on": "2026-12-05",
+    "platform": "Instagram",
+    "post_id": "18094923320696090",
+    "post_url": "https://www.instagram.com/reel/DgkHIQYO3mT/",
+    "question_id": "Chat baru Antigravity, konteks hilang?",
+    "question_text": "kalo buka chat baru, gimana cara ai nya paham konteks sepenuhnya ya bang? Soalnya di chat sebelumnya itu udah memberi instruksi sampe ai nya paham"
+  },
+  "rate": "+15%",
+  "scenes": [
+    {
+      "badge": "TANYA JAWAB #03",
+      "headline": [
+        "CHAT BARU,",
+        "KONTEKS HILANG?"
+      ],
+      "kind": "hook",
+      "narration": "Kemarin ada yang nanya di IG, dia ngikutin saran edisi kemarin, buka chat baru tiap ganti tugas. Terus dia nanya, kalau buka chat baru, gimana AI-nya paham konteks sepenuhnya? Soalnya di chat lama dia udah ngasih instruksi sampai AI-nya paham.",
+      "sub": "Pertanyaan nyata dari Fauzan di IG."
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Agent tidak ingat",
+        "percakapan lama,",
+        "kata dokumentasi",
+        "Google"
+      ],
+      "narration": "Jawaban jujur dulu, chat baru itu mulai dari nol. Dokumentasi Google bilang, agent tidak ingat percakapan.",
+      "stat": "DARI NOL",
+      "stat_label": "Chat baru tidak ingat percakapan"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Tulis instruksi tetap",
+        "di root folder proyek,",
+        "tidak perlu jelasin",
+        "ulang tiap chat"
+      ],
+      "narration": "Yang kebawa ke chat baru itu file, bukan chat. Tulis instruksi tetapmu di AGENTS.md di root folder proyek. File itu dibaca tiap chat baru.",
+      "stat": "AGENTS.md",
+      "stat_label": "Dibaca tiap chat baru"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Ketik /learn di akhir",
+        "chat yang bagus,",
+        "atau @ file di",
+        "chat baru"
+      ],
+      "narration": "Di akhir chat yang bagus, ketik slash learn. Antigravity meninjau sesinya, lalu mengusulkan jadi rule, kamu setujui dulu baru file-nya ditulis. Buat konteks sekali pakai, ketik at lalu pilih file atau percakapan lama.",
+      "stat": "/learn",
+      "stat_label": "Simpan pelajaran dari sesi"
+    },
+    {
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "headline": [
+        "Kamu tim AGENTS.md,",
+        "atau tim @ tiap",
+        "buka chat baru?"
+      ],
+      "kind": "close",
+      "narration": "Jadi konteksmu tinggal di file, bukan di chat. Kamu tim tulis AGENTS.md sekali, atau tim ketik at tiap buka chat baru?",
+      "shortlink": "s.peka.ai.id/yPITOn"
+    }
+  ],
+  "slug": "antigravity-chat-baru-konteks-hilang",
+  "theme": {
+    "accent": "#FF4D4D",
+    "accent2": "#FF8A5C",
+    "bar_other": "#6E6E7E",
+    "bar_track": "#23232F",
+    "bg": "#0A0A10",
+    "bg2": "#101019",
+    "card": "#14141D",
+    "card_border": "#2C2C3A",
+    "chip_bg": "#FF4D4D",
+    "chip_text": "#FFFFFF",
+    "description": "Closest to the reference reels: black textured grid, strong red accent, GitHub-style mockups.",
+    "dim": "#9C9CA8",
+    "glow": "rgba(229,72,77,0.30)",
+    "glow2": "rgba(255,138,92,0.14)",
+    "grid": "rgba(255,255,255,0.055)",
+    "label": "Dark Grid",
+    "mascot": "bottom-right",
+    "mono": "#FF8A5C",
+    "progress": "#FF4D4D",
+    "text": "#F5F5F0"
+  },
+  "title": "Tanya Jawab #03: Buka Chat Baru di Antigravity, Konteksnya Hilang?",
+  "theme_name": "dark-grid",
+  "words": [
+    {
+      "text": "Kemarin",
+      "start": 0.104333,
+      "end": 0.376083,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "ada",
+      "start": 0.376083,
+      "end": 0.517374,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "yang",
+      "start": 0.517375,
+      "end": 0.626083,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "nanya",
+      "start": 0.626083,
+      "end": 0.821749,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "di",
+      "start": 0.82175,
+      "end": 0.941291,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "IG,",
+      "start": 0.941291,
+      "end": 1.365207,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "dia",
+      "start": 1.615208,
+      "end": 1.799999,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "ngikutin",
+      "start": 1.8,
+      "end": 2.115208,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "saran",
+      "start": 2.115208,
+      "end": 2.321749,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "edisi",
+      "start": 2.32175,
+      "end": 2.55,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "kemarin,",
+      "start": 2.55,
+      "end": 3.017375,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "buka",
+      "start": 3.234791,
+      "end": 3.452166,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "chat",
+      "start": 3.452166,
+      "end": 3.604332,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "baru",
+      "start": 3.604333,
+      "end": 3.810874,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "tiap",
+      "start": 3.810875,
+      "end": 3.995666,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "ganti",
+      "start": 3.995666,
+      "end": 4.213041,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "tugas.",
+      "start": 4.213041,
+      "end": 4.691291,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Terus",
+      "start": 5.416291,
+      "end": 5.655416,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "dia",
+      "start": 5.655416,
+      "end": 5.785832,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "nanya,",
+      "start": 5.785875,
+      "end": 6.231541,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "kalau",
+      "start": 6.459791,
+      "end": 6.644582,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "buka",
+      "start": 6.644583,
+      "end": 6.807624,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "chat",
+      "start": 6.807625,
+      "end": 6.959791,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "baru,",
+      "start": 6.959791,
+      "end": 7.394582,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "gimana",
+      "start": 7.622833,
+      "end": 7.916291,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "AI-nya",
+      "start": 7.916291,
+      "end": 8.177166,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "paham",
+      "start": 8.177166,
+      "end": 8.394541,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "konteks",
+      "start": 8.394583,
+      "end": 8.655416,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "sepenuhnya?",
+      "start": 8.655416,
+      "end": 9.220624,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "Soalnya",
+      "start": 9.948916,
+      "end": 10.318457,
+      "scene": 0,
+      "line": 5
+    },
+    {
+      "text": "di",
+      "start": 10.318458,
+      "end": 10.405416,
+      "scene": 0,
+      "line": 5
+    },
+    {
+      "text": "chat",
+      "start": 10.405416,
+      "end": 10.568457,
+      "scene": 0,
+      "line": 5
+    },
+    {
+      "text": "lama",
+      "start": 10.568458,
+      "end": 10.840208,
+      "scene": 0,
+      "line": 5
+    },
+    {
+      "text": "dia",
+      "start": 10.840208,
+      "end": 10.981499,
+      "scene": 0,
+      "line": 5
+    },
+    {
+      "text": "udah",
+      "start": 10.981541,
+      "end": 11.144582,
+      "scene": 0,
+      "line": 5
+    },
+    {
+      "text": "ngasih",
+      "start": 11.144583,
+      "end": 11.340208,
+      "scene": 0,
+      "line": 5
+    },
+    {
+      "text": "instruksi",
+      "start": 11.340208,
+      "end": 11.785874,
+      "scene": 0,
+      "line": 6
+    },
+    {
+      "text": "sampai",
+      "start": 11.785875,
+      "end": 12.025,
+      "scene": 0,
+      "line": 6
+    },
+    {
+      "text": "AI-nya",
+      "start": 12.025,
+      "end": 12.242375,
+      "scene": 0,
+      "line": 6
+    },
+    {
+      "text": "paham.",
+      "start": 12.242375,
+      "end": 12.688041,
+      "scene": 0,
+      "line": 6
+    },
+    {
+      "text": "Jawaban",
+      "start": 13.83675,
+      "end": 14.260666,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "jujur",
+      "start": 14.260666,
+      "end": 14.521541000000001,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "dulu,",
+      "start": 14.521541000000001,
+      "end": 14.934582,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "chat",
+      "start": 15.195416,
+      "end": 15.380207,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "baru",
+      "start": 15.380208,
+      "end": 15.521499,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "itu",
+      "start": 15.521541000000001,
+      "end": 15.706291,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "mulai",
+      "start": 15.706291,
+      "end": 15.912832,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "dari",
+      "start": 15.912833,
+      "end": 16.064999,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "nol.",
+      "start": 16.065,
+      "end": 16.401958,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "Dokumentasi",
+      "start": 17.123708,
+      "end": 17.699791,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "Google",
+      "start": 17.699791,
+      "end": 17.928041,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "bilang,",
+      "start": 17.928041,
+      "end": 18.351957,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "agent",
+      "start": 18.601958,
+      "end": 18.928041,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "tidak",
+      "start": 18.928041,
+      "end": 19.091082,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "ingat",
+      "start": 19.091083,
+      "end": 19.254124,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "percakapan.",
+      "start": 19.254125000000002,
+      "end": 19.906291,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "Yang",
+      "start": 21.048750000000002,
+      "end": 21.233541000000002,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "kebawa",
+      "start": 21.233541000000002,
+      "end": 21.526999000000004,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "ke",
+      "start": 21.527,
+      "end": 21.613958,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "chat",
+      "start": 21.613958,
+      "end": 21.766124,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "baru",
+      "start": 21.766125000000002,
+      "end": 21.907416,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "itu",
+      "start": 21.907416,
+      "end": 22.081332000000003,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "file,",
+      "start": 22.081333,
+      "end": 22.494374,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "bukan",
+      "start": 22.690041,
+      "end": 22.994374,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "chat.",
+      "start": 22.994375,
+      "end": 23.396541000000003,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "Tulis",
+      "start": 24.118291000000003,
+      "end": 24.357416,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "instruksi",
+      "start": 24.357416,
+      "end": 24.792207,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "tetapmu",
+      "start": 24.792208000000002,
+      "end": 25.118291000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "di",
+      "start": 25.118291000000003,
+      "end": 25.194374000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "AGENTS",
+      "start": 25.194375,
+      "end": 25.672625000000004,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": ".md",
+      "start": 25.672666,
+      "end": 25.976999000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "di",
+      "start": 25.977000000000004,
+      "end": 26.096583000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "root",
+      "start": 26.096583000000003,
+      "end": 26.237874,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "folder",
+      "start": 26.237875000000003,
+      "end": 26.49875,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "proyek.",
+      "start": 26.49875,
+      "end": 26.987875000000003,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "File",
+      "start": 27.717750000000002,
+      "end": 27.946,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "itu",
+      "start": 27.946041,
+      "end": 28.130791000000002,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "dibaca",
+      "start": 28.130791000000002,
+      "end": 28.456874000000003,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "tiap",
+      "start": 28.456875000000004,
+      "end": 28.652541000000003,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "chat",
+      "start": 28.652541000000003,
+      "end": 28.815582000000003,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "baru.",
+      "start": 28.815583000000004,
+      "end": 29.228624000000003,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "Di",
+      "start": 30.37275,
+      "end": 30.514041,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "akhir",
+      "start": 30.514041,
+      "end": 30.731416,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "chat",
+      "start": 30.731416,
+      "end": 30.916207,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "yang",
+      "start": 30.916208,
+      "end": 31.035791,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "bagus,",
+      "start": 31.035791,
+      "end": 31.503166,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "ketik",
+      "start": 31.698833,
+      "end": 31.927083,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "slash",
+      "start": 31.927083,
+      "end": 32.198833,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "learn.",
+      "start": 32.198833,
+      "end": 32.568416,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "Antigravity",
+      "start": 33.29775,
+      "end": 33.928166,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "meninjau",
+      "start": 33.928166,
+      "end": 34.243374,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "sesinya,",
+      "start": 34.243375,
+      "end": 34.819458,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "lalu",
+      "start": 35.04775,
+      "end": 35.275999999999996,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "mengusulkan",
+      "start": 35.275999999999996,
+      "end": 35.721666,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "jadi",
+      "start": 35.721666,
+      "end": 35.917291,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "rule,",
+      "start": 35.917291,
+      "end": 36.221624,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "kamu",
+      "start": 36.439041,
+      "end": 36.634707,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "setujui",
+      "start": 36.634708,
+      "end": 37.004249,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "dulu",
+      "start": 37.00425,
+      "end": 37.199916,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "baru",
+      "start": 37.199916,
+      "end": 37.362957,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "file-nya",
+      "start": 37.362958,
+      "end": 37.667291,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "ditulis.",
+      "start": 37.667291,
+      "end": 38.199916,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "Buat",
+      "start": 38.939041,
+      "end": 39.123832,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "konteks",
+      "start": 39.123833,
+      "end": 39.406416,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "sekali",
+      "start": 39.406416,
+      "end": 39.612957,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "pakai,",
+      "start": 39.612958,
+      "end": 40.091208,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "ketik",
+      "start": 40.341208,
+      "end": 40.547748999999996,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "at",
+      "start": 40.54775,
+      "end": 40.678166,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "lalu",
+      "start": 40.678166,
+      "end": 40.873832,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "pilih",
+      "start": 40.873833,
+      "end": 41.069458,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "file",
+      "start": 41.069458,
+      "end": 41.330332999999996,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "atau",
+      "start": 41.330332999999996,
+      "end": 41.525999,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "percakapan",
+      "start": 41.525999999999996,
+      "end": 41.960791,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "lama.",
+      "start": 41.960791,
+      "end": 42.341207,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "Jadi",
+      "start": 43.488749999999996,
+      "end": 43.771333,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "konteksmu",
+      "start": 43.771333,
+      "end": 44.195249,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "tinggal",
+      "start": 44.195249999999994,
+      "end": 44.45612499999999,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "di",
+      "start": 44.45612499999999,
+      "end": 44.532208,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "file,",
+      "start": 44.532208,
+      "end": 44.956123999999996,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "bukan",
+      "start": 45.151790999999996,
+      "end": 45.445249,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "di",
+      "start": 45.445249999999994,
+      "end": 45.532208,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "chat.",
+      "start": 45.532208,
+      "end": 45.901790999999996,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "Kamu",
+      "start": 46.631125,
+      "end": 46.82679099999999,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "tim",
+      "start": 46.82679099999999,
+      "end": 46.968081999999995,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "tulis",
+      "start": 46.96808299999999,
+      "end": 47.174623999999994,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "AGENTS",
+      "start": 47.174625,
+      "end": 47.66374999999999,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": ".md",
+      "start": 47.66374999999999,
+      "end": 47.87025,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "sekali,",
+      "start": 47.87025,
+      "end": 48.402874999999995,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "atau",
+      "start": 48.631125,
+      "end": 48.848499999999994,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "tim",
+      "start": 48.848541,
+      "end": 49.000707,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "ketik",
+      "start": 49.000707999999996,
+      "end": 49.196332999999996,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "at",
+      "start": 49.196332999999996,
+      "end": 49.315915999999994,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "tiap",
+      "start": 49.315915999999994,
+      "end": 49.457207,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "buka",
+      "start": 49.457207999999994,
+      "end": 49.609373999999995,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "chat",
+      "start": 49.60937499999999,
+      "end": 49.761540999999994,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "baru?",
+      "start": 49.761582999999995,
+      "end": 50.152874,
+      "scene": 4,
+      "line": 22
+    }
+  ],
+  "scene_spans": [
+    {
+      "start": 0.0,
+      "end": 13.44
+    },
+    {
+      "start": 13.437,
+      "end": 20.652
+    },
+    {
+      "start": 20.649,
+      "end": 29.976
+    },
+    {
+      "start": 29.973,
+      "end": 43.092
+    },
+    {
+      "start": 43.089,
+      "end": 50.904
+    }
+  ],
+  "total": 51.704
+}
