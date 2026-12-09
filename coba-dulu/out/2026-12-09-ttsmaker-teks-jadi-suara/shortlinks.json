@@ -1,0 +1,14 @@
+{
+  "shortlinks": [
+    {
+      "code": "RdKyT8",
+      "target": "https://blog.peka.ai.id/p/ttsmaker-teks-jadi-suara",
+      "use": "blog"
+    },
+    {
+      "code": "y980R9",
+      "target": "https://ttsmaker.com",
+      "use": "ttsmaker"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Aku coba TTSMaker, hasilnya teks 351 karakter jadi suara 24 detik, cuma dalam 49 detik. Gratis, tanpa daftar, tanpa kartu.
+
+[scene 1 - beat]
+Caranya: buka ttsmaker.com, tempel teks kamu, pilih bahasa Indonesia, pilih suara Citra, terus convert. Tidak perlu daftar, tidak perlu kartu, dan hasilnya bisa di-download MP3.
+
+[scene 2 - beat]
+Sebelum: teks diam 351 karakter, 53 kata. Sesudah: file suara 24 detik, 146 KB, siap jadi voiceover video. Suaranya natural, bukan robot kaku.
+
+[scene 3 - beat]
+Tapi jujur aja, ada batasnya. Sekali convert maks 500 karakter, jadi teks panjang harus dipecah. Tiap convert ada captcha, dan file di server dihapus 30 menit, jadi langsung download.
+
+[scene 4 - close]
+Coba dulu di teks kamu, terus cerita hasilnya di komentar. Kamu mau bikin suara buat apa dulu, video jualan atau tugas kuliah?
+

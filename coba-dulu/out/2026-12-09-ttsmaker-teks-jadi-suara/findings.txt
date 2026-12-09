@@ -1,0 +1,46 @@
+Coba Dulu #07 — TTSMaker: teks jadi suara buat voiceover, gratis
+Tanggal trial: 2026-12-09. Status: TRIAL SELESAI, hasil nyata, siap build.
+
+TOOL
+- TTSMaker (https://ttsmaker.com): text-to-speech AI gratis di browser.
+  Diverifikasi 9 Des 2026: gratis 20.000 karakter/minggu, tanpa daftar,
+  tanpa kartu, tanpa install. Suara 600+ dalam 100+ bahasa, termasuk
+  Bahasa Indonesia. Hasil download MP3/WAV, boleh dipakai komersial.
+
+YANG BENAR-BENAR DICOBA (browser, tanpa akun, tanpa bayar)
+- Teks trial: naskah promo tas ransel, 351 karakter, 53 kata
+  (trial/script.txt, teks asli ditulis buat edisi ini).
+- Bahasa: bahasa Indonesia - Indonesian (id-ID).
+- Suara: 729 - Citra, Indonesia Female (Lambat + Penggunaan Tidak
+  Terbatas), ditandai Unlimited di situs. Deskripsi suara: unlimited,
+  versi gratis 10 fast conversion per hari, maks 500 karakter sekali
+  convert.
+- Halangan saat trial: cek keamanan Cloudflare di awal, captcha teks
+  (kode 7165) sebelum convert, dialog verifikasi manusia pertama kali,
+  satu iklan interstitial. Semua terlewati, tidak ada paywall.
+- Waktu convert: sekitar 49 detik (estimasi awal halaman 89 detik).
+
+HASIL NYATA (terukur, bukan karangan)
+- Input: teks 351 karakter, 53 kata.
+- Output: MP3 24,6559 detik, 146 KB (148.653 byte),
+  tersimpan di trial/ttsmaker-citra-voiceover.mp3, terverifikasi ffprobe.
+- Suara: perempuan Indonesia, pelan dan natural, bukan robot kaku.
+- Download MP3 jalan tanpa login. Situs menulis file audio dihapus
+  otomatis dalam 30 menit, jadi harus langsung di-download.
+
+BATASAN JUJUR (buat naskah + blog)
+- Sekali convert maks 500 karakter (suara Citra); teks panjang dipecah
+  jadi beberapa convert.
+- Tiap convert ada captcha; versi gratis suara unlimited dibatasi
+  10 fast conversion per hari.
+- File hasil dihapus dari server dalam 30 menit, download segera.
+- Kuota gratis 20.000 karakter/minggu; suara bertanda api di situs
+  tidak dihitung kuota.
+
+LANGKAH PERTAMA (bahasa awam, tanpa perintah terminal)
+- Buka ttsmaker.com, tempel teks kamu, pilih bahasa Indonesia,
+  pilih suara Citra, terus convert, lalu download MP3-nya.
+
+SHORTLINK (admin, user_id 1)
+- Blog: s.peka.ai.id/RdKyT8 -> https://blog.peka.ai.id/p/ttsmaker-teks-jadi-suara
+- TTSMaker: s.peka.ai.id/y980R9 -> https://ttsmaker.com
