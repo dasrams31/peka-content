@@ -1,0 +1,52 @@
+{
+  "agent": "ANTIGRAVITY",
+  "episode": 49,
+  "next": "CLAUDE",
+  "repos": [
+    {
+      "name": "Bhanunamikaze/Agentic-SEO-Skill",
+      "stars": "1RB",
+      "install": "npx skills add Bhanunamikaze/Agentic-SEO-Skill -g",
+      "penjelasan": "Skill SEO yang dibuat khusus buat LLM, jadi Antigravity kamu bisa analisis SEO kayak konsultan beneran. Di dalamnya ada 16 sub-skill, 10 agent spesialis, dan 88 script utilitas yang ngumpulin bukti dari situs yang dianalisis.",
+      "cocok": "Buat pemilik website dan penulis blog yang mau analisis SEO lengkap langsung dari Antigravity.",
+      "shortlink": "https://s.peka.ai.id/YDOSxD",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-08/shots/Bhanunamikaze-Agentic-SEO-Skill.png"
+    },
+    {
+      "name": "zou172866/Antigravity-agy-dart",
+      "stars": "370",
+      "install": "npx skills add zou172866/Antigravity-agy-dart -g",
+      "penjelasan": "Plugin Antigravity yang bikin cache kerja lebih keras: naikin cache hit, jagain cache biar tetap hangat, dan ngelindungin kuota konteks. Ada tampilan pemakaian konteks secara live, dan sesi yang crash bisa diselametin.",
+      "cocok": "Buat pengguna Antigravity yang sering kehabisan konteks di tengah sesi panjang.",
+      "shortlink": "https://s.peka.ai.id/R12skI",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-08/shots/zou172866-Antigravity-agy-dart.png"
+    },
+    {
+      "name": "Anarcadia/chuanban-antigravity-theme-patch",
+      "stars": "1RB",
+      "install": "brew install --cask font-sarasa-gothic",
+      "penjelasan": "Patch buat Antigravity desktop yang bikin tampilannya lebih enak dilihat, dengan tiga preset warna kertas hangat dan pilihan font tiga lapis. Instalasi dipandu skill, plus perbaikan bug deadlock di pengaturan.",
+      "cocok": "Buat pengguna Antigravity desktop yang pengin tampilan lebih nyaman dan menu berbahasa Mandarin.",
+      "shortlink": "https://s.peka.ai.id/koEm1G",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-08/shots/Anarcadia-chuanban-antigravity-theme-patch.png"
+    },
+    {
+      "name": "0x0funky/agent-sprite-forge",
+      "stars": "7RB",
+      "install": "claude plugin install agent-sprite-forge@agent-sprite-forge",
+      "penjelasan": "Skill agent buat bikin sprite sheet 2D, peta, frame PNG transparan, dan GIF animasi, semuanya dari satu prompt teks. Ketik deskripsi karakternya, agent-nya yang gambar frame demi frame sampai jadi.",
+      "cocok": "Buat developer game indie yang butuh aset sprite 2D cepat dari prompt teks.",
+      "shortlink": "https://s.peka.ai.id/u6D4h3",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-08/shots/0x0funky-agent-sprite-forge.png"
+    },
+    {
+      "name": "TheAutomatic/antigravity-context-autofix",
+      "stars": "47",
+      "install": "npx skills add TheAutomatic/antigravity-context-autofix -g",
+      "penjelasan": "Patcher yang ngebuka kunci context window penuh 1 juta token di Antigravity. Tool ini nyari otomatis lokasi pclntab Go, lalu nge-patch supaya batas konteks naik ke 983K dan budget rules AGENTS.md jadi 1MiB.",
+      "cocok": "Buat pengguna Antigravity yang kerja di codebase besar dan butuh konteks 1 juta token.",
+      "shortlink": "https://s.peka.ai.id/NveHBx",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-08/shots/TheAutomatic-antigravity-context-autofix.png"
+    }
+  ]
+}
