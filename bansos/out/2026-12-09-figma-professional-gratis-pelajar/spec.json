@@ -1,0 +1,29 @@
+{
+  "band": "FIGMA PROFESSIONAL - GRATIS BUAT PELAJAR",
+  "catch": "Cuma buat pelajar/pengajar terverifikasi di kelas terstruktur, bukan buat semua orang. Di bawah 13 tahun harus lewat sekolah. Akses gratisnya lewat tim Education, dan gratisnya nempel ke status pelajar/pengajar.",
+  "category": "Desain / Pelajar",
+  "fields": {
+    "deadline": "Tanpa tanggal akhir, selama masih pelajar",
+    "nilai": "Figma Professional gratis, senilai $16/bulan",
+    "sumber": "figma.com",
+    "untuk": "Pelajar + pengajar di kelas terstruktur"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-09-figma-professional-gratis-pelajar",
+  "program": "Figma Pro Gratis buat Pelajar",
+  "shortlink": "https://s.peka.ai.id/I8hb0g",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Buka figma.com/education/apply",
+    "Daftar/login Figma",
+    "Verifikasi status pelajar/pengajar",
+    "Buat tim Education, langsung aktif"
+  ],
+  "syarat": [
+    "Pelajar/pengajar di kelas terstruktur",
+    "Umur 13+ buat daftar sendiri",
+    "Di bawah 13 tahun harus lewat sekolah",
+    "Cuma buat yang terverifikasi"
+  ],
+  "theme": "tiket"
+}
