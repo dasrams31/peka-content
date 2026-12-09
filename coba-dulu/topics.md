@@ -6,3 +6,4 @@ Pollinations — bikin ilustrasi dari satu kalimat teks, gambar AI gratis tanpa 
 Squoosh — kompres foto produk yang berat jadi ringan buat upload katalog, foto tetap di browser tidak di-upload ke server (gratis, tanpa akun, tanpa kartu, di browser, proses lokal, satu gambar sekali proses)
 Upscayl — perbesar foto produk buram jadi 4x lebih tajam pakai AI, foto tidak di-upload ke server (gratis, open source, aplikasi desktop Windows/Mac/Linux, tanpa akun, tanpa kartu)
 Whisper — ubah rekaman rapat/kuliah jadi transkrip teks, AI open source, demo gratis di Hugging Face tanpa daftar tanpa kartu (file sampai 1000 MB)
+TTSMaker — ubah teks jadi suara buat voiceover video tanpa rekam suara, suara AI Bahasa Indonesia natural, hasil MP3 siap pakai (gratis 20.000 karakter/minggu, maks 500 karakter sekali convert, tanpa daftar, tanpa kartu, di browser)
