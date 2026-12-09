@@ -1,0 +1,12 @@
+{
+  "episode": 37,
+  "category": "KARIER",
+  "title": "Kerja baru langsung kelihatan kompeten",
+  "prompt": "Buatkan rencana 30-60-90 hari untuk [POSISI] di [PERUSAHAAN]. Untuk tiap fase, sebut 3 target terukur, 2 hal yang harus dipelajari, dan 1 cara membuktikan hasil ke atasan. Format tabel ringkas, bahasa profesional tapi santai.",
+  "tips": [
+    "Isi [POSISI] dan [PERUSAHAAN] sesuai kerjaan barumu.",
+    "Tempel job desc aslimu biar targetnya nyambung.",
+    "Bahas rencananya bareng atasan di minggu pertama."
+  ],
+  "out_dir": "/home/hatch/workspace/peka-content/prompt/out/2026-12-09"
+}
