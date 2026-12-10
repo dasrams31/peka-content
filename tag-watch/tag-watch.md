@@ -1,21 +1,21 @@
 # Tag watch (Threads, rolling 7 days)
 
-Updated: 2026-12-09 WIB. Sample: 75 posts in 7 days, 18 new today. Search returns only a few posts per tag per day, so one day never ranks a tag alone.
+Updated: 2026-12-10 WIB. Sample: 89 posts in 7 days, 14 new today. Search returns only a few posts per tag per day, so one day never ranks a tag alone.
 
 CURRENT CLOSING TAG: #AI (manual lock by user order 2026-11-06: views dropped with #Mahasiswa; auto-switch disabled until lock removed).
 Content crons apply this tag automatically (user granted full autonomy 2026-10-30). Changes are logged in tag-changes.log.
 
 | Tag | n | avg likes | median | avg reposts | avg replies | max |
 |---|---|---|---|---|---|---|
-| #AI | 10 | 2352.2 | 21.0 | 102.6 | 345.7 | 22690 |
-| #Mahasiswa | 6 | 1143.5 | 679.5 | 79.2 | 66.7 | 3507 |
-| #Belajar | 8 | 471.6 | 6.0 | 61.2 | 7.0 | 2237 |
-| #ChatGPT | 9 | 217.1 | 6 | 37.1 | 19.7 | 1902 |
-| #Teknologi | 6 | 145.3 | 8.0 | 7.5 | 37.2 | 799 |
-| #Coding | 9 | 142.9 | 11 | 7.1 | 10.0 | 710 |
-| #Python | 4 | 76.5 | 94.5 | 2.0 | 4.2 | 117 |
-| #Kuliah | 8 | 52.4 | 13.0 | 1.0 | 8.8 | 165 |
-| #Gemini | 10 | 18.0 | 2.0 | 2.0 | 11.6 | 156 |
+| #AI | 12 | 1974.0 | 21.0 | 87.8 | 290.8 | 22690 |
+| #Mahasiswa | 7 | 982.9 | 194 | 67.9 | 58.6 | 3507 |
+| #Kuliah | 10 | 514.3 | 41.0 | 36.4 | 31.6 | 4273 |
+| #Belajar | 9 | 419.2 | 1 | 54.4 | 6.2 | 2237 |
+| #ChatGPT | 11 | 177.9 | 4 | 30.4 | 16.1 | 1902 |
+| #Coding | 11 | 139.6 | 28 | 6.3 | 18.4 | 710 |
+| #Teknologi | 7 | 124.6 | 2 | 6.4 | 32.1 | 799 |
+| #Python | 5 | 61.4 | 86 | 1.6 | 3.4 | 117 |
+| #Gemini | 12 | 15.6 | 2.0 | 1.7 | 13.0 | 156 |
 | #BelajarAI | 5 | 6.6 | 2 | 0.2 | 2.6 | 22 |
 
 ## Today

@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-10
+
+- TOP (n=22): day-counter 0%, question 14%, story 9%, hashtags avg 1.8, words avg 32.
+- REST (n=67): day-counter 4%, question 15%, story 13%, hashtags avg 2.1, words avg 27.
+- Top posts today:
+  - #AI @faisalaliabdullah (22690 likes): GAES,DEMI ALLAH BANYAK PENIPU DI THREADS.
+  - #Kuliah @diwnery (4273 likes): semester 7 itu pilihannya cuman satu :  1. pergi ke cafe dan berprogress 2. tidak pergi ke cafe dan tidak berprogress 3.
+  - #Mahasiswa @nurazhuu (3507 likes): Masya Allah, Alhamdulillah, terima kasih banyak @ipbofficial ipbprestasi 💙✨ *berat banget bawa 900 juta  #mahasiswa #ipb
+  - #Belajar @adelaaa.rd (2237 likes): 5 cara memperluas wawasan tanpa harus kuliah lagi: 1. Baca buku dari bidang yang berbeda. 2. Tonton dokumenter sejarah d
+  - #Mahasiswa @ganjar_pranowo (1972 likes): Diundang kawan-kawan diskusi di acara Saksi UII Desak Politisi dan Akademisi. Temanya ngeri, Republik yang Diragukan. Da
+
 ## 2026-12-09
 
 - TOP (n=18): day-counter 0%, question 11%, story 6%, hashtags avg 2.2, words avg 33.
@@ -144,14 +155,3 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
   - #Kuliah @movien1028 (1882 likes): sbg seorang fresh graduate, ternyata lebih cape cari kerja dibanding kuliah. padahal niatnya mulia ingin memperbaiki eko
   - #Mahasiswa @nike_endars (830 likes): Halo rekan-rekan Mahasiswa UT,   Belakangan ini aku lihat banyak banget utasan teman-teman Mahasiswa UT yang resah soal 
   - #AI @manamjuwastore (795 likes): Barusan gue kelar nonton tutorial dari channel BBU - Belajar Bareng Untung soal trik bikin video motion graphics panjang
-
-## 2026-11-19
-
-- TOP (n=24): day-counter 4%, question 21%, story 25%, hashtags avg 1.1, words avg 37.
-- REST (n=73): day-counter 7%, question 40%, story 25%, hashtags avg 1.7, words avg 40.
-- Top posts today:
-  - #Kuliah @fridahasel (11389 likes): JURUSAN KULIAH yg paling WORTH IT & PENGHASILANNYA BESAR SAAT INI APA SIH GUYS ?
-  - #AI @notdeadlysins (3445 likes): DAY 1: Mecut AI
-  - #Mahasiswa @kagamadki (2078 likes): Kampus harus menjadi ruang aman, bukan ruang kekerasan!  KAGAMA DKI Jakarta mengecam tindakan represif terhadap mahasisw
-  - #Kuliah @movien1028 (1882 likes): sbg seorang fresh graduate, ternyata lebih cape cari kerja dibanding kuliah. padahal niatnya mulia ingin memperbaiki eko
-  - #Coding @rizkiifebriaann (1300 likes): nemu web learn coding gratis 1000%🥹, nyangka ga lo pada. thanks to @ivqonsanada udah menciptakan web ini😭
