@@ -1,0 +1,43 @@
+{
+  "agent": "CLAUDE",
+  "next": "HERMES",
+  "episode": 50,
+  "repos": [
+    {
+      "name": "kaomei/stickman-video-director",
+      "stars": "11RB",
+      "desc": "Skill buat Claude Code, Codex, dan agent lain yang ngubah naskah apa pun jadi video animasi stickman. Ada 20 lebih gaya animasi, lengkap dengan voiceover, caption, dan efek suara, jadi videonya langsung siap tayang. Cocok buat konten faceless di YouTube, Shorts, dan TikTok tanpa perlu muncul di depan kamera. Cara kerjanya: kamu kasih naskah, agent-nya yang ngatur adegan, gerakan, sampai timing suaranya. Hasilnya video animasi yang konsisten dan gampang diulang buat seri konten. Gratis dan open source di bawah lisensi MIT.",
+      "cocok": "Buat kreator konten faceless yang mau produksi video animasi stickman dari naskah tanpa ribet.",
+      "shortlink": "https://s.peka.ai.id/h5MIGK"
+    },
+    {
+      "name": "chuspeeism/dashi-ppt-skill",
+      "stars": "12RB",
+      "desc": "Skill AI yang bikin presentasi langsung dari perintah teks, lengkap dengan beberapa tema visual yang bisa dipilih. Hasilnya bisa diedit langsung di browser, lalu diekspor ke HTML, PDF, atau PPTX sesuai kebutuhan. Kamu tinggal jelasin isi presentasinya, agent-nya yang nyusun slide, layout, dan tampilannya. Cocok buat yang sering bikin deck dadakan buat kerja, kuliah, atau pitching. Nggak perlu lagi mulai dari slide kosong atau utak-atik template manual. Semua hasil akhirnya rapi dan siap presentasi.",
+      "cocok": "Buat pekerja dan mahasiswa yang butuh presentasi rapi dalam waktu singkat.",
+      "shortlink": "https://s.peka.ai.id/pW5W70"
+    },
+    {
+      "name": "tradermonty/claude-trading-skills",
+      "stars": "10RB",
+      "desc": "Kumpulan skill Claude Code buat investor dan trader saham. Isinya analisis pasar, charting teknikal, kalender ekonomi, screener saham, sampai pengembangan strategi trading. Kamu bisa minta agent-nya ngecek kondisi pasar hari ini, bandingin beberapa saham, atau nyusun rencana trading berdasarkan data. Semua analisisnya berbasis data pasar nyata, bukan sekadar opini model. Cocok buat yang aktif mantau portofolio dan mau riset lebih cepat sebelum ambil keputusan. Skill ini ngebantu kerja riset yang biasanya makan waktu berjam-jam jadi hitungan menit.",
+      "cocok": "Buat investor dan trader saham yang mau riset pasar lebih cepat langsung dari Claude Code.",
+      "shortlink": "https://s.peka.ai.id/D4PF5Y"
+    },
+    {
+      "name": "ScrapeCreators/social-media-research-skills",
+      "stars": "9RB",
+      "desc": "Skill riset media sosial buat agent AI yang jalan di Claude Code, Cursor, Codex, sampai Gemini CLI. Dia bisa nyari postingan outlier, ngulik komentar, ngebongkar strategi kompetitor, sampai mantau tren dan iklan di TikTok, Instagram, YouTube, Reddit, X, dan LinkedIn. Kamu tinggal kasih topik atau akun, agent-nya yang ngumpulin data dan nyusun temuannya jadi laporan. Cocok buat kreator, marketer, dan tim konten yang butuh riset cepat sebelum bikin konten. Datanya diambil dari platform beneran, jadi insight-nya bisa langsung dipakai buat strategi.",
+      "cocok": "Buat kreator dan marketer yang butuh riset medsos cepat sebelum bikin konten.",
+      "shortlink": "https://s.peka.ai.id/GwRf56"
+    },
+    {
+      "name": "Master-cai/Research-Paper-Writing-Skills",
+      "stars": "9RB",
+      "desc": "Paket skill buat nulis paper riset di bidang ML, CV, dan NLP, disusun dari catatan terbuka Prof. Peng Sida. Skill ini ngebantu nyusun struktur paper, nulis bagian demi bagian, sampai ngecek konsistensi argumen dan sitasi. Cara kerjanya: kamu kasih topik dan draf awal, agent-nya yang bantu ngerapihin alur, bahasa akademik, dan format penulisannya. Cocok buat mahasiswa dan peneliti yang lagi nulis paper dan mau prosesnya lebih terarah. Skill ini jalan di Codex, Claude Code, dan Gemini, jadi bisa dipakai di agent favoritmu.",
+      "cocok": "Buat mahasiswa dan peneliti ML, CV, dan NLP yang lagi nulis paper riset.",
+      "shortlink": "https://s.peka.ai.id/ewJDij"
+    }
+  ],
+  "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-10/carousel"
+}
