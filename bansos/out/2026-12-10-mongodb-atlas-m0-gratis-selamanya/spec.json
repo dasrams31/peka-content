@@ -1,0 +1,29 @@
+{
+  "band": "MONGODB ATLAS M0 - GRATIS SELAMANYA",
+  "catch": "Cuma 512 MB, RAM dan vCPU shared, maks 100 operasi per detik. Cluster otomatis pause kalau 30 hari nggak ada koneksi, tapi bisa di-resume. Tanpa backup bawaan, dan ini buat belajar atau prototipe, bukan produksi.",
+  "category": "Database / Cloud",
+  "fields": {
+    "deadline": "Tanpa tanggal akhir, gratis selamanya",
+    "nilai": "Cluster MongoDB gratis selamanya, 512 MB",
+    "sumber": "mongodb.com",
+    "untuk": "Developer + pelajar yang butuh database"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-10-mongodb-atlas-m0-gratis-selamanya",
+  "program": "MongoDB Atlas M0 Gratis Selamanya",
+  "shortlink": "https://s.peka.ai.id/4yFjuJ",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Buka mongodb.com/pricing",
+    "Daftar akun Atlas, tanpa kartu kredit",
+    "Buat cluster, pilih M0 Free",
+    "Atur user + IP, langsung konek"
+  ],
+  "syarat": [
+    "Cuma 512 MB, RAM dan vCPU shared",
+    "Cluster auto-pause kalau 30 hari nggak dipakai",
+    "Satu cluster gratis per project",
+    "Buat belajar + prototipe, bukan produksi"
+  ],
+  "theme": "tiket"
+}
