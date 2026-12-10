@@ -1,0 +1,5 @@
+Claude Code kamu masih cuma dipake ngoding? Stickman Video Director ngubah naskah jadi video animasi, 20 gaya lebih, lengkap sama voiceover.
+Paling kepakai: stickman-video-director, 11.053 star. Langkah pertama: ketik naskahmu di Claude Code, pilih gaya animasinya, videonya jadi sendiri.
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di videonya masing-masing.
+Music: Oppressive Gloom by Kevin MacLeod
+#AI #ClaudeCode #GitHub #Coding #VideoAI #AIAgent #SkillAI
