@@ -1,0 +1,5 @@
+Database cloud gratis selamanya, beneran ada.
+MongoDB Atlas M0: 512 MB gratis, tanpa tanggal akhir, tanpa kartu kredit. Langkah pertama: buka link di slide terakhir, daftar, pilih M0 Free.
+Jujur: auto-pause kalau 30 hari nggak dipakai.
+Linknya ada di slide terakhir.
+Kamu mau pakai buat apa dulu: belajar MongoDB, atau database side project? #AI
