@@ -1,0 +1,52 @@
+{
+  "agent": "CLAUDE",
+  "episode": 50,
+  "next": "HERMES",
+  "repos": [
+    {
+      "cocok": "Buat kreator konten faceless yang mau produksi video animasi stickman dari naskah tanpa ribet.",
+      "install": "npx skills add kaomei/stickman-video-director -g",
+      "name": "kaomei/stickman-video-director",
+      "penjelasan": "Skill yang ngubah naskah apa pun jadi video animasi stickman, 20 gaya lebih lengkap sama voiceover dan caption. Cocok buat konten faceless di YouTube, Shorts, dan TikTok tanpa muncul di depan kamera.",
+      "shortlink": "https://s.peka.ai.id/h5MIGK",
+      "stars": "11RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-10/shots/kaomei-stickman-video-director.png"
+    },
+    {
+      "cocok": "Buat pekerja dan mahasiswa yang butuh presentasi rapi dalam waktu singkat.",
+      "install": "npx skills add chuspeeism/dashi-ppt-skill -g",
+      "name": "chuspeeism/dashi-ppt-skill",
+      "penjelasan": "Skill AI yang bikin presentasi dari perintah teks, lengkap sama tema visual yang bisa dipilih. Hasilnya bisa diedit di browser, lalu diekspor ke HTML, PDF, atau PPTX.",
+      "shortlink": "https://s.peka.ai.id/pW5W70",
+      "stars": "12RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-10/shots/chuspeeism-dashi-ppt-skill.png"
+    },
+    {
+      "cocok": "Buat investor dan trader saham yang mau riset pasar lebih cepat langsung dari Claude Code.",
+      "install": "claude plugin install trading-skills-analysis@claude-trading-skills",
+      "name": "tradermonty/claude-trading-skills",
+      "penjelasan": "Kumpulan skill buat investor dan trader saham, isinya analisis pasar, charting teknikal, sampai screener saham. Riset yang biasanya berjam-jam jadi hitungan menit.",
+      "shortlink": "https://s.peka.ai.id/D4PF5Y",
+      "stars": "10RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-10/shots/tradermonty-claude-trading-skills.png"
+    },
+    {
+      "cocok": "Buat kreator dan marketer yang butuh riset medsos cepat sebelum bikin konten.",
+      "install": "npx skills add ScrapeCreators/social-media-research-skills",
+      "name": "ScrapeCreators/social-media-research-skills",
+      "penjelasan": "Skill riset medsos yang nyari postingan outlier, ngulik komentar, dan ngebongkar strategi kompetitor di 7 platform. Datanya dari platform beneran, jadi insight-nya bisa langsung dipakai.",
+      "shortlink": "https://s.peka.ai.id/GwRf56",
+      "stars": "9RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-10/shots/ScrapeCreators-social-media-research-skills.png"
+    },
+    {
+      "cocok": "Buat mahasiswa dan peneliti ML, CV, dan NLP yang lagi nulis paper riset.",
+      "install": "npx skills add Master-cai/Research-Paper-Writing-Skills -g",
+      "name": "Master-cai/Research-Paper-Writing-Skills",
+      "penjelasan": "Paket skill buat nulis paper riset ML, CV, dan NLP dari catatan terbuka Prof. Peng Sida. Ngebantu nyusun struktur, nulis bagian demi bagian, sampai ngecek konsistensi argumen.",
+      "shortlink": "https://s.peka.ai.id/ewJDij",
+      "stars": "9RB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-10/shots/Master-cai-Research-Paper-Writing-Skills.png"
+    }
+  ]
+}
