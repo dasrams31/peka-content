@@ -78,3 +78,18 @@
 - [ ] posting from MAIN CHAT (interactive): IG reel + Threads carousel 6 still
       + FB reel, approval cards. Worker must NOT post (body rule).
 - [ ] series.txt 5 -> 6 ONLY after posting succeeds
+
+## 2026-12-10 — re-verifikasi slot posting (cron peka-komik-peka, series.txt 5)
+- posted.log: episode #05 BELUM ada (anti-dobel OK). series.txt masih 5.
+- ffprobe re-check: share.mp4 1080x1920, yuv420p, 24fps, 30.016s — PASS.
+  cover.jpg + 6 stills threads-carousel ada; contact sheet dibaca ulang:
+  tidak blur, tidak ketangkap tengah morph, burst "TAHU JARAKNYA?!" muat,
+  depth lines + tag 0,8 m / 1,2 m terbaca di still 05-06, logo Piko benar.
+- Caption Threads ditambal 1 frasa (aturan body: ajakan follow + gabung):
+  "Follow @peka.ai.id dan gabung komunitasnya, kalau kontennya kepakai."
+  Caption lain tidak berubah.
+- POSTING MASIH PENDING (aturan body: posting HANYA dari chat interaktif,
+  kartu approval): IG reel + Threads carousel + FB reel belum tayang.
+  FB warning: gate 403 — #01-#03 FB FAILED, #04 FB PENDING approval
+  kedaluwarsa; perkirakan FB kena gate lagi, verifikasi live sebelum retry.
+  series.txt tetap 5; posted.log BELUM ditulis.
