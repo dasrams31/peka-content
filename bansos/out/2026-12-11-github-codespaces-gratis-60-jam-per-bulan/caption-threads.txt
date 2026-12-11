@@ -1,0 +1,6 @@
+Laptop kentang tetap bisa ngoding, beneran.
+GitHub Codespaces: VS Code, terminal, sama Git jalan di browser, tanpa install. Gratis 60 jam per bulan, kuota reset tiap bulan.
+Langkah pertama: buka link di slide terakhir, pilih repo, klik New codespace.
+Jujur: bukan unlimited, habis ya diblokir sampai reset kalau tanpa kartu.
+Linknya ada di slide terakhir.
+Kamu mau pakai buat apa dulu: belajar ngoding, atau side project? #AI

@@ -1,0 +1,2 @@
+VS Code di browser, gratis 60 jam per bulan. GitHub Codespaces: ngoding tanpa install, laptop kentang pun jalan. Langkah pertama: buka link di akhir video, pilih repo, klik New codespace.
+Jujur: bukan unlimited, habis ya diblokir sampai reset kalau tanpa kartu. Share ke teman yang lagi butuh tempat ngoding gratis. Kamu mau pakai buat apa dulu: belajar ngoding, atau side project? Linknya ada di akhir video. Music: Mystery Bazaar by Kevin MacLeod
