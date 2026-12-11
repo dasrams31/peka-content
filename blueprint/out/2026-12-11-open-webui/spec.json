@@ -1,0 +1,33 @@
+{
+ "agent": "OPEN WEBUI",
+ "devices": [
+  {"name": "MACOS", "cap": "pip install"},
+  {"name": "WINDOWS", "cap": "pip install"},
+  {"name": "LINUX", "cap": "pip / Docker"}
+ ],
+ "edition": 4,
+ "how_body": "Chat sama model lokalmu di browser, tampilannya kayak ChatGPT.",
+ "how_headline": ["CHATGPT SENDIRI,", "DI LAPTOPMU."],
+ "how_start": "MULAI: pip install open-webui",
+ "language": "Svelte",
+ "license": "Open WebUI",
+ "name": "open-webui/open-webui",
+ "note": "Aplikasinya gratis; modelnya jalan lewat Ollama di laptopmu.",
+ "out_dir": "/home/hatch/workspace/peka-content/blueprint/out/2026-12-11-open-webui/carousel",
+ "stars": "160,8RB",
+ "steps": [
+  {"title": "Install gratis pakai pip", "desc": "Ketik pip install open-webui, terus open-webui serve."},
+  {"title": "Sambungin ke Ollama", "desc": "Buka localhost:8080, pilih model lokalmu yang udah keunduh."},
+  {"title": "Chat + upload dokumen", "desc": "Tanya dokumenmu langsung di chat, semua diproses di laptopmu."}
+ ],
+ "tagline": ["ChatGPT versi kamu sendiri.", "Gratis, lokal, datamu aman."],
+ "shortlink": "https://s.peka.ai.id/5eLM8G",
+ "repo": {
+  "desc_en": "A home for AI: an extensible, easy-to-use, self-hosted platform built to run entirely offline.",
+  "desc_id": "ChatGPT versi kamu sendiri, jalan di laptopmu.",
+  "language": "Svelte",
+  "license": "Open WebUI",
+  "stats": [["160,8RB", "STAR"], ["23.314", "FORK"], ["897", "KONTRIBUTOR"]],
+  "topics": ["ai", "llm", "ollama", "self-hosted", "rag", "mcp"]
+ }
+}

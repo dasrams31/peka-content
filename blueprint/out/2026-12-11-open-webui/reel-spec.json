@@ -1,0 +1,32 @@
+{
+  "agent": "OPEN WEBUI",
+  "episode": 4,
+  "note": "Aplikasinya gratis; modelnya jalan lewat Ollama di laptopmu.",
+  "question": "Mau coba Open WebUI di laptop atau tetap pakai yang online?",
+  "repos": [
+    {
+      "cocok": "Kamu yang udah jalanin Ollama dan mau tampilan chat yang enak, tanpa langganan bulanan.",
+      "install": "pip install open-webui",
+      "language": "Svelte",
+      "license": "Open WebUI",
+      "name": "open-webui/open-webui",
+      "penjelasan": "Open WebUI itu tampilan chat buat model AI lokalmu. Install gratis pakai pip, sambungin ke Ollama, terus chat sama modelmu di browser kayak ChatGPT. Langkah pertama: pip install open-webui, terus open-webui serve.",
+      "shot": "shots/open-webui-open-webui.png",
+      "stars": "160,8RB",
+      "desc_en": "A home for AI: an extensible, easy-to-use, self-hosted platform built to run entirely offline.",
+      "desc_id": "ChatGPT versi kamu sendiri, jalan di laptopmu.",
+      "forks": "23.314",
+      "contributors": "897",
+      "topics": [
+        "ai",
+        "llm",
+        "ollama",
+        "self-hosted",
+        "rag",
+        "mcp"
+      ]
+    }
+  ],
+  "sub": "ChatGPT versi kamu sendiri, jalan di laptopmu, tanpa langganan.",
+  "shortlink": "https://s.peka.ai.id/5eLM8G"
+}
