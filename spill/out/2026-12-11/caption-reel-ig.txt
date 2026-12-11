@@ -1,0 +1,5 @@
+Hermes Agent kamu masih cuma jalan di terminal? Hermes-Studio ngasih dashboard web: chat, memori, skill, terminal, sampai approval, semua dari satu layar.
+Paling kepakai: Hermes-Studio, 434 star. Langkah pertama: pasang Hermes-Studio, buka dashboard di browser, chat sama agent kamu dari situ.
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di videonya masing-masing.
+Music: The Complex by Kevin MacLeod
+#AI #HermesAgent #GitHub #Coding #AIAgent #SkillAI #Dashboard
