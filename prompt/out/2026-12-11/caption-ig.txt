@@ -1,0 +1,12 @@
+PROMPT HARIAN #38: salin prompt ini buat harga jual yang untung tapi tetap laku.
+
+Dapat harga jual yang pas: untung per item ketahuan, plus 3 strategi biar pembeli tetap milih produkmu walau bukan yang termurah.
+
+Hitung harga jual ideal untuk [PRODUK] yang kubeli seharga [MODAL]. Target untung [PERSEN]%, tapi tetap bersaing dengan harga pasar [HARGA PESAING]. Tampilkan harga jual, untung per item, dan 3 strategi biar pembeli tetap milih produkku walau harganya bukan yang termurah.
+
+Buat hitung harga jual produkmu dulu atau buat cek harga pesaing dulu? Save dulu biar nggak nyari lagi pas butuh.
+
+Prompt baru Senin, Rabu, Jumat jam 12:30.
+
+#PromptHarian #AI #Bisnis #JualanOnline #HargaJual #UMKM #TipsBisnis #ChatGPT #PekaAI
+Music: Pixelland by Kevin MacLeod

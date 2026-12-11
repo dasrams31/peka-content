@@ -1,0 +1,1 @@
+Prompt-nya, tinggal salin: Hitung harga jual ideal untuk [PRODUK] yang kubeli seharga [MODAL]. Target untung [PERSEN]%, tapi tetap bersaing dengan harga pasar [HARGA PESAING]. Tampilkan harga jual, untung per item, dan 3 strategi biar pembeli tetap milih produkku walau harganya bukan yang termurah.

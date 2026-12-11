@@ -1,0 +1,12 @@
+{
+  "episode": 38,
+  "category": "BISNIS",
+  "title": "Harga jual yang untung tapi tetap laku",
+  "prompt": "Hitung harga jual ideal untuk [PRODUK] yang kubeli seharga [MODAL]. Target untung [PERSEN]%, tapi tetap bersaing dengan harga pasar [HARGA PESAING]. Tampilkan harga jual, untung per item, dan 3 strategi biar pembeli tetap milih produkku walau harganya bukan yang termurah.",
+  "tips": [
+    "Isi modal asli dan harga pesaing biar hitungannya akurat.",
+    "Coba 3 skenario untung: 20%, 30%, 50% lalu bandingkan.",
+    "Tanyakan juga biaya kirim dan fee marketplace biar tidak rugi."
+  ],
+  "out_dir": "/home/hatch/workspace/peka-content/prompt/out/2026-12-11"
+}
