@@ -1,17 +1,17 @@
 [scene 0 - hook]
-Anthropic sama OpenAI rilis model flagship barengan November kemarin. Fable 5.2 lawan GPT 6.2 Astra, dan di coding, Fable menang 50,2 lawan 44,2.
+Anthropic sama OpenAI rilis flagship barengan November kemarin. Fable 5.2 lawan GPT 6.2 Astra, di coding Fable menang 50,2 lawan 44,2.
 
 [scene 1 - beat]
-Di FrontierCode 2.0, tes ngoding agent, Fable 5.2 cetak 50,2 persen. Astra 44,2 persen. Tapi per tugas, Fable habis 17,73 dolar, Astra cuma 5,97 dolar.
+Di FrontierCode 2.0, Fable 5.2 cetak 50,2 persen, Astra 44,2. Tapi per tugas, Fable habis 17,73 dolar, Astra cuma 5,97 dolar.
 
 [scene 2 - beat]
-Di Terminal-Bench 4.1, Fable di depan, 65,8 lawan 62,1. Tapi jujur aja, selisihnya masih dalam margin error, jadi ini bukan kemenangan telak.
+Di Terminal-Bench 4.1, Fable di depan, 65,8 lawan 62,1. Tapi selisihnya masih dalam margin error, jadi ini bukan kemenangan telak.
 
 [scene 3 - beat]
-Giliran kerja panjang, Astra balik menang. Di Agents Last Exam, Astra 78,3 lawan 72,8, dan biayanya cuma 2,89 dolar per tugas lawan 60,05 dolar.
+Giliran kerja panjang, Astra menang. Di Agents Last Exam, Astra 78,3 lawan 72,8, biayanya cuma 2,89 dolar per tugas lawan 60,05 dolar.
 
 [scene 4 - beat]
-Di indeks Artificial Analysis, Fable nomor satu, 64,6 lawan 62,1. Harga token sama, 8 dolar masuk, 40 dolar keluar, cache read Fable setengah harga Astra.
+Di indeks Artificial Analysis, Fable nomor satu, 64,6 lawan 62,1. Harga token sama, 8 dolar masuk, 40 keluar, cache read Fable setengah harga Astra.
 
 [scene 5 - close]
 Kamu tim Fable 5.2 atau tim Astra? Follow Peka AI kalau kontennya kepakai.

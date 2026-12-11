@@ -1,1 +1,141 @@
-{"character":{"aspect_ratio":1.6729,"poses":{"base":{"closed":"assets/character/piko-anime-base-closed.png","open":"assets/character/piko-anime-base-open.png"},"present":{"closed":"assets/character/piko-anime-present-closed.png","open":"assets/character/piko-anime-present-open.png"},"wave":{"closed":"assets/character/piko-anime-wave-closed.png","open":"assets/character/piko-anime-wave-open.png"}}},"kicker":"CLAUDE FABLE 5.2 VS GPT-6.2 ASTRA","rate":"+15%","scenes":[{"badge":"DUA FLAGSHIP NOVEMBER 2026","headline":["FABLE 5.2","VS ASTRA"],"kind":"hook","mascot":{"bottom":470,"side":"right","width":260},"narration":"Anthropic sama OpenAI rilis model flagship barengan November kemarin. Fable 5.2 lawan GPT 6.2 Astra, dan di coding, Fable menang 50,2 lawan 44,2.","pose":"wave","sub":"Harga token sama, hasil beda jauh."},{"kind":"beat","lines":["Astra cuma <b>44,2%</b>","tapi Fable habis <b>$17,73</b> per tugas"],"mascot":{"bottom":470,"flip":true,"side":"left","width":170},"narration":"Di FrontierCode 2.0, tes ngoding agent, Fable 5.2 cetak 50,2 persen. Astra 44,2 persen. Tapi per tugas, Fable habis 17,73 dolar, Astra cuma 5,97 dolar.","pose":"present","stat":"50,2%","stat_label":"FrontierCode 2.0, tes ngoding agent"},{"bars":[{"accent":true,"label":"Fable 5.2","tag":"MENANG","value":65.8},{"label":"GPT-6.2 Astra","value":62.1}],"kind":"beat","mascot":{"bottom":480,"flip":true,"side":"left","width":160},"narration":"Di Terminal-Bench 4.1, Fable di depan, 65,8 lawan 62,1. Tapi jujur aja, selisihnya masih dalam margin error, jadi ini bukan kemenangan telak.","pose":"base","stat":"65,8%","stat_label":"Terminal-Bench 4.1, tugas terminal beneran"},{"kind":"beat","lines":["Fable 5.2 cuma <b>72,8%</b>","Fable habis <b>$60,05</b> per tugas"],"mascot":{"bottom":470,"flip":true,"side":"left","width":170},"narration":"Giliran kerja panjang, Astra balik menang. Di Agents Last Exam, Astra 78,3 lawan 72,8, dan biayanya cuma 2,89 dolar per tugas lawan 60,05 dolar.","pose":"present","stat":"78,3%","stat_label":"Agents' Last Exam, kerja profesional panjang"},{"kind":"beat","lines":["Astra cuma <b>62,1</b>","cache read Fable <b>$0,20</b> lawan $0,40"],"mascot":{"bottom":470,"flip":true,"side":"left","width":170},"narration":"Di indeks Artificial Analysis, Fable nomor satu, 64,6 lawan 62,1. Harga token sama, 8 dolar masuk, 40 dolar keluar, cache read Fable setengah harga Astra.","pose":"base","stat":"64,6","stat_label":"Artificial Analysis Intelligence Index"},{"follow":"Follow <b>@peka.ai.id</b> kalau kontennya kepakai.","headline":["Kamu tim Fable 5.2","atau tim","Astra?"],"kind":"close","mascot":{"bottom":620,"side":"right","width":180},"narration":"Kamu tim Fable 5.2 atau tim Astra? Follow Peka AI kalau kontennya kepakai.","pose":"wave","shortlink":"s.peka.ai.id/X9pHfo"}],"sources":["Cognition, FrontierCode 2.0 leaderboard (cognition.com/frontiercode, dibaca 11 Des 2026): Fable 5.2 50,2% ($17,73/tugas, xhigh, Claude Code) vs GPT-6.2 Astra 44,2% ($5,97/tugas, max, Codex)","Terminal-Bench 4.1 leaderboard (tbench.ai, dibaca 11 Des 2026): Fable 5.2 65,8% (+-2,8, max, Claude Code) vs GPT-6.2 Astra 62,1% (+-2,3, max, Codex); interval kepercayaan 95% keduanya tumpang tindih","OpenAI, Introducing GPT-6.2 Astra and Sol, 17 Nov 2026: Agents' Last Exam Astra 78,3% ($2,89/tugas, xhigh) vs Fable 5.2 72,8% ($60,05/tugas, max); AA Intelligence Index v5.0.1 Fable 64,6 vs Astra 62,1 (biaya per tugas $26,54 vs $4,00); harga Astra $8/$40, cache read $0,40; AA-3D Astra 1.318 Elo vs Fable 1.271","Anthropic, Introducing Claude Fable 5.2 and Claude Mythos 5.2, 9 Nov 2026: harga Fable 5.2 $8/$40, cache read $0,20, konteks 1 jt token; Terminal-Bench-Science 0.1 Fable 74,6% vs GPT-6 Astra 68,1%","Catatan: tabel Anthropic membandingkan Fable 5.2 lawan GPT-6 Astra (generasi lama), bukan GPT-6.2 Astra. Semua angka di atas angka vendor atau leaderboard vendor, belum ada reproduksi independen; effort dan harness beda antar benchmark, jadi jangan dibaca sebagai satu skor tunggal. Hasil Agents' Last Exam Fable 5.2 di leaderboard OpenAI tidak memasukkan sembilan tugas yang memakai model fallback."],"theme":"navy-tech","title":"Bandingin Model: Claude Fable 5.2 vs GPT-6.2 Astra"}
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "CLAUDE FABLE 5.2 VS GPT-6.2 ASTRA",
+ "rate": "+25%",
+ "scenes": [
+  {
+   "badge": "DUA FLAGSHIP NOVEMBER 2026",
+   "headline": [
+    "FABLE 5.2",
+    "VS ASTRA"
+   ],
+   "kind": "hook",
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 260
+   },
+   "narration": "Anthropic sama OpenAI rilis flagship barengan November kemarin. Fable 5.2 lawan GPT 6.2 Astra, di coding Fable menang 50,2 lawan 44,2.",
+   "pose": "wave",
+   "sub": "Harga token sama, hasil beda jauh."
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Astra cuma <b>44,2%</b>",
+    "tapi Fable habis <b>$17,73</b> per tugas"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "narration": "Di FrontierCode 2.0, Fable 5.2 cetak 50,2 persen, Astra 44,2. Tapi per tugas, Fable habis 17,73 dolar, Astra cuma 5,97 dolar.",
+   "pose": "present",
+   "stat": "50,2%",
+   "stat_label": "FrontierCode 2.0, tes ngoding agent"
+  },
+  {
+   "bars": [
+    {
+     "accent": true,
+     "label": "Fable 5.2",
+     "tag": "MENANG",
+     "value": 65.8
+    },
+    {
+     "label": "GPT-6.2 Astra",
+     "value": 62.1
+    }
+   ],
+   "kind": "beat",
+   "mascot": {
+    "bottom": 480,
+    "flip": true,
+    "side": "left",
+    "width": 160
+   },
+   "narration": "Di Terminal-Bench 4.1, Fable di depan, 65,8 lawan 62,1. Tapi selisihnya masih dalam margin error, jadi ini bukan kemenangan telak.",
+   "pose": "base",
+   "stat": "65,8%",
+   "stat_label": "Terminal-Bench 4.1, tugas terminal beneran"
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Fable 5.2 cuma <b>72,8%</b>",
+    "Fable habis <b>$60,05</b> per tugas"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "narration": "Giliran kerja panjang, Astra menang. Di Agents Last Exam, Astra 78,3 lawan 72,8, biayanya cuma 2,89 dolar per tugas lawan 60,05 dolar.",
+   "pose": "present",
+   "stat": "78,3%",
+   "stat_label": "Agents' Last Exam, kerja profesional panjang"
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Astra cuma <b>62,1</b>",
+    "cache read Fable <b>$0,20</b> lawan $0,40"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "narration": "Di indeks Artificial Analysis, Fable nomor satu, 64,6 lawan 62,1. Harga token sama, 8 dolar masuk, 40 keluar, cache read Fable setengah harga Astra.",
+   "pose": "base",
+   "stat": "64,6",
+   "stat_label": "Artificial Analysis Intelligence Index"
+  },
+  {
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "headline": [
+    "Kamu tim Fable 5.2",
+    "atau tim",
+    "Astra?"
+   ],
+   "kind": "close",
+   "mascot": {
+    "bottom": 620,
+    "side": "right",
+    "width": 180
+   },
+   "narration": "Kamu tim Fable 5.2 atau tim Astra? Follow Peka AI kalau kontennya kepakai.",
+   "pose": "wave",
+   "shortlink": "s.peka.ai.id/X9pHfo"
+  }
+ ],
+ "sources": [
+  "Cognition, FrontierCode 2.0 leaderboard (cognition.com/frontiercode, dibaca 11 Des 2026): Fable 5.2 50,2% ($17,73/tugas, xhigh, Claude Code) vs GPT-6.2 Astra 44,2% ($5,97/tugas, max, Codex)",
+  "Terminal-Bench 4.1 leaderboard (tbench.ai, dibaca 11 Des 2026): Fable 5.2 65,8% (+-2,8, max, Claude Code) vs GPT-6.2 Astra 62,1% (+-2,3, max, Codex); interval kepercayaan 95% keduanya tumpang tindih",
+  "OpenAI, Introducing GPT-6.2 Astra and Sol, 17 Nov 2026: Agents' Last Exam Astra 78,3% ($2,89/tugas, xhigh) vs Fable 5.2 72,8% ($60,05/tugas, max); AA Intelligence Index v5.0.1 Fable 64,6 vs Astra 62,1 (biaya per tugas $26,54 vs $4,00); harga Astra $8/$40, cache read $0,40; AA-3D Astra 1.318 Elo vs Fable 1.271",
+  "Anthropic, Introducing Claude Fable 5.2 and Claude Mythos 5.2, 9 Nov 2026: harga Fable 5.2 $8/$40, cache read $0,20, konteks 1 jt token; Terminal-Bench-Science 0.1 Fable 74,6% vs GPT-6 Astra 68,1%",
+  "Catatan: tabel Anthropic membandingkan Fable 5.2 lawan GPT-6 Astra (generasi lama), bukan GPT-6.2 Astra. Semua angka di atas angka vendor atau leaderboard vendor, belum ada reproduksi independen; effort dan harness beda antar benchmark, jadi jangan dibaca sebagai satu skor tunggal. Hasil Agents' Last Exam Fable 5.2 di leaderboard OpenAI tidak memasukkan sembilan tugas yang memakai model fallback."
+ ],
+ "theme": "navy-tech",
+ "title": "Bandingin Model: Claude Fable 5.2 vs GPT-6.2 Astra"
+}
