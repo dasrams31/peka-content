@@ -1,0 +1,14 @@
+{
+  "spec": "/home/hatch/workspace/peka-content/bandingin-model/out/2026-12-11-claude-fable-5-2-vs-gpt-6-2-astra/spec.json",
+  "theme": "navy-tech",
+  "title": "Bandingin Model: Claude Fable 5.2 vs GPT-6.2 Astra",
+  "link": "S.PEKA.AI.ID/X9pHfo",
+  "slides": [
+    "threads-carousel-01.png",
+    "threads-carousel-02.png",
+    "threads-carousel-03.png",
+    "threads-carousel-04.png",
+    "threads-carousel-05.png",
+    "threads-carousel-06.png"
+  ]
+}

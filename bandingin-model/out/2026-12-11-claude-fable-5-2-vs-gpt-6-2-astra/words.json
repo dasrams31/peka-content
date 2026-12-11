@@ -1,0 +1,973 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+15%",
+  "gap": 0.3,
+  "tail": 0.8,
+  "duration": 67.34,
+  "audio_duration": 66.54,
+  "words": [
+    {
+      "text": "Anthropic",
+      "start": 0.09675,
+      "end": 0.531541,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "sama",
+      "start": 0.531541,
+      "end": 0.781541,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "OpenAI",
+      "start": 0.781541,
+      "end": 1.118457,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "rilis",
+      "start": 1.118458,
+      "end": 1.390208,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "model",
+      "start": 1.390208,
+      "end": 1.629333,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "flagship",
+      "start": 1.629333,
+      "end": 2.020624,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "barengan",
+      "start": 2.020666,
+      "end": 2.314124,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "November",
+      "start": 2.314125,
+      "end": 2.618458,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "kemarin.",
+      "start": 2.618458,
+      "end": 3.118458,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Fable",
+      "start": 3.847833,
+      "end": 4.097833,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "5.2",
+      "start": 4.097833,
+      "end": 4.619541,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "lawan",
+      "start": 4.619583,
+      "end": 4.858708,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "GPT",
+      "start": 4.858708,
+      "end": 5.184791,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "6.2",
+      "start": 5.184791,
+      "end": 5.7717489,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "Astra,",
+      "start": 5.77175,
+      "end": 6.25,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "dan",
+      "start": 6.47825,
+      "end": 6.695625,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "di",
+      "start": 6.695666,
+      "end": 6.760874,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "coding,",
+      "start": 6.760875,
+      "end": 7.195666,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Fable",
+      "start": 7.434791,
+      "end": 7.695666,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "menang",
+      "start": 7.695666,
+      "end": 7.902166,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "50,2",
+      "start": 7.902166,
+      "end": 8.5434569,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "lawan",
+      "start": 8.543458,
+      "end": 8.771708,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "44,2.",
+      "start": 8.77175,
+      "end": 9.847833,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Di",
+      "start": 10.988333,
+      "end": 11.129624,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "FrontierCode",
+      "start": 11.129666,
+      "end": 11.629666,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "2.0,",
+      "start": 11.629666,
+      "end": 12.325291,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "tes",
+      "start": 12.553583,
+      "end": 12.770958,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "ngoding",
+      "start": 12.770958,
+      "end": 12.977458,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "agent,",
+      "start": 12.977458,
+      "end": 13.444833000000001,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "Fable",
+      "start": 13.651375,
+      "end": 13.923125,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "5.2",
+      "start": 13.923125,
+      "end": 14.477457000000001,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "cetak",
+      "start": 14.477458,
+      "end": 14.749208,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "50,2",
+      "start": 14.749208,
+      "end": 15.444832000000002,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "persen.",
+      "start": 15.444875,
+      "end": 15.944875,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Astra",
+      "start": 16.669875,
+      "end": 16.974208,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "44,2",
+      "start": 16.974208,
+      "end": 17.887249,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "persen.",
+      "start": 17.88725,
+      "end": 18.409,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Tapi",
+      "start": 19.144875,
+      "end": 19.340541,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "per",
+      "start": 19.340541,
+      "end": 19.438332000000003,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "tugas,",
+      "start": 19.438333,
+      "end": 19.949208,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Fable",
+      "start": 20.15575,
+      "end": 20.427458,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "habis",
+      "start": 20.427458,
+      "end": 20.655708,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "17,73",
+      "start": 20.65575,
+      "end": 21.655749,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "dolar,",
+      "start": 21.65575,
+      "end": 22.068791,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Astra",
+      "start": 22.318791,
+      "end": 22.623124,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "cuma",
+      "start": 22.623125,
+      "end": 22.807916,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "5,97",
+      "start": 22.807916,
+      "end": 23.710083,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "dolar.",
+      "start": 23.710083,
+      "end": 24.133999000000003,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "Di",
+      "start": 25.280333000000002,
+      "end": 25.421624,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "Terminal-Bench",
+      "start": 25.421666000000002,
+      "end": 25.975999,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "4.1,",
+      "start": 25.976000000000003,
+      "end": 26.856416000000003,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "Fable",
+      "start": 27.095583,
+      "end": 27.399916,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "di",
+      "start": 27.399916,
+      "end": 27.475999,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "depan,",
+      "start": 27.476000000000003,
+      "end": 27.878166,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "65,8",
+      "start": 28.128166,
+      "end": 29.095583,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "lawan",
+      "start": 29.095583,
+      "end": 29.345583,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "62,1.",
+      "start": 29.345583,
+      "end": 30.486874,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "Tapi",
+      "start": 31.219458000000003,
+      "end": 31.425999,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "jujur",
+      "start": 31.426000000000002,
+      "end": 31.665125000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "aja,",
+      "start": 31.665125000000003,
+      "end": 32.1325,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "selisihnya",
+      "start": 32.382541,
+      "end": 32.860791,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "masih",
+      "start": 32.860791,
+      "end": 33.089041,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "dalam",
+      "start": 33.089041,
+      "end": 33.273832,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "margin",
+      "start": 33.273833,
+      "end": 33.458624,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "error,",
+      "start": 33.458625,
+      "end": 33.882541,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "jadi",
+      "start": 34.089041,
+      "end": 34.339041,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "ini",
+      "start": 34.339041,
+      "end": 34.523832,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "bukan",
+      "start": 34.523833,
+      "end": 34.773833,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "kemenangan",
+      "start": 34.773833,
+      "end": 35.099916,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "telak.",
+      "start": 35.099916,
+      "end": 35.469499,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "Giliran",
+      "start": 36.61275,
+      "end": 36.982291,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "kerja",
+      "start": 36.982291,
+      "end": 37.221416,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "panjang,",
+      "start": 37.221416,
+      "end": 37.732291,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "Astra",
+      "start": 37.982291,
+      "end": 38.297498999999995,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "balik",
+      "start": 38.297540999999995,
+      "end": 38.514916,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "menang.",
+      "start": 38.514916,
+      "end": 38.927957,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "Di",
+      "start": 39.657291,
+      "end": 39.798581999999996,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Agents",
+      "start": 39.798625,
+      "end": 40.135583,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Last",
+      "start": 40.135583,
+      "end": 40.298624,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Exam,",
+      "start": 40.298625,
+      "end": 40.766,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Astra",
+      "start": 41.016,
+      "end": 41.298625,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "78,3",
+      "start": 41.298625,
+      "end": 42.3094579,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "lawan",
+      "start": 42.309458,
+      "end": 42.548583,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "72,8,",
+      "start": 42.548625,
+      "end": 43.711625,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "dan",
+      "start": 43.972541,
+      "end": 44.168166,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "biayanya",
+      "start": 44.168166,
+      "end": 44.526874,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "cuma",
+      "start": 44.526875,
+      "end": 44.733374999999995,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "2,89",
+      "start": 44.733374999999995,
+      "end": 45.613833,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "dolar",
+      "start": 45.613833,
+      "end": 45.831208,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "per",
+      "start": 45.831208,
+      "end": 45.929041,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "tugas",
+      "start": 45.929041,
+      "end": 46.244248999999996,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "lawan",
+      "start": 46.244249999999994,
+      "end": 46.4725,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "60,05",
+      "start": 46.472541,
+      "end": 47.352956999999996,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "dolar.",
+      "start": 47.352958,
+      "end": 47.776874,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "Di",
+      "start": 48.92033299999999,
+      "end": 49.039916,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "indeks",
+      "start": 49.039916,
+      "end": 49.311665999999995,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "Artificial",
+      "start": 49.311665999999995,
+      "end": 49.757290999999995,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "Analysis,",
+      "start": 49.757290999999995,
+      "end": 50.344249,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "Fable",
+      "start": 50.572540999999994,
+      "end": 50.855123999999996,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "nomor",
+      "start": 50.855124999999994,
+      "end": 51.02904099999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "satu,",
+      "start": 51.02904099999999,
+      "end": 51.507290999999995,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "64,6",
+      "start": 51.746415999999996,
+      "end": 52.692083,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "lawan",
+      "start": 52.692083,
+      "end": 52.92033299999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "62,1.",
+      "start": 52.92033299999999,
+      "end": 54.072540999999994,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "Harga",
+      "start": 54.805125,
+      "end": 55.076874999999994,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "token",
+      "start": 55.076874999999994,
+      "end": 55.29425,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "sama,",
+      "start": 55.29425,
+      "end": 55.761624999999995,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "8",
+      "start": 55.989915999999994,
+      "end": 56.315999,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "dolar",
+      "start": 56.315999999999995,
+      "end": 56.489915999999994,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "masuk,",
+      "start": 56.489915999999994,
+      "end": 56.859499,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "40",
+      "start": 57.076874999999994,
+      "end": 57.43554099999999,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "dolar",
+      "start": 57.435582999999994,
+      "end": 57.620332999999995,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "keluar,",
+      "start": 57.620332999999995,
+      "end": 58.04424899999999,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "cache",
+      "start": 58.29424999999999,
+      "end": 58.555125,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "read",
+      "start": 58.555125,
+      "end": 58.707291,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "Fable",
+      "start": 58.707291,
+      "end": 59.022498999999996,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "setengah",
+      "start": 59.022541,
+      "end": 59.315999,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "harga",
+      "start": 59.315999999999995,
+      "end": 59.555125,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "Astra.",
+      "start": 59.555125,
+      "end": 60.00079099999999,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "Kamu",
+      "start": 61.14075,
+      "end": 61.39075,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "tim",
+      "start": 61.39075,
+      "end": 61.553791,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "Fable",
+      "start": 61.553791,
+      "end": 61.814665999999995,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "5.2",
+      "start": 61.814665999999995,
+      "end": 62.434208,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "atau",
+      "start": 62.434208,
+      "end": 62.618998999999995,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "tim",
+      "start": 62.619,
+      "end": 62.760290999999995,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "Astra?",
+      "start": 62.760290999999995,
+      "end": 63.195082,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "Follow",
+      "start": 63.918457999999994,
+      "end": 64.255416,
+      "scene": 5,
+      "line": 22
+    },
+    {
+      "text": "Peka",
+      "start": 64.255416,
+      "end": 64.494541,
+      "scene": 5,
+      "line": 22
+    },
+    {
+      "text": "AI",
+      "start": 64.494541,
+      "end": 64.744541,
+      "scene": 5,
+      "line": 22
+    },
+    {
+      "text": "kalau",
+      "start": 64.744541,
+      "end": 64.929332,
+      "scene": 5,
+      "line": 22
+    },
+    {
+      "text": "kontennya",
+      "start": 64.929333,
+      "end": 65.277166,
+      "scene": 5,
+      "line": 22
+    },
+    {
+      "text": "kepakai.",
+      "start": 65.277166,
+      "end": 65.80979099999999,
+      "scene": 5,
+      "line": 22
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.09675,
+      "end": 10.584,
+      "first_word": 0.09675,
+      "last_word_end": 9.847833
+    },
+    {
+      "start": 10.988333,
+      "end": 24.876,
+      "first_word": 10.988333,
+      "last_word_end": 24.133999000000003
+    },
+    {
+      "start": 25.280333000000002,
+      "end": 36.216,
+      "first_word": 25.280333000000002,
+      "last_word_end": 35.469499
+    },
+    {
+      "start": 36.61275,
+      "end": 48.516,
+      "first_word": 36.61275,
+      "last_word_end": 47.776874
+    },
+    {
+      "start": 48.92033299999999,
+      "end": 60.744,
+      "first_word": 48.92033299999999,
+      "last_word_end": 60.00079099999999
+    },
+    {
+      "start": 61.14075,
+      "end": 66.53999999999999,
+      "first_word": 61.14075,
+      "last_word_end": 65.80979099999999
+    }
+  ],
+  "word_count": 132
+}

@@ -1,0 +1,1 @@
+Tambahan angka dari sumber yang sama: di Terminal-Bench-Science 0.1, Fable 5.2 cetak 74,6 persen di tabel Anthropic. OpenAI bilang Astra naik 9 poin dari pendahulunya di tes yang sama. Dan di AA-3D, Astra malah nomor satu, 1.318 Elo lawan 1.271. Catatan jujur: tiap benchmark pakai harness dan effort beda, jadi jangan dibaca sebagai satu skor tunggal.

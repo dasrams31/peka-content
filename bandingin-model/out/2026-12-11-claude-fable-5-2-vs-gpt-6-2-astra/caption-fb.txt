@@ -1,0 +1,8 @@
+50,2% lawan 44,2%. Itu skor FrontierCode 2.0, Fable 5.2 lawan GPT-6.2 Astra.
+Fable 5.2: 50,2% FrontierCode 2.0, 65,8% Terminal-Bench 4.1, 64,6 AA Index, $17,73 per tugas
+GPT-6.2 Astra: 44,2% FrontierCode 2.0, 62,1% Terminal-Bench 4.1, 62,1 AA Index, $5,97 per tugas
+Verdict jujur: pilih Fable 5.2 buat coding agent berat, dia nomor satu di semua tes coding. Pilih Astra buat kerja profesional panjang, di Agents Last Exam dia menang 78,3 lawan 72,8 dan biayanya cuma $2,89 per tugas lawan $60,05. Harga tokennya sama, $8 masuk dan $40 keluar.
+Linknya ada di akhir video.
+Kamu tim Fable 5.2 atau tim Astra?
+Share ke teman yang lagi butuh bandingin model AI.
+Music: <TRACK> by Kevin MacLeod
