@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-11
+
+- TOP (n=25): day-counter 0%, question 12%, story 12%, hashtags avg 1.6, words avg 30.
+- REST (n=78): day-counter 5%, question 17%, story 13%, hashtags avg 2.0, words avg 27.
+- Top posts today:
+  - #AI @faisalaliabdullah (22690 likes): GAES,DEMI ALLAH BANYAK PENIPU DI THREADS.
+  - #Mahasiswa @hobbybejalan (11387 likes): GUYS, MASIH HANGAT KAN VIDEO WOWO.  YANG BAHAS UNTUK APA SAUDARA JADI SARJANA‼️   DI KAMPUS UKRI, DAN AKU UDAH NGULIK TE
+  - #Kuliah @diwnery (4273 likes): semester 7 itu pilihannya cuman satu :  1. pergi ke cafe dan berprogress 2. tidak pergi ke cafe dan tidak berprogress 3.
+  - #Mahasiswa @nurazhuu (3507 likes): Masya Allah, Alhamdulillah, terima kasih banyak @ipbofficial ipbprestasi 💙✨ *berat banget bawa 900 juta  #mahasiswa #ipb
+  - #Belajar @adelaaa.rd (2237 likes): 5 cara memperluas wawasan tanpa harus kuliah lagi: 1. Baca buku dari bidang yang berbeda. 2. Tonton dokumenter sejarah d
+
 ## 2026-12-10
 
 - TOP (n=22): day-counter 0%, question 14%, story 9%, hashtags avg 1.8, words avg 32.
@@ -144,14 +155,3 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
   - #Kuliah @movien1028 (1882 likes): sbg seorang fresh graduate, ternyata lebih cape cari kerja dibanding kuliah. padahal niatnya mulia ingin memperbaiki eko
   - #Mahasiswa @nike_endars (830 likes): Halo rekan-rekan Mahasiswa UT,   Belakangan ini aku lihat banyak banget utasan teman-teman Mahasiswa UT yang resah soal 
   - #AI @oktaviandev (708 likes): Kali ini dari jalur resmi tokopedia yang kasih gemini AI plus 1th
-
-## 2026-11-20
-
-- TOP (n=24): day-counter 4%, question 21%, story 29%, hashtags avg 1.2, words avg 38.
-- REST (n=73): day-counter 7%, question 38%, story 23%, hashtags avg 1.5, words avg 40.
-- Top posts today:
-  - #Kuliah @fridahasel (11389 likes): JURUSAN KULIAH yg paling WORTH IT & PENGHASILANNYA BESAR SAAT INI APA SIH GUYS ?
-  - #AI @notdeadlysins (3445 likes): DAY 1: Mecut AI
-  - #Kuliah @movien1028 (1882 likes): sbg seorang fresh graduate, ternyata lebih cape cari kerja dibanding kuliah. padahal niatnya mulia ingin memperbaiki eko
-  - #Mahasiswa @nike_endars (830 likes): Halo rekan-rekan Mahasiswa UT,   Belakangan ini aku lihat banyak banget utasan teman-teman Mahasiswa UT yang resah soal 
-  - #AI @manamjuwastore (795 likes): Barusan gue kelar nonton tutorial dari channel BBU - Belajar Bareng Untung soal trik bikin video motion graphics panjang
