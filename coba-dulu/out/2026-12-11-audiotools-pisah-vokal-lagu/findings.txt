@@ -1,0 +1,75 @@
+Coba Dulu #08 — AudioTools.dev: pisah vokal lagu jadi karaoke + acapella, gratis
+Tanggal trial: 2026-12-11. Status: TRIAL SELESAI, hasil nyata terverifikasi, siap blog.
+MODE LIBUR (26-29 Nov, perintah user): blog-only. IG/Threads/FB/TikTok DILEWATI, bukan ditunda.
+
+TOOL
+- AudioTools.dev Vocal Remover (https://audiotools.dev/vocal-remover/):
+  pisah vokal lagu jadi dua trek (karaoke/instrumental + acapella/vokal).
+  Model SCNet open source, jalan di browser pakai ONNX Runtime Web.
+  Lagu TIDAK di-upload ke server, proses lokal di browser.
+  Gratis, tanpa akun, tanpa kartu, tanpa batas jumlah lagu.
+  Diverifikasi 11 Des 2026 lewat trial langsung di browser.
+
+PERGANTIAN TOOL (jujur, wajib dipertahankan di blog)
+- Rencana awal: VocalRemover.org (bank topik). GAGAL dicoba: situsnya
+  ketahan Cloudflare Turnstile di browser ini, 4x percobaan (Ray ID
+  a683a38c7b69be62, a683a1acd8f9be62, a683a4cbf868be62, a683a5cc1d83be62),
+  checkbox "Verify you are human" tidak pernah lolos. File uji tidak
+  pernah ter-upload. VocalRemover.org TIDAK diklaim berhasil di edisi ini.
+- Pengganti: AudioTools.dev (tugas sama, pisah vokal lagu), ditemukan
+  lewat pencarian, dicoba beneran sampai dua file hasil terunduh.
+- Media.io vocal remover ditolak karena minta daftar ("Free credits on
+  signup/login"), tidak memenuhi syarat tanpa daftar.
+
+FILE UJI (buatan sendiri, biar hasilnya bisa diukur)
+- Suara: narasi Bahasa Indonesia 31 kata (trial/script.txt), dibacakan
+  Edge TTS id-ID-ArdiNeural, diulang 2x jadi 62 kata.
+- Musik: Carefree by Kevin MacLeod (CC-BY, instrumental), volume 0.9.
+- Mix: lagu-test.mp3, 25,8 detik, 103.533 byte.
+- Alasan file buatan: isi vokalnya diketahui persis, jadi kebersihan
+  pemisahan bisa diukur pakai transkrip, bukan cuma "kedengarannya bersih".
+
+HASIL NYATA (terukur, bukan karangan)
+- Upload: file 0:26 langsung kebaca halaman, tanpa antrean, tanpa login.
+- Proses: klik "Remove vocals" 18:19 WIB, hasil siap sekitar 49 detik
+  kemudian (unduh model Fast SCNet 13 MB + pemisahan, satu progress bar,
+  tidak bisa dipisah waktunya).
+- Output: dua file, masing-masing 25,8 detik, 619.571 byte (MP3 192 kbps):
+  hasil-instrumental.mp3 (karaoke, musik saja) + hasil-vocals.mp3
+  (acapella, vokal saja).
+- Verifikasi vokal: trek vokal ditranskrip pakai Whisper base lokal,
+  56 kata kebaca, dua pengulangan kalimat naskah dikenali ("lagu
+  percobaan buat coba dulu", "nyanyi pelan di atas musik", "vokalnya
+  bisa dipisah bersih atau tidak", "karaokean di rumah jadi gampang").
+  Suara selamat utuh dari pemisahan.
+- Verifikasi instrumental: trek karaoke ditranskrip Whisper yang sama,
+  hasilnya cuma "aa ah ah ah ah ah ah", TIDAK ADA satu kata pun yang
+  kebaca. Vokal praktis hilang dari musik.
+- Volume: vokal mean -18,8 dB (max -4,8 dB); instrumental mean -23,2 dB
+  (max -7,3 dB). Keduanya file beneran berisi audio, bukan sunyi.
+
+BATASAN JUJUR (buat blog)
+- Bukan 100 persen bersih: instrumental masih menyimpan sisa vokal samar
+  (Whisper dengar "ah ah"), sesuai catatan situsnya: SCNet biasanya
+  menyisakan jejak suara di nada keras. Skor situs: SDR vokal 9,9 (Fast)
+  vs 11,0 (Cleaner).
+- Dua kualitas: Fast (SCNet 13 MB, default) vs Cleaner (SCNet-large
+  45 MB, lebih bersih, 3-4x lebih lama, butuh RAM 8 GB ke atas).
+- HP: lagu di atas sekitar 8 menit bisa kehabisan memori.
+- Model 13 MB diunduh sekali saat pertama pakai, jadi butuh internet
+  di awal; sesudahnya model tersimpan di browser.
+- Hasil tergantung mix lagunya: vokal yang frekuensinya nempel sama
+  instrumen lebih susah dipisah bersih.
+- Output MP3 192 kbps atau WAV; ada juga mix latihan (level vokal
+  bisa diatur + kunci nada +-4 semitone).
+- Lagu berhak cipta tetap milik pemiliknya: hasil pisahan buat latihan
+  dan karaoke pribadi, bukan buat dirilis ulang tanpa izin.
+
+LANGKAH PERTAMA (bahasa awam, tanpa perintah terminal — buat blog)
+- Buka Vocal Remover AudioTools.dev, drop satu lagu pendek, klik
+  Remove vocals, tunggu kurang dari semenit, dengarkan hasil karaokenya.
+- Kalau masih ada sisa suara samar, coba mode Cleaner.
+
+SHORTLINK (admin, user_id 1, terverifikasi 307)
+- Blog: s.peka.ai.id/trZbu1 -> https://blog.peka.ai.id/p/audiotools-pisah-vokal-lagu
+- Tool: s.peka.ai.id/Ri4u0T -> https://audiotools.dev/vocal-remover/

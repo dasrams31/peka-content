@@ -1,0 +1,35 @@
+COBA DULU #08 (2026-12-11) MODE LIBUR blog-only.
+Blog + channel tayang. IG / Threads / FB / TikTok DILEWATI (bukan ditunda ke 30 Nov).
+Reel TIDAK di-build, carousel sosial TIDAK di-posting, paket TikTok TIDAK disusun.
+Blog: https://blog.peka.ai.id/p/audiotools-pisah-vokal-lagu (200, cover 200)
+Channel: https://t.me/peka_aichannel/412 (type coba-dulu, OK message_id=412)
+Pasangan: AudioTools.dev, pisah vokal lagu jadi karaoke + acapella.
+
+GANTI TOOL (dicatat jujur di findings.txt + blog): rencana awal VocalRemover.org
+GAGAL dicoba, situs ketahan Cloudflare Turnstile 4x di browser (Ray ID
+a683a38c7b69be62, a683a1acd8f9be62, a683a4cbf868be62, a683a5cc1d83be62),
+file uji tidak pernah ter-upload. Pengganti AudioTools.dev dicoba beneran
+sampai dua file hasil terunduh. Media.io ditolak karena minta daftar.
+
+Coba beneran (semua diverifikasi langsung hari ini):
+- File uji buatan sendiri: narasi Indonesia 31 kata (Edge TTS ArdiNeural)
+  diulang 2x + musik Carefree Kevin MacLeod, 25,8 detik, 104 KB.
+- Proses: klik Remove vocals 18:19 WIB, hasil siap sekitar 49 detik
+  (unduh model Fast SCNet 13 MB + pemisahan, satu progress bar).
+- Hasil: dua file 25,8 detik, 619.571 byte (MP3 192 kbps).
+  Trek vokal: Whisper base transkrip 56 kata, dua pengulangan naskah
+  dikenali, suara selamat utuh. Trek karaoke: Whisper cuma dengar
+  "aa ah ah", tidak ada satu kata pun kebaca. Volume vokal mean -18,8 dB,
+  instrumental mean -23,2 dB.
+- Batasan gratis terverifikasi: tanpa akun, tanpa kartu, tanpa batas lagu;
+  model jalan di browser, lagu tidak di-upload; mode Cleaner SCNet-large
+  45 MB, HP lagu di atas 8 menit bisa kehabisan memori.
+Artikel blog 1063 kata (batas 800-1200), tanpa em-dash/en-dash, semua tautan shortlink admin.
+Kalimat penutup blog mengikuti preseden libur: "Visual edisi ini ada di sampul artikel ini."
+
+Shortlink admin (user_id 1, semua terverifikasi 307): blog trZbu1, tool Ri4u0T.
+
+CATATAN: Coba Dulu #06 Whisper tetap parkir menunggu kata user (reel IG
+sudah tayang telat 7 Des, sisanya belum). Edisi ini TIDAK menyentuh Whisper.
+Bank topik kini kosong kecuali VocalRemover.org yang terblokir; edisi
+berikutnya butuh riset tool baru ke topics.md.
