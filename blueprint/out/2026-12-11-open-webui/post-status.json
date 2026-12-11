@@ -1,0 +1,23 @@
+{
+  "edition": 4,
+  "episode": "BLUEPRINT edisi 04",
+  "repo": "open-webui/open-webui",
+  "shortlink": "https://s.peka.ai.id/5eLM8G",
+  "music": "Electrodoodle by Kevin MacLeod",
+  "status": "PARTIAL",
+  "threads": {
+    "status": "FAILED",
+    "detail": "publish timed out/failed and live profile-threads check found no new post; no blind retry, retry only from chat"
+  },
+  "instagram": {
+    "status": "PENDING"
+  },
+  "facebook": {
+    "status": "PENDING"
+  },
+  "tiktok": {
+    "status": "MANUAL_USER",
+    "caption": "caption-tiktok.txt",
+    "reel": "blueprint-reel.mp4"
+  }
+}
