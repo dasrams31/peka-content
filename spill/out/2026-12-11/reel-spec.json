@@ -1,0 +1,52 @@
+{
+  "agent": "HERMES",
+  "episode": 51,
+  "next": "OPENCODE",
+  "repos": [
+    {
+      "cocok": "Buat pengguna Hermes Agent yang mau jawaban agent-nya lebih analitis dan terstruktur tanpa nulis prompt panjang manual.",
+      "install": "npx skills add Cranot/super-hermes -g",
+      "name": "Cranot/super-hermes",
+      "penjelasan": "Skill yang ngajarin Hermes Agent nulis prompt analitisnya sendiri. Agent otomatis pakai pola prompt analitis tiap nerima tugas yang butuh penalaran, hasilnya jawaban lebih terstruktur.",
+      "shortlink": "https://s.peka.ai.id/90qM5S",
+      "stars": "525",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-11/shots/Cranot-super-hermes.png"
+    },
+    {
+      "cocok": "Buat pengguna Hermes Agent yang mau mantau dan ngendaliin agent-nya lewat dashboard web, bukan cuma terminal.",
+      "install": "npx skills add JPeetz/Hermes-Studio -g",
+      "name": "JPeetz/Hermes-Studio",
+      "penjelasan": "Dashboard web buat Hermes Agent: chat, memori, skill, terminal, dan approval, semua dari satu layar. Self-hosted, jadi datanya tetap di mesin kamu sendiri.",
+      "shortlink": "https://s.peka.ai.id/6plAdh",
+      "stars": "434",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-11/shots/JPeetz-Hermes-Studio.png"
+    },
+    {
+      "cocok": "Buat pengguna Hermes Agent yang mau bagi kerjaan besar ke beberapa agent sekaligus dalam satu alur.",
+      "install": "npx skills add witt3rd/oh-my-hermes -g",
+      "name": "witt3rd/oh-my-hermes",
+      "penjelasan": "Skill orkestrasi multi-agent buat Hermes Agent, dibangun ulang khusus buat primitif Hermes. Bagi tugas besar jadi peran kecil, biarin agent-agent itu saling lempar hasil.",
+      "shortlink": "https://s.peka.ai.id/ANDAmY",
+      "stars": "412",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-11/shots/witt3rd-oh-my-hermes.png"
+    },
+    {
+      "cocok": "Buat pengguna Hermes Agent yang pengin agent-nya belajar dan nambah skill sendiri dari pengalaman.",
+      "install": "pip install wikiskill",
+      "name": "ashutoshsinghpr7/wikiskill",
+      "penjelasan": "Skill self-evolving buat Hermes Agent yang belajar dari wiki pengetahuannya sendiri. Tiap tugas yang selesai didokumentasikan, skill baru diuji dulu sebelum dipakai beneran.",
+      "shortlink": "https://s.peka.ai.id/OPAhdH",
+      "stars": "297",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-11/shots/ashutoshsinghpr7-wikiskill.png"
+    },
+    {
+      "cocok": "Buat pengguna Hermes Agent yang mau bikin bot spesialis baru dengan cepat tanpa nulis konfigurasi dari nol.",
+      "install": "npx skills add techjanitor/botmaker -g",
+      "name": "techjanitor/botmaker",
+      "penjelasan": "Skill plus SOUL buat Hermes Agent yang tugasnya bikin bot spesialis lain. Bilang mau bot buat peran apa, agent-nya yang nyusun persona dan cara kerja bot barunya.",
+      "shortlink": "https://s.peka.ai.id/hKSjEb",
+      "stars": "292",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-11/shots/techjanitor-botmaker.png"
+    }
+  ]
+}
