@@ -7,7 +7,8 @@
   "status": "PARTIAL",
   "threads": {
     "status": "FAILED",
-    "detail": "publish timed out/failed and live profile-threads check found no new post; no blind retry, retry only from chat"
+    "detail": "Threads publish-post timed out at the 600 s approval gate (run 13:13-13:23 WIB, service restarted as the run ended) and the script's live profile-threads check found no new post. Independent re-check 13:25 WIB (profile-threads, first 10) also 0 matches for the hook text: carousel truly NOT live. No blind retry per body step 7; retry only from chat where the approval card surfaces. post-done.txt has no markers, so a chat re-run of post_blueprint04.py starts cleanly at Threads.",
+    "reverified_live": "2026-12-11 13:25 WIB, profile-threads first 10, 0 matches"
   },
   "instagram": {
     "status": "PENDING"
