@@ -1,0 +1,3 @@
+Hermes Agent kamu masih cuma jalan di terminal? Edisi #51 ini isinya 5 skill Hermes Agent paling kepakai: Hermes-Studio yang ngasih dashboard web buat chat, memori, skill, terminal, dan approval; super-hermes yang ngajarin agent nulis prompt analitis sendiri; oh-my-hermes buat orkestrasi multi-agent; wikiskill yang bikin skill agent berkembang sendiri; sampai botmaker yang bikin bot spesialis baru.
+Paling kepakai: Hermes-Studio. Langkah pertama: pasang Hermes-Studio, buka dashboard di browser, chat sama agent kamu dari situ.
+Link tiap repo ada di slide-nya masing-masing. Repo mana yang mau kamu coba duluan? Share ke teman yang lagi butuh skill AI.

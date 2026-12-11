@@ -1,0 +1,1 @@
+SPILL REPO #51: SKILL HERMES. Hermes Agent kamu masih cuma jalan di terminal? Hermes-Studio, dashboard web 434 star, nyatuin chat, memori, skill, terminal, dan approval dalam satu layar. Paling kepakai: pasang Hermes-Studio, buka dashboard di browser, chat sama agent kamu dari situ. Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. #AI
