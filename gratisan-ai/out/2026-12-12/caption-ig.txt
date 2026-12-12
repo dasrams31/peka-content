@@ -1,0 +1,20 @@
+Agent ngoding AWS gratis setahun buat mahasiswa.
+
+Kiro Students kasih 1.000 kredit per bulan selama 1 tahun penuh. Model premium ikut kebuka, bisa dipakai di IDE, CLI, sama Kiro Web. Tanpa kartu kredit, tanpa timer trial.
+
+Syaratnya jujur aja nggak buat semua orang: umur 18 tahun ke atas dan kampusmu harus masuk daftar resmi Kiro. Di Indonesia, yang pertama masuk itu BINUS University. Kampus lain belum tentu bisa klaim sekarang.
+
+Langkah pertama: login Kiro pakai akun apa aja, buka Settings, masuk bagian Students, pilih kampusmu, terus verifikasi lewat SheerID pakai email kampus. Kreditnya langsung masuk begitu verifikasi lolos.
+
+Yang sering bikin mentok: kampus belum masuk daftar, atau data verifikasi nggak sama persis sama data kampus. Verifikasinya cuma bisa sekali, jadi cek nama dan tanggal lahir sebelum submit. Kalau kampusmu belum ada, isi form request kampus di halaman resminya.
+
+Catatan jujur: kredit 1.000 per bulan itu nggak numpuk ke bulan berikutnya, dan di plan ini nggak bisa beli kredit tambahan. Habis setahun, akunmu turun sendiri ke free tier, nggak ada tagihan otomatis karena dari awal nggak pakai kartu.
+
+Save dulu biar nggak hilang, caranya gampang lupa.
+
+Link klaimnya ada di akhir video.
+
+Kampusmu udah masuk daftar atau belum ada namanya?
+
+#fyp #mahasiswa #kuliah #kiro #aws #ngoding #gratisan #belajar #ai #pekaai
+Music: Sneaky Snitch by Kevin MacLeod
