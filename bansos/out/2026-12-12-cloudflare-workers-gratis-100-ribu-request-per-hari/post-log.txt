@@ -1,0 +1,9 @@
+threads: https://www.threads.com/@peka.ai.id/post/Dg2Yvdik8lI
+instagram media: 18121431245141281
+instagram: https://www.instagram.com/reel/Dg2ZWtWOtkq/
+facebook: GAGAL timeout 120 dtk (gate, tanpa retry)
+shortlink: https://s.peka.ai.id/vcveyD
+blog: https://blog.peka.ai.id/p/cloudflare-workers-gratis-100-ribu-request-per-hari
+archive: https://bansos.peka.ai.id/bansos/cloudflare-workers-gratis-100-ribu-request-per-hari
+musik: Aitech by Kevin MacLeod (lane cyberpunk)
+catatan: post_bansos.py terputus restart service sesudah Threads tayang; IG/blog/logs dilanjutkan manual tanpa mengulang Threads
