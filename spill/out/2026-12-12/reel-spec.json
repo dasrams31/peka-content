@@ -1,0 +1,52 @@
+{
+  "agent": "OPENCODE",
+  "episode": 52,
+  "next": "ANTIGRAVITY",
+  "repos": [
+    {
+      "name": "agent-sh/agentsys",
+      "stars": "1RB",
+      "install": "/plugin install foreman@agentsys",
+      "penjelasan": "AI nulis kode, repo ini ngurus sisanya: 24 plugin, 49 agent, 44 skill buat OpenCode dan agent lain. Satu paket siap pakai, nggak perlu nyusun dari nol.",
+      "cocok": "Buat pengguna OpenCode yang mau paket plugin, agent, dan skill siap pakai tanpa nyusun dari nol.",
+      "shortlink": "https://s.peka.ai.id/RzOCwS",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-12/shots/agent-sh-agentsys.png"
+    },
+    {
+      "name": "mohak34/opencode-notifier",
+      "stars": "871",
+      "install": "npx skills add mohak34/opencode-notifier -g",
+      "penjelasan": "Plugin yang ngirim notif desktop plus suara pas OpenCode butuh izin, selesai, atau error. Tugas panjang jalan, kamu pindah kerjaan lain dengan tenang.",
+      "cocok": "Buat pengguna OpenCode yang sering ninggalin agent jalan lama dan nggak mau kelewatan momen izin atau selesai.",
+      "shortlink": "https://s.peka.ai.id/ihePoF",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-12/shots/mohak34-opencode-notifier.png"
+    },
+    {
+      "name": "ianjwhite99/opencode-with-claude",
+      "stars": "634",
+      "install": "npm install -g opencode-with-claude",
+      "penjelasan": "Pakai langganan Claude Pro atau Max yang sudah kamu bayar, langsung di OpenCode lewat Meridian. Tetap di tool favorit, tanpa pindah-pindah.",
+      "cocok": "Buat pengguna OpenCode yang sudah langganan Claude Pro atau Max dan mau memakainya di OpenCode.",
+      "shortlink": "https://s.peka.ai.id/467kl2",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-12/shots/ianjwhite99-opencode-with-claude.png"
+    },
+    {
+      "name": "shekohex/opencode-pty",
+      "stars": "618",
+      "install": "npx skills add shekohex/opencode-pty -g",
+      "penjelasan": "Agent bisa jalanin proses background, ngirim input, dan baca output dengan filter regex. Server lokal dan proses interaktif nggak perlu terminal terpisah.",
+      "cocok": "Buat pengguna OpenCode yang sering jalanin server lokal atau proses background yang butuh input di tengah jalan.",
+      "shortlink": "https://s.peka.ai.id/59aRr4",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-12/shots/shekohex-opencode-pty.png"
+    },
+    {
+      "name": "ZaxbyHub/opencode-swarm",
+      "stars": "558",
+      "install": "npx skills add ZaxbyHub/opencode-swarm -g",
+      "penjelasan": "Swarm hub-and-spoke dengan agent arsitek di tengah. Ada yang merancang, konsultasi ahli, nulis kode, dan QA review hasil akhirnya.",
+      "cocok": "Buat pengguna OpenCode yang mau bagi tugas besar ke beberapa agent dengan peran arsitek, ahli, dan QA.",
+      "shortlink": "https://s.peka.ai.id/Tqg3xV",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-12/shots/ZaxbyHub-opencode-swarm.png"
+    }
+  ]
+}

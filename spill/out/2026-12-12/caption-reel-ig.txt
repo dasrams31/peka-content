@@ -1,0 +1,5 @@
+OpenCode kamu berhenti nunggu izin tapi kamu nggak tahu? opencode-notifier, 871 star, ngirim notif desktop plus suara pas agent butuh izin, selesai, atau error.
+Paling kepakai: pasang notifier-nya, jalanin tugas panjang, lalu pindah kerjaan lain sampe notif muncul.
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di videonya masing-masing.
+Music: Mechanolith by Kevin MacLeod
+#AI #OpenCode #GitHub #Coding #AIAgent #SkillAI #Plugin
