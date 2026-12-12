@@ -7,3 +7,4 @@ blog: https://blog.peka.ai.id/p/cloudflare-workers-gratis-100-ribu-request-per-h
 archive: https://bansos.peka.ai.id/bansos/cloudflare-workers-gratis-100-ribu-request-per-hari
 musik: Aitech by Kevin MacLeod (lane cyberpunk)
 catatan: post_bansos.py terputus restart service sesudah Threads tayang; IG/blog/logs dilanjutkan manual tanpa mengulang Threads
+channel: https://t.me/peka_aichannel/419
