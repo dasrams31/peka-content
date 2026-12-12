@@ -1,0 +1,6 @@
+API kamu bisa online gratis, tanpa sewa server.
+Cloudflare Workers: 100 ribu request per hari, sampai 100 Worker, kuota reset tiap hari. Buat bot, API kecil, sampai web tugas, ini cukup banget.
+Langkah pertama: buka link di slide terakhir, daftar, lalu bikin Worker pertamamu dari dashboard.
+Jujur: CPU cuma 10 ms per request, jadi proses berat bisa mentok. Lewat kuota kena Error 1027.
+Linknya ada di slide terakhir.
+Kamu mau deploy apa dulu: API, bot, atau web kecil? #AI

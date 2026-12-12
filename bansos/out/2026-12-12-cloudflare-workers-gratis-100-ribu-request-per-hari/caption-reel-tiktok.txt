@@ -1,0 +1,2 @@
+API online gratis tanpa sewa server. Cloudflare Workers kasih 100 ribu request per hari, sampai 100 Worker. Save dulu biar nggak hilang pas mau deploy.
+Jujur: CPU cuma 10 ms per request, proses berat bisa mentok. Kamu mau deploy apa dulu: API, bot, atau web kecil? Link klaimnya ada di akhir video. Music: Aitech by Kevin MacLeod #fyp #AI #Cloudflare #Developer #BansosAI

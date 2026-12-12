@@ -1,0 +1,2 @@
+API online gratis tanpa sewa server. Cloudflare Workers: 100 ribu request per hari, sampai 100 Worker, kuota reset tiap hari. Langkah pertama: buka link di akhir video, daftar, bikin Worker dari dashboard.
+Jujur: CPU cuma 10 ms per request, proses berat bisa mentok. Share ke teman yang lagi butuh tempat deploy gratis. Kamu mau deploy apa dulu: API, bot, atau web kecil? Linknya ada di akhir video. Music: Aitech by Kevin MacLeod
