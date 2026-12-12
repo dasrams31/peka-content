@@ -1,0 +1,100 @@
+GPT-6.3 Astra special edition (2026-12-12) - build log
+========================================================
+
+FACT SOURCE (parent-verified, used as the single source of truth):
+- Official OpenAI announcement 11 Dec 2026:
+  https://community.openai.com/t/introducing-gpt-6-3-astra-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732
+- Artificial Analysis article 11 Dec 2026 (independent):
+  artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
+- No other numbers were added anywhere in the package. Context window
+  figure skipped (not in official text). AA Terminal-Bench-Science 83%
+  used only in blog with AA attribution, never mixed into OpenAI charts.
+  Exact TB 4.1 dollar costs ($4.40/$49.98/$5.82) only in blog, attributed
+  to press figures from the OpenAI table; visuals use the official
+  one-tenth wording.
+
+SHORTLINK (created first, before visuals):
+- code=wOulHb, shortlink=https://s.peka.ai.id/wOulHb
+- target=https://community.openai.com/t/introducing-gpt-6-3-astra-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732
+- admin user_id 1, ip_hash 12ca17b49af2289436f303e0166030a2, direct DB insert
+  via make_shortlink.py (adapted from GPT-6.2 edition)
+- curl -I: 307 -> exact target (verified at creation and again at the end)
+
+CAROUSEL (gpt63_design.py, adapted from gpt62_design.py):
+- 6 slides 4096x4096, dark benchmark-lab theme, Peka yellow #FFD60A accent,
+  no theme name printed. Max 2 bar charts per slide (slides 3 and 4).
+- Programmatic bbox-collision check (check_boxes) passed on every slide,
+  plus panel-overflow asserts on slide 5.
+- QA defects found and fixed before delivery: slide 1 cover paragraph
+  (3 lines) overlapped the stat cards, shortened to 2 lines; slide 5
+  features panel third bullet overflowed into the honest-notes panel,
+  bullet shortened and panel heights adjusted. Re-rendered and re-read.
+- Visual QA: all 6 slides read at 768px preview; full-res zoom crops
+  checked on slide 3 bars and slide 5 panels (preview/zoom-*.png).
+  No overflow, no collisions, no text touching footer/page numbers.
+- Numbers cross-checked against the fact sheet (AA Index 64.8/64.0/61.5/
+  59.1, TB 4.1 67.3/65.8/65.8/61.2, TB-Science 78.9/74.6/70.5/63.3,
+  FrontierCode 48.8/48.4/46.9/44.4, Julius 64.7/62.0/54.8 + Neon tidak
+  diuji with no bar, Vals 71.7/89.6 footer, hallucination 64/59,
+  tiered 272K $16/$60, persistent 63 at 3x cost, prices $8/$0.40/$40,
+  usage 3x, API 25% faster, cost per task $6.13/$26.54).
+- Color legend identical on every chart slide and the reel: Astra
+  #FFD60A, Fable 5.2 #E8EDF5, Opus 5.5 #8A99B5, Gemini 4 Neon #34D399.
+- Close slide: Follow @peka.ai.id + Gabung grup WA s.peka.ai.id/gabung
+  (same wording as GPT-6.2 edition), shortlink printed in the visual.
+
+REEL VOICEOVER reel-v2 (theme peka-yellow):
+- Spec: voiceover-spec.json (adapted from GPT-6.2 voiceover-spec.json).
+- TTS: 125 words, audio 55.14s, total 55.94s (within 45-60s), register
+  "lo" at +25%, Piko poses wave/present/base/present/wave.
+- words.json checked: punctuation attached (kemarin., langsung,, 64,8.).
+- Stills QA before full render (render.py --still t=3/12/23/35/45/52,
+  stills/still-*.jpg): all 6 read visually. Mascot never covers text,
+  bars, or the shortlink chip. Karaoke shows punctuation. Numbers exact.
+  Close chip reads "LINK BLOG: s.peka.ai.id/wOulHb" (template wording;
+  target is the OpenAI announcement, same pattern as previous editions).
+- Music: cyberpunk lane per current reel-v2 rules for model specials
+  (GPT-6.2 predated the music system). Track: Funk Game Loop by
+  Kevin MacLeod (track.txt in out dir + voiceover/). Credit line added
+  to caption-reel-ig.txt, caption-reel-fb.txt, caption-reel-tiktok.txt.
+  Stills pass ran with --no-music so the lane counter advanced once.
+- Full render: build_reel.py, verified h264 2160x3840 yuv420p 55.1s.
+  Saved as voiceover-reel.mp4 + voiceover-cover.jpg (ffmpeg -ss 1).
+- Final frames t=3/23/52 extracted from the mp4 and read: identical to
+  pre-render stills, all clean.
+
+CAPTIONS (all in out dir):
+- caption-threads.txt (hook "Kemarin masih GPT-6.2, sekarang udah 6.3.",
+  41 chars), reply-1..4, caption-ig.txt, caption-fb.txt,
+  caption-reel-ig.txt, caption-reel-fb.txt, caption-reel-tiktok.txt,
+  caption-tiktok.txt.
+- Checked programmatically (twice): no links, no em/en-dash, no install
+  commands, no "mesin". Exactly one link-instruction sentence per
+  caption (slide terakhir for carousel, akhir video for reel). Threads
+  closes with exactly one #AI. One forced-choice trigger per caption.
+
+BLOG:
+- ~/workspace/peka-content/blog/gpt-6-3-astra-flagship-baru-openai.json
+- slug gpt-6-3-astra-flagship-baru-openai, date 2026-12-12.
+- JSON parses; full official benchmark table; honest losses section;
+  sources attributed; shortlink in body; no em/en-dash.
+- LIVE verified: blog.peka.ai.id auto-synced the JSON;
+  https://blog.peka.ai.id/p/gpt-6-3-astra-flagship-baru-openai returned
+  200 and contains the shortlink and the tidak diuji cell.
+- image/images use slug-based name gpt-6-3-astra.png (cover to be
+  uploaded from slide-1.png by the posting step, same as GPT-6.2).
+
+VERIFICATION (completed 12 Dec 2026):
+- [x] slide dimensions 4096x4096 (all 6, PIL check)
+- [x] voiceover-reel.mp4 ffprobe (independent re-check): h264,
+      2160x3840, yuv420p, aac, 55.140s
+- [x] voiceover-cover.jpg from ffmpeg -ss 1, 2160x3840
+- [x] hook (t=3s), mid (t=23s), closing (t=52s) frames read from final mp4
+- [x] shortlink 307 -> OpenAI announcement (re-checked at the end)
+- [x] blog JSON valid + live 200 at blog.peka.ai.id/p/<slug>
+- [x] captions clean (programmatic check, run twice)
+- [x] DESIGN_RULES QA gate: bbox check passed all slides + 768px read
+      of all 6 + full-res zooms. Two defects found, fixed, re-verified.
+
+NOTHING POSTED anywhere. hm/, posted.log, series.txt, seen_models.json
+and watch.log untouched (parent's job).

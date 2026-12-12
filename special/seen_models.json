@@ -39,6 +39,14 @@
       "handled": "2026-11-19",
       "out_dir": "special/out/2026-11-19-gemini-4-neon",
       "shortlink": "https://s.peka.ai.id/QRe0Uu"
+    },
+    {
+      "model": "GPT-6.3 Astra",
+      "vendor": "OpenAI",
+      "released": "2026-12-11",
+      "handled": "2026-12-12",
+      "out_dir": "special/out/2026-12-12-gpt-6-3-astra",
+      "shortlink": "https://s.peka.ai.id/wOulHb"
     }
   ]
 }
