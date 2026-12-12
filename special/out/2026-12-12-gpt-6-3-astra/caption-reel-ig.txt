@@ -1,0 +1,17 @@
+Kemarin masih GPT-6.2, sekarang udah 6.3.
+
+GPT-6.3 Astra rilis 11 Des 2026. Di AA Index dia 64.0, nomor dua di bawah Fable 64.8, tapi biaya per tugasnya cuma $6.13 lawan $26.54.
+
+Di Terminal-Bench 4.1 dia tertinggi, 67.3%. Tapi FrontierCode dia kalah, 48.4 lawan 48.8, dan halusinasinya 64%.
+
+Harga tetap $8 masuk, $40 keluar per 1 jt token, usage 3x lebih banyak.
+
+Linknya ada di akhir video.
+
+Buat proyek berat, kamu tim Astra atau tetap Fable 5.2?
+
+Follow @peka.ai.id dan save video ini kalau bermanfaat.
+
+Music: Funk Game Loop by Kevin MacLeod
+
+#GPT #OpenAI #AIBenchmark #Astra #PekaAI

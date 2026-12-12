@@ -1,0 +1,13 @@
+Kemarin masih GPT-6.2, sekarang udah GPT-6.3 Astra.
+
+64.0 di AA Index, nomor dua di bawah Fable 64.8, tapi biaya per tugasnya $6.13 lawan $26.54. Di Terminal-Bench 4.1 dia tertinggi, 67.3%.
+
+Tapi jujur saja, FrontierCode dia kalah 48.4 lawan 48.8, dan halusinasinya 64%, di atas Fable 59%.
+
+Harga tetap $8 masuk, $40 keluar per 1 jt token, usage 3x lebih banyak.
+
+Linknya ada di slide terakhir.
+
+Kamu tim Astra atau tim Fable 5.2?
+
+#AI #GPT #OpenAI #Astra #PekaAI

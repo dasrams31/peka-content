@@ -1,0 +1,9 @@
+Kemarin masih GPT-6.2, sekarang udah 6.3.
+
+OpenAI merilis GPT-6.3 Astra 11 Des 2026. Dia bisa dengar suara dan lihat gerakan video langsung, bukan transkrip.
+
+Di AA Index dia 64.0, nomor dua di bawah Fable 64.8, tapi biaya per tugasnya $6.13 lawan $26.54. Linknya ada di slide terakhir.
+
+Buat proyek berat, kamu tim Astra atau tetap Fable 5.2?
+
+#AI

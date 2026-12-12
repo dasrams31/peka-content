@@ -1,0 +1,2 @@
+Harga API sama seperti GPT-6.2 Astra: $8 masuk, $0.40 cache, $40 keluar per 1 jt token. Tapi input di atas 272K token kena $16 dan $60 untuk seluruh request.
+Usage 3x lebih banyak buat Plus, Pro, Business. Ada di ChatGPT dan Codex, API gpt-6.3-astra. Persistent mode skor 63, biaya 3x max.

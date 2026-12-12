@@ -1,0 +1,2 @@
+Di mana Astra memimpin, tabel OpenAI: Terminal-Bench 4.1 67.3%, Terminal-Bench-Science 78.9, Vals Index v2.3 71.7, Vals Code Migration 89.6, Julius DeepFinance 64.7 (Neon tidak diuji), Data Science internal 51.0.
+Biaya Terminal-Bench 4.1 Astra sekitar sepersepuluh Fable, kata OpenAI.

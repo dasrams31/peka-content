@@ -1,0 +1,18 @@
+[scene 0 - hook]
+OpenAI baru aja rilis GPT 6.3 Astra tanggal 11 Desember kemarin. Sekarang dia bisa dengar suara dan lihat gerakan video langsung, bukan transkrip.
+
+[scene 1 - beat]
+Di indeks Artificial Analysis, Astra cetak 64, nomor dua di bawah Fable 5.2 yang 64,8. Tapi biayanya cuma 6,13 dolar per tugas.
+
+[scene 2 - beat]
+Di Terminal Bench 4.1, Astra 67,3 persen, tertinggi. Di Terminal Bench Science, 78,9, juga tertinggi, di atas Fable 74,6.
+
+[scene 3 - beat]
+Tapi jujur aja, nggak semua dia menangin. FrontierCode Astra 48,4, kalah dari Fable 48,8. Halusinasinya 64 persen, di atas Fable 59 persen.
+
+[scene 4 - beat]
+Harganya tetap 8 dolar masuk, 40 keluar per sejuta token, usage-nya 3 kali lebih banyak. Persistent mode-nya bisa kerja mandiri lebih dari sehari.
+
+[scene 5 - close]
+Buat proyek berat, lo tim Astra yang murah atau tetap Fable? Follow Peka AI kalau kontennya kepakai.
+

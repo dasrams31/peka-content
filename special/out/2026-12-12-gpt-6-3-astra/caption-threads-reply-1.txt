@@ -1,0 +1,2 @@
+AA Intelligence Index, tabel resmi OpenAI: Fable 5.2 64.8 (TERTINGGI), Astra 64.0, Neon 61.5, Opus 5.5 59.1.
+Artificial Analysis independen membulatkan Astra 64, nomor dua, naik 2 poin dari GPT-6.2 Astra. Biaya per tugas Astra $6.13, Fable $26.54, Neon $6.44.

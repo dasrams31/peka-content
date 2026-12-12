@@ -1,0 +1,158 @@
+{
+  "character": {
+    "aspect_ratio": 1.6729,
+    "poses": {
+      "base": {
+        "closed": "assets/character/piko-anime-base-closed.png",
+        "open": "assets/character/piko-anime-base-open.png"
+      },
+      "present": {
+        "closed": "assets/character/piko-anime-present-closed.png",
+        "open": "assets/character/piko-anime-present-open.png"
+      },
+      "wave": {
+        "closed": "assets/character/piko-anime-wave-closed.png",
+        "open": "assets/character/piko-anime-wave-open.png"
+      }
+    }
+  },
+  "kicker": "GPT-6.3 ASTRA",
+  "rate": "+25%",
+  "scenes": [
+    {
+      "badge": "BARU RILIS 11 DES 2026",
+      "headline": [
+        "GPT-6.3",
+        "ASTRA"
+      ],
+      "kind": "hook",
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 260
+      },
+      "pose": "wave",
+      "sub": "Flagship baru OpenAI, dengar dan lihat video langsung.",
+      "narration": "OpenAI baru aja rilis GPT 6.3 Astra tanggal 11 Desember kemarin. Sekarang dia bisa dengar suara dan lihat gerakan video langsung, bukan transkrip."
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Biaya cuma <b>$6.13</b> per tugas",
+        "Fable 5.2: $26.54 per tugas"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "pose": "present",
+      "stat": "64.0",
+      "stat_label": "AA Intelligence Index, #2 di bawah Fable 5.2 (64.8)",
+      "narration": "Di indeks Artificial Analysis, Astra cetak 64, nomor dua di bawah Fable 5.2 yang 64,8. Tapi biayanya cuma 6,13 dolar per tugas."
+    },
+    {
+      "bars": [
+        {
+          "accent": true,
+          "color": "#FFD60A",
+          "display": "67.3",
+          "label": "GPT-6.3 Astra",
+          "max": 100,
+          "tag": "TERTINGGI",
+          "value": 67.3
+        },
+        {
+          "color": "#E8EDF5",
+          "display": "65.8",
+          "label": "Claude Fable 5.2",
+          "max": 100,
+          "value": 65.8
+        },
+        {
+          "color": "#34D399",
+          "display": "61.2",
+          "label": "Gemini 4 Neon",
+          "max": 100,
+          "value": 61.2
+        }
+      ],
+      "kind": "beat",
+      "mascot": {
+        "bottom": 480,
+        "flip": true,
+        "side": "left",
+        "width": 160
+      },
+      "pose": "base",
+      "stat": "67.3%",
+      "stat_label": "Terminal-Bench 4.1, tertinggi (tabel OpenAI)",
+      "narration": "Di Terminal Bench 4.1, Astra 67,3 persen, tertinggi. Di Terminal Bench Science, 78,9, juga tertinggi, di atas Fable 74,6."
+    },
+    {
+      "badge": "JUJUR AJA",
+      "compare": [
+        {
+          "a_label": "Fable 5.2",
+          "a_value": "48.8",
+          "b_label": "Astra",
+          "b_value": "48.4",
+          "label": "FRONTIERCODE-AA 2.0"
+        },
+        {
+          "a_label": "Astra",
+          "a_value": "64%",
+          "b_label": "Fable 5.2",
+          "b_value": "59%",
+          "label": "HALUSINASI AA-OMNISCIENCE"
+        }
+      ],
+      "kind": "beat",
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 170
+      },
+      "pose": "base",
+      "narration": "Tapi jujur aja, nggak semua dia menangin. FrontierCode Astra 48,4, kalah dari Fable 48,8. Halusinasinya 64 persen, di atas Fable 59 persen."
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Usage <b>3x</b> lebih banyak",
+        "Persistent mode: kerja mandiri <span class=\"mono\">seharian lebih</span>"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "pose": "present",
+      "stat": "$8 / $40",
+      "stat_label": "Harga masuk / keluar per 1 jt token, tidak naik",
+      "narration": "Harganya tetap 8 dolar masuk, 40 keluar per sejuta token, usage-nya 3 kali lebih banyak. Persistent mode-nya bisa kerja mandiri lebih dari sehari."
+    },
+    {
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "headline": [
+        "Lo tim Astra",
+        "atau tetap",
+        "Fable 5.2?"
+      ],
+      "kind": "close",
+      "mascot": {
+        "bottom": 620,
+        "side": "right",
+        "width": 180
+      },
+      "pose": "wave",
+      "shortlink": "s.peka.ai.id/wOulHb",
+      "narration": "Buat proyek berat, lo tim Astra yang murah atau tetap Fable? Follow Peka AI kalau kontennya kepakai."
+    }
+  ],
+  "theme": "peka-yellow",
+  "title": "GPT-6.3 Astra (reel-v2, talking character, yellow theme)",
+  "music_lane": "cyberpunk"
+}
