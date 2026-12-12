@@ -1,21 +1,4 @@
 {
-  "date": "2026-12-11",
-  "slots": {
-    "hm": {
-      "alerted": true,
-      "alerted_at": "10:45",
-      "aired_late_noticed": true,
-      "broadcast_checked": true
-    },
-    "prompt-harian": {
-      "alerted": true,
-      "alerted_at": "13:45",
-      "aired_late_noticed": true,
-      "broadcast_checked": true
-    },
-    "blueprint": {
-      "alerted": true,
-      "alerted_at": "21:45"
-    }
-  }
+  "date": "2026-12-12",
+  "slots": {}
 }
