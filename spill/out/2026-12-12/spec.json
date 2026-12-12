@@ -1,0 +1,43 @@
+{
+  "agent": "OPENCODE",
+  "next": "ANTIGRAVITY",
+  "episode": 52,
+  "repos": [
+    {
+      "name": "agent-sh/agentsys",
+      "stars": "1RB",
+      "desc": "AI nulis kode, repo ini yang ngurus sisanya. Isinya 24 plugin, 49 agent, dan 44 skill buat Claude Code, OpenCode, Codex, Cursor, dan Kiro, jadi satu paket yang sama bisa dipakai lintas agent. Kamu nggak perlu lagi nyusun skill dan agent dari nol buat tiap tool, tinggal pasang paketnya dan pakai yang kamu butuhin. Karena isinya banyak, repo ini enak buat titik mulai sebelum kamu bikin skill sendiri. Gratis dan open source di bawah lisensi MIT.",
+      "cocok": "Buat pengguna OpenCode yang mau paket plugin, agent, dan skill siap pakai tanpa nyusun dari nol.",
+      "shortlink": "https://s.peka.ai.id/RzOCwS"
+    },
+    {
+      "name": "mohak34/opencode-notifier",
+      "stars": "871",
+      "desc": "Plugin OpenCode yang ngirim notifikasi desktop plus suara pas agent butuh izin, selesai kerja, atau kena error. Jadi kamu nggak perlu mantengin terminal terus selama agent jalan, cukup tunggu notifnya muncul. Ini ngebantu banget buat tugas panjang, karena momen agent berhenti nunggu izin sering nggak ketahuan dan bikin kerjaan molor. Pasang pluginnya, jalanin tugas seperti biasa, lalu pindah ke kerjaan lain dengan tenang. Gratis dan open source di bawah lisensi MIT.",
+      "cocok": "Buat pengguna OpenCode yang sering ninggalin agent jalan lama dan nggak mau kelewatan momen izin atau selesai.",
+      "shortlink": "https://s.peka.ai.id/ihePoF"
+    },
+    {
+      "name": "ianjwhite99/opencode-with-claude",
+      "stars": "634",
+      "desc": "Plugin OpenCode buat memakai langganan Claude Max atau Pro yang sudah kamu punya, lewat Meridian. Jadi kamu bisa tetap kerja di OpenCode sambil memakai langganan Claude yang sudah dibayar, tanpa pindah tool. Cara pakainya: pasang pluginnya di OpenCode, sambungkan langganan Claude kamu, lalu pilih modelnya seperti biasa. Buat yang sudah langganan Claude dan lebih nyaman di OpenCode, ini jalan tengah yang praktis. Gratis dan open source di bawah lisensi MIT.",
+      "cocok": "Buat pengguna OpenCode yang sudah langganan Claude Pro atau Max dan mau memakainya di OpenCode.",
+      "shortlink": "https://s.peka.ai.id/467kl2"
+    },
+    {
+      "name": "shekohex/opencode-pty",
+      "stars": "618",
+      "desc": "Plugin OpenCode buat ngatur terminal interaktif atau PTY langsung dari agent. Agent bisa jalanin proses di background, ngirim input ke proses yang lagi jalan, dan baca outputnya dengan filter regex. Ini kepakai buat proses yang nggak sekali jalan, misalnya server lokal atau perintah yang nunggu jawaban di tengah jalan. Kamu nggak perlu lagi buka terminal terpisah dan nyalin output manual ke agent. Gratis dan open source di bawah lisensi MIT.",
+      "cocok": "Buat pengguna OpenCode yang sering jalanin server lokal atau proses background yang butuh input di tengah jalan.",
+      "shortlink": "https://s.peka.ai.id/59aRr4"
+    },
+    {
+      "name": "ZaxbyHub/opencode-swarm",
+      "stars": "558",
+      "desc": "Plugin swarm buat OpenCode dengan pola hub-and-spoke dan satu agent arsitek di tengahnya. Agent arsitek yang ngatur arah kerja, lalu agent lain bisa diajak konsultasi sebagai ahli, nulis kode, dan ngecek hasil lewat QA review. Pola ini bikin tugas besar dibagi ke peran yang jelas, bukan satu agent ngerjain semuanya sendirian. Hasilnya alur kerja lebih rapi karena ada yang merancang, ada yang mengeksekusi, ada yang memeriksa. Gratis dan open source di bawah lisensi MIT.",
+      "cocok": "Buat pengguna OpenCode yang mau bagi tugas besar ke beberapa agent dengan peran arsitek, ahli, dan QA.",
+      "shortlink": "https://s.peka.ai.id/Tqg3xV"
+    }
+  ],
+  "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-12/carousel"
+}
