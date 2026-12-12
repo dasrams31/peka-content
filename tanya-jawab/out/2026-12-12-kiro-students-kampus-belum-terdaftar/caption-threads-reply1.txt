@@ -1,0 +1,1 @@
+Tambahan: kalau kampusmu ada di daftar resmi tapi nggak muncul di dropdown Settings bagian Students, itu beda kasus. Kata Kiro, tanya tim mereka lewat Discord. Kalau nggak ada di dua-duanya, isi form kampus belum terdaftar pakai email kampus.

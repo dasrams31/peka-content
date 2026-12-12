@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Kemarin ada yang nanya di Threads soal Kiro Students. Yang kampusnya belum masuk daftar resmi berarti belum bisa ya? Sayang, kredit segitu pasti kepakai buat belajar ngoding.
+
+[scene 1 - beat]
+Jawaban jujurnya, iya, belum bisa klaim seribu kreditnya. Kata Kiro, kampus yang nggak ada di daftar belum didukung. Di Indonesia, yang baru masuk BINUS University.
+
+[scene 2 - beat]
+Tapi jangan cuma nunggu. Buka halaman resmi Kiro Students, cari bagian kampus belum terdaftar, isi email kampusmu. Itu cara minta kampusmu ditambahkan dan dikabari kalau dibuka.
+
+[scene 3 - beat]
+Sambil nunggu, Kiro free tier tetap bisa dipakai hari ini. Kalau masih mentok, coba cek: kampus ada di daftar resmi tapi nggak ada di dropdown, tanya tim Kiro lewat Discord.
+
+[scene 4 - close]
+Belum bisa klaim, bukan berarti belum bisa mulai. Kamu tim isi form request, atau tim free tier dulu sambil nunggu?
+

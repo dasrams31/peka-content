@@ -1,0 +1,56 @@
+{
+  "edition": 4,
+  "kicker": "TANYA JAWAB NYATA",
+  "music_lane": "light",
+  "question_source": {
+    "asked_by": "widdd.teg",
+    "asked_on": "2026-12-12",
+    "platform": "Threads",
+    "post_id": "18121985050796572",
+    "post_url": "https://www.threads.com/@peka.ai.id/post/Dg1xp89jzgx",
+    "comment_id": "18363405109171105",
+    "comment_url": "https://www.threads.net/t/Dg1zLu2kcxd",
+    "question_text": "yg kampusnya belum masuk daftar resmi berarti belum bisa ya? sayang sih, soalnya kredit segitu buat mahasiswa yg lagi belajar ngoding pasti kepake bgt"
+  },
+  "rate": "+15%",
+  "scenes": [
+    {
+      "badge": "TANYA JAWAB #04",
+      "headline": ["KAMPUS BELUM", "TERDAFTAR, BISA?"],
+      "kind": "hook",
+      "narration": "Kemarin ada yang nanya di Threads soal Kiro Students. Yang kampusnya belum masuk daftar resmi berarti belum bisa ya? Sayang, kredit segitu pasti kepakai buat belajar ngoding.",
+      "sub": "Pertanyaan nyata dari widdd.teg di Threads."
+    },
+    {
+      "kind": "beat",
+      "lines": ["Kampus nggak ada", "di daftar resmi,", "tier Students", "belum didukung"],
+      "narration": "Jawaban jujurnya, iya, belum bisa klaim seribu kreditnya. Kata Kiro, kampus yang nggak ada di daftar belum didukung. Di Indonesia, yang baru masuk BINUS University.",
+      "stat": "BELUM BISA",
+      "stat_label": "Klaim 1.000 kredit Students"
+    },
+    {
+      "kind": "beat",
+      "lines": ["Isi email kampus", "di form kampus", "belum terdaftar", "di halaman resmi"],
+      "narration": "Tapi jangan cuma nunggu. Buka halaman resmi Kiro Students, cari bagian kampus belum terdaftar, isi email kampusmu. Itu cara minta kampusmu ditambahkan dan dikabari kalau dibuka.",
+      "stat": "ISI FORM",
+      "stat_label": "Minta kampusmu ditambahkan"
+    },
+    {
+      "kind": "beat",
+      "lines": ["Free tier tetap", "bisa dipakai,", "dropdown beda?", "tanya lewat Discord"],
+      "narration": "Sambil nunggu, Kiro free tier tetap bisa dipakai hari ini. Kalau masih mentok, coba cek: kampus ada di daftar resmi tapi nggak ada di dropdown, tanya tim Kiro lewat Discord.",
+      "stat": "FREE TIER",
+      "stat_label": "Mulai hari ini, sambil nunggu"
+    },
+    {
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "headline": ["Kamu tim isi form", "request, atau tim", "free tier dulu?"],
+      "kind": "close",
+      "narration": "Belum bisa klaim, bukan berarti belum bisa mulai. Kamu tim isi form request, atau tim free tier dulu sambil nunggu?",
+      "shortlink": "s.peka.ai.id/mkFGbi"
+    }
+  ],
+  "slug": "kiro-students-kampus-belum-terdaftar",
+  "theme": "dark-grid",
+  "title": "Tanya Jawab #04: Kampus Belum Terdaftar di Kiro Students, Berarti Belum Bisa?"
+}
