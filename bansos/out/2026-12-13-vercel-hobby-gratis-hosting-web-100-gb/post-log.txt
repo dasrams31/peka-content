@@ -1,0 +1,10 @@
+threads: https://www.threads.com/@peka.ai.id/post/Dg49-1fj7Ww
+instagram media: 18059098058592750
+instagram: https://www.instagram.com/reel/BAKKdsvxHu/
+facebook: GAGAL gate 403 (tidak tayang, tanpa retry)
+shortlink: https://s.peka.ai.id/sthqNu
+blog: https://blog.peka.ai.id/p/vercel-hobby-gratis-hosting-web-100-gb
+archive: https://bansos.peka.ai.id/bansos/vercel-hobby-gratis-hosting-web-100-gb
+musik: Tech Live by Kevin MacLeod (lane cyberpunk)
+catatan: Threads percobaan pertama gagal caption 574>500 karakter, caption dipendekkan ke 489 lalu retry sekali dari worker via subfolder threads-carousel, tayang
+channel: https://t.me/peka_aichannel/424

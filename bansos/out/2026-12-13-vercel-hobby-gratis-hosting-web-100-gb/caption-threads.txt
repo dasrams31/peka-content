@@ -1,6 +1,6 @@
-Web portofolio kamu masih numpang localhost?
-Vercel Hobby gratis selamanya: 100 GB transfer per bulan, 1 juta CDN request, 1 juta function invocation. Cukup banget buat portofolio, web tugas, dan landing page personal.
-Langkah pertama: buka link di slide terakhir, daftar, lalu hubungkan repo Git kamu dan klik Deploy.
-Jujur: ini cuma buat proyek personal, bukan komersial. Web toko atau klien berbayar harus naik ke Pro. Lewat kuota tidak ditagih, tapi fitur bisa pause.
+Portofolio kamu masih numpang localhost?
+Vercel Hobby gratis selamanya: 100 GB transfer per bulan, 1 juta CDN request, 1 juta function invocation. Cukup buat portofolio, web tugas, dan landing page.
+Langkah pertama: buka link di slide terakhir, daftar, hubungkan repo Git kamu, klik Deploy.
+Jujur: cuma proyek personal, bukan komersial. Lewat kuota tidak ditagih, tapi fitur bisa pause.
 Linknya ada di slide terakhir.
 Kamu mau deploy apa dulu: portofolio, web tugas, atau landing page? #AI
