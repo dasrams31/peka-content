@@ -25,3 +25,30 @@ snippets and MUST be re-verified via GitHub API before posting.
 
 Note: rmyndharis/antigravity-skills (2.3k stars) is already USED.
 Fresh research at 21:30 remains preferred; this is only a safety net.
+
+## Re-verified 2026-12-13 16:40 WIB
+
+GitHub API (until rate limit hit again) + repo pages; all seven repos
+above re-checked against spill/repos/posted.log: none present.
+
+1. krishnakanthb13/antigravity_global_skills - 76 stars, Python,
+   NOASSERTION, pushed 2026-12-12, not a fork. 22+ agentic skills.
+2. purvanshbhatt/everything-antigravity - 5 stars, MIT, created
+   2026-11-16, Fork: No. Distinct repo from krishnakanthb13/
+   everything-antigravity, which aired 2026-11-10 (posted.log).
+   README claim: 473 skills, 70 workflows, 53 subagents, 30 rules,
+   66 MCP servers.
+3. Fandry96/k3-agentic-skills - 28 stars, Python, NOASSERTION
+   (stock note said Apache-2.0; API says NOASSERTION, use API),
+   pushed 2026-12-10, not a fork.
+4. Fandry96/antigravity-governance - 2 stars, EPL-2.0 per repo
+   metadata (README footer says MIT; flag the mismatch, do not
+   print a license without re-checking), created 2026-12-10,
+   Fork: No.
+5. GulajavaMinistudio/awesome-copilot-id - 96 stars, JavaScript,
+   MIT, pushed 2026-10-28. LeeYudok/agents-scaffold - 42 stars,
+   Python, MIT, pushed 2026-12-11. tknvstp/antigravity-skills
+   not re-verified (API rate limit); verify before use.
+
+Honest framing if used: small fresh repos (2-96 stars), not big
+collections; say so in the edition instead of inflating numbers.

@@ -1,0 +1,85 @@
+AI Pekan Ini #05 - Nano Banana 3 buat Foto Produk (TUTORIAL)
+Tanggal: 2026-12-13
+Topik dari bank #05 (Nano Banana Pro: edit foto produk jualan tanpa studio).
+Temuan utama saat verifikasi: Nano Banana Pro sudah bukan model utama di
+Gemini. Nano Banana 2 menggantikannya di aplikasi Gemini pada 26 Feb 2026,
+lalu Nano Banana 3 rilis 8 Des 2026 sebagai model gambar terbaik Google.
+Edisi ini membingkainya sebagai tutorial foto produk dengan model yang
+sekarang jalan di Gemini, bukan menyuruh pembaca mencari menu Pro lama.
+
+1. Google Blog - "Nano Banana 3 brings new image tools to Gemini"
+   https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/
+   (pengumuman resmi Google, 8 Des 2026, DIBUKA LANGSUNG 13 Des 2026)
+   - Nano Banana 3 rilis 8 Des 2026 bersama pengalaman gambar baru di Gemini:
+     edit presisi per objek, background transparan, hasil lebih berkualitas.
+   - Satu prompt bisa membuat sampai 4 gambar sekaligus, sampai 10 untuk
+     pelanggan Google AI Pro dan Ultra.
+   - Editor bisa memilih elemen tertentu dan mengeditnya sambil menjaga
+     sisanya tetap utuh. Background transparan bisa dibuat langsung.
+   - "All Gemini users 18 and older have access to Nano Banana 3, though
+     limits vary depending on your subscription."
+   - Hasil gambar membawa watermark SynthID + C2PA Content Credentials.
+
+2. Google Blog - "Introducing Nano Banana 3"
+   https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+   (pengumuman resmi Google DeepMind, 8 Des 2026, diperbarui 9 Des 2026,
+   DIBUKA LANGSUNG 13 Des 2026)
+   - Isolasi objek dengan ketukan, coretan, atau deskripsi prompt; satu
+     objek diedit, sisanya tidak disentuh.
+   - Gambar bisa dipisah jadi layer background, objek, dan teks.
+   - Background transparan; subjek bisa ditarik keluar dari gambar lama.
+   - Produk bisa dipindah dan pencahayaannya menyesuaikan otomatis;
+     konsistensi subjek menjaga produk tetap dikenali antar scene.
+   - Output native 1K dan 2K, opsi upscale sampai 4K dan 8K (fitur model,
+     beda dengan resolusi unduhan di aplikasi Gemini, lihat nomor 3).
+
+3. Gemini Apps Help - "Generate & edit images with Gemini Apps"
+   https://support.google.com/gemini/answer/14286560
+   (halaman bantuan resmi Google, DIBUKA LANGSUNG 13 Des 2026)
+   - Edit gambar hanya untuk umur 18 tahun ke atas. Nano Banana 3 juga
+     18 tahun ke atas.
+   - Cara edit: klik gambar di Gemini buat membuka editor, upload gambar
+     lalu minta edit, atau upload beberapa gambar jadi satu gambar baru.
+   - Di editor: Describe (tulis perubahan), Restyle, Select (pilih objek
+     atau orang tertentu, tahan titik mana pun buat menarget area),
+     Resize (ganti aspect ratio), Erase (hapus bagian). Ada Undo/Redo.
+   - Satu prompt sampai 4 gambar, sampai 10 dengan paket Pro atau Ultra.
+   - Resolusi unduhan: tanpa paket 1K, AI Plus 2K, AI Pro/Ultra 2K
+     (preview Pro/Ultra juga 2K, Plus dan tanpa paket preview 1K).
+
+4. Google Blog - "Nano Banana 2: Google's latest AI image generation model"
+   https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/
+   (pengumuman resmi Google, 26 Feb 2026, DIBUKA LANGSUNG 13 Des 2026)
+   - "Nano Banana 2 will replace Nano Banana Pro across the Fast, Thinking
+     and Pro models" di aplikasi Gemini. Pelanggan Pro dan Ultra saat itu
+     tetap bisa memakai Nano Banana Pro lewat regenerate menu titik tiga.
+   - Ini bukti Pro sudah bukan jalur utama sejak Feb 2026, sebelum
+     Nano Banana 3 rilis Des 2026.
+
+5. Google Blog - "Nano Banana Pro image generation in Gemini: Prompt tips"
+   https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro/
+   (panduan prompt resmi Google, 20 Nov 2025, DIBUKA LANGSUNG 13 Des 2026)
+   - Nano Banana Pro adalah Gemini 3 Pro Image, rilis Nov 2025, input
+     sampai 14 gambar (beda permukaan beda batas).
+   - Tips prompt yang masih relevan buat foto produk: sebut subjek,
+     komposisi, lokasi, gaya; instruksi edit harus langsung dan spesifik;
+     sebut kamera, pencahayaan, aspect ratio; jelaskan peran tiap gambar
+     referensi.
+   - Keterbatasan resmi: teks kecil dan detail halus bisa meleset, edit
+     kompleks bisa menghasilkan artefak tidak alami. Jadi hasil edit foto
+     produk tetap wajib dicek sebelum dipakai jualan.
+
+Fakta yang TIDAK dipakai (tidak terverifikasi di sumber resmi yang dibuka):
+- Batas gambar gratis per hari yang persis. Sumber resmi hanya bilang
+  batas beda tergantung paket, jadi edisi ini tidak menyebut angka harian.
+- Harga paket Google AI di Indonesia. Tidak diverifikasi di run ini.
+- Klaim Nano Banana Pro sudah dimatikan total di semua permukaan. Edisi
+  ini hanya bilang Pro bukan lagi yang utama di Gemini, sesuai sumber 4.
+
+Shortlink edisi ini (admin user_id 1, 307 terverifikasi 13 Des 2026):
+- Blog: s.peka.ai.id/Y0W4WH -> https://blog.peka.ai.id/p/ai-pekan-ini-nano-banana-3-foto-produk
+  (slide penutup carousel Threads --link + body blog)
+- Gemini: s.peka.ai.id/x2crpz -> https://gemini.google.com
+  (scene penutup reel + link di body blog)
+- Pengumuman Nano Banana 3: s.peka.ai.id/ZM5dQt (link sumber di body blog)
+- Bantuan Gemini: s.peka.ai.id/D7Ns7C (link sumber di body blog)

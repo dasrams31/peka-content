@@ -1,0 +1,125 @@
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "NANO BANANA 3",
+ "rate": "+25%",
+ "theme": "peka-yellow",
+ "title": "AI Pekan Ini #05: Nano Banana 3 buat Foto Produk",
+ "scenes": [
+  {
+   "badge": "TUTORIAL",
+   "headline": [
+    "FOTO PRODUK",
+    "TANPA STUDIO."
+   ],
+   "kind": "hook",
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 260
+   },
+   "pose": "wave",
+   "sub": "Editnya bisa dari HP.",
+   "narration": "Foto produk lo masih gelap dan background-nya berantakan? Jangan buru-buru sewa studio. Sekarang editnya bisa dari HP."
+  },
+  {
+   "kind": "beat",
+   "stat": "8 DES",
+   "stat_label": "2026, Nano Banana 3 rilis di Gemini",
+   "lines": [
+    "Nano Banana Pro bukan lagi yang utama",
+    "Semua pengguna 18+ bisa akses",
+    "Batasnya beda tiap paket"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "pose": "present",
+   "narration": "Catatan dulu. Nano Banana Pro udah bukan yang utama. Sejak 8 Desember, Gemini pakai Nano Banana 3. Semua pengguna umur 18 tahun ke atas bisa akses, batasnya beda tiap paket."
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Upload foto produk ke Gemini",
+    "Klik gambarnya, buka editor",
+    "Pilih objek produknya, tulis editnya"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 160
+   },
+   "pose": "base",
+   "narration": "Caranya, upload foto produk ke Gemini, klik gambarnya buat buka editor, pilih objek produknya, lalu tulis editnya. Misalnya background putih bersih, cahaya lebih terang."
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Ubah satu objek, sisanya tetap",
+    "Background bisa transparan",
+    "Produk gampang ditempel ke desain lain"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 170
+   },
+   "pose": "present",
+   "narration": "Yang enak, lo bisa ubah satu objek aja, sisanya tetap. Background juga bisa dibuat transparan, jadi produknya gampang ditempel ke desain lain."
+  },
+  {
+   "kind": "beat",
+   "stat": "4",
+   "stat_label": "gambar sekali prompt, Pro dan Ultra sampai 10",
+   "lines": [
+    "Bandingin angle dalam sekali jalan",
+    "Tanpa paket berbayar, unduhan 1K"
+   ],
+   "mascot": {
+    "bottom": 480,
+    "flip": true,
+    "side": "left",
+    "width": 160
+   },
+   "pose": "base",
+   "narration": "Sekali prompt bisa minta sampai empat gambar buat bandingin angle. Pro dan Ultra sampai sepuluh. Tanpa paket berbayar, unduhannya satu K."
+  },
+  {
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "headline": [
+    "Ganti background",
+    "atau perbaiki",
+    "cahayanya dulu?"
+   ],
+   "kind": "close",
+   "mascot": {
+    "bottom": 620,
+    "side": "right",
+    "width": 180
+   },
+   "pose": "wave",
+   "shortlink": "s.peka.ai.id/x2crpz",
+   "shortlink_label": "LINK: ",
+   "narration": "Lo mau coba ganti background dulu, atau perbaiki cahayanya dulu? Follow Peka AI kalau kontennya kepakai."
+  }
+ ]
+}
