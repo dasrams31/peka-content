@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-13
+
+- TOP (n=24): day-counter 0%, question 25%, story 17%, hashtags avg 1.9, words avg 31.
+- REST (n=75): day-counter 4%, question 17%, story 12%, hashtags avg 1.3, words avg 26.
+- Top posts today:
+  - #AI @faisalaliabdullah (22690 likes): GAES,DEMI ALLAH BANYAK PENIPU DI THREADS.
+  - #Belajar @citraashri (13046 likes): Kenapa belajar secandu itu?
+  - #Mahasiswa @hobbybejalan (11387 likes): GUYS, MASIH HANGAT KAN VIDEO WOWO.  YANG BAHAS UNTUK APA SAUDARA JADI SARJANA‼️   DI KAMPUS UKRI, DAN AKU UDAH NGULIK TE
+  - #Kuliah @diwnery (4273 likes): semester 7 itu pilihannya cuman satu :  1. pergi ke cafe dan berprogress 2. tidak pergi ke cafe dan tidak berprogress 3.
+  - #Mahasiswa @nurazhuu (3507 likes): Masya Allah, Alhamdulillah, terima kasih banyak @ipbofficial ipbprestasi 💙✨ *berat banget bawa 900 juta  #mahasiswa #ipb
+
 ## 2026-12-12
 
 - TOP (n=25): day-counter 0%, question 20%, story 16%, hashtags avg 2.2, words avg 32.
@@ -141,17 +152,6 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
 - Top posts today:
   - #Mahasiswa @manusia_masihdibumi (20372 likes): Hallo, perkenalkan Aku Anggun. Mahasiswi Politeknik Negeri Semarang yang sedang mencoba untuk survive. Kalian yg di temc
   - #Kuliah @fridahasel (11389 likes): JURUSAN KULIAH yg paling WORTH IT & PENGHASILANNYA BESAR SAAT INI APA SIH GUYS ?
-  - #AI @carnage4life (2194 likes): Apple, the world’s most valuable company, looking down at all the people that said it missed AI now that the AI bubble i
-  - #Kuliah @movien1028 (1882 likes): sbg seorang fresh graduate, ternyata lebih cape cari kerja dibanding kuliah. padahal niatnya mulia ingin memperbaiki eko
-  - #AI @_neutronfish (1241 likes): Anthropic: “We’ve solved the Riemann hypothesis with AI. The proof is 250,000 pages long and no one has completely evalu
-
-## 2026-11-22
-
-- TOP (n=21): day-counter 5%, question 19%, story 24%, hashtags avg 1.4, words avg 36.
-- REST (n=65): day-counter 11%, question 34%, story 20%, hashtags avg 1.5, words avg 38.
-- Top posts today:
-  - #Kuliah @fridahasel (11389 likes): JURUSAN KULIAH yg paling WORTH IT & PENGHASILANNYA BESAR SAAT INI APA SIH GUYS ?
-  - #AI @notdeadlysins (3445 likes): DAY 1: Mecut AI
   - #AI @carnage4life (2194 likes): Apple, the world’s most valuable company, looking down at all the people that said it missed AI now that the AI bubble i
   - #Kuliah @movien1028 (1882 likes): sbg seorang fresh graduate, ternyata lebih cape cari kerja dibanding kuliah. padahal niatnya mulia ingin memperbaiki eko
   - #AI @_neutronfish (1241 likes): Anthropic: “We’ve solved the Riemann hypothesis with AI. The proof is 250,000 pages long and no one has completely evalu
