@@ -1,0 +1,23 @@
+1
+00:00:01,200 --> 00:00:04,540
+Ada AI baru namanya Qwen empat, ingatannya satu juta token.
+
+2
+00:00:04,990 --> 00:00:08,424
+Teks, gambar, sampai video bisa dia baca sekaligus.
+
+3
+00:00:08,874 --> 00:00:10,940
+Rilis empat Desember dan gratis diunduh.
+
+4
+00:00:12,440 --> 00:00:15,520
+Tapi cek dulu, laptopmu butuh RAM dua puluh empat giga.
+
+5
+00:00:15,970 --> 00:00:20,212
+Kalau cukup, buka LM Studio, cari Qwen empat, lalu coba.
+
+6
+00:00:20,662 --> 00:00:22,283
+Kamu tim laptop atau PC gaming?
