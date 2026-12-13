@@ -1,0 +1,3 @@
+Hosting web gratis selamanya, tanpa sewa server. Vercel Hobby kasih 100 GB transfer per bulan, 1 juta CDN request, dan 1 juta function invocation.
+Jujur: cuma buat proyek personal, bukan komersial. Web toko, klien berbayar, atau pasang iklan buat cari uang harus naik ke Pro. Lewat kuota tidak ditagih diam-diam, tapi fitur bisa pause.
+Save dulu biar nggak hilang pas mau deploy. Kamu mau deploy apa dulu: portofolio, web tugas, atau landing page? Linknya ada di akhir video. Music: Tech Live by Kevin MacLeod #AI #Vercel #Developer #BelajarCoding #Gratis #Hosting #BansosAI

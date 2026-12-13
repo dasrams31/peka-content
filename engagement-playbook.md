@@ -545,3 +545,9 @@ jangan karang. Detail di ~/workspace/peka-content/log-peka/README.md.
   carousel ke IG/FB sudah diganti.
 - Berlaku untuk edisi BARU mulai perintah ini, bukan backfill edisi
   lama, kecuali user minta backfill eksplisit.
+
+## ATURAN REVIEW 2026-12-13 (7-13 Des, metrik segar CLI)
+- SPILL: baris 1 caption WAJIB pain konkret + stack/platform spesifik + angka (bukti: #51 Hermes-Studio Threads 78 likes/3.305 views, #49 Antigravity IG 44 likes, #50 Stickman IG 32 + Threads 19/393; median pilar IG 32, Threads 7/392). Daftar repo generik tanpa pain = tulis ulang.
+- Gratisan/Bansos: dahulukan nama besar + nilai konkret + syarat kelayakan spesifik; sebut syarat mentok + jalan keluarnya di tengah caption, bukan pembuka (bukti: Kiro Students Threads 26/2.970 vs Copilot 2/79; Bansos Codespaces 368 views, Cloudflare 282 vs Notion 56).
+- Prompt Harian: pembuka cerita TERKUNCI tetap, tapi 1-2 kalimat cerita itu WAJIB memuat hasil terukur + waktu (angka hasil prompt-nya, bukan cerita polos) (bukti: median Threads 35 views vs target 212, IG 1-4 likes tiga edisi beruntun).
+- HM: tetap selektif taruhan konkret saja; balasan rantai sendiri TIDAK dihitung engagement (bukti: IG 2-4, Threads 53-76 views, balasan 4-6 isi rantai sendiri; komentar IG 0 di 30 edisi).

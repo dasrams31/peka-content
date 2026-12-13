@@ -1,0 +1,2 @@
+Hosting web gratis selamanya, tanpa sewa server. Vercel Hobby: 100 GB transfer per bulan, 1 juta CDN request, 1 juta function invocation. Langkah pertama: buka link di akhir video, daftar, hubungkan repo Git kamu, lalu klik Deploy.
+Jujur: cuma buat proyek personal, bukan komersial. Web toko atau klien berbayar harus naik ke Pro. Share ke teman yang lagi butuh tempat deploy gratis. Kamu mau deploy apa dulu: portofolio, web tugas, atau landing page? Linknya ada di akhir video. Music: Tech Live by Kevin MacLeod

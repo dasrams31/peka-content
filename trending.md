@@ -61,6 +61,24 @@ Format note, update 10 Des: format PERINGATAN/awareness menang paling besar ming
 
 ## Archive (experiments judged by Sunday review)
 
+Judged Sun 2026-12-13 (weekly review, fresh CLI metrics 13 Dec ~20:00 WIB;
+SPILL median Threads 7 likes / 392 views, IG 32; Gratisan Kiro 26/2.970;
+Prompt median Threads 35 views; FB no posts all week, gate since 17 Nov):
+
+- SPILL "mulai dari mana" opener v2 (slot 7 Des, #48): VOID (formal).
+  Caption pola #11 standar, bukan pembuka eksperimen. Angka segar:
+  Threads 3 likes / 106 views, IG 32 likes. VOID kedua, variabel
+  ditutup, pengganti X vs Y terjadwal 14 Des.
+- Tanya Jawab kutipan-asli v3 (slot 8 Des, #03): VOID (formal).
+  Pembuka parafrase, bukan kutipan persis. Angka segar: Threads
+  0 likes / 30 views, IG 3 likes. VOID ketiga, variabel ditutup,
+  pengganti jawaban-dulu terjadwal 15 Des.
+- Coba Dulu hasil-dulu v2 (slot 9 Des, #07 TTSMaker): KALAH (formal).
+  Jalan sesuai desain, tapi Threads 1 like / 38 views / 0 balasan
+  penonton vs target >=105 views + 1 balasan; IG 7 likes sinyal
+  parsial saja. Tidak masuk playbook; pengganti biaya+waktu
+  terjadwal 16 Des.
+
 Checked 2026-12-10 (trend watch refresh, from posted.log + performance.log + caption files; formal verdict menunggu review Minggu 13 Des 20:00):
 
 - SPILL "mulai dari mana" opener v2 (slot 7 Des 21:30, edisi #48, marker "exp: spill-mulai-dari-mana-v2" TIDAK ADA di posted.log): VOID. Baris 1 caption-threads.txt yang tayang ("SPILL REPO #48: SKILL OPENCODE. OpenCode kamu masih bayar API key? ...") adalah pola #11 standar, bukan pertanyaan "Mau belajar [stack] dari nol, mulai dari mana?". Gate grep baris 1 tidak diterapkan run. Angka (Threads 2 likes / 76 views, IG 31 likes) tidak menguji hipotesis. Ini VOID kedua buat variabel ini (v1 30 Nov juga VOID); jangan ajukan ulang tanpa perubahan generator. Variabel diganti "X vs Y" opener di refresh ini.
