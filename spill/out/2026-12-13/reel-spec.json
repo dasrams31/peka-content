@@ -1,0 +1,52 @@
+{
+  "agent": "ANTIGRAVITY",
+  "episode": 53,
+  "next": "CLAUDE",
+  "repos": [
+    {
+      "name": "chipfighter/context-attachment-manager",
+      "stars": "851",
+      "install": "npx skills add chipfighter/context-attachment-manager -g",
+      "penjelasan": "Chat panjang Antigravity berat gara-gara gambar lama? CAM ganti gambar lama jadi ID pendek, aslinya diambil lagi pas dibutuhkan.",
+      "cocok": "Buat pengguna Antigravity yang sesi chatnya panjang dan sering kirim gambar atau file media yang sama.",
+      "shortlink": "https://s.peka.ai.id/cPrqR7",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-13/shots/chipfighter-context-attachment-manager.png"
+    },
+    {
+      "name": "gnekt/My-Brain-Is-Full-Crew",
+      "stars": "3965",
+      "install": "npx skills add gnekt/My-Brain-Is-Full-Crew -g",
+      "penjelasan": "Buang pikiran di chat, 8 agent dan 14 skill yang merapikan vault, link, meeting, email, dan deadline kamu.",
+      "cocok": "Buat mahasiswa dan pekerja yang catatan, link, dan deadlinenya berantakan di banyak tempat.",
+      "shortlink": "https://s.peka.ai.id/3D6yR9",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-13/shots/gnekt-My-Brain-Is-Full-Crew.png"
+    },
+    {
+      "name": "NeoLabHQ/context-engineering-kit",
+      "stars": "1892",
+      "install": "npx skills add NeoLabHQ/context-engineering-kit",
+      "penjelasan": "Skill context engineering buat hasil agent lebih berkualitas, kompatibel Antigravity. Ada juga alternatif open source CodeRabbit buat review.",
+      "cocok": "Buat pengguna Antigravity yang hasil agentnya sering meleset gara-gara konteks proyek berantakan.",
+      "shortlink": "https://s.peka.ai.id/O6CBC1",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-13/shots/NeoLabHQ-context-engineering-kit.png"
+    },
+    {
+      "name": "jame581/GodotPrompter",
+      "stars": "1046",
+      "install": "copilot plugin install godot-prompter@skillsmith",
+      "penjelasan": "Skill khusus Godot 4.x buat Antigravity dan agent lain. Agent paham pola game Godot sebelum nulis kode, bukan asal tebak.",
+      "cocok": "Buat yang lagi bikin game Godot 4 dan mau agentnya paham pola Godot, bukan ngoding asal jadi.",
+      "shortlink": "https://s.peka.ai.id/a8f8iQ",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-13/shots/jame581-GodotPrompter.png"
+    },
+    {
+      "name": "tanviet12/vbsec",
+      "stars": "375",
+      "install": "npx skills add tanviet12/vbsec -g",
+      "penjelasan": "Skill scan keamanan buat kode tulisan AI. Dia cari 21 kerentanan paling umum dan kasih cara memperbaiki tiap temuan.",
+      "cocok": "Buat yang sering terima kode dari agent AI dan mau cek lubang keamanan umum sebelum deploy.",
+      "shortlink": "https://s.peka.ai.id/Fe1Rrb",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-13/shots/tanviet12-vbsec.png"
+    }
+  ]
+}

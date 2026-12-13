@@ -1,0 +1,57 @@
+[
+  {
+    "name": "chipfighter/context-attachment-manager",
+    "stars": 851,
+    "forks": 86,
+    "language": "TypeScript",
+    "license": "MIT",
+    "updated": "13 Desember 2026",
+    "desc": "Chat panjang di Antigravity makin berat gara-gara gambar lama ikut terkirim terus. Repo ini, namanya CAM, mengganti gambar lama dengan ID pendek dan mengambil aslinya lagi hanya pas dibutuhkan, bahkan sesudah compaction. Di Antigravity, upload MP4 dan MP3 yang sama berulang juga dilewati. Semua jalan lokal dan ramah cache, jadi sesi panjang tetap ringan tanpa kamu hapus riwayat chat. Gratis dan open source di bawah lisensi MIT.",
+    "cocok": "Buat pengguna Antigravity yang sesi chatnya panjang dan sering kirim gambar atau file media yang sama.",
+    "shortlink": "https://s.peka.ai.id/cPrqR7"
+  },
+  {
+    "name": "gnekt/My-Brain-Is-Full-Crew",
+    "stars": 3965,
+    "forks": 369,
+    "language": "Shell",
+    "license": "NOASSERTION",
+    "updated": "9 Desember 2026",
+    "desc": "Second brain yang nggak pernah nempel akhirnya dibikin jadi kru agent. Kamu cukup buang pikiran di chat, lalu 8 agent AI dan 14 skill yang merapikan vault, link, meeting, email, dan deadline kamu. Jalan di Antigravity CLI, Claude Code, Codex CLI, dan OpenCode, dalam bahasa apa pun. Dibuat oleh seorang PhD yang mengaku second brain lain nggak pernah awet buat dia. Lisensinya tidak tertera jelas di GitHub, jadi cek dulu sebelum dipakai buat keperluan komersial.",
+    "cocok": "Buat mahasiswa dan pekerja yang catatan, link, dan deadlinenya berantakan di banyak tempat.",
+    "shortlink": "https://s.peka.ai.id/3D6yR9"
+  },
+  {
+    "name": "NeoLabHQ/context-engineering-kit",
+    "stars": 1892,
+    "forks": 168,
+    "language": "TypeScript",
+    "license": "GPL-3.0",
+    "updated": "12 Desember 2026",
+    "desc": "Skill yang fokusnya satu: bikin hasil agent lebih berkualitas lewat context engineering. Isinya skill buatan tangan yang awalnya buat Claude Code, tapi kompatibel juga dengan Antigravity, OpenCode, Cursor, dan Gemini CLI. Di dalamnya ada juga alternatif open source buat CodeRabbit buat review kode. Jadi kamu dapat pola konteks yang rapi tanpa nyusun dari nol tiap proyek. Gratis dan open source di bawah lisensi GPL-3.0.",
+    "cocok": "Buat pengguna Antigravity yang hasil agentnya sering meleset gara-gara konteks proyek berantakan.",
+    "shortlink": "https://s.peka.ai.id/O6CBC1"
+  },
+  {
+    "name": "jame581/GodotPrompter",
+    "stars": 1046,
+    "forks": 70,
+    "language": "JavaScript",
+    "license": "MIT",
+    "updated": "11 Desember 2026",
+    "desc": "Framework skill khusus buat bikin game di Godot 4.x bareng agent AI. Isinya skill domain spesifik game, bukan skill ngoding umum, dan jalan di Antigravity, Claude Code, Copilot, dan Cursor. Agent jadi lebih paham pola Godot sebelum nulis kode, bukan asal tebak struktur scene dan script. Ini kepakai buat prototipe game yang cepat tapi tetap rapi. Gratis dan open source di bawah lisensi MIT.",
+    "cocok": "Buat yang lagi bikin game Godot 4 dan mau agentnya paham pola Godot, bukan ngoding asal jadi.",
+    "shortlink": "https://s.peka.ai.id/a8f8iQ"
+  },
+  {
+    "name": "tanviet12/vbsec",
+    "stars": 375,
+    "forks": 137,
+    "language": "Python",
+    "license": "MIT",
+    "updated": "17 November 2026",
+    "desc": "Skill pemindaian keamanan buat kode hasil tulisan AI. Dia mencari 21 kerentanan paling umum di kode buatan AI dan menunjukkan cara memperbaiki tiap temuan. Jalan di Antigravity, Claude Code, dan Codex, jadi bisa kamu selipkan sebelum kode naik ke produksi. Cocok jadi cek terakhir sesudah agent selesai nulis fitur. Gratis dan open source di bawah lisensi MIT.",
+    "cocok": "Buat yang sering terima kode dari agent AI dan mau cek lubang keamanan umum sebelum deploy.",
+    "shortlink": "https://s.peka.ai.id/Fe1Rrb"
+  }
+]
