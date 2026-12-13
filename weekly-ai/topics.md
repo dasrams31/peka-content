@@ -26,9 +26,12 @@ terverifikasi, lewati ke topik berikut dan tulis alasannya di sini.
   Veo vs Sora: mana yang sudah bisa diakses, harganya berapa.
   Verifikasi: halaman resmi Google / OpenAI saat minggu tayang.
   TAYANG 2026-12-06 (edisi #04; FB gagal 403 gate, IG/Threads/blog/channel live).
-- [ ] #05 [TUTORIAL] Nano Banana Pro: edit foto produk jualan tanpa
+- [x] #05 [TUTORIAL] Nano Banana Pro: edit foto produk jualan tanpa
   studio — ganti background, perbaiki pencahayaan, dari HP.
   Verifikasi: blog Google / docs Gemini saat minggu tayang.
+  TAYANG 2026-12-13 (edisi #05; FB gagal blocked gate, IG/Threads/blog/
+  channel live). Catatan: Nano Banana Pro sudah bukan model utama di
+  Gemini, edisi pakai Nano Banana 3 yang rilis 8 Des 2026.
 - [ ] #06 [BERITA] Model open-weight terbaru yang bisa jalan di laptop —
   riset ulang saat minggu tayang, JANGAN pakai nama model dari bank
   bila sudah kedaluwarsa. Verifikasi: Hugging Face / pengumuman resmi.

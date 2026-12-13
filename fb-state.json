@@ -1,82 +1,82 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-13",
   "stats_28d": {
     "agent-tutorial|unknown": {
       "pillar": "agent-tutorial",
       "format": "unknown",
-      "n": 1,
-      "views_median": 0,
+      "n": 2,
+      "views_median": 0.0,
       "views_max": 0,
-      "shares_median": 0,
+      "shares_median": 0.0,
       "shares_max": 0,
       "likes_total": 0
     },
     "bandingin-model|unknown": {
       "pillar": "bandingin-model",
       "format": "unknown",
-      "n": 1,
+      "n": 3,
       "views_median": 0,
       "views_max": 0,
       "shares_median": 0,
-      "shares_max": 0,
-      "likes_total": 0
-    },
-    "bansos|reel": {
-      "pillar": "bansos",
-      "format": "reel",
-      "n": 4,
-      "views_median": 25.0,
-      "views_max": 56,
-      "shares_median": 0.0,
       "shares_max": 0,
       "likes_total": 0
     },
     "bansos|unknown": {
       "pillar": "bansos",
       "format": "unknown",
-      "n": 14,
-      "views_median": 0.0,
-      "views_max": 220,
-      "shares_median": 0.0,
+      "n": 23,
+      "views_median": 0,
+      "views_max": 22,
+      "shares_median": 0,
       "shares_max": 0,
       "likes_total": 0
     },
     "blueprint|unknown": {
       "pillar": "blueprint",
       "format": "unknown",
-      "n": 3,
-      "views_median": 0,
-      "views_max": 231,
-      "shares_median": 0,
-      "shares_max": 0,
-      "likes_total": 0
-    },
-    "coba-dulu|carousel": {
-      "pillar": "coba-dulu",
-      "format": "carousel",
-      "n": 4,
+      "n": 2,
       "views_median": 0.0,
       "views_max": 0,
       "shares_median": 0.0,
       "shares_max": 0,
       "likes_total": 0
     },
-    "gratisan-ai|reel": {
-      "pillar": "gratisan-ai",
-      "format": "reel",
-      "n": 2,
-      "views_median": 9.5,
-      "views_max": 10,
+    "coba-dulu|carousel": {
+      "pillar": "coba-dulu",
+      "format": "carousel",
+      "n": 6,
+      "views_median": 0.0,
+      "views_max": 0,
       "shares_median": 0.0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "coba-dulu|unknown": {
+      "pillar": "coba-dulu",
+      "format": "unknown",
+      "n": 3,
+      "views_median": 0,
+      "views_max": 0,
+      "shares_median": 0,
       "shares_max": 0,
       "likes_total": 0
     },
     "gratisan-ai|unknown": {
       "pillar": "gratisan-ai",
       "format": "unknown",
-      "n": 8,
+      "n": 10,
       "views_median": 0.0,
-      "views_max": 18,
+      "views_max": 0,
+      "shares_median": 0.0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "gratisan-mahasiswa|unknown": {
+      "pillar": "gratisan-mahasiswa",
+      "format": "unknown",
+      "n": 2,
+      "views_median": 0.0,
+      "views_max": 0,
       "shares_median": 0.0,
       "shares_max": 0,
       "likes_total": 0
@@ -84,31 +84,31 @@
     "hm|carousel": {
       "pillar": "hm",
       "format": "carousel",
-      "n": 17,
-      "views_median": 2,
-      "views_max": 7,
+      "n": 3,
+      "views_median": 1,
+      "views_max": 1,
       "shares_median": 0,
       "shares_max": 1,
-      "likes_total": 0
-    },
-    "hm|reel": {
-      "pillar": "hm",
-      "format": "reel",
-      "n": 2,
-      "views_median": 94.5,
-      "views_max": 188,
-      "shares_median": 0.0,
-      "shares_max": 0,
       "likes_total": 0
     },
     "hm|unknown": {
       "pillar": "hm",
       "format": "unknown",
-      "n": 16,
+      "n": 22,
       "views_median": 0.0,
       "views_max": 104,
       "shares_median": 0.0,
       "shares_max": 1,
+      "likes_total": 0
+    },
+    "hm-unlogged|unknown": {
+      "pillar": "hm-unlogged",
+      "format": "unknown",
+      "n": 1,
+      "views_median": 0,
+      "views_max": 0,
+      "shares_median": 0,
+      "shares_max": 0,
       "likes_total": 0
     },
     "katalog|carousel": {
@@ -124,7 +124,17 @@
     "katalog|unknown": {
       "pillar": "katalog",
       "format": "unknown",
-      "n": 3,
+      "n": 1,
+      "views_median": 0,
+      "views_max": 0,
+      "shares_median": 0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "komik-peka|carousel": {
+      "pillar": "komik-peka",
+      "format": "carousel",
+      "n": 1,
       "views_median": 0,
       "views_max": 0,
       "shares_median": 0,
@@ -134,39 +144,29 @@
     "komik-peka|unknown": {
       "pillar": "komik-peka",
       "format": "unknown",
-      "n": 5,
-      "views_median": 0,
+      "n": 6,
+      "views_median": 0.0,
       "views_max": 0,
-      "shares_median": 0,
+      "shares_median": 0.0,
       "shares_max": 0,
       "likes_total": 0
     },
     "prompt-harian|reel": {
       "pillar": "prompt-harian",
       "format": "reel",
-      "n": 10,
-      "views_median": 8.0,
+      "n": 2,
+      "views_median": 20.0,
       "views_max": 40,
       "shares_median": 0.0,
-      "shares_max": 1,
-      "likes_total": 1
+      "shares_max": 0,
+      "likes_total": 0
     },
     "prompt-harian|unknown": {
       "pillar": "prompt-harian",
       "format": "unknown",
-      "n": 21,
+      "n": 19,
       "views_median": 0,
       "views_max": 214,
-      "shares_median": 0,
-      "shares_max": 0,
-      "likes_total": 1
-    },
-    "special|carousel": {
-      "pillar": "special",
-      "format": "carousel",
-      "n": 1,
-      "views_median": 5,
-      "views_max": 5,
       "shares_median": 0,
       "shares_max": 0,
       "likes_total": 0
@@ -181,16 +181,6 @@
       "shares_max": 0,
       "likes_total": 0
     },
-    "special|unknown": {
-      "pillar": "special",
-      "format": "unknown",
-      "n": 1,
-      "views_median": 5,
-      "views_max": 5,
-      "shares_median": 0,
-      "shares_max": 0,
-      "likes_total": 0
-    },
     "spill-repo|carousel": {
       "pillar": "spill-repo",
       "format": "carousel",
@@ -201,28 +191,28 @@
       "shares_max": 0,
       "likes_total": 0
     },
-    "spill-repo|reel": {
-      "pillar": "spill-repo",
-      "format": "reel",
-      "n": 4,
-      "views_median": 1.0,
-      "views_max": 33,
-      "shares_median": 0.5,
-      "shares_max": 1,
-      "likes_total": 0
-    },
     "spill-repo|unknown": {
       "pillar": "spill-repo",
       "format": "unknown",
-      "n": 24,
+      "n": 28,
       "views_median": 0.0,
-      "views_max": 112,
+      "views_max": 35,
       "shares_median": 0.0,
-      "shares_max": 1,
+      "shares_max": 0,
       "likes_total": 0
     },
     "tanya-jawab|unknown": {
       "pillar": "tanya-jawab",
+      "format": "unknown",
+      "n": 5,
+      "views_median": 0,
+      "views_max": 0,
+      "shares_median": 0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "threads-unlogged|unknown": {
+      "pillar": "threads-unlogged",
       "format": "unknown",
       "n": 2,
       "views_median": 0.0,
@@ -244,9 +234,131 @@
     "tutorial-mirror|unknown": {
       "pillar": "tutorial-mirror",
       "format": "unknown",
-      "n": 11,
-      "views_median": 0,
+      "n": 12,
+      "views_median": 0.0,
       "views_max": 53,
+      "shares_median": 0.0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "weekly-ai|unknown": {
+      "pillar": "weekly-ai",
+      "format": "unknown",
+      "n": 4,
+      "views_median": 0.0,
+      "views_max": 0,
+      "shares_median": 0.0,
+      "shares_max": 0,
+      "likes_total": 0
+    }
+  },
+  "stats_7d": {
+    "bandingin-model|unknown": {
+      "pillar": "bandingin-model",
+      "format": "unknown",
+      "n": 2,
+      "views_median": 0.0,
+      "views_max": 0,
+      "shares_median": 0.0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "bansos|unknown": {
+      "pillar": "bansos",
+      "format": "unknown",
+      "n": 7,
+      "views_median": 0,
+      "views_max": 0,
+      "shares_median": 0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "coba-dulu|unknown": {
+      "pillar": "coba-dulu",
+      "format": "unknown",
+      "n": 3,
+      "views_median": 0,
+      "views_max": 0,
+      "shares_median": 0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "gratisan-ai|unknown": {
+      "pillar": "gratisan-ai",
+      "format": "unknown",
+      "n": 2,
+      "views_median": 0.0,
+      "views_max": 0,
+      "shares_median": 0.0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "gratisan-mahasiswa|unknown": {
+      "pillar": "gratisan-mahasiswa",
+      "format": "unknown",
+      "n": 1,
+      "views_median": 0,
+      "views_max": 0,
+      "shares_median": 0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "hm|unknown": {
+      "pillar": "hm",
+      "format": "unknown",
+      "n": 5,
+      "views_median": 0,
+      "views_max": 0,
+      "shares_median": 0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "komik-peka|carousel": {
+      "pillar": "komik-peka",
+      "format": "carousel",
+      "n": 1,
+      "views_median": 0,
+      "views_max": 0,
+      "shares_median": 0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "prompt-harian|unknown": {
+      "pillar": "prompt-harian",
+      "format": "unknown",
+      "n": 3,
+      "views_median": 0,
+      "views_max": 0,
+      "shares_median": 0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "spill-repo|unknown": {
+      "pillar": "spill-repo",
+      "format": "unknown",
+      "n": 8,
+      "views_median": 0.0,
+      "views_max": 0,
+      "shares_median": 0.0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "tanya-jawab|unknown": {
+      "pillar": "tanya-jawab",
+      "format": "unknown",
+      "n": 2,
+      "views_median": 0.0,
+      "views_max": 0,
+      "shares_median": 0.0,
+      "shares_max": 0,
+      "likes_total": 0
+    },
+    "tutorial-mirror|unknown": {
+      "pillar": "tutorial-mirror",
+      "format": "unknown",
+      "n": 1,
+      "views_median": 0,
+      "views_max": 0,
       "shares_median": 0,
       "shares_max": 0,
       "likes_total": 0
@@ -262,115 +374,33 @@
       "likes_total": 0
     }
   },
-  "stats_7d": {
-    "agent-tutorial|unknown": {
-      "pillar": "agent-tutorial",
-      "format": "unknown",
-      "n": 1,
-      "views_median": 0,
-      "views_max": 0,
-      "shares_median": 0,
-      "shares_max": 0,
-      "likes_total": 0
-    },
-    "bansos|unknown": {
-      "pillar": "bansos",
-      "format": "unknown",
-      "n": 3,
-      "views_median": 0,
-      "views_max": 0,
-      "shares_median": 0,
-      "shares_max": 0,
-      "likes_total": 0
-    },
-    "coba-dulu|carousel": {
-      "pillar": "coba-dulu",
-      "format": "carousel",
-      "n": 2,
-      "views_median": 0.0,
-      "views_max": 0,
-      "shares_median": 0.0,
-      "shares_max": 0,
-      "likes_total": 0
-    },
-    "gratisan-ai|unknown": {
-      "pillar": "gratisan-ai",
-      "format": "unknown",
-      "n": 1,
-      "views_median": 0,
-      "views_max": 0,
-      "shares_median": 0,
-      "shares_max": 0,
-      "likes_total": 0
-    },
-    "hm|unknown": {
-      "pillar": "hm",
-      "format": "unknown",
-      "n": 1,
-      "views_median": 0,
-      "views_max": 0,
-      "shares_median": 0,
-      "shares_max": 0,
-      "likes_total": 0
-    },
-    "prompt-harian|unknown": {
-      "pillar": "prompt-harian",
-      "format": "unknown",
-      "n": 1,
-      "views_median": 0,
-      "views_max": 0,
-      "shares_median": 0,
-      "shares_max": 0,
-      "likes_total": 0
-    },
-    "spill-repo|unknown": {
-      "pillar": "spill-repo",
-      "format": "unknown",
-      "n": 1,
-      "views_median": 0,
-      "views_max": 0,
-      "shares_median": 0,
-      "shares_max": 0,
-      "likes_total": 0
-    },
-    "tanya-jawab|unknown": {
-      "pillar": "tanya-jawab",
-      "format": "unknown",
-      "n": 1,
-      "views_median": 0,
-      "views_max": 0,
-      "shares_median": 0,
-      "shares_max": 0,
-      "likes_total": 0
-    }
-  },
   "verdicts": [],
   "kill_streak": {
     "agent-tutorial|unknown": 0,
     "bandingin-model|unknown": 0,
-    "bansos|reel": 0,
     "bansos|unknown": 0,
     "blueprint|unknown": 0,
     "coba-dulu|carousel": 0,
-    "gratisan-ai|reel": 0,
+    "coba-dulu|unknown": 0,
     "gratisan-ai|unknown": 0,
+    "gratisan-mahasiswa|unknown": 0,
+    "hm-unlogged|unknown": 0,
+    "komik-peka|carousel": 0,
     "komik-peka|unknown": 0,
     "prompt-harian|reel": 0,
     "prompt-harian|unknown": 0,
-    "special|carousel": 0,
     "special|reel": 0,
-    "special|unknown": 0,
     "spill-repo|carousel": 0,
-    "spill-repo|reel": 0,
     "spill-repo|unknown": 0,
     "tanya-jawab|unknown": 0,
+    "threads-unlogged|unknown": 0,
     "tutorial-mirror|reel": 0,
     "tutorial-mirror|unknown": 0,
     "weekly-ai|unknown": 0
   },
   "live_fb": {
     "ok": true,
-    "raw_chars": 16836,
+    "raw_chars": 14784,
     "zero_reaction_mentions": 0
   }
 }

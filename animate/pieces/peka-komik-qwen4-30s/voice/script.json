@@ -1,0 +1,42 @@
+{
+ "lead": 1.2,
+ "tail": 1.8,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Ada AI baru namanya Qwen empat, ingatannya satu juta token.",
+   "after": 0.45,
+   "file": "l1.mp3"
+  },
+  {
+   "id": "l2",
+   "text": "Teks, gambar, sampai video bisa dia baca sekaligus.",
+   "after": 0.45,
+   "file": "l2.mp3"
+  },
+  {
+   "id": "l3",
+   "text": "Rilis empat Desember dan gratis diunduh.",
+   "after": 1.5,
+   "file": "l3.mp3"
+  },
+  {
+   "id": "l4",
+   "text": "Tapi cek dulu, laptopmu butuh RAM dua puluh empat giga.",
+   "after": 0.45,
+   "file": "l4.mp3"
+  },
+  {
+   "id": "l5",
+   "text": "Kalau cukup, buka LM Studio, cari Qwen empat, lalu coba.",
+   "after": 0.45,
+   "file": "l5.mp3"
+  },
+  {
+   "id": "l6",
+   "text": "Kamu tim laptop atau PC gaming?",
+   "after": 1.8,
+   "file": "l6.mp3"
+  }
+ ]
+}

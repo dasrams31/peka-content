@@ -1,0 +1,9 @@
+AI gratis ini ingatannya 1 juta token.
+
+Qwen4 rilis 4 Desember. Teks, gambar, sampai video bisa dia baca sekaligus. Ukurannya 35B, tapi yang aktif cuma 3B, makanya bisa jalan di laptop sendiri.
+
+Syaratnya jujur aja: RAM laptopmu butuh 24 GB ke atas. Kalau cukup, buka LM Studio, cari Qwen4, terus coba.
+
+Kamu tim laptop atau PC gaming?
+
+Share ke teman kamu yang laptopnya RAM-nya gede. Follow @peka.ai.id, terus gabung komunitasnya biar nggak ketinggalan kabar AI kayak gini.
