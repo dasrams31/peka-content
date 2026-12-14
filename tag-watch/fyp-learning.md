@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-14
+
+- TOP (n=25): day-counter 0%, question 28%, story 24%, hashtags avg 2.1, words avg 37.
+- REST (n=76): day-counter 4%, question 21%, story 13%, hashtags avg 1.5, words avg 27.
+- Top posts today:
+  - #Belajar @citraashri (13046 likes): Kenapa belajar secandu itu?
+  - #Mahasiswa @hobbybejalan (11387 likes): GUYS, MASIH HANGAT KAN VIDEO WOWO.  YANG BAHAS UNTUK APA SAUDARA JADI SARJANA‼️   DI KAMPUS UKRI, DAN AKU UDAH NGULIK TE
+  - #Kuliah @diwnery (4273 likes): semester 7 itu pilihannya cuman satu :  1. pergi ke cafe dan berprogress 2. tidak pergi ke cafe dan tidak berprogress 3.
+  - #Mahasiswa @nurazhuu (3507 likes): Masya Allah, Alhamdulillah, terima kasih banyak @ipbofficial ipbprestasi 💙✨ *berat banget bawa 900 juta  #mahasiswa #ipb
+  - #Belajar @putrizk (3107 likes): guyss help gimana ya cara latihan ngomong lebih terstruktur, pengen belajar ngomong jelas dan runut
+
 ## 2026-12-13
 
 - TOP (n=24): day-counter 0%, question 25%, story 17%, hashtags avg 1.9, words avg 31.
@@ -144,14 +155,3 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
   - #AI @carnage4life (2194 likes): Apple, the world’s most valuable company, looking down at all the people that said it missed AI now that the AI bubble i
   - #AI @_neutronfish (1241 likes): Anthropic: “We’ve solved the Riemann hypothesis with AI. The proof is 250,000 pages long and no one has completely evalu
   - #Kuliah @alfiahnurhidayati (777 likes): Salah satu hal yg gw syukuri bangettt adalah bisa dikasih kesempatan kuliah di UGM
-
-## 2026-11-23
-
-- TOP (n=23): day-counter 0%, question 17%, story 30%, hashtags avg 1.7, words avg 40.
-- REST (n=69): day-counter 14%, question 36%, story 23%, hashtags avg 1.6, words avg 40.
-- Top posts today:
-  - #Mahasiswa @manusia_masihdibumi (20372 likes): Hallo, perkenalkan Aku Anggun. Mahasiswi Politeknik Negeri Semarang yang sedang mencoba untuk survive. Kalian yg di temc
-  - #Kuliah @fridahasel (11389 likes): JURUSAN KULIAH yg paling WORTH IT & PENGHASILANNYA BESAR SAAT INI APA SIH GUYS ?
-  - #AI @carnage4life (2194 likes): Apple, the world’s most valuable company, looking down at all the people that said it missed AI now that the AI bubble i
-  - #Kuliah @movien1028 (1882 likes): sbg seorang fresh graduate, ternyata lebih cape cari kerja dibanding kuliah. padahal niatnya mulia ingin memperbaiki eko
-  - #AI @_neutronfish (1241 likes): Anthropic: “We’ve solved the Riemann hypothesis with AI. The proof is 250,000 pages long and no one has completely evalu
