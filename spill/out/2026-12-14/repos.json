@@ -1,0 +1,52 @@
+[
+  {
+    "full_name": "AgriciDaniel/claude-ads",
+    "description": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.",
+    "stargazers_count": 11764,
+    "forks_count": 1691,
+    "language": "Python",
+    "pushed_at": "2026-12-13T10:35:50Z",
+    "html_url": "https://github.com/AgriciDaniel/claude-ads",
+    "license": "MIT"
+  },
+  {
+    "full_name": "Agents365-ai/drawio-skill",
+    "description": "Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.",
+    "stargazers_count": 11282,
+    "forks_count": 776,
+    "language": "Python",
+    "pushed_at": "2026-12-13T00:43:12Z",
+    "html_url": "https://github.com/Agents365-ai/drawio-skill",
+    "license": "MIT"
+  },
+  {
+    "full_name": "Jakeschincariol/youtube-agent-skill",
+    "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
+    "stargazers_count": 10022,
+    "forks_count": 2662,
+    "language": "Python",
+    "pushed_at": "2026-09-16T13:32:08Z",
+    "html_url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+    "license": "MIT"
+  },
+  {
+    "full_name": "dickwu/apple-design-skill",
+    "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+    "stargazers_count": 8225,
+    "forks_count": 613,
+    "language": "JavaScript",
+    "pushed_at": "2026-12-10T15:52:35Z",
+    "html_url": "https://github.com/dickwu/apple-design-skill",
+    "license": "MIT"
+  },
+  {
+    "full_name": "arjun988/blender-skills",
+    "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
+    "stargazers_count": 7686,
+    "forks_count": 660,
+    "language": "TypeScript",
+    "pushed_at": "2026-12-10T16:47:06Z",
+    "html_url": "https://github.com/arjun988/blender-skills",
+    "license": "MIT"
+  }
+]

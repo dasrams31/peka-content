@@ -1,0 +1,22 @@
+[
+  [
+    "Skill operasi iklan berbayar buat Claude Code yang jalan di 12 platform sekaligus, dari Google, Meta, TikTok, sampai Amazon dan X. Auditnya berangkat dari sumber data akunmu sendiri, bukan tebakan, dan tiap temuan deterministik lengkap dengan bukti cakupannya. Hasilnya keluar sebagai laporan JSON berversi yang gampang dibandingkan dari waktu ke waktu. Perubahan akun digerbangi kemampuan, jadi agent tidak asal mengubah campaign. Gratis dan open source di bawah lisensi MIT.",
+    "Buat advertiser dan pemilik bisnis yang iklannya jalan di banyak platform dan capek audit manual satu satu."
+  ],
+  [
+    "Skill agent yang mengubah bahasa biasa, kode, Terraform, Kubernetes, SQL, OpenAPI, sampai GraphQL jadi diagram arsitektur draw.io yang bisa diedit. Diagramnya bukan gambar mati: ada sinkronisasi bertahap, proyeksi banyak tampilan, dan diff buat melihat drift dari kode aslinya. Ada juga tes arsitektur di CI, jadi diagram yang melenceng ketahuan sebelum merge. Hasilnya bisa diekspor ke HTML interaktif, PPTX, dan Mermaid. Gratis dan open source di bawah lisensi MIT.",
+    "Buat developer dan arsitek software yang diagram sistemnya selalu ketinggalan dari kode yang sebenarnya jalan."
+  ],
+  [
+    "Sebelas skill Claude buat menjalankan channel YouTube dari hulu ke hilir. Naskahnya berangkat dari 21 formula hook yang dinilai skornya, lalu judul dan thumbnail diperiksa sebagai satu pasangan, bukan terpisah. Ada daftar keputusan edit dari transkripmu, pembaca retensi yang menunjukkan titik penonton benar benar pergi, pemotong Shorts, dan mesin viralitas. Jadi keputusan kontenmu berangkat dari data channel sendiri, bukan feeling. Gratis dan open source di bawah lisensi MIT.",
+    "Buat kreator YouTube yang mau naskah, judul, thumbnail, dan Shorts-nya dikerjakan agent dengan pola yang terukur."
+  ],
+  [
+    "Reviewer desain UI dan UX lintas platform yang berpatokan ke Apple Human Interface Guidelines. Dia memeriksa tampilan aplikasimu lalu menunjukkan bagian yang melanggar pedoman Apple, bukan sekadar bilang kurang bagus. Jalan buat Flutter, Tauri, Electron, dan React Native, jadi satu skill bisa menemani banyak stack. Kompatibel dengan Claude Code, Cursor, dan Codex. Gratis dan open source di bawah lisensi MIT.",
+    "Buat developer Flutter, Tauri, Electron, atau React Native yang aplikasinya mau terasa native dan rapi di mata pengguna Apple."
+  ],
+  [
+    "Sembilan puluh empat skill spesialis Blender buat Claude Code, Cursor, Kiro, dan Codex. Pipeline produksinya bertenaga MCP, dari blockout kasar sampai ekspor ke engine game. Jadi agent tidak asal klik menu Blender, dia mengikuti alur produksi yang sudah disiapkan per tahap. Cocok buat yang mau otomasi modeling dan persiapan aset tanpa kehilangan kendali hasil akhir. Gratis dan open source di bawah lisensi MIT.",
+    "Buat kreator 3D dan developer game yang pakai Blender dan mau agentnya paham pipeline produksi, bukan asal coba."
+  ]
+]

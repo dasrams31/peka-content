@@ -1,0 +1,1 @@
+SPILL REPO #54: SKILL CLAUDE. Iklanmu jalan di Meta dan TikTok tapi auditnya masih manual? claude-ads, 12RB star, audit 12 platform iklan dari data akunmu sendiri. Paling kepakai: pasang skill ini di Claude Code, lalu minta audit campaign pertamamu dan baca laporan buktinya. Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. #AI

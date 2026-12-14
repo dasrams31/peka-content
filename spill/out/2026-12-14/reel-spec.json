@@ -1,0 +1,52 @@
+{
+  "agent": "CLAUDE",
+  "episode": 54,
+  "next": "HERMES",
+  "repos": [
+    {
+      "name": "AgriciDaniel/claude-ads",
+      "stars": "12RB",
+      "install": "/plugin install paid-ads --marketplace agricidaniel/claude-ads",
+      "penjelasan": "Skill iklan berbayar buat Claude Code di 12 platform sekaligus, dari Google sampai TikTok dan Amazon. Auditnya dari data akunmu sendiri, temuannya deterministik lengkap dengan bukti.",
+      "cocok": "Buat advertiser dan pemilik bisnis yang iklannya jalan di banyak platform dan capek audit manual satu satu.",
+      "shortlink": "https://s.peka.ai.id/uhXzxK",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-14/shots/AgriciDaniel-claude-ads.png"
+    },
+    {
+      "name": "Agents365-ai/drawio-skill",
+      "stars": "11RB",
+      "install": "npx skills add Agents365-ai/drawio-skill -g",
+      "penjelasan": "Ubah kode, Terraform, SQL, sampai GraphQL jadi diagram draw.io yang bisa diedit. Ada diff drift dan tes arsitektur di CI, jadi diagram tidak ketinggalan dari kode.",
+      "cocok": "Buat developer dan arsitek software yang diagram sistemnya selalu ketinggalan dari kode yang sebenarnya jalan.",
+      "shortlink": "https://s.peka.ai.id/EYqccg",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-14/shots/Agents365-ai-drawio-skill.png"
+    },
+    {
+      "name": "Jakeschincariol/youtube-agent-skill",
+      "stars": "10RB",
+      "install": "/plugin install youtube-agent",
+      "penjelasan": "Sebelas skill Claude buat channel YouTube: naskah dari 21 formula hook, judul dan thumbnail diperiksa sepasang. Ada pembaca retensi dan pemotong Shorts juga.",
+      "cocok": "Buat kreator YouTube yang mau naskah, judul, thumbnail, dan Shorts-nya dikerjakan agent dengan pola yang terukur.",
+      "shortlink": "https://s.peka.ai.id/XMaDf8",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-14/shots/Jakeschincariol-youtube-agent-skill.png"
+    },
+    {
+      "name": "dickwu/apple-design-skill",
+      "stars": "8RB",
+      "install": "npx skills add dickwu/apple-design-skill",
+      "penjelasan": "Reviewer desain berpatokan Apple HIG buat Flutter, Tauri, Electron, dan React Native. Dia tunjukkan bagian tampilan yang melanggar pedoman Apple.",
+      "cocok": "Buat developer Flutter, Tauri, Electron, atau React Native yang aplikasinya mau terasa native dan rapi di mata pengguna Apple.",
+      "shortlink": "https://s.peka.ai.id/jGI4fd",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-14/shots/dickwu-apple-design-skill.png"
+    },
+    {
+      "name": "arjun988/blender-skills",
+      "stars": "8RB",
+      "install": "npx skills add arjun988/blender-skills -g",
+      "penjelasan": "94 skill spesialis Blender buat Claude Code dan agent lain. Pipeline MCP dari blockout kasar sampai ekspor ke engine game.",
+      "cocok": "Buat kreator 3D dan developer game yang pakai Blender dan mau agentnya paham pipeline produksi, bukan asal coba.",
+      "shortlink": "https://s.peka.ai.id/U72V8U",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-14/shots/arjun988-blender-skills.png"
+    }
+  ]
+}
