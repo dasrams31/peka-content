@@ -1,6 +1,6 @@
 Database aplikasi kamu masih numpang laptop sendiri?
-Neon kasih Postgres gratis selamanya: 100 project, 1 GB storage per project, 100 CU-hours compute per project tiap bulan. Tanpa kartu kredit.
-Langkah pertama: buka link di slide terakhir, daftar, buat project, salin connection string-nya ke aplikasi kamu.
-Jujur: compute tidur setelah 5 menit idle, lewat kuota di-pause sampai siklus berikutnya, bukan ditagih diam-diam.
+Neon kasih Postgres gratis selamanya: 100 project, 1 GB storage per project, 100 CU-hours compute tiap bulan. Tanpa kartu kredit.
+Langkah pertama: buka link di slide terakhir, daftar, buat project, salin connection string-nya.
+Jujur: compute tidur setelah 5 menit idle, lewat kuota di-pause, bukan ditagih diam-diam.
 Linknya ada di slide terakhir.
 Kamu mau pakai buat apa dulu: web tugas, API bot, atau portofolio? #AI
