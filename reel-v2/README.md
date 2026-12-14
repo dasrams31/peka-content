@@ -328,3 +328,26 @@ narration length (looped if shorter), volume 0.12, 1s fade in and
   lines in v2 (e.g. a 3-word line when the previous line hit the
   7-word cap); v3 fixes this with sentence-first grouping (see
   "Subtitles (v3)" above), so a line never straddles two sentences.
+
+## Motion craft upgrade (14 Dec 2026, user order)
+
+Skills `video-motion-craft` (vibegameengine/video-motion-craft) and
+`motion-design` (LottieFiles/motion-design-skill) are installed in
+`~/workspace/custom-skills/` and are mandatory reading before any Peka
+video build or render. `scene.html` now applies their core rules:
+
+- Entrances are springs (`easeSpring`, overshoot then settle), never
+  linear, never a lone fade: opacity + translate + scale together.
+- Stagger is tight (0.14-0.2s, about 3-5 frames at 24fps); nothing
+  enters at the same time as anything else.
+- Exits exist and are faster than entrances: the last 0.35s of each
+  scene accelerates out (except the final scene, which holds).
+- Five layers per scene: grid background, drifting glow, content,
+  vignette, deterministic film grain (seeded by frame, no random).
+- Background and mascot breathe on slow sines; the karaoke active
+  word pops to 1.07x; bars grow with the same spring.
+- Render, extract frames, look at them, fix, re-render. An
+  unverified render is not delivered.
+
+Locked Peka rules above still win on conflict (no link in captions,
+2160x3840 yuv420p, community footer, music lanes and credit).

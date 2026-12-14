@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: PoppinsB; src: url(assets/Poppins-Bold.ttf); }
+  @font-face { font-family: PoppinsSB; src: url(assets/Poppins-SemiBold.ttf); }
+  @font-face { font-family: DejaVu; src: url(assets/DejaVuSans.ttf); }
+  @font-face { font-family: DejaVuMonoB; src: url(assets/DejaVuSansMono-Bold.ttf); }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #000; overflow: hidden; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden;
+    background: var(--bg); }
+  .bg-grid { position: absolute; inset: 0;
+    background-image:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 60px 60px; }
+  .glow { position: absolute; width: 900px; height: 900px; right: -260px; top: -220px;
+    border-radius: 50%; background: radial-gradient(circle, var(--glow) 0%, transparent 65%); }
+  .glow2 { position: absolute; width: 800px; height: 800px; left: -300px; bottom: 320px;
+    border-radius: 50%; background: radial-gradient(circle, var(--glow2) 0%, transparent 65%); }
+  .mountains { position: absolute; left: 0; bottom: 0; width: 1080px; height: 480px; z-index: 1; }
+  .mountains svg { display: block; width: 1080px; height: 480px; }
+  .topbar { position: absolute; left: 84px; right: 84px; top: 74px; z-index: 5;
+    display: flex; justify-content: space-between; align-items: center; }
+  .kicker { font-family: DejaVuMonoB; font-size: 32px; letter-spacing: 5px; color: var(--accent); }
+  .lockup { display: flex; align-items: center; gap: 14px; }
+  .lockup img { width: 58px; height: 58px; }
+  .lockup span { font-family: PoppinsB; font-size: 34px; color: var(--text); }
+  .scene { position: absolute; inset: 0; padding: 190px 84px 0 84px; display: none; }
+  .chip { display: inline-block; font-family: DejaVuMonoB; font-size: 30px; letter-spacing: 3px;
+    background: var(--chip_bg); color: var(--chip_text); padding: 16px 26px; border-radius: 999px; }
+  h1 { font-family: PoppinsB; font-size: 118px; line-height: 1.04; color: var(--text); margin-top: 44px; }
+  h1 .hl { color: var(--accent); }
+  .sub { font-family: PoppinsSB; font-size: 48px; line-height: 1.35; color: var(--dim); margin-top: 40px; }
+  .stat { font-family: PoppinsB; font-size: 230px; line-height: 1; color: var(--accent); margin-top: 30px; }
+  .stat-label { font-family: PoppinsB; font-size: 54px; line-height: 1.25; color: var(--text); margin-top: 26px; }
+  .lines { margin-top: 44px; }
+  .lines p { font-family: DejaVu; font-size: 44px; line-height: 1.5; color: var(--text); margin-top: 22px; }
+  .lines p b { color: var(--accent); font-family: PoppinsSB; font-weight: normal; }
+  .lines p .mono { font-family: DejaVuMonoB; color: var(--mono); }
+  .bars { margin-top: 56px; }
+  .bar-row { margin-top: 34px; }
+  .bar-head { display: flex; justify-content: space-between; align-items: baseline; }
+  .bar-label { font-family: DejaVuMonoB; font-size: 30px; color: var(--text); letter-spacing: 1px; }
+  .bar-val { font-family: PoppinsB; font-size: 44px; color: var(--text); }
+  .bar-val.hot { color: var(--accent); }
+  .bar-track { height: 26px; background: var(--bar_track); border-radius: 999px; margin-top: 12px; overflow: hidden; }
+  .bar-fill { height: 100%; border-radius: 999px; background: var(--bar_other); width: 0; }
+  .bar-fill.hot { background: var(--accent); }
+  .bar-tag { font-family: DejaVuMonoB; font-size: 24px; color: var(--accent); letter-spacing: 2px; margin-left: 12px; }
+  .chat { margin-top: 40px; display: flex; flex-direction: column; gap: 22px; }
+  .bubble { font-family: DejaVu; font-size: 38px; line-height: 1.45;
+    padding: 24px 30px; border-radius: 28px; max-width: 740px; }
+  .bubble.user { align-self: flex-end; background: var(--accent); color: #FFFFFF; }
+  .bubble.bot { align-self: flex-start; background: var(--card);
+    border: 2px solid var(--card_border); color: var(--text); }
+  .cmp { margin-top: 48px; }
+  .cmp-row { margin-top: 40px; }
+  .cmp-label { font-family: DejaVuMonoB; font-size: 30px; letter-spacing: 2px; color: var(--dim); }
+  /* One shared grid for values + names so the "lawan" separator lands
+     at the same x in both rows (two separate flex rows let it drift
+     with the width of the value/label above it). */
+  .cmp-grid { display: grid; grid-template-columns: auto auto 1fr; column-gap: 28px; row-gap: 8px;
+    margin-top: 16px; align-items: baseline; }
+  .cmp-grid .a { font-family: PoppinsB; font-size: 64px; color: var(--accent); }
+  .cmp-grid .vs { font-family: DejaVu; font-size: 34px; color: var(--dim); }
+  .cmp-grid .b { font-family: PoppinsB; font-size: 64px; color: var(--text); }
+  .cmp-grid .an, .cmp-grid .bn { font-family: DejaVuMonoB; font-size: 26px; color: var(--dim); }
+  .q { font-family: PoppinsB; font-size: 96px; line-height: 1.14; color: var(--text); margin-top: 48px; }
+  .q .hl { color: var(--accent); }
+  .follow { font-family: PoppinsSB; font-size: 46px; line-height: 1.4; color: var(--dim); margin-top: 52px; }
+  .follow b { color: var(--text); font-weight: normal; }
+  .shortlink { display: inline-block; margin-top: 56px; font-family: DejaVuMonoB; font-size: 42px;
+    letter-spacing: 1px; color: var(--text); background: var(--card);
+    border: 2px solid var(--card_border); padding: 26px 34px; border-radius: 18px; }
+  .shortlink b { color: var(--mono); font-weight: normal; }
+  #mascot { position: absolute; z-index: 4; aspect-ratio: 804 / 1365; transform-origin: 50% 100%; }
+  #mascot img { position: absolute; inset: 0; width: 100%; height: 100%; display: none; }
+  #mascot img.on { display: block; }
+  #karaoke { position: absolute; left: 84px; right: 84px; bottom: 168px; z-index: 6;
+    min-height: 250px; display: flex; align-items: flex-start; justify-content: center;
+    /* Lower-third scrim: on rute-green the mountain ridge + sun sit
+       right behind this zone and wash out the dim/accent words
+       (measured ~1.6:1 for dim words over the light ridge). The band
+       is invisible on the near-black themes. */
+    background: linear-gradient(180deg, rgba(0,0,0,0.28) 0%, rgba(0,0,0,0.48) 100%); }
+  .klines { text-align: center; }
+  .kline { display: none; font-family: PoppinsSB; font-size: 56px; line-height: 1.42; }
+  .kline .w { color: var(--dim); opacity: 0.55; transition: none; text-shadow: 0 2px 14px rgba(0,0,0,0.55); }
+  .kline .w.past { color: var(--text); opacity: 1; }
+  .kline .w.now { color: var(--accent); opacity: 1; }
+  .foot { position: absolute; left: 84px; right: 84px; bottom: 58px; z-index: 5; text-align: center;
+    font-family: DejaVuMonoB; font-size: 26px; letter-spacing: 2px; color: var(--dim); }
+  #progress { position: absolute; left: 0; bottom: 0; height: 10px; background: var(--progress); width: 0; z-index: 7; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="bg-grid"></div>
+  <div class="glow"></div>
+  <div class="glow2"></div>
+  <div class="mountains"><svg viewBox="0 0 1080 480" preserveAspectRatio="none">
+    <circle cx="830" cy="110" r="46" style="fill: var(--mount_sun, transparent)" fill-opacity="0.35"></circle>
+    <polygon points="0,480 0,340 90,250 180,360 280,210 380,350 480,180 580,330 680,230 790,360 880,260 990,380 1080,300 1080,480" style="fill: var(--mount1, transparent)"></polygon>
+    <polygon points="0,480 0,400 120,300 240,410 360,280 500,420 640,310 780,430 900,330 1080,420 1080,480" style="fill: var(--mount2, transparent)"></polygon>
+  </svg></div>
+  <div class="topbar">
+    <div class="kicker" id="top-kicker">PEKA AI</div>
+    <div class="lockup"><img src="assets/mascot-crop.png"><span>peka.ai.id</span></div>
+  </div>
+  <div id="scenes"></div>
+  <div id="mascot"></div>
+  <div id="karaoke"><div class="klines" id="klines"></div></div>
+  <div class="foot">GABUNG KE KOMUNITAS KAMI: S.PEKA.AI.ID/GABUNG</div>
+  <div id="progress"></div>
+</div>
+<script>
+  const easeOut = p => 1 - Math.pow(1 - p, 3);
+  const clamp01 = x => Math.max(0, Math.min(1, x));
+  let SPEC = null, WORDS = [], SCENE_SPANS = [], TOTAL = 0;
+  let CHAR_ASPECT = 1365 / 804; // height / width of the character art
+  let MASCOT_SCENE = -1, MASCOT_TALKING = null, MASCOT_POSE = null; // last applied state
+  const MASCOT_DEFAULT = { side: 'right', bottom: 470, width: 210 };
+
+  function isSpeaking(t) {
+    // Mouth open while a word is being spoken (small lead/lag so the
+    // mouth does not flicker on the tiny gaps between words).
+    if (!WORDS.length) return false;
+    const wi = currentWord(t);
+    if (wi < 0) return false;
+    const w = WORDS[wi];
+    return t >= w.start - 0.02 && t < w.end + 0.06;
+  }
+
+  function el(tag, cls, html) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (html !== undefined) e.innerHTML = html;
+    return e;
+  }
+  function markIn(node, delay, dur, dx, dy) {
+    node.setAttribute('data-in', delay.toFixed(2) + ',' + dur.toFixed(2) + ',' + dx + ',' + dy);
+  }
+
+  window.buildScene = function(spec) {
+    SPEC = spec;
+    WORDS = spec.words || [];
+    SCENE_SPANS = spec.scene_spans || [];
+    TOTAL = spec.total || 0;
+    MASCOT_SCENE = -1; MASCOT_TALKING = null; MASCOT_POSE = null; // reset cached mascot state
+    const th = spec.theme, root = document.getElementById('stage');
+    for (const k of Object.keys(th)) root.style.setProperty('--' + k, th[k]);
+    document.getElementById('top-kicker').textContent = spec.kicker || 'PEKA AI';
+    // Talking character, v3: poses x mouth states.
+    // spec.character.poses = { base: {closed, open}, wave: {closed, open},
+    //   present: {closed, open} }. All states share one union crop box,
+    // so swapping poses never jumps the character. v2 specs with
+    // character.closed/open still work (single "base" pose).
+    // All images are created (and start loading) here so the per-frame
+    // toggle never waits on a load mid-render.
+    const ch = spec.character || {};
+    let poses = ch.poses;
+    if (!poses) {
+      poses = { base: {
+        closed: ch.closed || 'assets/character/piko-anime-closed.png',
+        open: ch.open || 'assets/character/piko-anime-open.png' } };
+    }
+    const m0 = document.getElementById('mascot');
+    m0.innerHTML = '';
+    Object.keys(poses).forEach(pn => {
+      ['closed', 'open'].forEach(mouth => {
+        const img = document.createElement('img');
+        img.id = 'mascot-' + pn + '-' + mouth;
+        img.src = poses[pn][mouth];
+        img.alt = '';
+        m0.appendChild(img);
+      });
+    });
+    if (ch.aspect_ratio) CHAR_ASPECT = ch.aspect_ratio;
+    const holder = document.getElementById('scenes');
+    holder.innerHTML = '';
+    spec.scenes.forEach((s, si) => {
+      const sc = el('div', 'scene');
+      sc.id = 'scene-' + si;
+      if (s.badge) { const c = el('span', 'chip', s.badge); markIn(c, 0.10, 0.4, 0, 30); sc.appendChild(c); }
+      if (s.kind === 'hook' || s.kind === 'close') {
+        const h = el('h1');
+        if (s.kind === 'close') h.className = 'q';
+        (s.headline || []).forEach((ln, i) => {
+          const sp = el('span', null, ln);
+          sp.style.display = 'block';
+          markIn(sp, 0.25 + i * 0.3, 0.5, 0, 60);
+          h.appendChild(sp);
+        });
+        sc.appendChild(h);
+        if (s.sub) { const p = el('p', 'sub', s.sub); markIn(p, 0.9, 0.5, 0, 40); sc.appendChild(p); }
+      }
+      if (s.kind === 'beat') {
+        if (s.stat) { const st = el('div', 'stat', s.stat);
+          if (s.stat.length > 7) st.style.fontSize = '160px'; // long stat (e.g. "1.202 km") fits one line
+          markIn(st, 0.15, 0.5, 0, 60); sc.appendChild(st); }
+        if (s.stat_label) { const sl = el('div', 'stat-label', s.stat_label); markIn(sl, 0.45, 0.5, 0, 40); sc.appendChild(sl); }
+        if (s.lines) {
+          const box = el('div', 'lines');
+          s.lines.forEach((ln, i) => { const p = el('p', null, ln); markIn(p, 0.7 + i * 0.35, 0.5, 40, 0); box.appendChild(p); });
+          sc.appendChild(box);
+        }
+        if (s.bars) {
+          const box = el('div', 'bars');
+          s.bars.forEach((b, i) => {
+            const row = el('div', 'bar-row');
+            const head = el('div', 'bar-head');
+            head.appendChild(el('span', 'bar-label', b.label + (b.tag ? '<span class="bar-tag">' + b.tag + '</span>' : '')));
+            const v = el('span', 'bar-val' + (b.accent ? ' hot' : ''), b.display ? b.display : b.value.toFixed(1).replace('.', ',') + '%');
+            head.appendChild(v);
+            row.appendChild(head);
+            const tr = el('div', 'bar-track');
+            const fl = el('div', 'bar-fill' + (b.accent ? ' hot' : ''));
+            fl.dataset.w = (b.value / (b.max || 65) * 100).toFixed(1);
+            if (b.color) fl.style.background = b.color;
+            tr.appendChild(fl);
+            row.appendChild(tr);
+            markIn(row, 0.7 + i * 0.3, 0.5, 40, 0);
+            box.appendChild(row);
+          });
+          sc.appendChild(box);
+        }
+        if (s.compare) {
+          const box = el('div', 'cmp');
+          s.compare.forEach((c, i) => {
+            const row = el('div', 'cmp-row');
+            row.appendChild(el('div', 'cmp-label', c.label));
+            const grid = el('div', 'cmp-grid');
+            grid.appendChild(el('span', 'a', c.a_value));
+            grid.appendChild(el('span', 'vs', 'lawan'));
+            grid.appendChild(el('span', 'b', c.b_value));
+            grid.appendChild(el('span', 'an', c.a_label));
+            grid.appendChild(el('span', 'vs', 'lawan'));
+            grid.appendChild(el('span', 'bn', c.b_label));
+            row.appendChild(grid);
+            markIn(row, 0.7 + i * 0.4, 0.5, 40, 0);
+            box.appendChild(row);
+          });
+          sc.appendChild(box);
+        }
+      }
+      if (s.kind === 'chat') {
+        const c = el('span', 'chip', s.chat_label || 'CONTOH CHAT ASLI');
+        markIn(c, 0.10, 0.4, 0, 30); sc.appendChild(c);
+        const box = el('div', 'chat');
+        (s.chat || []).forEach((m, i) => {
+          const b = el('div', 'bubble ' + (m.from === 'user' ? 'user' : 'bot'), m.text);
+          markIn(b, 0.15 + i * 0.35, 0.5, m.from === 'user' ? 40 : -40, 0);
+          box.appendChild(b);
+        });
+        sc.appendChild(box);
+      }
+      if (s.kind === 'close') {
+        if (s.follow) { const p = el('p', 'follow', s.follow); markIn(p, 1.0, 0.5, 0, 40); sc.appendChild(p); }
+        if (s.shortlink) {
+          const label = s.shortlink_label || 'LINK BLOG: ';
+          const sl = el('div', 'shortlink', label + '<b>' + s.shortlink + '</b>');
+          markIn(sl, 1.3, 0.5, 0, 40);
+          sc.appendChild(sl);
+        }
+        if (s.shortlink2) {
+          const label2 = s.shortlink2_label || '';
+          const sl2 = el('div', 'shortlink', label2 + '<b>' + s.shortlink2 + '</b>');
+          sl2.style.display = 'block';
+          sl2.style.marginTop = '24px';
+          markIn(sl2, 1.55, 0.5, 0, 40);
+          sc.appendChild(sl2);
+        }
+      }
+      holder.appendChild(sc);
+    });
+    // Karaoke lines: one div per line, words as spans.
+    const kl = document.getElementById('klines');
+    kl.innerHTML = '';
+    const byLine = {};
+    WORDS.forEach(w => { (byLine[w.line] = byLine[w.line] || []).push(w); });
+    Object.keys(byLine).sort((a, b) => a - b).forEach(li => {
+      const d = el('div', 'kline');
+      d.id = 'kline-' + li;
+      byLine[li].forEach(w => {
+        const s = el('span', 'w', w.text + ' ');
+        s.dataset.start = w.start;
+        s.dataset.end = w.end;
+        d.appendChild(s);
+      });
+      kl.appendChild(d);
+    });
+    renderAt(0);
+  };
+
+  function activeScene(t) {
+    let si = 0;
+    SCENE_SPANS.forEach((sp, i) => { if (t >= sp.start) si = i; });
+    return si;
+  }
+  function currentWord(t) {
+    for (let i = 0; i < WORDS.length; i++) {
+      if (t >= WORDS[i].start && t < WORDS[i].end) return i;
+      if (t < WORDS[i].start) return i > 0 ? i - 1 : 0;
+    }
+    return WORDS.length - 1;
+  }
+
+  window.renderAt = function(t) {
+    if (!SPEC) return;
+    const si = activeScene(t);
+    const sp = SCENE_SPANS[si] || { start: 0, end: TOTAL };
+    const lt = t - sp.start;
+    SPEC.scenes.forEach((s, i) => {
+      const node = document.getElementById('scene-' + i);
+      node.style.display = (i === si) ? 'block' : 'none';
+    });
+    const scene = document.getElementById('scene-' + si);
+    scene.querySelectorAll('[data-in]').forEach(node => {
+      const parts = node.dataset.in.split(',').map(Number);
+      const p = easeOut(clamp01((lt - parts[0]) / parts[1]));
+      node.style.opacity = p;
+      node.style.transform = 'translate(' + (parts[2] * (1 - p)) + 'px,' + (parts[3] * (1 - p)) + 'px)';
+    });
+    scene.querySelectorAll('.bar-fill').forEach(fl => {
+      const p = easeOut(clamp01((lt - 0.7) / 0.8));
+      fl.style.width = (parseFloat(fl.dataset.w) * p).toFixed(1) + '%';
+    });
+    // Mascot: per-scene position/size/flip + pose + talking state.
+    // spec.scenes[i].mascot = {side: 'right'|'left', bottom: px,
+    // width: px, left/right: px, flip: bool}. Falls back to the v1
+    // fixed spot (right, bottom 470, width 210) when absent.
+    // spec.scenes[i].pose = 'base'|'wave'|'present' (v3): the pose
+    // changes per scene so the arms/body move, not just the mouth.
+    // Position/size and the mouth state are only written when they
+    // change: rewriting them every frame forces a full layout +
+    // repaint per screenshot and roughly halves render speed.
+    // (No drop-shadow filter on the mascot for the same reason:
+    // the software blur at 4K cost ~2s/frame. The yellow character
+    // already reads cleanly on the near-black stage.)
+    const m = document.getElementById('mascot');
+    if (si !== MASCOT_SCENE) {
+      MASCOT_SCENE = si;
+      const mc = Object.assign({}, MASCOT_DEFAULT, SPEC.scenes[si].mascot || {});
+      const mw = mc.width || 210;
+      m.style.width = mw + 'px';
+      m.style.height = (mw * CHAR_ASPECT).toFixed(1) + 'px';
+      m.style.bottom = (mc.bottom !== undefined ? mc.bottom : 470) + 'px';
+      if ((mc.side || 'right') === 'left') {
+        m.style.left = (mc.left !== undefined ? mc.left : 56) + 'px';
+        m.style.right = 'auto';
+      } else {
+        m.style.right = (mc.right !== undefined ? mc.right : 56) + 'px';
+        m.style.left = 'auto';
+      }
+      m.dataset.flip = mc.flip ? '-1' : '1';
+    }
+    const pose = SPEC.scenes[si].pose || 'base';
+    const talking = isSpeaking(t);
+    if (pose !== MASCOT_POSE || talking !== MASCOT_TALKING) {
+      MASCOT_POSE = pose; MASCOT_TALKING = talking;
+      m.querySelectorAll('img').forEach(im => im.classList.remove('on'));
+      const active = document.getElementById('mascot-' + pose + '-' + (talking ? 'open' : 'closed'))
+        || document.getElementById('mascot-base-' + (talking ? 'open' : 'closed'));
+      if (active) active.classList.add('on');
+    }
+    // Body moves too, not just the mouth (v3): a gentle lean while
+    // talking, a squash-stretch pulse on the speech rhythm, and a
+    // small "arrival" pop in the first 0.35s of each scene so the
+    // pose change reads as movement. Transform-origin is the feet
+    // (50% 100%), so the character stays planted while it moves.
+    const pulse = talking ? 1.035 : 1.0; // subtle swell while speaking
+    const flip = parseFloat(m.dataset.flip || '1');
+    const lean = (talking ? 2.0 : 0.8) * Math.sin(t * 1.4);
+    const squash = talking ? 1 + 0.012 * Math.sin(t * 7.0) : 1.0;
+    const pop = 0.94 + 0.06 * easeOut(clamp01(lt / 0.35));
+    m.style.transform = 'translateY(' + (Math.sin(t * 2.2) * 7).toFixed(1) +
+      'px) rotate(' + lean.toFixed(2) + 'deg) scale(' +
+      (flip * pulse * pop).toFixed(3) + ', ' + (pulse * squash * pop).toFixed(3) + ')';
+    // Karaoke: show the line of the current word, highlight it.
+    const wi = WORDS.length ? currentWord(t) : -1;
+    if (wi >= 0) {
+      const w = WORDS[wi];
+      document.querySelectorAll('.kline').forEach(d => { d.style.display = 'none'; });
+      const line = document.getElementById('kline-' + w.line);
+      if (line) {
+        line.style.display = 'block';
+        line.querySelectorAll('.w').forEach(s => {
+          const s0 = parseFloat(s.dataset.start), s1 = parseFloat(s.dataset.end);
+          s.classList.remove('past', 'now');
+          if (t >= s1) s.classList.add('past');
+          else if (t >= s0) s.classList.add('now');
+        });
+      }
+    }
+    document.getElementById('progress').style.width = (t / TOTAL * 1080) + 'px';
+  };
+  renderAt(0);
+</script>
+</body>
+</html>
