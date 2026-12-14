@@ -1,0 +1,13 @@
+Coba Dulu #08 Semantic Scholar saring paper skripsi
+Trial 14 Des 2026 via browser tanpa login (header Sign In / Create Free Account terlihat, hasil tetap kebuka).
+Query: artificial intelligence adoption small business Indonesia
+Hasil: About 13,400 results. 5 paper teratas semuanya punya TLDR satu kalimat.
+1. AI adoption MSME Yogyakarta 2025, 10 sitasi.
+2. AI Adoption Digital Business Transformation Lubuklinggau 2026.
+3. Impact AI Adoption Productivity SMEs Indonesia 2024, 13 sitasi.
+4. AI Adoption Business Sustainability Sharia MSMEs 2026.
+5. AI Improve Digital Marketing MSMEs Indonesia 2025, 5 sitasi.
+Filter terlihat: Fields of Study, Date Range, Has PDF, Author, Journals & Conferences. Sort: Relevance, Citation Count, Most Influential Papers, Recency.
+API publik kena 429 dari IP bersama, jadi trial lewat web seperti pembaca.
+Shortlink blog s.peka.ai.id/amTvgN, tool s.peka.ai.id/OrictK
+Catatan anomaly: Whisper IG sudah tayang 7 Des 2026 (reel DgperaAOUHM) tapi belum tercatat di posted.log dan blognya 404, jadi Whisper tidak dipakai ulang hari ini.

@@ -1,0 +1,14 @@
+{
+ "shortlinks": [
+  {
+   "code": "amTvgN",
+   "target": "https://blog.peka.ai.id/p/semantic-scholar-saring-paper-skripsi",
+   "use": "blog"
+  },
+  {
+   "code": "OrictK",
+   "target": "https://www.semanticscholar.org/",
+   "use": "semantic-scholar"
+  }
+ ]
+}

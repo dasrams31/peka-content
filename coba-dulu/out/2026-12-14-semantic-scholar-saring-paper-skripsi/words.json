@@ -1,0 +1,974 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+25%",
+  "gap": 0.3,
+  "tail": 0.8,
+  "duration": 53.48,
+  "audio_duration": 52.68,
+  "words": [
+    {
+      "text": "Cari",
+      "start": 0.095,
+      "end": 0.285,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "paper",
+      "start": 0.285,
+      "end": 0.555,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "buat",
+      "start": 0.555,
+      "end": 0.715,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "skripsi",
+      "start": 0.715,
+      "end": 0.985,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "itu",
+      "start": 0.985,
+      "end": 1.105,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "capek.",
+      "start": 1.105,
+      "end": 1.565,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Judulnya",
+      "start": 2.225,
+      "end": 2.615,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "panjang,",
+      "start": 2.615,
+      "end": 3.095,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "abstraknya",
+      "start": 3.325,
+      "end": 3.775,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "lebih",
+      "start": 3.775,
+      "end": 3.945,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "panjang.",
+      "start": 3.945,
+      "end": 4.435,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "Jadi",
+      "start": 5.105,
+      "end": 5.355,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "aku",
+      "start": 5.355,
+      "end": 5.485,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "coba",
+      "start": 5.485,
+      "end": 5.675,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Semantic",
+      "start": 5.675,
+      "end": 5.965,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Scholar,",
+      "start": 5.965,
+      "end": 6.435,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "gratis,",
+      "start": 6.605,
+      "end": 7.135,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "tanpa",
+      "start": 7.315,
+      "end": 7.545,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "daftar,",
+      "start": 7.545,
+      "end": 7.965,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "buat",
+      "start": 8.185,
+      "end": 8.375,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "nyaring",
+      "start": 8.375,
+      "end": 8.555,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "paper",
+      "start": 8.555,
+      "end": 8.815,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "dari",
+      "start": 8.815,
+      "end": 8.975,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "ringkasan",
+      "start": 8.975,
+      "end": 9.295,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "AI-nya.",
+      "start": 9.295,
+      "end": 9.705,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "Caranya,",
+      "start": 10.792,
+      "end": 11.312,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "buka",
+      "start": 11.532,
+      "end": 11.742,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Semantic",
+      "start": 11.742,
+      "end": 12.032,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Scholar,",
+      "start": 12.032,
+      "end": 12.482,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "ketik",
+      "start": 12.662,
+      "end": 12.862,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "topikmu",
+      "start": 12.862,
+      "end": 13.212,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "dalam",
+      "start": 13.212,
+      "end": 13.392,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "bahasa",
+      "start": 13.392,
+      "end": 13.602,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Inggris,",
+      "start": 13.602,
+      "end": 14.022,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "lalu",
+      "start": 14.232,
+      "end": 14.422,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "baca",
+      "start": 14.422,
+      "end": 14.632,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "TLDR",
+      "start": 14.632,
+      "end": 15.082,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "di",
+      "start": 15.082,
+      "end": 15.172,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "bawah",
+      "start": 15.172,
+      "end": 15.382000000000001,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "tiap",
+      "start": 15.382000000000001,
+      "end": 15.572,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "judul.",
+      "start": 15.572,
+      "end": 16.012,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Itu",
+      "start": 16.682000000000002,
+      "end": 16.872,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "ringkasan",
+      "start": 16.872,
+      "end": 17.182000000000002,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "AI",
+      "start": 17.182000000000002,
+      "end": 17.282,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "satu",
+      "start": 17.282,
+      "end": 17.482,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "kalimat,",
+      "start": 17.482,
+      "end": 17.932000000000002,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "jadi",
+      "start": 18.162,
+      "end": 18.402,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "kamu",
+      "start": 18.402,
+      "end": 18.562,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "tahu",
+      "start": 18.562,
+      "end": 18.712,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "isinya",
+      "start": 18.712,
+      "end": 19.012,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "sebelum",
+      "start": 19.012,
+      "end": 19.242,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "buka",
+      "start": 19.242,
+      "end": 19.412,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "PDF-nya.",
+      "start": 19.412,
+      "end": 20.012,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "Aku",
+      "start": 21.095,
+      "end": 21.315,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "cari",
+      "start": 21.315,
+      "end": 21.505,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "adopsi",
+      "start": 21.505,
+      "end": 21.815,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "AI",
+      "start": 21.815,
+      "end": 22.035,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "di",
+      "start": 22.035,
+      "end": 22.135,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "UMKM",
+      "start": 22.135,
+      "end": 22.515,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "Indonesia.",
+      "start": 22.515,
+      "end": 23.115000000000002,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "Hasilnya",
+      "start": 23.78,
+      "end": 24.15,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "sekitar",
+      "start": 24.15,
+      "end": 24.43,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "13.400",
+      "start": 24.43,
+      "end": 25.37,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "paper,",
+      "start": 25.37,
+      "end": 25.79,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "dan",
+      "start": 26.03,
+      "end": 26.2,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "lima",
+      "start": 26.2,
+      "end": 26.34,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "teratas",
+      "start": 26.34,
+      "end": 26.63,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "semuanya",
+      "start": 26.63,
+      "end": 26.97,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "punya",
+      "start": 26.97,
+      "end": 27.21,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "TLDR.",
+      "start": 27.21,
+      "end": 27.84,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "Yang",
+      "start": 28.52,
+      "end": 28.66,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "paling",
+      "start": 28.66,
+      "end": 28.83,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "relevan",
+      "start": 28.83,
+      "end": 29.14,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "soal",
+      "start": 29.14,
+      "end": 29.32,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "UMKM",
+      "start": 29.32,
+      "end": 29.68,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "Yogyakarta,",
+      "start": 29.68,
+      "end": 30.34,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "10",
+      "start": 30.560000000000002,
+      "end": 30.85,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "sitasi,",
+      "start": 30.85,
+      "end": 31.35,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "langsung",
+      "start": 31.57,
+      "end": 31.86,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "kebaca",
+      "start": 31.86,
+      "end": 32.14,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "kesimpulannya.",
+      "start": 32.14,
+      "end": 32.79,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "Tapi",
+      "start": 33.88,
+      "end": 34.06,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "jujur",
+      "start": 34.06,
+      "end": 34.28,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "aja,",
+      "start": 34.28,
+      "end": 34.71,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "TLDR",
+      "start": 34.92,
+      "end": 35.25,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "itu",
+      "start": 35.25,
+      "end": 35.43,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "buat",
+      "start": 35.43,
+      "end": 35.6,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "nyaring,",
+      "start": 35.6,
+      "end": 35.99,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "bukan",
+      "start": 36.160000000000004,
+      "end": 36.4,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "buat",
+      "start": 36.4,
+      "end": 36.53,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "dikutip.",
+      "start": 36.53,
+      "end": 36.980000000000004,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "Tetap",
+      "start": 37.645,
+      "end": 37.875,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "baca",
+      "start": 37.875,
+      "end": 38.095,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "abstrak",
+      "start": 38.095,
+      "end": 38.385000000000005,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "aslinya.",
+      "start": 38.385000000000005,
+      "end": 38.905,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "Paper",
+      "start": 39.575,
+      "end": 39.825,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "lama",
+      "start": 39.825,
+      "end": 40.065,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "juga",
+      "start": 40.065,
+      "end": 40.255,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "belum",
+      "start": 40.255,
+      "end": 40.415,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "tentu",
+      "start": 40.415,
+      "end": 40.625,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "ada",
+      "start": 40.625,
+      "end": 40.775,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "TLDR-nya.",
+      "start": 40.775,
+      "end": 41.455,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "Pakai",
+      "start": 42.125,
+      "end": 42.355000000000004,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "filter",
+      "start": 42.355000000000004,
+      "end": 42.585,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "tahun",
+      "start": 42.585,
+      "end": 42.895,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "dan",
+      "start": 42.895,
+      "end": 43.005,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "Has",
+      "start": 43.005,
+      "end": 43.145,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "PDF",
+      "start": 43.145,
+      "end": 43.525,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "biar",
+      "start": 43.525,
+      "end": 43.685,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "hasilmu",
+      "start": 43.685,
+      "end": 44.025,
+      "scene": 3,
+      "line": 19
+    },
+    {
+      "text": "makin",
+      "start": 44.025,
+      "end": 44.225,
+      "scene": 3,
+      "line": 19
+    },
+    {
+      "text": "sempit.",
+      "start": 44.225,
+      "end": 44.675,
+      "scene": 3,
+      "line": 19
+    },
+    {
+      "text": "Coba",
+      "start": 45.748,
+      "end": 45.937999999999995,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "dulu",
+      "start": 45.937999999999995,
+      "end": 46.108,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "pakai",
+      "start": 46.108,
+      "end": 46.288,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "topik",
+      "start": 46.288,
+      "end": 46.488,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "skripsimu,",
+      "start": 46.488,
+      "end": 47.087999999999994,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "terus",
+      "start": 47.318,
+      "end": 47.488,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "cerita",
+      "start": 47.488,
+      "end": 47.748,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "dapat",
+      "start": 47.748,
+      "end": 47.94799999999999,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "berapa",
+      "start": 47.94799999999999,
+      "end": 48.147999999999996,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "hasil.",
+      "start": 48.147999999999996,
+      "end": 48.568,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "Kamu",
+      "start": 49.238,
+      "end": 49.407999999999994,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "lagi",
+      "start": 49.407999999999994,
+      "end": 49.587999999999994,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "cari",
+      "start": 49.587999999999994,
+      "end": 49.738,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "paper",
+      "start": 49.738,
+      "end": 49.958,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "buat",
+      "start": 49.958,
+      "end": 50.117999999999995,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "apa",
+      "start": 50.117999999999995,
+      "end": 50.267999999999994,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "dulu,",
+      "start": 50.267999999999994,
+      "end": 50.647999999999996,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "skripsi",
+      "start": 50.858,
+      "end": 51.217999999999996,
+      "scene": 4,
+      "line": 23
+    },
+    {
+      "text": "atau",
+      "start": 51.217999999999996,
+      "end": 51.348,
+      "scene": 4,
+      "line": 23
+    },
+    {
+      "text": "tugas",
+      "start": 51.348,
+      "end": 51.547999999999995,
+      "scene": 4,
+      "line": 23
+    },
+    {
+      "text": "kuliah?",
+      "start": 51.547999999999995,
+      "end": 51.998,
+      "scene": 4,
+      "line": 23
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.095,
+      "end": 10.392,
+      "first_word": 0.095,
+      "last_word_end": 9.705
+    },
+    {
+      "start": 10.792,
+      "end": 20.7,
+      "first_word": 10.792,
+      "last_word_end": 20.012
+    },
+    {
+      "start": 21.095,
+      "end": 33.480000000000004,
+      "first_word": 21.095,
+      "last_word_end": 32.79
+    },
+    {
+      "start": 33.88,
+      "end": 45.348,
+      "first_word": 33.88,
+      "last_word_end": 44.675
+    },
+    {
+      "start": 45.748,
+      "end": 52.67999999999999,
+      "first_word": 45.748,
+      "last_word_end": 51.998
+    }
+  ],
+  "word_count": 133
+}

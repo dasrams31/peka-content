@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Cari paper buat skripsi itu capek. Judulnya panjang, abstraknya lebih panjang. Jadi aku coba Semantic Scholar, gratis, tanpa daftar, buat nyaring paper dari ringkasan AI-nya.
+
+[scene 1 - beat]
+Caranya, buka Semantic Scholar, ketik topikmu dalam bahasa Inggris, lalu baca TLDR di bawah tiap judul. Itu ringkasan AI satu kalimat, jadi kamu tahu isinya sebelum buka PDF-nya.
+
+[scene 2 - beat]
+Aku cari adopsi AI di UMKM Indonesia. Hasilnya sekitar 13.400 paper, dan lima teratas semuanya punya TLDR. Yang paling relevan soal UMKM Yogyakarta, 10 sitasi, langsung kebaca kesimpulannya.
+
+[scene 3 - beat]
+Tapi jujur aja, TLDR itu buat nyaring, bukan buat dikutip. Tetap baca abstrak aslinya. Paper lama juga belum tentu ada TLDR-nya. Pakai filter tahun dan Has PDF biar hasilmu makin sempit.
+
+[scene 4 - close]
+Coba dulu pakai topik skripsimu, terus cerita dapat berapa hasil. Kamu lagi cari paper buat apa dulu, skripsi atau tugas kuliah?
+
