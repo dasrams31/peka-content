@@ -1,0 +1,4 @@
+Backend Google gratis selamanya, tanpa sewa server. Firebase Spark kasih Firestore 1 GiB, 50 ribu baca data per hari, Hosting 10 GB, dan login sampai 50 ribu user aktif per bulan, tanpa kartu kredit.
+Jujur: Cloud Functions, Cloud Storage, dan login nomor HP tidak masuk Spark, itu butuh paket Blaze bayar sesuai pakai. Transfer Hosting cuma 360 MB per hari, dan lewat kuota produknya berhenti sampai kuota reset, bukan ditagih diam-diam.
+Langkah pertama: buka link di akhir video, masuk pakai akun Google, buat project, pilih paket Spark, lalu jangan sambungkan billing.
+Share ke teman yang lagi bikin aplikasi tugas. Kamu mau pakai buat apa dulu: aplikasi tugas, web portofolio, atau bot? Linknya ada di akhir video. Music: Brittle Rille by Kevin MacLeod

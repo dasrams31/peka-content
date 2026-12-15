@@ -1,0 +1,29 @@
+{
+  "closing": [
+    "Backend Google tanpa sewa server.",
+    "Gratis selamanya, kuota reset tiap hari."
+  ],
+  "closing_q": "Kamu mau pakai buat apa dulu: aplikasi tugas, web portofolio, atau bot?",
+  "headline": [
+    "FIREBASE SPARK",
+    "GRATIS SELAMANYA",
+    "BACKEND GOOGLE"
+  ],
+  "headline_hl": 1,
+  "nilai": "Firestore 1 GiB, Hosting 10 GB, login 50 ribu user, tanpa kartu",
+  "program": "Firebase Spark Backend Gratis Selamanya",
+  "shortlink": "https://s.peka.ai.id/sBrpfa",
+  "shortlink_label": "LINK KLAIM: ",
+  "steps": [
+    "Masuk pakai akun Google, buat project",
+    "Pilih paket Spark, jangan sambungkan billing",
+    "Aktifkan Firestore, Auth, atau Hosting",
+    "Sambungkan ke aplikasi, langsung jalan"
+  ],
+  "syarat": [
+    "Firestore 1 GiB, 50 ribu baca data per hari",
+    "Hosting 10 GB, transfer 360 MB per hari",
+    "Login 50 ribu user per bulan, tanpa kartu",
+    "Functions, Storage, login HP tidak masuk Spark"
+  ]
+}

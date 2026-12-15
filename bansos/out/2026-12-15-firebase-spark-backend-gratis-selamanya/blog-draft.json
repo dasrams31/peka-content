@@ -1,0 +1,21 @@
+{
+  "body_html": "<p>Backend aplikasi kamu masih numpang laptop sendiri, mati tiap laptop ditutup? Firebase Spark bisa jadi rumahnya. Ini paket gratis Firebase dari Google, gratis selamanya dan tidak minta kartu kredit. Kamu dapat database, login user, dan hosting web dalam satu project.</p>\n<p>Angka di bawah ini tertulis di halaman resmi Firebase. Ini bukan trial yang habis di tengah jalan. Selama kamu tetap di paket Spark dan tidak menyambungkan billing, tidak ada yang ditagih.</p>\n<p><strong>Yang kamu dapat (gratis):</strong> Cloud Firestore 1 GiB data tersimpan, 50 ribu baca dokumen per hari, 20 ribu tulis per hari, dan 20 ribu hapus per hari. Hosting 10 GB storage dengan transfer 360 MB per hari, sudah termasuk domain sendiri dan SSL. Login user sampai 50 ribu user aktif per bulan. Realtime Database 1 GB dengan 100 koneksi bersamaan dan unduhan sekitar 10 GB per bulan. Analytics, Crashlytics, dan Cloud Messaging juga gratis.</p>\n<p><strong>Cara klaimnya:</strong> buka <a href=\"https://s.peka.ai.id/sBrpfa\">halaman resmi Firebase</a>, masuk pakai akun Google, lalu buat project baru. Pilih paket Spark dan jangan sambungkan billing. Sesudah itu aktifkan yang kamu butuh, misalnya Firestore buat database, Authentication buat login, atau Hosting buat web. Sambungkan ke aplikasi kamu dan langsung jalan.</p>\n<p><strong>Syaratnya:</strong> cukup akun Google. Tidak ada deadline, kuota harian reset tiap hari dan kuota bulanan reset tiap bulan.</p>\n<p><strong>Yang perlu diingat:</strong> Cloud Functions, Cloud Storage, dan login pakai nomor HP tidak masuk paket Spark. Tiga itu butuh paket Blaze yang bayar sesuai pakai, jadi jangan asal upgrade kalau belum siap bayar. Transfer Hosting cuma 360 MB per hari, jadi web yang ramai bisa cepat mentok. Kalau pemakaian lewat kuota, produk itu berhenti sampai kuota reset, bukan ditagih diam-diam, karena billing memang tidak tersambung. Jumlah project Spark juga dibatasi, biasanya sekitar 5 sampai 10 project per akun.</p>\n<p>Kamu mau pakai buat apa dulu: aplikasi tugas, web portofolio, atau bot? Ceritakan di komentar kalau ada yang mentok pas buat project pertama.</p>\n<p>Visual edisi ini ada di sampul artikel ini.</p>\n<p>Arsip semua bansos yang pernah dibagikan Peka ada di bansos.peka.ai.id.</p>",
+  "date": "2026-12-15",
+  "datetime": "2026-12-15 20:00",
+  "excerpt": "Firebase Spark gratis selamanya: Firestore 1 GiB, Hosting 10 GB, login 50 ribu user aktif per bulan, tanpa kartu kredit.",
+  "image": "firebase-spark-backend-gratis-selamanya.png",
+  "images": [
+    "firebase-spark-backend-gratis-selamanya.png",
+    "firebase-spark-backend-gratis-selamanya-2.png",
+    "firebase-spark-backend-gratis-selamanya-3.png"
+  ],
+  "links": {},
+  "slug": "firebase-spark-backend-gratis-selamanya",
+  "tags": [
+    "Bansos",
+    "AI",
+    "Firebase",
+    "Developer"
+  ],
+  "title": "Firebase Spark Gratis Selamanya, Backend Google Tanpa Kartu Kredit"
+}

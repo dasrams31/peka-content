@@ -1,0 +1,6 @@
+Backend aplikasi kamu masih numpang laptop sendiri?
+Firebase Spark gratis selamanya: Firestore 1 GiB, 50 ribu baca data per hari, Hosting 10 GB, login 50 ribu user aktif per bulan. Tanpa kartu.
+Langkah pertama: buka link di slide terakhir, buat project, pilih Spark, jangan sambungkan billing.
+Jujur: Functions, Storage, dan login nomor HP tidak masuk Spark.
+Linknya ada di slide terakhir.
+Kamu mau pakai buat apa dulu: aplikasi tugas, web portofolio, atau bot? #AI

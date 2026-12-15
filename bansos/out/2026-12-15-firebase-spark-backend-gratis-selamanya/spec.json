@@ -1,0 +1,29 @@
+{
+  "band": "FIREBASE SPARK - BACKEND GOOGLE GRATIS SELAMANYA",
+  "catch": "Jujur: Cloud Functions, Cloud Storage, dan login nomor HP tidak masuk Spark, itu butuh paket Blaze bayar sesuai pakai. Transfer Hosting cuma 360 MB per hari, jadi web ramai bisa cepat mentok. Lewat kuota, produk itu berhenti sampai kuota reset, bukan ditagih diam-diam, karena billing memang tidak tersambung. Project Spark juga dibatasi sekitar 5 sampai 10 project.",
+  "category": "Cloud / Developer",
+  "fields": {
+    "deadline": "Tanpa tanggal akhir, kuota reset tiap hari",
+    "nilai": "Firestore 1 GiB, Hosting 10 GB, login 50 ribu user",
+    "sumber": "firebase.google.com",
+    "untuk": "Backend aplikasi web dan mobile"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-15-firebase-spark-backend-gratis-selamanya",
+  "program": "Firebase Spark Gratis",
+  "shortlink": "https://s.peka.ai.id/sBrpfa",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Masuk pakai akun Google, buat project",
+    "Pilih paket Spark, jangan sambungkan billing",
+    "Aktifkan Firestore, Auth, atau Hosting",
+    "Sambungkan ke aplikasi, langsung jalan"
+  ],
+  "syarat": [
+    "Firestore 1 GiB, 50 ribu baca data per hari",
+    "Hosting 10 GB, transfer 360 MB per hari",
+    "Login 50 ribu user per bulan, tanpa kartu",
+    "Functions, Storage, login HP tidak masuk Spark"
+  ],
+  "theme": "tiket"
+}
