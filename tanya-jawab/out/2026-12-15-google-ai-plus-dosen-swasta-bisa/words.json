@@ -1,0 +1,960 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+15%",
+  "gap": 0.3,
+  "tail": 0.8,
+  "duration": 55.208,
+  "audio_duration": 54.408,
+  "words": [
+    {
+      "text": "Kemarin",
+      "start": 0.09675,
+      "end": 0.411958,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "ada",
+      "start": 0.411958,
+      "end": 0.553249,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "yang",
+      "start": 0.55325,
+      "end": 0.661958,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "nanya",
+      "start": 0.661958,
+      "end": 0.857624,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "di",
+      "start": 0.857625,
+      "end": 0.933708,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Threads",
+      "start": 0.933708,
+      "end": 1.216291,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "soal",
+      "start": 1.216291,
+      "end": 1.390207,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Google",
+      "start": 1.390208,
+      "end": 1.640208,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "AI",
+      "start": 1.640208,
+      "end": 1.781499,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "Plus",
+      "start": 1.781541,
+      "end": 2.009791,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "gratis",
+      "start": 2.009791,
+      "end": 2.335874,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "buat",
+      "start": 2.335875,
+      "end": 2.509791,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "mahasiswa.",
+      "start": 2.509791,
+      "end": 3.151082,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "Buat",
+      "start": 3.874458,
+      "end": 4.124458,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "dosen",
+      "start": 4.124458,
+      "end": 4.363583,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "swasta",
+      "start": 4.363583,
+      "end": 4.646208,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "bisa",
+      "start": 4.646208,
+      "end": 4.841833,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "nggak,",
+      "start": 4.841833,
+      "end": 5.135291,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "kak?",
+      "start": 5.30925,
+      "end": 5.678833,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Pertanyaan",
+      "start": 6.413041,
+      "end": 6.782624,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "bagus,",
+      "start": 6.782625,
+      "end": 7.260875,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "karena",
+      "start": 7.47825,
+      "end": 7.7065,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "syaratnya",
+      "start": 7.706541,
+      "end": 8.065207,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "ternyata",
+      "start": 8.065208,
+      "end": 8.413041,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "bukan",
+      "start": 8.413041,
+      "end": 8.641291,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "soal",
+      "start": 8.641291,
+      "end": 8.836957,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "ngajar",
+      "start": 8.836958,
+      "end": 9.141291,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "di",
+      "start": 9.141291,
+      "end": 9.217374,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "kampus.",
+      "start": 9.217375,
+      "end": 9.72825,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "Jawaban",
+      "start": 10.860750000000001,
+      "end": 11.262916,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "jujurnya,",
+      "start": 11.262916,
+      "end": 11.882499000000001,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "kalau",
+      "start": 12.121625000000002,
+      "end": 12.328125000000002,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "statusmu",
+      "start": 12.328125000000002,
+      "end": 12.708541,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "cuma",
+      "start": 12.708583,
+      "end": 12.882458000000002,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "dosen,",
+      "start": 12.882458000000002,
+      "end": 13.328124,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "belum",
+      "start": 13.512916,
+      "end": 13.719416,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "bisa.",
+      "start": 13.719416,
+      "end": 14.143332000000001,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Kata",
+      "start": 14.872708000000001,
+      "end": 15.057458,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Google,",
+      "start": 15.057458,
+      "end": 15.535708000000001,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "penawaran",
+      "start": 15.774875000000002,
+      "end": 16.111833,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "ini",
+      "start": 16.111833,
+      "end": 16.307458,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "khusus",
+      "start": 16.307458,
+      "end": 16.579208,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "mahasiswa",
+      "start": 16.579208,
+      "end": 17.024874,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "di",
+      "start": 17.024875,
+      "end": 17.100958000000002,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "perguruan",
+      "start": 17.100958000000002,
+      "end": 17.448791,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "tinggi,",
+      "start": 17.448791,
+      "end": 17.905332,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "dan",
+      "start": 18.155291000000002,
+      "end": 18.329207,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "status",
+      "start": 18.329208,
+      "end": 18.633541,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "mahasiswanya",
+      "start": 18.633583,
+      "end": 19.187916,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "diverifikasi",
+      "start": 19.187916,
+      "end": 19.829207,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "lewat",
+      "start": 19.829208,
+      "end": 20.046583000000002,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "SheerID.",
+      "start": 20.046625,
+      "end": 20.687916,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "Pengecualiannya",
+      "start": 21.844000000000005,
+      "end": 22.485291000000004,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "satu.",
+      "start": 22.485291000000004,
+      "end": 22.974416000000005,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "Kalau",
+      "start": 23.700541000000005,
+      "end": 23.874416000000004,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "kamu",
+      "start": 23.874416000000004,
+      "end": 24.037457000000003,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "dosen",
+      "start": 24.037458000000004,
+      "end": 24.287458000000004,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "yang",
+      "start": 24.287458000000004,
+      "end": 24.407041000000003,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "juga",
+      "start": 24.407041000000003,
+      "end": 24.591832000000004,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "lagi",
+      "start": 24.591833000000005,
+      "end": 24.754874000000004,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "kuliah",
+      "start": 24.754875000000002,
+      "end": 24.983125000000005,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "aktif,",
+      "start": 24.983125000000005,
+      "end": 25.428791000000004,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "misalnya",
+      "start": 25.646166000000004,
+      "end": 26.026582000000005,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "S2",
+      "start": 26.026625000000003,
+      "end": 26.363582000000005,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "atau",
+      "start": 26.363583000000006,
+      "end": 26.537458000000004,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "S3,",
+      "start": 26.537458000000004,
+      "end": 27.124457000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "klaim",
+      "start": 27.352708000000003,
+      "end": 27.602708000000003,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "pakai",
+      "start": 27.602708000000003,
+      "end": 27.809208000000005,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "status",
+      "start": 27.809208000000005,
+      "end": 28.113541000000005,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "mahasiswanya.",
+      "start": 28.113583000000006,
+      "end": 28.841833,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "Siapkan",
+      "start": 29.580958000000003,
+      "end": 29.939666000000003,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "akun",
+      "start": 29.939666000000003,
+      "end": 30.146166,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "Gmail",
+      "start": 30.146166,
+      "end": 30.352707000000002,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "pribadi,",
+      "start": 30.352708000000003,
+      "end": 30.928791000000004,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "umur",
+      "start": 31.167916000000005,
+      "end": 31.407041000000003,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "delapan",
+      "start": 31.407041000000003,
+      "end": 31.689666000000003,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "belas",
+      "start": 31.689666000000003,
+      "end": 31.852707000000002,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "ke",
+      "start": 31.852708000000003,
+      "end": 31.907041000000003,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "atas,",
+      "start": 31.907041000000003,
+      "end": 32.352707,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "sama",
+      "start": 32.515750000000004,
+      "end": 32.787458,
+      "scene": 2,
+      "line": 14
+    },
+    {
+      "text": "metode",
+      "start": 32.787458,
+      "end": 33.091791,
+      "scene": 2,
+      "line": 14
+    },
+    {
+      "text": "pembayaran.",
+      "start": 33.091833,
+      "end": 33.722249000000005,
+      "scene": 2,
+      "line": 14
+    },
+    {
+      "text": "Kalau",
+      "start": 34.86075,
+      "end": 35.06725,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "masih",
+      "start": 35.06725,
+      "end": 35.262916000000004,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "mentok,",
+      "start": 35.262916000000004,
+      "end": 35.719457000000006,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "coba",
+      "start": 35.925958,
+      "end": 36.165083,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "jalur",
+      "start": 36.165083,
+      "end": 36.393333000000005,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "kampus.",
+      "start": 36.393333000000005,
+      "end": 36.925958,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "Gemini",
+      "start": 37.647708,
+      "end": 37.984666000000004,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "for",
+      "start": 37.984666000000004,
+      "end": 38.136832000000005,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "Education",
+      "start": 38.136833,
+      "end": 38.625958000000004,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "gratis",
+      "start": 38.625958000000004,
+      "end": 38.962916,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "buat",
+      "start": 38.962916,
+      "end": 39.115082,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "institusi",
+      "start": 39.115083000000006,
+      "end": 39.593333,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "yang",
+      "start": 39.593333,
+      "end": 39.680291000000004,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "memenuhi",
+      "start": 39.680291000000004,
+      "end": 39.941166,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "syarat,",
+      "start": 39.941166,
+      "end": 40.386832000000005,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "jadi",
+      "start": 40.647708,
+      "end": 40.875958000000004,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "tanya",
+      "start": 40.875958000000004,
+      "end": 41.071624,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "admin",
+      "start": 41.071625000000004,
+      "end": 41.278125,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "kampusmu",
+      "start": 41.278125,
+      "end": 41.691166,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "soal",
+      "start": 41.691166,
+      "end": 41.897707000000004,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "Google",
+      "start": 41.897708,
+      "end": 42.136833,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "Workspace",
+      "start": 42.136833,
+      "end": 42.604208,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "for",
+      "start": 42.604208,
+      "end": 42.756374,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "Education.",
+      "start": 42.756375000000006,
+      "end": 43.452041,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "Itu",
+      "start": 44.180291000000004,
+      "end": 44.408541,
+      "scene": 3,
+      "line": 19
+    },
+    {
+      "text": "jalur",
+      "start": 44.40858300000001,
+      "end": 44.65858300000001,
+      "scene": 3,
+      "line": 19
+    },
+    {
+      "text": "resminya",
+      "start": 44.65858300000001,
+      "end": 45.038999000000004,
+      "scene": 3,
+      "line": 19
+    },
+    {
+      "text": "buat",
+      "start": 45.039,
+      "end": 45.202041,
+      "scene": 3,
+      "line": 19
+    },
+    {
+      "text": "dosen.",
+      "start": 45.202041,
+      "end": 45.691166,
+      "scene": 3,
+      "line": 19
+    },
+    {
+      "text": "Jadi",
+      "start": 46.832333,
+      "end": 47.082333,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "kuncinya",
+      "start": 47.082333,
+      "end": 47.441041,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "status",
+      "start": 47.441041,
+      "end": 47.745374,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "mahasiswa",
+      "start": 47.745375,
+      "end": 48.158416,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "aktif,",
+      "start": 48.158416,
+      "end": 48.625791,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "bukan",
+      "start": 48.810625,
+      "end": 49.071458,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "status",
+      "start": 49.071458,
+      "end": 49.375791,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "dosen.",
+      "start": 49.375833,
+      "end": 49.854083,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "Kamu",
+      "start": 50.586708,
+      "end": 50.782333,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "tim",
+      "start": 50.782333,
+      "end": 50.923624000000004,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "dosen",
+      "start": 50.923666000000004,
+      "end": 51.173666000000004,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "plus",
+      "start": 51.173666000000004,
+      "end": 51.347582,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "kuliah",
+      "start": 51.347583,
+      "end": 51.575833,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "lagi,",
+      "start": 51.575833,
+      "end": 51.999749,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "atau",
+      "start": 52.24975,
+      "end": 52.467125,
+      "scene": 4,
+      "line": 23
+    },
+    {
+      "text": "tim",
+      "start": 52.467125,
+      "end": 52.630166,
+      "scene": 4,
+      "line": 23
+    },
+    {
+      "text": "tanya",
+      "start": 52.630166,
+      "end": 52.804082,
+      "scene": 4,
+      "line": 23
+    },
+    {
+      "text": "admin",
+      "start": 52.804083,
+      "end": 53.032333,
+      "scene": 4,
+      "line": 23
+    },
+    {
+      "text": "kampus",
+      "start": 53.032333,
+      "end": 53.293208,
+      "scene": 4,
+      "line": 23
+    },
+    {
+      "text": "dulu?",
+      "start": 53.293208,
+      "end": 53.673624000000004,
+      "scene": 4,
+      "line": 23
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.09675,
+      "end": 10.464,
+      "first_word": 0.09675,
+      "last_word_end": 9.72825
+    },
+    {
+      "start": 10.860750000000001,
+      "end": 21.444000000000003,
+      "first_word": 10.860750000000001,
+      "last_word_end": 20.687916
+    },
+    {
+      "start": 21.844000000000005,
+      "end": 34.464000000000006,
+      "first_word": 21.844000000000005,
+      "last_word_end": 33.722249000000005
+    },
+    {
+      "start": 34.86075,
+      "end": 46.428000000000004,
+      "first_word": 34.86075,
+      "last_word_end": 45.691166
+    },
+    {
+      "start": 46.832333,
+      "end": 54.408,
+      "first_word": 46.832333,
+      "last_word_end": 53.673624000000004
+    }
+  ],
+  "word_count": 131
+}

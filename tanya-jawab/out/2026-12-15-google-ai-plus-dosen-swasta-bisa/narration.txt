@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Kemarin ada yang nanya di Threads soal Google AI Plus gratis buat mahasiswa. Buat dosen swasta bisa nggak, kak? Pertanyaan bagus, karena syaratnya ternyata bukan soal ngajar di kampus.
+
+[scene 1 - beat]
+Jawaban jujurnya, kalau statusmu cuma dosen, belum bisa. Kata Google, penawaran ini khusus mahasiswa di perguruan tinggi, dan status mahasiswanya diverifikasi lewat SheerID.
+
+[scene 2 - beat]
+Pengecualiannya satu. Kalau kamu dosen yang juga lagi kuliah aktif, misalnya S2 atau S3, klaim pakai status mahasiswanya. Siapkan akun Gmail pribadi, umur delapan belas ke atas, sama metode pembayaran.
+
+[scene 3 - beat]
+Kalau masih mentok, coba jalur kampus. Gemini for Education gratis buat institusi yang memenuhi syarat, jadi tanya admin kampusmu soal Google Workspace for Education. Itu jalur resminya buat dosen.
+
+[scene 4 - close]
+Jadi kuncinya status mahasiswa aktif, bukan status dosen. Kamu tim dosen plus kuliah lagi, atau tim tanya admin kampus dulu?
+
