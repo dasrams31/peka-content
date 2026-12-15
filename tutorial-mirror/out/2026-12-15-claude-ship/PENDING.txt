@@ -1,0 +1,11 @@
+Threads carousel + 4 replies: PENDING, posting dari sesi chat utama.
+Alasan: threads-cli dari cron worker ditolak 2x "Threads media must be stored inside the authenticated Hatch workspace" (root dan subfolder threads-carousel/), terverifikasi live belum tayang di profile-threads.
+IG reel: LIVE https://www.instagram.com/reel/Dg9oJhVufBz/
+FB reel: FB_HELD, percobaan terputus restart service, terverifikasi live belum tayang, jangan retry membabi buta.
+Blog: LIVE https://blog.peka.ai.id/p/claude-ship-ai-approve-pull-request-sendiri-aman
+Shortlink: https://s.peka.ai.id/ZQKuq3
+Langkah penyelesaian dari chat (satu jalur saja):
+1. python3 ~/workspace/peka-content/tutorial-mirror/post_tutorial.py ~/workspace/peka-content/tutorial-mirror/out/2026-12-15-claude-ship
+   (idempotent: IG dilewati, FB_HELD dilewati, Threads root + balasan diposting, blog links di-patch, post-log + posted.log ditulis)
+2. Broadcast channel: python3 ~/workspace/peka-content/telegram_channel.py --type tutorial --title "Claude Ship: AI Approve PR Sendiri, Aman atau Tidak?" --cover slide-1.png --para "..." --threads <url> --instagram https://www.instagram.com/reel/Dg9oJhVufBz/ --blog https://blog.peka.ai.id/p/claude-ship-ai-approve-pull-request-sendiri-aman
+3. Kirim paket TikTok (tiktok-package.zip) ke chat buat posting manual.
