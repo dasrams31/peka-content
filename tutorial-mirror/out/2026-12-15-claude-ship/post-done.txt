@@ -3,3 +3,5 @@ IG_MEDIA 17980091763175153
 FB_HELD 2026-12-15 attempt-interrupted-service-restart live-checked-not-posted
 THREADS_ROOT_OK https://www.threads.com/@peka.ai.id/post/Dg9uWnUkyUz
 THREADS_ROOT_ID 18197224231405198
+THREADS_REPLY_1_OK https://www.threads.com/@peka.ai.id/post/Dg9zNTCEwnd
+THREADS_REPLY_1_ID 18093910367706819
