@@ -1,0 +1,9 @@
+threads: PENDING staged untuk chat utama (2x percobaan worker putus restart service di gate, verifikasi live profile-threads belum tayang; carousel di threads-carousel/ + caption-threads.txt siap posting dari chat)
+instagram media: 17992374435093738
+instagram: https://www.instagram.com/reel/Dg-bEcgPe8U/
+facebook: FAILED gate 403 (blocked, tidak tayang, tanpa retry)
+shortlink: https://s.peka.ai.id/sBrpfa
+blog: https://blog.peka.ai.id/p/firebase-spark-backend-gratis-selamanya
+archive: https://bansos.peka.ai.id/bansos/firebase-spark-backend-gratis-selamanya
+channel: DITAHAN sampai Threads tayang (aturan user 30 Nov: broadcast wajib ada link Threads)
+musik: Brittle Rille by Kevin MacLeod (lane cyberpunk)
