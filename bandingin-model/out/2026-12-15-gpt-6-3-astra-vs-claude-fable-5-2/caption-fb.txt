@@ -1,0 +1,8 @@
+67,3% lawan 65,8%. Itu Terminal-Bench 4.1, GPT-6.3 Astra lawan Claude Fable 5.2.
+GPT-6.3 Astra: 67,3% Terminal-Bench 4.1, 71,7% Vals Index, 64,0 AA Index, $4,40 per tugas
+Claude Fable 5.2: 65,8% Terminal-Bench 4.1, 70,4% Vals Index, 64,8 AA Index, $49,98 per tugas
+Verdict jujur: pilih Astra kalau mau hasil mirip tapi biaya per tugas jauh lebih murah. Pilih Fable 5.2 kalau ngejar skor puncak, walau tagihannya besar. Harga token sama, $8 masuk dan $40 keluar.
+Linknya ada di akhir video.
+Kamu tim Astra atau tim Fable 5.2?
+Share ke teman yang lagi butuh bandingin model AI.
+Music: Investigations by Kevin MacLeod
