@@ -1,0 +1,141 @@
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "GPT-6.3 ASTRA VS CLAUDE FABLE 5.2",
+ "rate": "+25%",
+ "theme": "navy-tech",
+ "title": "Bandingin Model: GPT-6.3 Astra vs Claude Fable 5.2",
+ "sources": [
+  "OpenAI, Introducing GPT-6.3 Astra, 11 Des 2026 (openai.com/index/introducing-gpt-6-3-astra, dibaca 15 Des 2026): tabel 9 benchmark, Astra menang 7 baris; Terminal-Bench 4.1 Astra 67,3% ($4,40/tugas) vs Fable 5.2 65,8% ($49,98); AA Intelligence Index v5.0.2 Astra 64,0 ($6,13) vs Fable 64,8 ($26,54); FrontierCode-AA 2.0 Astra 48,4% ($7,78) vs Fable 48,8% ($43,37); Vals Index v2.3 71,7% vs 70,4%; Vals Code Migration 89,6% vs 85,8%; Terminal-Bench-Science 0.1 78,9% vs 74,6%; Harvey Legal 17,5% vs 7,2%; harga Astra $8 input, $0,40 cached, $40 output per 1 jt token",
+  "Artificial Analysis, models page (artificialanalysis.ai/models, dibaca 15 Des 2026): Intelligence Index Fable 5.2 (max) 65 nomor 1, GPT-6.3 Astra (max) 64 nomor 2 (dibulatkan dari 64,8 vs 64,0)",
+  "Catatan jujur: tabel 9 benchmark adalah tabel vendor OpenAI sendiri, effort dan harness bisa beda antar benchmark, jangan dibaca sebagai satu skor tunggal. Fable 5.2 menang di 2 baris: AA Intelligence Index dan FrontierCode-AA 2.0. Harga token Fable 5.2 $8/$40 dari pengumuman Anthropic 9 Nov 2026 yang sudah diverifikasi di edisi 11 Des."
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "badge": "FLAGSHIP BARU 11 DESEMBER 2026",
+   "headline": [
+    "GPT-6.3 ASTRA",
+    "VS FABLE 5.2"
+   ],
+   "sub": "Menang 7 dari 9 tes. Tapi bukan nomor satu.",
+   "pose": "wave",
+   "mascot": {
+    "side": "right",
+    "bottom": 470,
+    "width": 260
+   },
+   "narration": "GPT 6.3 Astra baru rilis 11 Desember. Lawan Claude Fable 5.2, dia menang tujuh dari sembilan tes di tabel OpenAI."
+  },
+  {
+   "kind": "beat",
+   "stat": "67,3%",
+   "stat_label": "Terminal-Bench 4.1, tugas terminal beneran",
+   "lines": [
+    "Fable 5.2 cuma <b>65,8%</b>",
+    "biaya Astra <b>$4,40</b> lawan $49,98"
+   ],
+   "pose": "present",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Di Terminal-Bench 4.1, Astra cetak 67,3 persen, Fable 65,8. Biaya per tugasnya 4,40 dolar, Fable 49,98 dolar, beda sebelas kali."
+  },
+  {
+   "kind": "beat",
+   "stat": "64,8",
+   "stat_label": "AA Intelligence Index, Fable masih nomor satu",
+   "bars": [
+    {
+     "label": "Claude Fable 5.2",
+     "value": 64.8,
+     "accent": true,
+     "tag": "MENANG",
+     "display": "64,8"
+    },
+    {
+     "label": "GPT-6.3 Astra",
+     "value": 64.0,
+     "display": "64,0"
+    }
+   ],
+   "pose": "base",
+   "mascot": {
+    "side": "left",
+    "bottom": 480,
+    "width": 160,
+    "flip": true
+   },
+   "narration": "Tapi Fable belum kalah total. Di FrontierCode, Fable 48,8 lawan 48,4. Di indeks Artificial Analysis, Fable 64,8 lawan 64,0."
+  },
+  {
+   "kind": "beat",
+   "stat": "71,7%",
+   "stat_label": "Vals Index v2.3, kerja profesional",
+   "lines": [
+    "Fable 5.2 <b>70,4%</b>",
+    "sains Astra <b>78,9%</b> lawan 74,6%"
+   ],
+   "pose": "present",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Di kerja profesional Vals Index, Astra 71,7 lawan 70,4. Di Terminal-Bench Science, Astra 78,9 lawan 74,6."
+  },
+  {
+   "kind": "beat",
+   "stat": "$8 / $40",
+   "stat_label": "Harga token sama persis per 1 jt token",
+   "lines": [
+    "Pilih <b>Astra</b> kalau mau irit per tugas",
+    "Pilih <b>Fable</b> kalau ngejar skor puncak"
+   ],
+   "pose": "base",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Harga token sama, 8 dolar masuk, 40 keluar. Pilih Astra kalau mau hasil mirip tapi biaya per tugas jauh lebih murah. Pilih Fable kalau ngejar skor puncak, walau tagihannya besar."
+  },
+  {
+   "kind": "close",
+   "headline": [
+    "Kamu tim Astra",
+    "atau tim",
+    "Fable 5.2?"
+   ],
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "shortlink": "s.peka.ai.id/N2b5VE",
+   "pose": "wave",
+   "mascot": {
+    "side": "right",
+    "bottom": 620,
+    "width": 180
+   },
+   "narration": "Kamu tim Astra atau tim Fable 5.2? Follow Peka AI kalau kontennya kepakai."
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+[scene 0 - hook]
+GPT 6.3 Astra baru rilis 11 Desember. Lawan Claude Fable 5.2, dia menang tujuh dari sembilan tes di tabel OpenAI.
+
+[scene 1 - beat]
+Di Terminal-Bench 4.1, Astra cetak 67,3 persen, Fable 65,8. Biaya per tugasnya 4,40 dolar, Fable 49,98 dolar, beda sebelas kali.
+
+[scene 2 - beat]
+Tapi Fable belum kalah total. Di FrontierCode, Fable 48,8 lawan 48,4. Di indeks Artificial Analysis, Fable 64,8 lawan 64,0.
+
+[scene 3 - beat]
+Di kerja profesional Vals Index, Astra 71,7 lawan 70,4. Di Terminal-Bench Science, Astra 78,9 lawan 74,6.
+
+[scene 4 - beat]
+Harga token sama, 8 dolar masuk, 40 keluar. Pilih Astra kalau mau hasil mirip tapi biaya per tugas jauh lebih murah. Pilih Fable kalau ngejar skor puncak, walau tagihannya besar.
+
+[scene 5 - close]
+Kamu tim Astra atau tim Fable 5.2? Follow Peka AI kalau kontennya kepakai.
+
