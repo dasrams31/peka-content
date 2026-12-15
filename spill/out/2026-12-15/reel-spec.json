@@ -1,0 +1,52 @@
+{
+  "agent": "HERMES",
+  "episode": 55,
+  "next": "OPENCODE",
+  "repos": [
+    {
+      "name": "social-media-skills/skills",
+      "stars": "585",
+      "install": "npx skills add social-media-skills/skills",
+      "penjelasan": "106 skill media sosial buat agent: strategi, penulisan, video, desain, publishing, sampai analitik. Hermes kamu jadi punya pola kerja per kebutuhan konten, bukan caption asal jadi.",
+      "cocok": "Buat kreator dan admin medsos yang kontennya jalan tiap hari dan mau agentnya paham strategi, bukan cuma nulis caption.",
+      "shortlink": "https://s.peka.ai.id/L3KgYt",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-15/shots/social-media-skills-skills.png"
+    },
+    {
+      "name": "sno-ai/agent-skills",
+      "stars": "882",
+      "install": "npx skills add sno-ai/agent-skills",
+      "penjelasan": "Skill agent dengan review dari AI vendor lain, plus handover sebelum limit menghentikan kerja. Kata selesai harus dibuktikan run beneran, bukan klaim agent.",
+      "cocok": "Buat developer yang sering mentok limit di tengah tugas dan mau hasil agentnya dicek pihak kedua sebelum dipercaya.",
+      "shortlink": "https://s.peka.ai.id/J35zMF",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-15/shots/sno-ai-agent-skills.png"
+    },
+    {
+      "name": "MobiusQuant/OpenMobius-skill",
+      "stars": "751",
+      "install": "npx skills add MobiusQuant/OpenMobius-skill -g",
+      "penjelasan": "Skill pengetahuan trading ICT dan SMC buat agent, termasuk Hermes. Kerangka baca struktur pasar ala smart money buat bantu riset dan cek logika strategi.",
+      "cocok": "Buat trader dan pembelajar ICT atau SMC yang mau agentnya paham istilah dan kerangka analisisnya sebelum bantu riset.",
+      "shortlink": "https://s.peka.ai.id/vEt5kI",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-15/shots/MobiusQuant-OpenMobius-skill.png"
+    },
+    {
+      "name": "Pluviobyte/saas-growth-agents",
+      "stars": "587",
+      "install": "npx skills add Pluviobyte/saas-growth-agents -g",
+      "penjelasan": "Pekerjaan growth SaaS diserahkan ke agent: radar istilah baru, keyword, backlink kompetitor, submit direktori. Ada paket analisis sosialnya juga.",
+      "cocok": "Buat founder SaaS kecil yang tim growth-nya cuma dirinya sendiri dan butuh tangan tambahan buat riset dan distribusi.",
+      "shortlink": "https://s.peka.ai.id/WfuCe9",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-15/shots/Pluviobyte-saas-growth-agents.png"
+    },
+    {
+      "name": "cosmicstack-labs/mercury-agent-skills",
+      "stars": "498",
+      "install": "npm install -g @cosmicstack/mercury-agent",
+      "penjelasan": "Registry skill terkurasi buat Hermes dengan fokus memori persisten dan eksekusi hemat token. Skillnya bisa dipakai ulang di banyak proyek.",
+      "cocok": "Buat developer yang agent Hermes-nya jalan jangka panjang dan boros token atau sering kehilangan konteks.",
+      "shortlink": "https://s.peka.ai.id/zt8PJU",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-15/shots/cosmicstack-labs-mercury-agent-skills.png"
+    }
+  ]
+}

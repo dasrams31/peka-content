@@ -1,0 +1,52 @@
+[
+  {
+    "full_name": "social-media-skills/skills",
+    "description": "106 social media skills for AI agents - strategy, writing, video, design, platform growth, publishing, and analytics. Works with Claude, Cursor, OpenClaw, Hermes & 40+ agents.",
+    "stargazers_count": 585,
+    "forks_count": 112,
+    "language": "Shell",
+    "pushed_at": "2026-10-15T14:55:21Z",
+    "html_url": "https://github.com/social-media-skills/skills",
+    "license": "MIT"
+  },
+  {
+    "full_name": "sno-ai/agent-skills",
+    "description": "Agent skills for Claude Code, Codex, Antigravity, Grok, OpenCode and Hermes: review by another vendor's AI, a handover before a usage limit stops the work, less code, and \"done\" proven by a real run.",
+    "stargazers_count": 882,
+    "forks_count": 646,
+    "language": "Shell",
+    "pushed_at": "2026-12-15T02:06:30Z",
+    "html_url": "https://github.com/sno-ai/agent-skills",
+    "license": "Apache-2.0"
+  },
+  {
+    "full_name": "MobiusQuant/OpenMobius-skill",
+    "description": "ICT/SMC trading-knowledge skill for AI coding agents (Claude Code / Codex / OpenClaw / Hermes)",
+    "stargazers_count": 751,
+    "forks_count": 66,
+    "language": "Python",
+    "pushed_at": "2026-11-12T08:34:34Z",
+    "html_url": "https://github.com/MobiusQuant/OpenMobius-skill",
+    "license": "Apache-2.0"
+  },
+  {
+    "full_name": "Pluviobyte/saas-growth-agents",
+    "description": "Hand your SaaS growth chores to an agent: new-term radar, keyword-to-site discovery, competitor backlinks, directory submissions, plus a social analysis pack with a Douyin comments skill. Works with Grok Bot, Muse, Dot, Hermes, OpenClaw, Claude Code and Codex.",
+    "stargazers_count": 587,
+    "forks_count": 141,
+    "language": "Python",
+    "pushed_at": "2026-11-10T14:18:47Z",
+    "html_url": "https://github.com/Pluviobyte/saas-growth-agents",
+    "license": "MIT"
+  },
+  {
+    "full_name": "cosmicstack-labs/mercury-agent-skills",
+    "description": "A curated registry of reusable Mercury Agent, Open Claw or Hermes Agent skills designed for real developer workflows, persistent memory, and token-efficient execution.",
+    "stargazers_count": 498,
+    "forks_count": 68,
+    "language": "JavaScript",
+    "pushed_at": "2026-08-25T07:28:43Z",
+    "html_url": "https://github.com/cosmicstack-labs/mercury-agent-skills",
+    "license": "MIT"
+  }
+]
