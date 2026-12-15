@@ -1,0 +1,11 @@
+PR kamu di-approve AI, berani merge? Claude Ship bisa review, perbaiki, sampai approve PR di GitHub, kuncinya di policy file kamu sendiri.
+
+Link blognya ada di akhir video.
+
+Save dulu biar nggak hilang.
+
+Kamu tim AI boleh approve, atau tim manusia tetap wajib?
+
+Music: Funk Game Loop by Kevin MacLeod
+
+#fyp #AI #Claude #GitHub #CodeReview #BelajarCoding #Developer

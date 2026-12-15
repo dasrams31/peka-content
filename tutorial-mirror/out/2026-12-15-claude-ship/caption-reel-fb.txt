@@ -1,0 +1,11 @@
+PR kamu di-approve AI, berani merge?
+
+Claude Ship bisa review, perbaiki, sampai approve PR di GitHub. Kuncinya ada di policy file kamu sendiri, bukan di modelnya. Di video ini ada cara kerja tiga agent-nya plus langkah rollout yang aman mulai dari mode observe.
+
+Link blognya ada di akhir video.
+
+Share ke teman yang lagi mikirin AI code review buat timnya.
+
+Kamu tim AI boleh approve, atau tim manusia tetap wajib?
+
+Music: Funk Game Loop by Kevin MacLeod

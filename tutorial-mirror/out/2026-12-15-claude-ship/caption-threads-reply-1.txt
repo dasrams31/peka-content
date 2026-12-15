@@ -1,0 +1,3 @@
+Tiga agent-nya dipisah. Code Review memberi temuan, PR Steward memperbaiki CI dan conflict tapi dirancang tidak approve dan tidak merge, Claude Approvals yang memutuskan berdasarkan policy file di default branch.
+
+Yang memperbaiki tidak ikut menyetujui pekerjaannya sendiri.

@@ -1,0 +1,3 @@
+Kombinasi paling berbahaya itu seats 0, auto-merge aktif, dan CI lemah. Perubahan bisa merge tanpa satu pun manusia bertindak.
+
+Satu review tipikal juga diestimasi 15 sampai 25 dolar, jadi spend limit wajib dipasang sejak hari pertama.

@@ -1,0 +1,52 @@
+<p>Bayangin pull request kamu di-review AI, diperbaiki AI, lalu di-approve AI juga. Kedengarannya kayak awal film yang ujungnya repo kamu diambil alih, ya. Tapi Claude Ship dari Anthropic, diumumkan 23 November 2026, memang membuka kemungkinan itu. Dalam kondisi tertentu, Claude boleh memberi approval resmi di GitHub, dan approval itu dihitung sama seperti approval manusia buat memenuhi syarat merge di branch protection.</p>
+<p>Pertanyaan wajarnya cuma satu: aman atau tidak? Jawaban jujurnya, tergantung policy yang kamu tulis. Claude Ship bukan satu bot yang mengambil alih repo. Ia tiga agent dengan tugas terpisah, dan yang memutuskan justru file konfigurasi milik tim kamu sendiri. Di situ letak kekuatan sekaligus risikonya.</p>
+<h2>Tiga agent, tiga tugas yang dipisah</h2>
+<p>Pertama, Code Review. Bagian ini sudah generally available sebelum Claude Ship diumumkan. Ia membaca perubahan beserta kode di sekitarnya, memverifikasi temuannya sendiri, lalu memasang komentar inline yang diurutkan berdasarkan tingkat keparahan. Code Review tidak approve dan tidak memblokir merge dengan sendirinya. Ia hanya memberi temuan, sisanya urusan manusia.</p>
+<p>Kedua, PR Steward, masih beta. Tugasnya menjaga PR tetap hijau: menangani CI yang gagal, merge conflict, dan komentar review dari manusia maupun bot lain. Ia mendorong commit perbaikan, lalu berkomentar menjelaskan apa yang diubah dan cara membatalkannya. Poin desain yang penting, menurut dokumentasi Anthropic, PR Steward dirancang untuk tidak approve dan tidak merge pull request. Yang memperbaiki tidak ikut memutuskan.</p>
+<p>Ketiga, Claude Approvals, juga beta. Inilah agent yang memutuskan. Ia membaca policy file <code>.claude/approvals.yml</code> di default branch, lalu menentukan berapa orang yang harus approve dan apakah Claude boleh ikut approve atau hanya boleh berkomentar. Anthropic menggambarkannya seperti CODEOWNERS yang lebih pintar, karena aturannya bisa mempertimbangkan isi diff, bukan hanya path file.</p>
+<p>Pemisahan ini masuk akal: yang menulis dan memperbaiki tidak ikut menyetujui pekerjaannya sendiri.</p>
+<h2>Policy file, di sini keputusan sebenarnya dibuat</h2>
+<p>Contoh policy minimal dari dokumentasi Anthropic meminta dua orang untuk setiap perubahan, dan Claude hanya boleh berkomentar:</p>
+<pre><code># .claude/approvals.yml
+version: 1
+mode: observe
+rules:
+  - purpose: "A change takes two people, and Claude doesn't approve."
+    paths: ["**"]
+    verdict: { claude: comments, seats: 2 }
+    advisory: [claude/code_review]</code></pre>
+<p>Dua field yang wajib kamu pahami adalah <code>seats</code> dan <code>claude</code>. <code>seats</code> adalah jumlah manusia yang harus approve. <code>claude: comments</code> berarti Claude hanya berkomentar, sedangkan <code>claude: approves</code> berarti Claude boleh memberi approval resmi untuk rule tersebut.</p>
+<p>Perhatikan juga baris <code>advisory: [claude/code_review]</code>. Baris ini mudah terlewat, padahal setelah policy file masuk ke default branch, code review otomatis bisa berhenti untuk file yang cocok dengan rule, kecuali rule tersebut menyebut classifier <code>claude/code_review</code>. Policy yang terlihat aman bisa diam-diam mematikan review yang selama ini kamu andalkan.</p>
+<p>Buat tim kecil, pola yang lebih masuk akal adalah membedakan path rutin dan path sensitif. Contoh berikut adaptasi dari pola di dokumentasi, bukan salinan resmi, jadi uji dulu di mode observe sebelum dipakai:</p>
+<pre><code># .claude/approvals.yml
+version: 1
+mode: observe
+rules:
+  - purpose: "Docs dan test boleh diapprove Claude setelah review lolos."
+    paths: ["docs/**", "tests/**"]
+    verdict: { claude: approves, seats: 1 }
+    advisory: [claude/code_review]
+  - purpose: "Billing dan auth wajib dua manusia, Claude hanya komentar."
+    paths: ["app/Billing/**", "app/Auth/**", ".claude/**"]
+    verdict: { claude: comments, seats: 2 }
+    advisory: [claude/code_review]</code></pre>
+<p>Perhatikan folder <code>.claude/**</code> ikut dikunci dua manusia. Itu bukan paranoia. Policy file adalah kunci pintu repo kamu, jadi perubahan pada policy tidak boleh diapprove oleh sistem yang diatur policy itu sendiri.</p>
+<h2>Mode observe, fitur paling penting buat keamanan</h2>
+<p>Anthropic menyarankan rollout bertahap: satu repo dulu, satu agent dalam satu waktu, dan Claude Approvals dimulai dalam <code>mode: observe</code>. Di mode ini, check Claude Approvals menunjukkan keputusan yang akan diambil policy, tapi tidak memberi approval dan tidak memblokir apa pun.</p>
+<p>Jalankan observe selama beberapa minggu, lalu bandingkan keputusan Claude dengan reviewer manusia. Kalau Claude berkali-kali akan mengapprove PR yang ditolak manusia, policy kamu belum siap di-enforce.</p>
+<p>Satu hal teknis yang sering disalahpahami: check Claude Approvals hanya memblokir merge bila kamu menjadikannya required check di branch protection GitHub. Tanpa itu, ia hanya laporan. Sebaliknya, bila branch protection kamu hanya mensyaratkan satu approval, approval dari Claude bisa menjadi satu-satunya approval itu. Kamu bisa memeriksa aturan yang sedang berlaku di repo sendiri dengan GitHub CLI:</p>
+<pre><code>gh api repos/{owner}/{repo}/branches/main/protection \
+  --jq '.required_pull_request_reviews.required_approving_review_count'</code></pre>
+<p>Kalau hasilnya 1 dan policy kamu memakai <code>seats: 1</code>, sadari konsekuensinya: penulis PR bisa memenuhi syarat manusia sendirian, lalu Claude memberi approval, dan PR siap merge tanpa mata kedua dari manusia. Dokumentasi Anthropic sendiri mengakui skenario ini secara terbuka, pull request bisa merge ketika tidak ada orang selain penulisnya yang melihat.</p>
+<h2>Risiko yang sebenarnya</h2>
+<p>Risiko terbesar Claude Ship bukan modelnya yang tiba-tiba jahat. Risikonya adalah konfigurasi yang terlalu longgar bertemu fitur GitHub lain yang sudah aktif. Kombinasi paling berbahaya adalah <code>seats: 0</code>, auto-merge atau merge queue aktif, dan CI yang lemah. Dengan kombinasi itu, perubahan bisa merge tanpa satu pun manusia bertindak. Policy condition juga tidak bisa membaca hasil CI, jadi test suite dan status check lain wajib tetap menjadi required check tersendiri, bukan digantikan oleh approval AI.</p>
+<p>Risiko kedua adalah biaya. Claude Ship ditagih per token lewat usage credits organisasi, terpisah dari jatah plan Team atau Enterprise. TechRepublic pada November 2026 melaporkan estimasi dokumentasi Anthropic bahwa satu code review tipikal menelan sekitar 15 sampai 25 dolar. Buat tim Indonesia yang membuka puluhan PR per minggu, angka itu cepat terasa. Atur spend limit per agent sejak hari pertama, dan mulai review dengan level dan jadwal paling hemat buat pilot.</p>
+<p>Risiko ketiga adalah ketersediaan. Claude Ship hanya untuk organisasi Claude Team dan Enterprise di GitHub, dan tidak tersedia untuk organisasi dengan Zero Data Retention, HIPAA, atau customer-managed encryption keys. Developer individu bisa mencoba alur serupa lewat perintah <code>/ship</code> di Claude Code, dengan merge tetap di tangan kamu.</p>
+<p>Di sisi lain, data internal Anthropic yang dilaporkan TechRepublic menyebut PR yang merge per bulan di tim Claude Code naik lebih dari dua kali lipat antara Juni dan September 2026, sementara porsi yang di-revert turun lebih dari 40 persen. Itu data vendor, jadi baca dengan sehat, tapi arahnya masuk akal: bottleneck review memang nyata.</p>
+<h2>Kesalahan umum saat mengadopsi AI approval</h2>
+<p>Kesalahan pertama adalah langsung enforce. Policy yang belum pernah diamati keputusannya tidak boleh diberi kuasa approve. Mode observe ada untuk alasan ini, pakai. Kesalahan kedua adalah menyamakan semua path. Dokumentasi, test fixture, dan perubahan teks adalah kandidat wajar buat approval AI. Autentikasi, billing, migrasi database, dan kode infrastruktur tidak. Kalau policy kamu satu rule untuk semua file, kamu belum menulis policy, kamu menulis izin umum.</p>
+<p>Kesalahan ketiga adalah lupa bahwa approval AI menggeser tanggung jawab, bukan menghapusnya. Bila kode yang diapprove Claude menyebabkan insiden, yang ditanya tetap tim kamu. Perlakukan approval AI seperti reviewer junior yang cepat, bukan auditor. Kesalahan keempat adalah mengaktifkan semua agent sekaligus di semua repo. Urutan yang disarankan Anthropic membosankan, dan memang itu tujuannya.</p>
+<h2>Langkah praktis kalau mau mencoba</h2>
+<p>Mulai dari satu repo yang PR-nya ramai tapi risikonya rendah. Aktifkan Code Review dengan level hemat dan jadwal sekali setelah PR dibuat, lalu pasang spend limit bulanan sebelum agent pertama jalan. Tambahkan PR Steward dalam mode manual, sehingga ia hanya bekerja saat diminta lewat komentar. Terakhir, merge <code>.claude/approvals.yml</code> dengan <code>mode: observe</code> dan rule konservatif: dua manusia, Claude hanya komentar.</p>
+<p>Setelah beberapa minggu, evaluasi tiga angka: berapa kali keputusan observe Claude sama dengan keputusan manusia, berapa biaya per PR, dan berapa lama waktu tunggu review turun. Bila ketiganya bagus, longgarkan policy hanya buat path rutin seperti docs dan tests, dengan <code>seats</code> minimal satu manusia yang bukan penulis. Path sensitif tetap dua manusia, tanpa pengecualian.</p>
+<p>Jadi, aman atau tidak? Claude Ship aman sejauh policy kamu aman, dan itu kalimat yang harus dibaca dua arah. Desainnya sudah benar dalam hal pemisahan tugas dan mode observe. Tapi approval adalah kuasa, dan kuasa yang diberikan lewat file YAML tetap kuasa. Tulis policy-nya seperti kamu menulis aturan merge buat manusia, karena mulai sekarang, sebagian pembacanya bukan manusia.</p>

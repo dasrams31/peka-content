@@ -1,0 +1,3 @@
+Jebakan yang gampang kelewat: baris advisory di policy. Tanpa classifier code review di rule kamu, review otomatis bisa diam-diam berhenti untuk file yang cocok dengan rule itu.
+
+Policy terlihat aman, review-nya malah mati.

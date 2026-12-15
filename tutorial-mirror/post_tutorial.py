@@ -25,7 +25,13 @@ def main():
     out = Path(sys.argv[1])
     spec = json.loads((out / "spec.json").read_text())
     slug = spec["slug"]
-    slides = [out / f"slide-{i}.png" for i in range(1, 7)]
+    # Threads media from the edition root folder is rejected with
+    # "must be stored inside the authenticated Hatch workspace"
+    # (8 Dec 2026); the threads-carousel/ subfolder layout works.
+    slide_dir = out / "threads-carousel"
+    if not (slide_dir / "slide-1.png").exists():
+        slide_dir = out
+    slides = [slide_dir / f"slide-{i}.png" for i in range(1, 7)]
     for s in slides:
         assert s.exists(), f"missing slide {s}"
     reel = out / f"{slug}-reel.mp4"

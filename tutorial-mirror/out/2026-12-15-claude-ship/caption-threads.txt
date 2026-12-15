@@ -1,0 +1,9 @@
+PR kamu di-approve AI, berani merge?
+
+Claude Ship bisa review, perbaiki, sampai approve PR di GitHub. Aman atau tidaknya tergantung policy file kamu: seats itu jumlah manusia wajib approve, dan mode observe bikin Claude cuma menunjukkan keputusan tanpa kuasa apa pun.
+
+Langkah pertama: mulai dari mode observe, dua manusia, Claude hanya komentar.
+
+Versi lengkap di blog Peka, linknya ada di slide terakhir.
+
+Kamu tim AI boleh approve, atau tim manusia tetap wajib? #AI
