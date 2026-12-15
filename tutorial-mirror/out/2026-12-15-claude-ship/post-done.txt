@@ -7,3 +7,5 @@ THREADS_REPLY_1_OK https://www.threads.com/@peka.ai.id/post/Dg9zNTCEwnd
 THREADS_REPLY_1_ID 18093910367706819
 THREADS_REPLY_2_OK https://www.threads.com/@peka.ai.id/post/Dg90NN5E-zW
 THREADS_REPLY_2_ID 18125902699959744
+THREADS_REPLY_3_OK https://www.threads.com/@peka.ai.id/post/Dg91g4sE0tE
+THREADS_REPLY_3_ID 18021551495991916
