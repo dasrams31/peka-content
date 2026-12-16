@@ -1,0 +1,52 @@
+[
+ {
+  "full_name": "code-yeongyu/oh-my-openagent",
+  "description": "OmO",
+  "stargazers_count": 71536,
+  "forks_count": 5870,
+  "language": "TypeScript",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-16T14:27:53Z",
+  "html_url": "https://github.com/code-yeongyu/oh-my-openagent"
+ },
+ {
+  "full_name": "getpaseo/paseo",
+  "description": "Orchestrate multiple coding agents",
+  "stargazers_count": 28219,
+  "forks_count": 3511,
+  "language": "TypeScript",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-16T14:20:28Z",
+  "html_url": "https://github.com/getpaseo/paseo"
+ },
+ {
+  "full_name": "different-ai/openwork",
+  "description": "open-source alternative to Claude Cowork powered by opencode",
+  "stargazers_count": 24795,
+  "forks_count": 2541,
+  "language": "TypeScript",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-16T09:48:43Z",
+  "html_url": "https://github.com/different-ai/openwork"
+ },
+ {
+  "full_name": "siteboon/claudecodeui",
+  "description": "Use Claude Code, OpenCode on mobile and web",
+  "stargazers_count": 15028,
+  "forks_count": 2236,
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "pushed_at": "2026-12-15T15:53:54Z",
+  "html_url": "https://github.com/siteboon/claudecodeui"
+ },
+ {
+  "full_name": "gmickel/flow-next",
+  "description": "Turn feature request into PR",
+  "stargazers_count": 738,
+  "forks_count": 64,
+  "language": "Python",
+  "license": "MIT",
+  "pushed_at": "2026-12-15T23:45:14Z",
+  "html_url": "https://github.com/gmickel/flow-next"
+ }
+]

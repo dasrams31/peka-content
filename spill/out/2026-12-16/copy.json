@@ -1,0 +1,22 @@
+[
+  [
+    "OpenCode kamu masih kerja sendirian kayak satu orang ngerjain semua? Repo raksasa ini ngubahnya jadi tim agent yang bisa diperintah bareng, cukup ketik kata kunci mass ulw di prompt kamu. Isinya harness lengkap buat kerja besar yang dibagi ke banyak agent, bukan satu sesi yang gampang mentok. Disukai 72 ribu orang, ini salah satu repo OpenCode paling rame saat ini. Gratis dan open source, lisensinya tercatat NOASSERTION di GitHub.",
+    "Buat pengguna OpenCode yang tugasnya udah kegedean buat satu agent dan mau bagi kerja ke tim agent."
+  ],
+  [
+    "Satu agent di laptop, satu lagi di HP, tapi ngaturnya masih pindah pindah aplikasi? Paseo bikin kamu ngatur banyak coding agent dari desktop dan mobile dalam satu tempat. Jadi kamu bisa pantau dan perintah agent pas lagi jauh dari meja kerja. Disukai 28 ribu orang dan masih diperbarui hari ini juga. Gratis dan open source, lisensinya tercatat NOASSERTION di GitHub.",
+    "Buat developer yang jalanin beberapa coding agent sekaligus dan mau ngaturnya dari HP juga."
+  ],
+  [
+    "Pengen rasa Claude Cowork tapi yang open source dan jalan di atas OpenCode? OpenWork jawabannya, alternatif terbuka yang ditenagai OpenCode langsung. Kamu dapat pengalaman kerja bareng agent tanpa terkunci di satu produk tertutup. Disukai 25 ribu orang, tandanya banyak yang nyari jalan keluar dari yang serba tertutup. Gratis dan open source, lisensinya tercatat NOASSERTION di GitHub.",
+    "Buat pengguna OpenCode yang mau pengalaman cowork agent tapi tetap open source."
+  ],
+  [
+    "OpenCode kamu cuma bisa dibuka di terminal laptop? CloudCLI bikin OpenCode, Claude Code, Cursor CLI, dan Codex bisa dipakai dari HP dan web. Kamu bisa kelola sesi dan proyek dari jauh, tanpa harus duduk di depan laptop terus. Disukai 15 ribu orang, cocok buat yang sering ninggalin agent jalan lama. Gratis dan open source di bawah lisensi AGPL-3.0.",
+    "Buat developer yang mau cek dan perintah OpenCode dari HP pas lagi di luar."
+  ],
+  [
+    "Permintaan fitur sering berhenti jadi catatan, nggak pernah jadi pull request beneran? Flow-Next ngubah permintaan fitur jadi pull request lengkap dengan spec, review lintas model otomatis, QA langsung, dan bukti buat tiap kebutuhan. Plugin ini jalan di OpenCode, Claude Code, Codex, Cursor, dan beberapa agent lain. Jadi hasil agent nggak cuma kode, tapi kode yang ada buktinya. Gratis dan open source di bawah lisensi MIT.",
+    "Buat tim kecil yang mau hasil agent langsung rapi jadi pull request dengan bukti QA."
+  ]
+]

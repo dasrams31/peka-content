@@ -1,0 +1,43 @@
+{
+  "agent": "OPENCODE",
+  "next": "ANTIGRAVITY",
+  "episode": 56,
+  "repos": [
+    {
+      "name": "code-yeongyu/oh-my-openagent",
+      "stars": "72RB",
+      "desc": "OpenCode kamu masih kerja sendirian kayak satu orang ngerjain semua? Repo raksasa ini ngubahnya jadi tim agent yang bisa diperintah bareng, cukup ketik kata kunci mass ulw di prompt kamu. Isinya harness lengkap buat kerja besar yang dibagi ke banyak agent, bukan satu sesi yang gampang mentok. Disukai 72 ribu orang, ini salah satu repo OpenCode paling rame saat ini. Gratis dan open source, lisensinya tercatat NOASSERTION di GitHub.",
+      "cocok": "Buat pengguna OpenCode yang tugasnya udah kegedean buat satu agent dan mau bagi kerja ke tim agent.",
+      "shortlink": "https://s.peka.ai.id/lTrsqs"
+    },
+    {
+      "name": "getpaseo/paseo",
+      "stars": "28RB",
+      "desc": "Satu agent di laptop, satu lagi di HP, tapi ngaturnya masih pindah pindah aplikasi? Paseo bikin kamu ngatur banyak coding agent dari desktop dan mobile dalam satu tempat. Jadi kamu bisa pantau dan perintah agent pas lagi jauh dari meja kerja. Disukai 28 ribu orang dan masih diperbarui hari ini juga. Gratis dan open source, lisensinya tercatat NOASSERTION di GitHub.",
+      "cocok": "Buat developer yang jalanin beberapa coding agent sekaligus dan mau ngaturnya dari HP juga.",
+      "shortlink": "https://s.peka.ai.id/BB34qF"
+    },
+    {
+      "name": "different-ai/openwork",
+      "stars": "25RB",
+      "desc": "Pengen rasa Claude Cowork tapi yang open source dan jalan di atas OpenCode? OpenWork jawabannya, alternatif terbuka yang ditenagai OpenCode langsung. Kamu dapat pengalaman kerja bareng agent tanpa terkunci di satu produk tertutup. Disukai 25 ribu orang, tandanya banyak yang nyari jalan keluar dari yang serba tertutup. Gratis dan open source, lisensinya tercatat NOASSERTION di GitHub.",
+      "cocok": "Buat pengguna OpenCode yang mau pengalaman cowork agent tapi tetap open source.",
+      "shortlink": "https://s.peka.ai.id/lCaOMJ"
+    },
+    {
+      "name": "siteboon/claudecodeui",
+      "stars": "15RB",
+      "desc": "OpenCode kamu cuma bisa dibuka di terminal laptop? CloudCLI bikin OpenCode, Claude Code, Cursor CLI, dan Codex bisa dipakai dari HP dan web. Kamu bisa kelola sesi dan proyek dari jauh, tanpa harus duduk di depan laptop terus. Disukai 15 ribu orang, cocok buat yang sering ninggalin agent jalan lama. Gratis dan open source di bawah lisensi AGPL-3.0.",
+      "cocok": "Buat developer yang mau cek dan perintah OpenCode dari HP pas lagi di luar.",
+      "shortlink": "https://s.peka.ai.id/QHTDFN"
+    },
+    {
+      "name": "gmickel/flow-next",
+      "stars": "738",
+      "desc": "Permintaan fitur sering berhenti jadi catatan, nggak pernah jadi pull request beneran? Flow-Next ngubah permintaan fitur jadi pull request lengkap dengan spec, review lintas model otomatis, QA langsung, dan bukti buat tiap kebutuhan. Plugin ini jalan di OpenCode, Claude Code, Codex, Cursor, dan beberapa agent lain. Jadi hasil agent nggak cuma kode, tapi kode yang ada buktinya. Gratis dan open source di bawah lisensi MIT.",
+      "cocok": "Buat tim kecil yang mau hasil agent langsung rapi jadi pull request dengan bukti QA.",
+      "shortlink": "https://s.peka.ai.id/s2nNrj"
+    }
+  ],
+  "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-16/carousel"
+}
