@@ -50,14 +50,21 @@ def run(cmd, **kw):
     return r.stdout.strip()
 
 
-def run_soft(cmd, label):
+def run_soft(cmd, label, timeout=None):
     """Run cmd; return stdout on success, None on failure (warn, continue).
 
     Used for Threads and FB: both fail in known, non-fatal ways from a
     worker session (Threads media check, FB 403 gate). A soft failure
-    must never kill the rest of the edition (IG, blog, logs).
+    must never kill the rest of the edition (IG, blog, logs). A timeout
+    is also soft: the FB step can hang at the gate for hours and must
+    not stall blog/logs (observed repeatedly since 2026-11-17).
     """
-    r = subprocess.run(cmd, capture_output=True, text=True)
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True,
+                           timeout=timeout)
+    except subprocess.TimeoutExpired:
+        print(f"SOFT-FAILED {label} timeout {timeout}s", file=sys.stderr)
+        return None
     if r.returncode != 0:
         print(f"SOFT-FAILED {label}\n{r.stdout}\n{r.stderr}", file=sys.stderr)
         return None
@@ -108,14 +115,18 @@ def main():
     if NO_THREADS:
         print("threads: SKIPPED (--no-threads, staged for main-chat post)")
     else:
+        # Threads media check rejects edition-root files but accepts a
+        # threads-carousel/ subfolder (observed 2026-12-08); prefer it.
+        t_dir = f"{OUT}/threads-carousel" if os.path.isdir(
+            f"{OUT}/threads-carousel") else OUT
         t_out = run_soft([
             "/opt/hatch/bin/threads-cli", "publish-post",
             "--account-id", "17841417164011141",
-            "--media-item", f'{{"file":"{OUT}/bansos-01.png"}}',
-            "--media-item", f'{{"file":"{OUT}/bansos-02.png"}}',
-            "--media-item", f'{{"file":"{OUT}/bansos-03.png"}}',
+            "--media-item", f'{{"file":"{t_dir}/bansos-01.png"}}',
+            "--media-item", f'{{"file":"{t_dir}/bansos-02.png"}}',
+            "--media-item", f'{{"file":"{t_dir}/bansos-03.png"}}',
             "--text", threads_cap,
-        ], "THREADS_PUBLISH")
+        ], "THREADS_PUBLISH", timeout=900)
         if t_out:
             try:
                 t_id = json.loads(t_out)["post_id"]
@@ -151,7 +162,7 @@ def main():
         "/opt/hatch/bin/facebook-cli", "pages", "posts", "create",
         "--page-id", "1399217353266190", "--privacy", "PUBLIC",
         "--text", fb_cap, "--file", f"{OUT}/bansos-reel.mp4",
-    ], "FB_REEL")
+    ], "FB_REEL", timeout=300)
     if fb_out:
         try:
             fb = json.loads(fb_out)
