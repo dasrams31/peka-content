@@ -1,6 +1,6 @@
 threads: PENDING staged untuk chat utama (percobaan 1 ditolak caption 526>500 sebelum approval, caption diperbaiki 498; retry terputus restart VM, verifikasi live profile-threads belum tayang; carousel di threads-carousel/ + caption-threads.txt siap posting dari chat)
 instagram media: 17957268351300687
-instagram: https://www.instagram.com/reel/_zApZNzRP/
+instagram: https://www.instagram.com/reel/DhArVHhOrtD/
 facebook: FAILED (tidak tayang, tanpa retry; log run hilang saat restart VM, gate FB aktif sejak 17 Nov)
 shortlink: https://s.peka.ai.id/gX1XKc
 blog: https://blog.peka.ai.id/p/posthog-analytics-gratis-1-juta-event-per-bulan
