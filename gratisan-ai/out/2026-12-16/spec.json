@@ -1,0 +1,34 @@
+{
+  "band": "KAMU MASUK JALUR YANG MANA?",
+  "category": "BEASISWA AI",
+  "ctas": [
+    "Tag teman yang lagi cari beasiswa AI",
+    "Save dulu, daftarnya tutup 31 Desember",
+    "Follow @peka.ai.id buat gratisan baru",
+    "Gabung komunitas: s.peka.ai.id/gabung"
+  ],
+  "fields": {
+    "deadline": "31 Desember 2026",
+    "nilai": "60.000 kuota, online 100% gratis",
+    "sumber": "dicoding.com/pijak",
+    "untuk": "Pemuda 18-34, SMK, vokasi D1-D4"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/gratisan-ai/out/2026-12-16",
+  "program": "Pijak 2027 IBM x Dicoding",
+  "shortlink": "https://s.peka.ai.id/6dJU8R",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Buka halaman resmi, klik Daftar Sekarang",
+    "Masuk atau buat akun Dicoding, verifikasi email",
+    "Isi formulir Pijak, cuma bisa sekali",
+    "Selesaikan 8 kelas IBM SkillsBuild"
+  ],
+  "subtitle": "beasiswa AI gratis, kuota 60.000 orang",
+  "syarat": [
+    "WNI, nggak lagi ikut beasiswa Dicoding lain",
+    "Jalur pemuda: 18-34, nggak lagi pendidikan formal",
+    "Jalur vokasi: SMK atau D1-D4 aktif",
+    "Mahasiswa S1 aktif nggak masuk dua jalur ini"
+  ]
+}
