@@ -1,0 +1,9 @@
+Trial prompt #40 - keperluan izin sakit, Rani NIM 23100001, Pemrograman Web
+
+formal (36 kata): Assalamualaikum, selamat pagi, Bapak/Ibu Dosen. Saya Rani, NIM 23100001, dari kelas Pemrograman Web. Mohon izin tidak dapat mengikuti kuliah hari ini karena sakit. Saya akan mengejar materi dan tugas yang tertinggal. Terima kasih atas pengertian Bapak/Ibu.
+
+santai sopan (30 kata): Selamat pagi, Bu. Saya Rani (23100001) dari kelas Pemrograman Web. Izin tidak masuk kuliah hari ini karena sedang sakit, Bu. Nanti saya kejar materi dan tugasnya. Terima kasih banyak, Bu.
+
+super singkat (21 kata): Selamat pagi, Bu. Saya Rani, NIM 23100001, kelas Pemrograman Web. Mohon izin tidak masuk hari ini karena sakit. Terima kasih, Bu.
+
+Hasil: 3 versi pesan siap kirim, terpanjang 36 kata.

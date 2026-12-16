@@ -1,0 +1,14 @@
+PROMPT HARIAN #40: salin prompt ini buat bikin pesan ke dosen yang sopan dan langsung dibalas.
+
+Dapat 3 versi sekaligus, formal, santai sopan, dan super singkat, tiap versi maks 60 kata dan siap kirim.
+
+Buatkan pesan WhatsApp sopan ke dosen. Nama saya [NAMA], NIM [NIM], mata kuliah [MATA KULIAH], keperluan saya [IZIN/BIMBINGAN/TANYA]. Detailnya: [DETAIL SINGKAT]. Buat 3 versi: formal, santai sopan, dan super singkat. Tiap versi maks 60 kata, ada salam, perkenalan, maksud, dan terima kasih.
+
+Kamu paling sering chat dosen buat izin atau buat bimbingan? Save dulu biar nggak nyari lagi pas butuh.
+
+Linknya ada di akhir video.
+
+Prompt baru Senin, Rabu, Jumat jam 12:30.
+
+#PromptHarian #AI #Kuliah #Mahasiswa #TipsKuliah #PromptAI #ChatGPT #PekaAI
+Music: Quirky Dog by Kevin MacLeod
