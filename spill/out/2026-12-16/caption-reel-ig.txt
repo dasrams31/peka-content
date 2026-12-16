@@ -1,0 +1,5 @@
+OpenCode kamu masih terkunci di terminal laptop? CloudCLI, disukai 15 ribu orang, bikin OpenCode bisa dibuka dari HP dan web.
+Paling kepakai: oh-my-openagent, 72 ribu star, ketik kata kunci tim agent di prompt kamu biar kerja besar dibagi ke banyak agent.
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di videonya masing-masing.
+Music: Black Vortex by Kevin MacLeod
+#AI #OpenCode #GitHub #CodingAgent #AIAgent #SkillAI

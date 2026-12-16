@@ -1,0 +1,52 @@
+{
+  "agent": "OPENCODE",
+  "episode": 56,
+  "next": "ANTIGRAVITY",
+  "repos": [
+    {
+      "name": "code-yeongyu/oh-my-openagent",
+      "stars": "72RB",
+      "install": "npm i -g omo-ai",
+      "penjelasan": "OpenCode jadi tim agent yang bisa diperintah bareng, cukup ketik kata kunci mass ulw di prompt. Harness buat kerja besar yang dibagi ke banyak agent, disukai 72 ribu orang.",
+      "cocok": "Buat pengguna OpenCode yang tugasnya udah kegedean buat satu agent dan mau bagi kerja ke tim agent.",
+      "shortlink": "https://s.peka.ai.id/lTrsqs",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-16/shots/code-yeongyu-oh-my-openagent.png"
+    },
+    {
+      "name": "getpaseo/paseo",
+      "stars": "28RB",
+      "install": "npx skills add getpaseo/paseo",
+      "penjelasan": "Atur banyak coding agent dari desktop dan HP dalam satu tempat. Pantau dan perintah agent pas lagi jauh dari meja, disukai 28 ribu orang.",
+      "cocok": "Buat developer yang jalanin beberapa coding agent sekaligus dan mau ngaturnya dari HP juga.",
+      "shortlink": "https://s.peka.ai.id/BB34qF",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-16/shots/getpaseo-paseo.png"
+    },
+    {
+      "name": "different-ai/openwork",
+      "stars": "25RB",
+      "install": "npx skills add different-ai/openwork -g",
+      "penjelasan": "Alternatif open source Claude Cowork yang jalan di atas OpenCode. Rasa cowork agent tanpa terkunci produk tertutup, disukai 25 ribu orang.",
+      "cocok": "Buat pengguna OpenCode yang mau pengalaman cowork agent tapi tetap open source.",
+      "shortlink": "https://s.peka.ai.id/lCaOMJ",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-16/shots/different-ai-openwork.png"
+    },
+    {
+      "name": "siteboon/claudecodeui",
+      "stars": "15RB",
+      "install": "npm install -g @cloudcli-ai/cloudcli",
+      "penjelasan": "OpenCode bisa dibuka dari HP dan web, bukan cuma terminal laptop. Kelola sesi dan proyek dari jauh, disukai 15 ribu orang.",
+      "cocok": "Buat developer yang mau cek dan perintah OpenCode dari HP pas lagi di luar.",
+      "shortlink": "https://s.peka.ai.id/QHTDFN",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-16/shots/siteboon-claudecodeui.png"
+    },
+    {
+      "name": "gmickel/flow-next",
+      "stars": "738",
+      "install": "/plugin install flow@flow-next",
+      "penjelasan": "Permintaan fitur jadi pull request lengkap dengan spec, review lintas model, QA, dan bukti. Jalan di OpenCode dan agent lain, gratis lisensi MIT.",
+      "cocok": "Buat tim kecil yang mau hasil agent langsung rapi jadi pull request dengan bukti QA.",
+      "shortlink": "https://s.peka.ai.id/s2nNrj",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-16/shots/gmickel-flow-next.png"
+    }
+  ]
+}
