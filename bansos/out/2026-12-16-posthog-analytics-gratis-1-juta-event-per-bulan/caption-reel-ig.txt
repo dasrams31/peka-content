@@ -1,0 +1,3 @@
+Analytics web gratis selamanya, bukan trial 14 hari. PostHog kasih 1 juta event, 5 ribu rekaman session replay, 1 juta feature flag request, dan 100 ribu error tracking tiap bulan, tanpa kartu kredit. Kuotanya reset tiap bulan.
+Jujur: paket Free cuma 1 project, data event disimpan 1 tahun, rekaman cuma 1 bulan, dan kuota sisa tidak menumpuk. Lewat kuota eventnya dibuang, bukan ditagih diam-diam.
+Save dulu biar nggak hilang pas web kamu mulai ramai. Share ke teman yang lagi bikin web atau aplikasi. Kamu mau pantau apa dulu: pengunjung, error, atau rekaman sesi? Linknya ada di akhir video. Music: Tech Live by Kevin MacLeod #AI #PostHog #Analytics #Developer #BelajarCoding #Gratis #BansosAI

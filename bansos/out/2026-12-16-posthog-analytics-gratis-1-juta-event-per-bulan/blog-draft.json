@@ -1,0 +1,21 @@
+{
+  "body_html": "<p>Web kamu sudah jadi, tapi kamu tidak tahu pengunjungnya ngapain saja di sana? PostHog bisa bantu lihat. Ini paket gratis PostHog buat analytics produk, gratis selamanya dan tidak minta kartu kredit. Bukan trial 14 hari yang habis di tengah jalan, kuotanya reset tiap bulan.</p>\n<p>Angka di bawah ini tertulis di halaman resmi PostHog. PostHog sendiri bilang 97% perusahaan pakai PostHog gratis, dan paket Free memang bukan trial.</p>\n<p><strong>Yang kamu dapat (gratis, tiap bulan):</strong> product analytics 1 juta event, session replay 5 ribu rekaman, feature flag 1 juta request, error tracking 100 ribu exception, survei 1.500 respons, dan AI observability 100 ribu event. Anggota tim tidak dibatasi. Kuota yang sama berlaku mau kamu pasang kartu atau tidak.</p>\n<p><strong>Cara klaimnya:</strong> buka <a href=\"https://s.peka.ai.id/gX1XKc\">halaman resmi PostHog</a>, daftar, lalu pilih paket Free. Buat 1 project dan jangan tambah kartu. Pasang PostHog di web atau aplikasi kamu, sesudah itu kamu bisa lihat halaman mana yang paling ramai, tombol mana yang diklik, rekaman sesi pengunjung, dan error yang muncul.</p>\n<p><strong>Syaratnya:</strong> cukup daftar akun PostHog. Tidak ada tanggal akhir, kuota reset tiap bulan.</p>\n<p><strong>Yang perlu diingat:</strong> paket Free cuma 1 project. Data event disimpan 1 tahun, sedangkan rekaman session replay cuma 1 bulan. Kuota yang tidak kepakai tidak menumpuk ke bulan berikutnya. Kalau pemakaian lewat kuota, event tambahan dibuang dan tidak ditagih diam-diam, karena kartu memang tidak tersambung. Fitur lanjutan dan project yang lebih banyak butuh paket pay-as-you-go yang pakai kartu, jadi jangan asal upgrade kalau belum siap bayar.</p>\n<p>Kamu mau pantau apa dulu: pengunjung, error, atau rekaman sesi? Ceritakan di komentar kalau ada yang mentok pas pasang pertama kali.</p>\n<p>Visual edisi ini ada di sampul artikel ini.</p>\n<p>Arsip semua bansos yang pernah dibagikan Peka ada di bansos.peka.ai.id.</p>",
+  "date": "2026-12-16",
+  "datetime": "2026-12-16 20:00",
+  "excerpt": "PostHog gratis selamanya: analytics 1 juta event, session replay 5 ribu rekaman, feature flag 1 juta request per bulan, tanpa kartu kredit.",
+  "image": "posthog-analytics-gratis-1-juta-event-per-bulan.png",
+  "images": [
+    "posthog-analytics-gratis-1-juta-event-per-bulan.png",
+    "posthog-analytics-gratis-1-juta-event-per-bulan-2.png",
+    "posthog-analytics-gratis-1-juta-event-per-bulan-3.png"
+  ],
+  "links": {},
+  "slug": "posthog-analytics-gratis-1-juta-event-per-bulan",
+  "tags": [
+    "Bansos",
+    "AI",
+    "PostHog",
+    "Developer"
+  ],
+  "title": "PostHog Gratis Selamanya, Analytics 1 Juta Event per Bulan Tanpa Kartu Kredit"
+}
