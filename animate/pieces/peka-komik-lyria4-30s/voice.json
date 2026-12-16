@@ -1,0 +1,307 @@
+{
+ "duration": 23.469,
+ "lead": 1.2,
+ "tail": 1.8,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Lyria empat bikin lagu sampai lima menit.",
+   "t0": 1.2,
+   "t1": 3.383,
+   "take": "voice/l1.mp3",
+   "words": [
+    {
+     "w": "Lyria",
+     "t0": 1.2,
+     "t1": 1.519,
+     "est": true
+    },
+    {
+     "w": "empat",
+     "t0": 1.519,
+     "t1": 1.839,
+     "est": true
+    },
+    {
+     "w": "bikin",
+     "t0": 1.839,
+     "t1": 2.158,
+     "est": true
+    },
+    {
+     "w": "lagu",
+     "t0": 2.158,
+     "t1": 2.425,
+     "est": true
+    },
+    {
+     "w": "sampai",
+     "t0": 2.425,
+     "t1": 2.797,
+     "est": true
+    },
+    {
+     "w": "lima",
+     "t0": 2.797,
+     "t1": 3.064,
+     "est": true
+    },
+    {
+     "w": "menit.",
+     "t0": 3.064,
+     "t1": 3.383,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "Hummingmu bisa jadi bahan lagunya.",
+   "t0": 4.283,
+   "t1": 5.914,
+   "take": "voice/l2.mp3",
+   "words": [
+    {
+     "w": "Hummingmu",
+     "t0": 4.283,
+     "t1": 4.763,
+     "est": true
+    },
+    {
+     "w": "bisa",
+     "t0": 4.763,
+     "t1": 5.003,
+     "est": true
+    },
+    {
+     "w": "jadi",
+     "t0": 5.003,
+     "t1": 5.242,
+     "est": true
+    },
+    {
+     "w": "bahan",
+     "t0": 5.242,
+     "t1": 5.53,
+     "est": true
+    },
+    {
+     "w": "lagunya.",
+     "t0": 5.53,
+     "t1": 5.914,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Rilis lima belas Desember di Flow Music.",
+   "t0": 6.814,
+   "t1": 8.942,
+   "take": "voice/l3.mp3",
+   "words": [
+    {
+     "w": "Rilis",
+     "t0": 6.814,
+     "t1": 7.133,
+     "est": true
+    },
+    {
+     "w": "lima",
+     "t0": 7.133,
+     "t1": 7.399,
+     "est": true
+    },
+    {
+     "w": "belas",
+     "t0": 7.399,
+     "t1": 7.718,
+     "est": true
+    },
+    {
+     "w": "Desember",
+     "t0": 7.718,
+     "t1": 8.197,
+     "est": true
+    },
+    {
+     "w": "di",
+     "t0": 8.197,
+     "t1": 8.357,
+     "est": true
+    },
+    {
+     "w": "Flow",
+     "t0": 8.357,
+     "t1": 8.623,
+     "est": true
+    },
+    {
+     "w": "Music.",
+     "t0": 8.623,
+     "t1": 8.942,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "Satu instrumen bisa diganti, sisanya tetap utuh.",
+   "t0": 11.142,
+   "t1": 14.086,
+   "take": "voice/l4.mp3",
+   "words": [
+    {
+     "w": "Satu",
+     "t0": 11.142,
+     "t1": 11.455,
+     "est": true
+    },
+    {
+     "w": "instrumen",
+     "t0": 11.455,
+     "t1": 12.082,
+     "est": true
+    },
+    {
+     "w": "bisa",
+     "t0": 12.082,
+     "t1": 12.395,
+     "est": true
+    },
+    {
+     "w": "diganti,",
+     "t0": 12.395,
+     "t1": 12.896,
+     "est": true
+    },
+    {
+     "w": "sisanya",
+     "t0": 12.896,
+     "t1": 13.397,
+     "est": true
+    },
+    {
+     "w": "tetap",
+     "t0": 13.397,
+     "t1": 13.773,
+     "est": true
+    },
+    {
+     "w": "utuh.",
+     "t0": 13.773,
+     "t1": 14.086,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "Buka Flow Music, upload humming pendek, lalu dengarkan.",
+   "t0": 14.986,
+   "t1": 18.406,
+   "take": "voice/l5.mp3",
+   "words": [
+    {
+     "w": "Buka",
+     "t0": 14.986,
+     "t1": 15.309,
+     "est": true
+    },
+    {
+     "w": "Flow",
+     "t0": 15.309,
+     "t1": 15.631,
+     "est": true
+    },
+    {
+     "w": "Music,",
+     "t0": 15.631,
+     "t1": 16.018,
+     "est": true
+    },
+    {
+     "w": "upload",
+     "t0": 16.018,
+     "t1": 16.47,
+     "est": true
+    },
+    {
+     "w": "humming",
+     "t0": 16.47,
+     "t1": 16.986,
+     "est": true
+    },
+    {
+     "w": "pendek,",
+     "t0": 16.986,
+     "t1": 17.438,
+     "est": true
+    },
+    {
+     "w": "lalu",
+     "t0": 17.438,
+     "t1": 17.761,
+     "est": true
+    },
+    {
+     "w": "dengarkan.",
+     "t0": 17.761,
+     "t1": 18.406,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "Kamu tim humming atau tim nulis lirik?",
+   "t0": 19.606,
+   "t1": 21.669,
+   "take": "voice/l6.mp3",
+   "words": [
+    {
+     "w": "Kamu",
+     "t0": 19.606,
+     "t1": 19.877,
+     "est": true
+    },
+    {
+     "w": "tim",
+     "t0": 19.877,
+     "t1": 20.095,
+     "est": true
+    },
+    {
+     "w": "humming",
+     "t0": 20.095,
+     "t1": 20.529,
+     "est": true
+    },
+    {
+     "w": "atau",
+     "t0": 20.529,
+     "t1": 20.8,
+     "est": true
+    },
+    {
+     "w": "tim",
+     "t0": 20.8,
+     "t1": 21.018,
+     "est": true
+    },
+    {
+     "w": "nulis",
+     "t0": 21.018,
+     "t1": 21.343,
+     "est": true
+    },
+    {
+     "w": "lirik?",
+     "t0": 21.343,
+     "t1": 21.669,
+     "est": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "lead": 1.2,
+ "tail": 1.8,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Lyria empat bikin lagu sampai lima menit.",
+   "after": 0.9,
+   "file": "l1.mp3"
+  },
+  {
+   "id": "l2",
+   "text": "Hummingmu bisa jadi bahan lagunya.",
+   "after": 0.9,
+   "file": "l2.mp3"
+  },
+  {
+   "id": "l3",
+   "text": "Rilis lima belas Desember di Flow Music.",
+   "after": 2.2,
+   "file": "l3.mp3"
+  },
+  {
+   "id": "l4",
+   "text": "Satu instrumen bisa diganti, sisanya tetap utuh.",
+   "after": 0.9,
+   "file": "l4.mp3"
+  },
+  {
+   "id": "l5",
+   "text": "Buka Flow Music, upload humming pendek, lalu dengarkan.",
+   "after": 1.2,
+   "file": "l5.mp3"
+  },
+  {
+   "id": "l6",
+   "text": "Kamu tim humming atau tim nulis lirik?",
+   "after": 1.8,
+   "file": "l6.mp3"
+  }
+ ]
+}
