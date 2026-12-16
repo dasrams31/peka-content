@@ -1,0 +1,29 @@
+Coba Dulu #09 - LanguageTool: cek grammar email Inggris ke dosen, gratis
+Trial: 14 Des 2026 (trial awal) + diulang 16 Des 2026, hasil identik.
+
+TOOL
+- LanguageTool (languagetool.org), cek grammar dan ejaan di browser.
+- Gratis Basic terverifikasi di halaman resmi languagetool.org/premium
+  16 Des 2026: 2.000 karakter per kolom teks, AI sentence rephrasing
+  3 kali sehari, bisa dipakai tanpa akun. Premium 150.000 karakter.
+- Shortlink blog s.peka.ai.id/OVElJ6, tool s.peka.ai.id/RiMLCj (admin).
+
+TRIAL NYATA
+- Email ke dosen 100 kata, 577 karakter, ditanam 12 kesalahan:
+  have finish, your feedbacks, discuss about, impact to, datas,
+  results shows, owners is, knowledges, advices, available on next,
+  look forward to hear, your supports.
+- Dicek lewat API publik LanguageTool (mesin yang sama dengan editor
+  web Basic), 2,1 detik, HTTP 200. Hasil: 6 tanda.
+  Ketemu (4 dari 12): finish jadi finished, discuss about the jadi
+  discuss the, datas jadi data, to hear jadi to hearing.
+  Plus 1 saran koma sebelum but.
+  Salah tanda (1): nama Dipa ditandai salah eja, saran IPA/Dip/Dips.
+  Lolos (8): feedbacks, impact to, results shows, owners is,
+  knowledges, advices, available on next, supports.
+- Cek kalimat tunggal: results shows ketemu kalau sendirian, tapi
+  feedbacks/advices/supports/knowledges tetap 0 tanda.
+
+KESIMPULAN JUJUR
+- Gratisnya saringan pertama, bukan jaminan bersih. Kesalahan khas
+  pelajar Indonesia (kata tak terhitung ditambah s) justru lolos.

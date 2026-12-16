@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Email bahasa Inggris ke dosen itu rawan malu. Jadi aku tanam 12 kesalahan grammar di satu email, terus aku cek pakai LanguageTool, gratis, tanpa daftar. Kira-kira ketemu berapa?
+
+[scene 1 - beat]
+Caranya gampang. Buka LanguageTool, tempel emailmu di kotaknya, lalu klik kata yang digarisbawahi buat lihat koreksinya. Versi gratisnya sampai 2.000 karakter sekali cek, cukup buat satu email panjang.
+
+[scene 2 - beat]
+Hasilnya jujur aja agak ngeri. Dari 12 kesalahan, cuma 4 yang ketemu, plus satu saran koma. Yang lolos itu feedbacks, advices, dan knowledges, kata yang memang tidak bisa ditambah s. Namaku malah ditandai salah eja.
+
+[scene 3 - beat]
+Jadi pakainya buat saringan pertama saja, bukan jaminan emailmu bersih. Fitur AI buat nulis ulang kalimat di versi gratis cuma 3 kali sehari. Sisanya tetap baca ulang sendiri sebelum kirim.
+
+[scene 4 - close]
+Coba tempel email Inggris terakhirmu, terus hitung ada berapa garis bawahnya. Kamu tim cek dulu, atau tim langsung kirim?
+
