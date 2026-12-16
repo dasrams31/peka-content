@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-16
+
+- TOP (n=23): day-counter 0%, question 35%, story 30%, hashtags avg 1.2, words avg 43.
+- REST (n=69): day-counter 4%, question 23%, story 13%, hashtags avg 1.4, words avg 25.
+- Top posts today:
+  - #Belajar @citraashri (13046 likes): Kenapa belajar secandu itu?
+  - #Mahasiswa @hobbybejalan (11387 likes): GUYS, MASIH HANGAT KAN VIDEO WOWO.  YANG BAHAS UNTUK APA SAUDARA JADI SARJANA‼️   DI KAMPUS UKRI, DAN AKU UDAH NGULIK TE
+  - #Mahasiswa @lalalalithaa (8417 likes): Sepinter-pinternya AI lu, lebih pinter AI nya dosen ITS REALL
+  - #Kuliah @diwnery (4273 likes): semester 7 itu pilihannya cuman satu :  1. pergi ke cafe dan berprogress 2. tidak pergi ke cafe dan tidak berprogress 3.
+  - #AI @dimillian (3867 likes): Here is probably the most impressive demo you can experience right in your browser, built with GPT-6.3 Astra. My initial
+
 ## 2026-12-15
 
 - TOP (n=24): day-counter 0%, question 42%, story 29%, hashtags avg 1.2, words avg 44.
@@ -144,14 +155,3 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
   - #Teknologi @danjuf (1019 likes): Tampak mulai seru yang pakai Gemini di Antigravity. Boleh dong pamerin apa yang kalian buat dan apa feedback dari pakai 
   - #Kuliah @alfiahnurhidayati (777 likes): Salah satu hal yg gw syukuri bangettt adalah bisa dikasih kesempatan kuliah di UGM
   - #AI @heatherannecampbell (314 likes): my favorite flavor of modern panic is "AI has cracked cryptography" and the vague warnings that follow like, "get your d
-
-## 2026-11-25
-
-- TOP (n=23): day-counter 0%, question 26%, story 22%, hashtags avg 1.7, words avg 38.
-- REST (n=72): day-counter 14%, question 39%, story 19%, hashtags avg 1.9, words avg 37.
-- Top posts today:
-  - #Mahasiswa @manusia_masihdibumi (20372 likes): Hallo, perkenalkan Aku Anggun. Mahasiswi Politeknik Negeri Semarang yang sedang mencoba untuk survive. Kalian yg di temc
-  - #Kuliah @fridahasel (11389 likes): JURUSAN KULIAH yg paling WORTH IT & PENGHASILANNYA BESAR SAAT INI APA SIH GUYS ?
-  - #Belajar @ipootre (2945 likes): pengen belajar Claude dan GitHub mulai darimana ya?
-  - #AI @carnage4life (2194 likes): Apple, the world’s most valuable company, looking down at all the people that said it missed AI now that the AI bubble i
-  - #AI @_neutronfish (1241 likes): Anthropic: “We’ve solved the Riemann hypothesis with AI. The proof is 250,000 pages long and no one has completely evalu
