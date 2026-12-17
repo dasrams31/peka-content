@@ -1,0 +1,22 @@
+[
+ [
+  "Antigravity kamu jalan sendiri, Claude Code di sebelahnya juga sendiri, ngaturnya masih pisah pisah? Multica bikin satu papan kerja tim buat coding agent, Antigravity, Claude Code, Codex, dan lainnya nyambung ke board yang sama. Jadi tugas, progres, dan hasil agent kelihatan di satu tempat, bukan nyebar di tiap aplikasi. Bisa di-host sendiri juga, jadi datanya tetap di server kamu. Disukai 61 ribu orang, ini repo paling rame di edisi ini. Gratis dan open source, lisensinya tercatat NOASSERTION di GitHub.",
+  "Buat tim atau solo developer yang jalanin Antigravity bareng agent lain dan mau satu board buat semua."
+ ],
+ [
+  "Skill agent kamu masih cuma buat ngoding? Paket skill praktis ini jalan di Antigravity, Claude Code, dan Codex, isinya riset web, alur kerja X dan WeChat, brankas data lokal, transkrip suara, sampai produksi 3D. Jadi satu paket bisa bantu kerja riset dan konten, bukan cuma nulis kode. Disukai 5,5 ribu orang dan fork-nya tembus 3 ribu. Gratis dan open source, lisensinya tercatat NOASSERTION di GitHub.",
+  "Buat pengguna Antigravity yang mau skill siap pakai buat riset, konten, dan data, bukan cuma coding."
+ ],
+ [
+  "Sesi Antigravity, Claude Code, OpenCode, dan agent lain masih nyebar di aplikasi masing masing? Codeg ngumpulin semua sesi itu ke satu workspace kolaboratif, bisa jalan sebagai aplikasi desktop, server sendiri, atau Docker. Kamu bisa lihat dan lanjutkan kerja banyak agent dari satu layar. Disukai 5 ribu orang dan diperbarui hari ini juga. Gratis dan open source di bawah lisensi Apache-2.0.",
+  "Buat developer yang pakai banyak coding agent sekaligus dan capek pindah pindah aplikasi."
+ ],
+ [
+  "Website kamu nggak muncul di Google dan bingung mulai audit dari mana? Paket ini isinya 32 skill SEO gratis buat Antigravity, Cursor, Codex, dan Claude Code. Cakupannya SEO teknis dan on-page, Google Search Console, GEO dan AEO buat jawaban AI, Ahrefs, DataForSEO, sampai backlink. Tinggal perintah agent-nya, audit yang biasanya manual jadi jauh lebih cepat. Disukai 2,6 ribu orang. Gratis dan open source di bawah lisensi MIT.",
+  "Buat pemilik website dan marketer yang mau audit SEO dibantu agent tanpa bayar tool mahal dulu."
+ ],
+ [
+  "Kuota Antigravity kamu sering habis tiba tiba tanpa tahu sisa berapa? Monitor ini nampilin pemakaian token, context window, kuota, kecepatan generate, dan analitik subagent secara real-time. Jadi kamu tahu persis kapan harus hemat dan kapan bisa gas terus. Disukai 1,3 ribu orang dan diperbarui hari ini juga. Gratis dan open source di bawah lisensi GPL-3.0.",
+  "Buat pengguna Antigravity yang sering kena batas kuota dan mau pantau pemakaian secara real-time."
+ ]
+]

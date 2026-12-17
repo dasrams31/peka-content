@@ -1,0 +1,52 @@
+[
+ {
+  "full_name": "multica-ai/multica",
+  "description": "The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.",
+  "stargazers_count": 60777,
+  "forks_count": 7998,
+  "language": "Go",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-17T13:00:42Z",
+  "html_url": "https://github.com/multica-ai/multica"
+ },
+ {
+  "full_name": "mcncarl/yichen-skills",
+  "description": "Practical Agent Skills suite for Claude Code, Codex, and Antigravity: web research, X & WeChat workflows, local data vaults, ASR, and 3D production.",
+  "stargazers_count": 5542,
+  "forks_count": 3023,
+  "language": "Python",
+  "license": "NOASSERTION",
+  "pushed_at": "2026-12-15T14:21:18Z",
+  "html_url": "https://github.com/mcncarl/yichen-skills"
+ },
+ {
+  "full_name": "spacering-net/codeg",
+  "description": "Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok, Antigravity, etc. Desktop app, self-hosted server, or Docker.",
+  "stargazers_count": 5026,
+  "forks_count": 622,
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "pushed_at": "2026-12-17T13:59:12Z",
+  "html_url": "https://github.com/spacering-net/codeg"
+ },
+ {
+  "full_name": "Illyism/seo-skills",
+  "description": "32 free AI SEO skills for Claude Code, Cursor, Codex & Antigravity: technical & on-page SEO, Google Search Console, GEO/AEO, Ahrefs, DataForSEO & backlinks.",
+  "stargazers_count": 2620,
+  "forks_count": 274,
+  "language": null,
+  "license": "MIT",
+  "pushed_at": "2026-12-15T13:01:46Z",
+  "html_url": "https://github.com/Illyism/seo-skills"
+ },
+ {
+  "full_name": "yuhuan-dev/antigravity-usage-monitor",
+  "description": "Real-time Google Antigravity monitor for token usage, context windows, quotas, generation speed (TPS), TTFT and subagent analytics.",
+  "stargazers_count": 1276,
+  "forks_count": 108,
+  "language": "JavaScript",
+  "license": "GPL-3.0",
+  "pushed_at": "2026-12-17T13:09:09Z",
+  "html_url": "https://github.com/yuhuan-dev/antigravity-usage-monitor"
+ }
+]

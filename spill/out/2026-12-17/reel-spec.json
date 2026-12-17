@@ -1,0 +1,47 @@
+{
+  "agent": "ANTIGRAVITY",
+  "episode": 57,
+  "next": "CLAUDE",
+  "repos": [
+    {
+      "name": "multica-ai/multica",
+      "stars": "61RB",
+      "install": "npx skills add multica-ai/multica -g",
+      "penjelasan": "Multica bikin satu papan kerja tim buat coding agent. Antigravity, Claude Code, dan Codex nyambung ke board yang sama, bisa di-host sendiri.",
+      "cocok": "Buat tim atau solo developer yang jalanin Antigravity bareng agent lain dan mau satu board buat semua.",
+      "shortlink": "https://s.peka.ai.id/ltWbAm"
+    },
+    {
+      "name": "mcncarl/yichen-skills",
+      "stars": "5,5RB",
+      "install": "npx skills add mcncarl/yichen-skills -g",
+      "penjelasan": "Paket skill praktis buat Antigravity, Claude Code, dan Codex. Isinya riset web, alur X dan WeChat, data lokal, transkrip suara, sampai 3D.",
+      "cocok": "Buat pengguna Antigravity yang mau skill siap pakai buat riset, konten, dan data, bukan cuma coding.",
+      "shortlink": "https://s.peka.ai.id/VPpeKw"
+    },
+    {
+      "name": "spacering-net/codeg",
+      "stars": "5,0RB",
+      "install": "npx skills add spacering-net/codeg -g",
+      "penjelasan": "Codeg ngumpulin sesi Antigravity, Claude Code, OpenCode, dan agent lain ke satu workspace. Bisa desktop, server sendiri, atau Docker.",
+      "cocok": "Buat developer yang pakai banyak coding agent sekaligus dan capek pindah pindah aplikasi.",
+      "shortlink": "https://s.peka.ai.id/HXd0Oh"
+    },
+    {
+      "name": "Illyism/seo-skills",
+      "stars": "2,6RB",
+      "install": "npx skills add Illyism/seo-skills",
+      "penjelasan": "32 skill SEO gratis buat Antigravity dan agent lain. SEO teknis, Search Console, GEO, Ahrefs, DataForSEO, sampai backlink.",
+      "cocok": "Buat pemilik website dan marketer yang mau audit SEO dibantu agent tanpa bayar tool mahal dulu.",
+      "shortlink": "https://s.peka.ai.id/PAIK7P"
+    },
+    {
+      "name": "yuhuan-dev/antigravity-usage-monitor",
+      "stars": "1,3RB",
+      "install": "npx skills add yuhuan-dev/antigravity-usage-monitor -g",
+      "penjelasan": "Monitor Antigravity real-time buat token, context window, kuota, dan kecepatan generate. Biar nggak kaget kuota habis tiba tiba.",
+      "cocok": "Buat pengguna Antigravity yang sering kena batas kuota dan mau pantau pemakaian secara real-time.",
+      "shortlink": "https://s.peka.ai.id/BXYzN2"
+    }
+  ]
+}
