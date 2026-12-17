@@ -1,0 +1,21 @@
+{
+  "body_html": "<p>Proyek sampingan kamu butuh database, tapi belum mau bayar server tiap bulan? Turso bisa jadi jawabannya. Ini database SQLite yang jalan di cloud, paket Free-nya gratis selamanya dan tidak minta kartu kredit. Bukan trial yang habis di tengah jalan, kuotanya reset tiap bulan.</p>\n<p>Angka di bawah ini tertulis di halaman resmi Turso. Turso sendiri menulis mulai gratis tanpa kartu kredit, dan paket Free memang bukan trial berbatas waktu.</p>\n<p><strong>Yang kamu dapat (gratis, tiap bulan):</strong> sampai 100 database, storage total 5 GB, baca 500 juta baris, tulis 10 juta baris, dan sync 3 GB. Ada juga point-in-time restore 1 hari dan dukungan komunitas.</p>\n<p><strong>Cara klaimnya:</strong> buka <a href=\"https://s.peka.ai.id/bxdbyy\">halaman resmi Turso</a>, daftar, lalu pilih paket Free. Buat database pertama kamu, sambungkan ke web, bot, atau aplikasi kamu, lalu pantau pemakaian kuotanya tiap bulan dari dashboard.</p>\n<p><strong>Syaratnya:</strong> cukup daftar akun Turso. Tidak ada tanggal akhir, kuota reset tiap bulan, dan kartu kredit tidak diminta untuk mulai.</p>\n<p><strong>Yang perlu diingat:</strong> ini database, bukan VPS atau server hosting. Kalau pemakaian lewat salah satu batas saja, entah storage, baris dibaca, baris ditulis, atau sync, database kamu diblokir sampai kamu upgrade. Baris yang dibaca dihitung dari baris yang disentuh query, jadi query tanpa index yang memindai tabel besar cepat menghabiskan kuota. Restore database yang sudah terhapus juga tidak dijamin di paket Free. Paket berbayar berikutnya, Developer, mulai $4,99 per bulan, jadi jangan asal upgrade kalau belum siap bayar.</p>\n<p>Database kamu buat apa dulu: web, bot, atau aplikasi? Ceritakan di komentar kalau ada yang mentok pas bikin database pertama.</p>\n<p>Visual edisi ini ada di sampul artikel ini.</p>\n<p>Arsip semua bansos yang pernah dibagikan Peka ada di bansos.peka.ai.id.</p>",
+  "date": "2026-12-17",
+  "datetime": "2026-12-17 20:00",
+  "excerpt": "Turso gratis selamanya: 100 database SQLite, storage 5 GB, baca 500 juta baris per bulan, tanpa kartu kredit.",
+  "image": "turso-database-gratis-100-database-5-gb.png",
+  "images": [
+    "turso-database-gratis-100-database-5-gb.png",
+    "turso-database-gratis-100-database-5-gb-2.png",
+    "turso-database-gratis-100-database-5-gb-3.png"
+  ],
+  "links": {},
+  "slug": "turso-database-gratis-100-database-5-gb",
+  "tags": [
+    "Bansos",
+    "AI",
+    "Turso",
+    "Developer"
+  ],
+  "title": "Turso Gratis Selamanya, 100 Database SQLite dan 5 GB Tanpa Kartu Kredit"
+}

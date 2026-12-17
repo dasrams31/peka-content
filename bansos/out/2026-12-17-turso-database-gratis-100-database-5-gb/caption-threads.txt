@@ -1,0 +1,6 @@
+Database proyek sampingan masih numpang yang berbayar?
+Turso gratis selamanya: 100 database SQLite, storage 5 GB, baca 500 juta baris dan tulis 10 juta baris per bulan. Tanpa kartu kredit.
+Langkah pertama: buka link di slide terakhir, daftar, pilih Free, buat database pertama.
+Jujur: lewat satu batas saja, database diblokir sampai upgrade.
+Linknya ada di slide terakhir.
+Database kamu buat apa dulu: web, bot, atau aplikasi? #AI

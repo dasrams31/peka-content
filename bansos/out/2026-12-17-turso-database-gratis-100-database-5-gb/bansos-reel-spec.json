@@ -1,0 +1,29 @@
+{
+  "closing": [
+    "100 database buat proyek kamu.",
+    "Gratis selamanya, tanpa kartu."
+  ],
+  "closing_q": "Database kamu buat apa dulu: web, bot, atau aplikasi?",
+  "headline": [
+    "TURSO",
+    "GRATIS SELAMANYA",
+    "100 DATABASE"
+  ],
+  "headline_hl": 1,
+  "nilai": "100 database, 5 GB, tanpa kartu kredit",
+  "program": "Turso Database Gratis 100 Database 5 GB",
+  "shortlink": "https://s.peka.ai.id/bxdbyy",
+  "shortlink_label": "LINK KLAIM: ",
+  "steps": [
+    "Daftar Turso, pilih paket Free",
+    "Buat database pertama kamu",
+    "Sambungkan ke aplikasi kamu",
+    "Pakai, pantau kuota tiap bulan"
+  ],
+  "syarat": [
+    "100 database, storage total 5 GB",
+    "Baca 500 juta baris per bulan",
+    "Tulis 10 juta baris, sync 3 GB per bulan",
+    "Tanpa kartu, lewat batas database diblokir"
+  ]
+}

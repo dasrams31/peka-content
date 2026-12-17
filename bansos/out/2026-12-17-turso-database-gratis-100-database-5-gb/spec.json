@@ -1,0 +1,29 @@
+{
+  "band": "TURSO - DATABASE GRATIS SELAMANYA",
+  "catch": "Jujur: ini database SQLite di cloud, bukan VPS. Lewat salah satu batas, database kamu diblokir sampai upgrade, jadi query tanpa index yang memindai tabel besar cepat menghabiskan kuota baca. Restore database yang sudah dihapus tidak dijamin di paket Free. Paket berbayar berikutnya Developer mulai $4,99 per bulan.",
+  "category": "Database / Developer",
+  "fields": {
+    "deadline": "Tanpa tanggal akhir, kuota reset tiap bulan",
+    "nilai": "100 database + 5 GB storage",
+    "sumber": "turso.tech",
+    "untuk": "Developer web, aplikasi, dan bot"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-17-turso-database-gratis-100-database-5-gb",
+  "program": "Turso Database Gratis Selamanya",
+  "shortlink": "https://s.peka.ai.id/bxdbyy",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Daftar Turso, pilih paket Free",
+    "Buat database pertama kamu",
+    "Sambungkan ke aplikasi kamu",
+    "Pakai, pantau kuota tiap bulan"
+  ],
+  "syarat": [
+    "100 database, storage total 5 GB",
+    "Baca 500 juta baris per bulan",
+    "Tulis 10 juta baris, sync 3 GB per bulan",
+    "Tanpa kartu, lewat batas database diblokir"
+  ],
+  "theme": "tiket"
+}
