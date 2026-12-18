@@ -1,0 +1,1 @@
+Prompt-nya, tinggal salin: Ubah catatan rapat ini jadi daftar tugas yang jelas. Catatannya: [TEMPEL CATATAN RAPAT]. Buat tabel: tugas, penanggung jawab, deadline. Di atasnya tulis 3 keputusan penting. Kalau penanggung atau deadline tidak disebut, tulis BELUM JELAS, jangan karang. Akhiri dengan 3 pertanyaan buat klarifikasi.

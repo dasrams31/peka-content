@@ -1,0 +1,12 @@
+PROMPT HARIAN #41: salin prompt ini buat ubah catatan rapat berantakan jadi daftar tugas yang jelas.
+
+Dapat tabel tugas, penanggung jawab, dan deadline, plus 3 keputusan penting. Yang belum disebut ditandai BELUM JELAS, bukan dikarang.
+
+Ubah catatan rapat ini jadi daftar tugas yang jelas. Catatannya: [TEMPEL CATATAN RAPAT]. Buat tabel: tugas, penanggung jawab, deadline. Di atasnya tulis 3 keputusan penting. Kalau penanggung atau deadline tidak disebut, tulis BELUM JELAS, jangan karang. Akhiri dengan 3 pertanyaan buat klarifikasi.
+
+Kamu tim catat rapat di notes HP atau di kertas? Save dulu biar nggak nyari lagi pas butuh. Share ke teman yang sering rapat tapi tugasnya nggak jelas.
+
+Linknya ada di akhir video.
+
+Prompt baru Senin, Rabu, Jumat jam 12:30.
+Music: Cheery Monday by Kevin MacLeod
