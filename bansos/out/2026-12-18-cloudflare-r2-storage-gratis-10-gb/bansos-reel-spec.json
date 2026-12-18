@@ -1,0 +1,29 @@
+{
+  "closing": [
+    "10 GB buat file proyek kamu.",
+    "Gratis tiap bulan, download bebas."
+  ],
+  "closing_q": "File kamu mau disimpan buat apa: foto, dokumen, atau backup?",
+  "headline": [
+    "CLOUDFLARE R2",
+    "STORAGE GRATIS",
+    "10 GB TIAP BULAN"
+  ],
+  "headline_hl": 1,
+  "nilai": "10 GB storage, download tanpa biaya egress",
+  "program": "Cloudflare R2 Storage Gratis 10 GB",
+  "shortlink": "https://s.peka.ai.id/wBsfTZ",
+  "shortlink_label": "LINK KLAIM: ",
+  "steps": [
+    "Daftar atau masuk Cloudflare",
+    "Buka menu R2, buat bucket baru",
+    "Pilih kelas Standard, upload file kamu",
+    "Sambungkan ke web atau aplikasi kamu"
+  ],
+  "syarat": [
+    "Storage 10 GB tiap bulan, gratis",
+    "Tulis 1 juta, baca 10 juta per bulan",
+    "Download file gratis, tanpa biaya egress",
+    "Gratis cuma kelas Standard, bukan arsip"
+  ]
+}

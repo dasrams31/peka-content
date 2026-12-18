@@ -1,0 +1,21 @@
+{
+  "slug": "cloudflare-r2-storage-gratis-10-gb",
+  "title": "Cloudflare R2 Gratis 10 GB Tiap Bulan, Download File Tanpa Biaya Egress",
+  "date": "2026-12-18",
+  "datetime": "2026-12-18 20:00",
+  "excerpt": "Cloudflare R2 gratis tiap bulan: storage 10 GB, tulis 1 juta, baca 10 juta, download tanpa biaya egress.",
+  "image": "cloudflare-r2-storage-gratis-10-gb.png",
+  "images": [
+    "cloudflare-r2-storage-gratis-10-gb.png",
+    "cloudflare-r2-storage-gratis-10-gb-2.png",
+    "cloudflare-r2-storage-gratis-10-gb-3.png"
+  ],
+  "tags": [
+    "Bansos",
+    "AI",
+    "Cloudflare",
+    "Developer"
+  ],
+  "links": {},
+  "body_html": "<p>Proyek kamu butuh tempat simpan file, foto, atau backup, tapi belum mau bayar storage tiap bulan? Cloudflare R2 bisa jadi jawabannya. Ini object storage dari Cloudflare, dan jatah gratisnya jalan tiap bulan, bukan trial sekali pakai yang habis di tengah jalan.</p>\n<p>Angka di bawah ini tertulis di halaman resmi Cloudflare. Cloudflare sendiri menyebut jatah ini bisa dipakai gratis tiap bulan, dan data yang diunduh ke internet tidak dikenai biaya egress.</p>\n<p><strong>Yang kamu dapat (gratis, tiap bulan):</strong> storage 10 GB untuk kelas Standard, 1 juta operasi Class A yang sifatnya menulis atau mengubah data, dan 10 juta operasi Class B yang sifatnya membaca data. Download file ke internet gratis. Buat proyek sampingan, portofolio, bot, atau aplikasi kecil, jatah segitu biasanya sudah lebih dari cukup.</p>\n<p><strong>Cara klaimnya:</strong> buka <a href=\"https://s.peka.ai.id/wBsfTZ\">halaman resmi Cloudflare R2</a>, daftar atau masuk ke akun Cloudflare kamu, buka menu R2, lalu buat bucket baru dan pilih kelas Standard. Sesudah itu upload file kamu atau sambungkan bucket-nya ke web dan aplikasi kamu. Tidak ada kode promo yang perlu dimasukkan, jatah gratisnya memang bagian dari paketnya.</p>\n<p><strong>Yang wajib kamu tahu sebelum pakai:</strong> jatah gratis cuma berlaku untuk kelas Standard. Kelas Infrequent Access yang buat arsip tidak dapat jatah gratis sama sekali, ada biaya ambil data 0,01 dolar per GB, dan file yang disimpan di kelas itu kena durasi simpan minimal 30 hari walau sudah dihapus. Jadi jangan asal pilih kelas arsip karena namanya terdengar lebih murah.</p>\n<p>Lewat jatah gratis, kamu mulai bayar per pemakaian. Untuk langganan baru mulai 1 Januari 2027, storage Standard dikenai 0,0185 dolar per GB per bulan, operasi tulis 4,50 dolar per juta, dan operasi baca 0,36 dolar per juta. Download tetap gratis. Artinya selama pemakaian kamu masih di dalam jatah, tagihannya nol, tapi tetap pantau dashboard pemakaian biar tidak kaget kalau proyek kamu tiba-tiba ramai.</p>\n<p>File kamu mau disimpan buat apa dulu: foto, dokumen, atau backup? Tulis di komentar, biar yang lain dapat ide juga.</p>\n<p>Arsip semua bansos yang pernah dibagikan Peka ada di bansos.peka.ai.id.</p>"
+}

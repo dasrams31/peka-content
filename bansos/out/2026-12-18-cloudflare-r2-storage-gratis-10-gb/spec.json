@@ -1,0 +1,29 @@
+{
+  "band": "CLOUDFLARE R2 - STORAGE GRATIS TIAP BULAN",
+  "catch": "Jujur: gratisnya cuma untuk kelas Standard. Kelas Infrequent Access buat arsip tidak dapat jatah gratis, ada biaya ambil data $0,01 per GB dan durasi simpan minimal 30 hari. Lewat jatah gratis, storage Standard dikenai $0,0185 per GB per bulan untuk langganan baru mulai 1 Januari 2027, operasi tulis $4,50 per juta dan baca $0,36 per juta. Jadi pantau pemakaian di dashboard biar tidak kaget.",
+  "category": "Storage / Developer",
+  "fields": {
+    "deadline": "Tanpa tanggal akhir, jatah reset tiap bulan",
+    "nilai": "10 GB storage + download gratis",
+    "sumber": "cloudflare.com",
+    "untuk": "Developer web, aplikasi, dan bot"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-18-cloudflare-r2-storage-gratis-10-gb",
+  "program": "Cloudflare R2 Storage Gratis 10 GB",
+  "shortlink": "https://s.peka.ai.id/wBsfTZ",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Daftar atau masuk Cloudflare",
+    "Buka menu R2, buat bucket baru",
+    "Pilih kelas Standard, upload file kamu",
+    "Sambungkan ke web atau aplikasi kamu"
+  ],
+  "syarat": [
+    "Storage 10 GB tiap bulan, gratis",
+    "Tulis 1 juta, baca 10 juta per bulan",
+    "Download file gratis, tanpa biaya egress",
+    "Gratis cuma kelas Standard, bukan arsip"
+  ],
+  "theme": "tiket"
+}

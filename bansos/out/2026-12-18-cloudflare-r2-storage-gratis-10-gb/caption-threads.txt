@@ -1,0 +1,6 @@
+File aplikasi masih numpang storage berbayar?
+Cloudflare R2 gratis tiap bulan: storage 10 GB, tulis 1 juta, baca 10 juta, dan download file tanpa biaya egress.
+Langkah pertama: buka link di slide terakhir, masuk Cloudflare, buat bucket R2 kelas Standard.
+Jujur: gratisnya cuma kelas Standard, kelas arsip tidak ikut.
+Linknya ada di slide terakhir.
+File kamu mau disimpan buat apa: foto, dokumen, atau backup? #AI
