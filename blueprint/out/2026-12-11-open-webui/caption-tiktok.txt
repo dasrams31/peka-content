@@ -1,6 +1,6 @@
 Disukai 160 ribu orang, gratis, jalan di laptop. Save dulu, biar nggak hilang.
 
-Open WebUI itu ChatGPT versi kamu sendiri. Sambungin ke Ollama, terus chat sama model lokalmu di browser. Langkah pertama: ketik pip install open-webui, terus open-webui serve. Link repo-nya ada di videonya.
+Open WebUI itu ChatGPT versi kamu sendiri. Sambungin ke Ollama, terus chat sama model lokalmu di browser. Langkah pertama: pasang Open WebUI di laptop, sambungkan ke Ollama, lalu buka di browser. Link repo-nya ada di videonya.
 
 Mau coba Open WebUI di laptop atau tetap pakai yang online?
 
