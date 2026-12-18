@@ -1,0 +1,5 @@
+61,1 lawan 61,5. Skor terminal DeepSeek V4.1 Flash 1214 nempel GPT-6.2 Sol, harganya $0,30/$1,20 lawan $2/$10.
+Verdict jujur: pilih DeepSeek buat agent murah, pilih Sol buat sains dan matematika berat, di situ Sol menang 86,2 lawan 65,7.
+Linknya ada di slide terakhir.
+Kamu tim DeepSeek atau tim Sol?
+#AI

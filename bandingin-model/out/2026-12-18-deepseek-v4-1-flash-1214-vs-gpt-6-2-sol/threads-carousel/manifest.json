@@ -1,0 +1,14 @@
+{
+  "spec": "/home/hatch/workspace/peka-content/bandingin-model/out/2026-12-18-deepseek-v4-1-flash-1214-vs-gpt-6-2-sol/spec.json",
+  "theme": "navy-tech",
+  "title": "Bandingin Model: DeepSeek V4.1 Flash 1214 vs GPT-6.2 Sol",
+  "link": "S.PEKA.AI.ID/VGotAC",
+  "slides": [
+    "threads-carousel-01.png",
+    "threads-carousel-02.png",
+    "threads-carousel-03.png",
+    "threads-carousel-04.png",
+    "threads-carousel-05.png",
+    "threads-carousel-06.png"
+  ]
+}

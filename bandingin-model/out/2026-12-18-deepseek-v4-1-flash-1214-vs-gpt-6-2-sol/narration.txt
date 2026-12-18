@@ -1,0 +1,18 @@
+[scene 0 - hook]
+DeepSeek V4.1 Flash 1214 baru rilis 14 Desember. Lawan GPT 6.2 Sol, skor terminalnya nempel, tapi harga tokennya beda jauh.
+
+[scene 1 - beat]
+Di Terminal-Bench 4.1, DeepSeek cetak 61,1, Sol 61,5. Versi DeepSeek sebelumnya cuma 39,2, jadi lompatannya 22 poin.
+
+[scene 2 - beat]
+Di OSWorld, tes ngoperasikan komputer, DeepSeek menang 83,3 lawan 75,5. Di SWE-sweep juga menang, 13,1 lawan 11,6.
+
+[scene 3 - beat]
+Tapi jangan buru-buru. Di matematika riset, Sol jauh di depan, 86,2 lawan 65,7. Di tes sains juga, 67,1 lawan 46,5.
+
+[scene 4 - beat]
+Harga DeepSeek 0,30 dolar masuk, 1,20 keluar. Sol 2 dan 10 dolar. Pilih DeepSeek kalau mau agent murah yang bobotnya bisa diunduh. Pilih Sol kalau tugasmu sains dan matematika berat.
+
+[scene 5 - close]
+Kamu tim DeepSeek atau tim Sol? Follow Peka AI kalau kontennya kepakai.
+
