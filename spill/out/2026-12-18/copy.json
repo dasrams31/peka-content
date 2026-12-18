@@ -1,0 +1,22 @@
+[
+ [
+  "Skill Claude Code kamu masih itu itu aja? Koleksi ini isinya 1000 lebih skill agent yang dikurasi dari tim developer resmi dan komunitas. Bisa dipakai di Claude Code, Codex, Gemini CLI, dan Cursor. Tinggal pilih skill sesuai tugasmu, bukan bikin dari nol tiap kali. Disukai 38 ribu orang, lisensi MIT.",
+  "Buat pengguna Claude Code yang mau stok skill siap pakai tanpa riset satu satu."
+ ],
+ [
+  "Agent kamu masih mentok tiap disuruh ubah file Word, Excel, dan PowerPoint? OfficeCLI dibuat khusus buat agent AI membaca, mengubah, dan mengotomasi tiga format Office itu. Satu binary tunggal, tanpa instalasi Office. Laporan, tabel, dan slide bisa dikerjakan agent lewat perintah. Disukai 34 ribu orang, lisensi Apache-2.0.",
+  "Buat yang tiap hari berkutat dengan dokumen, spreadsheet, dan slide."
+ ],
+ [
+  "Efek pixel art buat game atau web kamu masih bikin sendiri dari nol? Repo ini isinya 244 efek pixel art, tiap efek potongan kode kecil yang siap dipakai. Ada juga skill Claude Code buat bikin efekmu sendiri. Mulai dari yang sudah jadi, lalu ubah sesuai gaya proyekmu. Disukai 13 ribu orang, lisensi MIT.",
+  "Buat developer game dan kreator web yang suka gaya pixel art."
+ ],
+ [
+  "Aplikasi kamu pernah ditolak App Store atau Google Play gara gara aturan yang baru ketahuan belakangan? Ini playbook terbuka plus penjaga pra-submit dengan 128 pola penolakan dan perbaikannya. Ada cek privacy manifest, Data safety, dan 117 tenggat aturan yang dilacak. Skill-nya bisa dipakai agent coding sebelum kamu submit. Disukai 12 ribu orang.",
+  "Buat developer mobile yang mau submit tanpa drama penolakan berulang."
+ ],
+ [
+  "Jawaban AI soal dokumenmu sendiri masih sering ngarang? Skill ini menyambungkan Claude Code langsung ke notebook Google NotebookLM kamu. Tanya ke dokumen yang sudah kamu unggah, jawabannya dari sumber lengkap dengan sitasi. Ada otomasi browser dan autentikasi persisten. Disukai 8 ribu orang, lisensi MIT.",
+  "Buat mahasiswa dan peneliti yang mau tanya jawab dokumen dengan sitasi jelas."
+ ]
+]

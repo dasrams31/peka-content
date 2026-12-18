@@ -1,0 +1,52 @@
+[
+ {
+  "full_name": "VoltAgent/claude-code-skills",
+  "stargazers_count": 38206,
+  "forks_count": 4521,
+  "language": null,
+  "updated_at": "2026-12-18T11:27:34Z",
+  "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+  "html_url": "https://github.com/VoltAgent/claude-code-skills",
+  "license": "MIT"
+ },
+ {
+  "full_name": "iOfficeAI/OfficeCLI",
+  "stargazers_count": 34143,
+  "forks_count": 2354,
+  "language": "C#",
+  "updated_at": "2026-12-18T13:30:10Z",
+  "description": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
+  "html_url": "https://github.com/iOfficeAI/OfficeCLI",
+  "license": "Apache-2.0"
+ },
+ {
+  "full_name": "patch-gg/pixelfx",
+  "stargazers_count": 13200,
+  "forks_count": 1644,
+  "language": "JavaScript",
+  "updated_at": "2026-12-18T14:23:02Z",
+  "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
+  "html_url": "https://github.com/patch-gg/pixelfx",
+  "license": "MIT"
+ },
+ {
+  "full_name": "mjmirza/app-store-compliance",
+  "stargazers_count": 12037,
+  "forks_count": 873,
+  "language": "Shell",
+  "updated_at": "2026-12-18T12:58:17Z",
+  "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+  "html_url": "https://github.com/mjmirza/app-store-compliance",
+  "license": "NOASSERTION"
+ },
+ {
+  "full_name": "PleasePrompto/notebooklm-skill",
+  "stargazers_count": 7808,
+  "forks_count": 917,
+  "language": "Python",
+  "updated_at": "2026-12-18T14:12:36Z",
+  "description": "Use this skill to enable Claude Code to communicate directly with your Google NotebookLM notebooks. Query your uploaded documents and get source-grounded, citation-backed answers from Gemini. Features browser automation, library management, persistent authentication, and answers exclusively from your own knowledge base.",
+  "html_url": "https://github.com/PleasePrompto/notebooklm-skill",
+  "license": "MIT"
+ }
+]

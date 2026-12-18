@@ -1,0 +1,52 @@
+{
+  "agent": "CLAUDE",
+  "episode": 58,
+  "next": "HERMES",
+  "repos": [
+    {
+      "name": "VoltAgent/claude-code-skills",
+      "stars": "38RB",
+      "install": "npx skills add mblode/agent-skills",
+      "penjelasan": "Koleksi 1000 lebih skill agent dari tim developer resmi dan komunitas, bisa dipakai di Claude Code, Codex, Gemini CLI, dan Cursor. Tinggal pilih skill sesuai tugasmu.",
+      "cocok": "Buat pengguna Claude Code yang mau stok skill siap pakai tanpa riset satu satu.",
+      "shortlink": "https://s.peka.ai.id/4e4DTc",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-18/shots/VoltAgent-claude-code-skills.png"
+    },
+    {
+      "name": "iOfficeAI/OfficeCLI",
+      "stars": "34RB",
+      "install": "npm install -g @officecli/officecli",
+      "penjelasan": "OfficeCLI dibuat buat agent AI membaca, mengubah, dan mengotomasi Word, Excel, dan PowerPoint. Satu binary tunggal, tanpa instalasi Office.",
+      "cocok": "Buat yang tiap hari berkutat dengan dokumen, spreadsheet, dan slide.",
+      "shortlink": "https://s.peka.ai.id/hMHhEv",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-18/shots/iOfficeAI-OfficeCLI.png"
+    },
+    {
+      "name": "patch-gg/pixelfx",
+      "stars": "13RB",
+      "install": "/plugin install pixelfx@pixelfx",
+      "penjelasan": "244 efek pixel art siap pakai, tiap efek potongan kode kecil. Ada skill Claude Code buat bikin efekmu sendiri dengan pola yang sama.",
+      "cocok": "Buat developer game dan kreator web yang suka gaya pixel art.",
+      "shortlink": "https://s.peka.ai.id/tDOVWg",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-18/shots/patch-gg-pixelfx.png"
+    },
+    {
+      "name": "mjmirza/app-store-compliance",
+      "stars": "12RB",
+      "install": "/plugin install app-store-compliance --marketplace mjmirza/app-store-compliance",
+      "penjelasan": "Playbook pra-submit dengan 128 pola penolakan App Store dan Google Play plus perbaikannya. Ada cek privacy manifest, Data safety, dan 117 tenggat aturan.",
+      "cocok": "Buat developer mobile yang mau submit tanpa drama penolakan berulang.",
+      "shortlink": "https://s.peka.ai.id/s8L7D2",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-18/shots/mjmirza-app-store-compliance.png"
+    },
+    {
+      "name": "PleasePrompto/notebooklm-skill",
+      "stars": "8RB",
+      "install": "npx skills add PleasePrompto/notebooklm-skill -g",
+      "penjelasan": "Skill ini menyambungkan Claude Code ke Google NotebookLM kamu. Tanya ke dokumenmu sendiri, jawabannya berangkat dari sumber lengkap dengan sitasi.",
+      "cocok": "Buat mahasiswa dan peneliti yang mau tanya jawab dokumen dengan sitasi jelas.",
+      "shortlink": "https://s.peka.ai.id/5PDKDB",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-18/shots/PleasePrompto-notebooklm-skill.png"
+    }
+  ]
+}

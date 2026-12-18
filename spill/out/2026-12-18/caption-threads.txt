@@ -1,0 +1,1 @@
+SPILL REPO #58: SKILL CLAUDE. Aplikasi kamu ditolak App Store atau Google Play gara gara aturan sepele? Playbook ini punya 128 pola penolakan plus perbaikannya. Paling kepakai: OfficeCLI, 34 ribu star, bikin agent bisa ubah Word, Excel, dan PowerPoint tanpa instal Office. Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. #AI

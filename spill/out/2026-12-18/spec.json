@@ -1,0 +1,43 @@
+{
+ "agent": "CLAUDE",
+ "next": "HERMES",
+ "episode": 58,
+ "repos": [
+  {
+   "name": "VoltAgent/claude-code-skills",
+   "stars": "38RB",
+   "desc": "Skill Claude Code kamu masih itu itu aja? Koleksi ini isinya 1000 lebih skill agent yang dikurasi dari tim developer resmi dan komunitas. Bisa dipakai di Claude Code, Codex, Gemini CLI, dan Cursor. Tinggal pilih skill sesuai tugasmu, bukan bikin dari nol tiap kali. Disukai 38 ribu orang, lisensi MIT.",
+   "cocok": "Buat pengguna Claude Code yang mau stok skill siap pakai tanpa riset satu satu.",
+   "shortlink": "https://s.peka.ai.id/4e4DTc"
+  },
+  {
+   "name": "iOfficeAI/OfficeCLI",
+   "stars": "34RB",
+   "desc": "Agent kamu masih mentok tiap disuruh ubah file Word, Excel, dan PowerPoint? OfficeCLI dibuat khusus buat agent AI membaca, mengubah, dan mengotomasi tiga format Office itu. Satu binary tunggal, tanpa instalasi Office. Laporan, tabel, dan slide bisa dikerjakan agent lewat perintah. Disukai 34 ribu orang, lisensi Apache-2.0.",
+   "cocok": "Buat yang tiap hari berkutat dengan dokumen, spreadsheet, dan slide.",
+   "shortlink": "https://s.peka.ai.id/hMHhEv"
+  },
+  {
+   "name": "patch-gg/pixelfx",
+   "stars": "13RB",
+   "desc": "Efek pixel art buat game atau web kamu masih bikin sendiri dari nol? Repo ini isinya 244 efek pixel art, tiap efek potongan kode kecil yang siap dipakai. Ada juga skill Claude Code buat bikin efekmu sendiri. Mulai dari yang sudah jadi, lalu ubah sesuai gaya proyekmu. Disukai 13 ribu orang, lisensi MIT.",
+   "cocok": "Buat developer game dan kreator web yang suka gaya pixel art.",
+   "shortlink": "https://s.peka.ai.id/tDOVWg"
+  },
+  {
+   "name": "mjmirza/app-store-compliance",
+   "stars": "12RB",
+   "desc": "Aplikasi kamu pernah ditolak App Store atau Google Play gara gara aturan yang baru ketahuan belakangan? Ini playbook terbuka plus penjaga pra-submit dengan 128 pola penolakan dan perbaikannya. Ada cek privacy manifest, Data safety, dan 117 tenggat aturan yang dilacak. Skill-nya bisa dipakai agent coding sebelum kamu submit. Disukai 12 ribu orang.",
+   "cocok": "Buat developer mobile yang mau submit tanpa drama penolakan berulang.",
+   "shortlink": "https://s.peka.ai.id/s8L7D2"
+  },
+  {
+   "name": "PleasePrompto/notebooklm-skill",
+   "stars": "8RB",
+   "desc": "Jawaban AI soal dokumenmu sendiri masih sering ngarang? Skill ini menyambungkan Claude Code langsung ke notebook Google NotebookLM kamu. Tanya ke dokumen yang sudah kamu unggah, jawabannya dari sumber lengkap dengan sitasi. Ada otomasi browser dan autentikasi persisten. Disukai 8 ribu orang, lisensi MIT.",
+   "cocok": "Buat mahasiswa dan peneliti yang mau tanya jawab dokumen dengan sitasi jelas.",
+   "shortlink": "https://s.peka.ai.id/5PDKDB"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-18/carousel"
+}
