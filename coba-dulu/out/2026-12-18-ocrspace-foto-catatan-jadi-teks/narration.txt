@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Foto catatan itu nyebelin, teksnya tidak bisa disalin. Jadi aku coba OCR.space, gratis tanpa daftar, buat mengubah foto catatan kuliah jadi teks. Aku tanam 55 kata, kira-kira yang kebaca berapa?
+
+[scene 1 - beat]
+Caranya satu menit. Buka OCR.space, unggah foto atau PDF kamu, lalu klik tombol Start OCR. Gratisnya sampai 5 MB per dokumen, tanpa daftar, tanpa kartu. Hasilnya langsung teks yang bisa disalin.
+
+[scene 2 - beat]
+Hasilnya bersih banget. Dari 55 kata, semuanya kebaca persis, termasuk angka 120 orang, tanggal 25 Desember, dan Rp150.000. Prosesnya cuma 0,63 detik. Struk belanja yang aku uji juga utuh, total 132.900 tidak berubah.
+
+[scene 3 - beat]
+Tapi jujur aja, gambar ujiku itu teks cetakan yang aku miringkan dan aku kasih noise, bukan foto kamera asli. Tulisan tangan belum aku uji. Jadi angka penting tetap cek ulang sebelum dipakai.
+
+[scene 4 - close]
+Coba unggah satu foto catatanmu sekarang, terus hitung berapa kata yang meleset. Kamu mau coba buat catatan kuliah, atau buat struk belanja dulu?
+

@@ -1,0 +1,111 @@
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "OCR.SPACE",
+ "music_lane": "light",
+ "rate": "+25%",
+ "theme": "peka-yellow",
+ "scenes": [
+  {
+   "badge": "COBA DULU #10",
+   "headline": [
+    "FOTO CATATAN",
+    "JADI TEKS?"
+   ],
+   "kind": "hook",
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 260
+   },
+   "narration": "Foto catatan itu nyebelin, teksnya tidak bisa disalin. Jadi aku coba OCR.space, gratis tanpa daftar, buat mengubah foto catatan kuliah jadi teks. Aku tanam 55 kata, kira-kira yang kebaca berapa?",
+   "pose": "wave",
+   "sub": "Aku uji pakai 55 kata beneran."
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Buka OCR.space,",
+    "unggah fotonya,",
+    "klik Start OCR"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "narration": "Caranya satu menit. Buka OCR.space, unggah foto atau PDF kamu, lalu klik tombol Start OCR. Gratisnya sampai 5 MB per dokumen, tanpa daftar, tanpa kartu. Hasilnya langsung teks yang bisa disalin.",
+   "pose": "present",
+   "stat": "5 MB",
+   "stat_label": "batas gratis per dokumen"
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Sebelum: foto 55 kata",
+    "Sesudah: 55 kata kebaca",
+    "Angka Rp150.000 utuh"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 170
+   },
+   "narration": "Hasilnya bersih banget. Dari 55 kata, semuanya kebaca persis, termasuk angka 120 orang, tanggal 25 Desember, dan Rp150.000. Prosesnya cuma 0,63 detik. Struk belanja yang aku uji juga utuh, total 132.900 tidak berubah.",
+   "pose": "base",
+   "stat": "55 DARI 55",
+   "stat_label": "kata yang kebaca persis"
+  },
+  {
+   "badge": "JUJUR AJA",
+   "kind": "beat",
+   "lines": [
+    "Gambar ujiku cetakan",
+    "miring plus noise.",
+    "Tulisan tangan",
+    "belum aku uji."
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "narration": "Tapi jujur aja, gambar ujiku itu teks cetakan yang aku miringkan dan aku kasih noise, bukan foto kamera asli. Tulisan tangan belum aku uji. Jadi angka penting tetap cek ulang sebelum dipakai.",
+   "pose": "base"
+  },
+  {
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "headline": [
+    "Kamu mau coba",
+    "buat catatan",
+    "atau struk dulu?"
+   ],
+   "kind": "close",
+   "mascot": {
+    "bottom": 620,
+    "side": "right",
+    "width": 180
+   },
+   "narration": "Coba unggah satu foto catatanmu sekarang, terus hitung berapa kata yang meleset. Kamu mau coba buat catatan kuliah, atau buat struk belanja dulu?",
+   "pose": "wave",
+   "shortlink": "s.peka.ai.id/pgzQpp"
+  }
+ ]
+}
