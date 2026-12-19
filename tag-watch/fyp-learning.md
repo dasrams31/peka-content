@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-19
+
+- TOP (n=21): day-counter 0%, question 33%, story 10%, hashtags avg 1.0, words avg 47.
+- REST (n=63): day-counter 3%, question 29%, story 13%, hashtags avg 1.9, words avg 26.
+- Top posts today:
+  - #Belajar @citraashri (13046 likes): Kenapa belajar secandu itu?
+  - #AI @firerock31 (11418 likes): This is getting scarier. A video could give away your phone PIN even if the screen is completely hidden.  In a five vide
+  - #Mahasiswa @lalalalithaa (8417 likes): Sepinter-pinternya AI lu, lebih pinter AI nya dosen ITS REALL
+  - #AI @dimillian (3867 likes): Here is probably the most impressive demo you can experience right in your browser, built with GPT-6.3 Astra. My initial
+  - #AI @google (1745 likes): Today we're introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber de
+
 ## 2026-12-18
 
 - TOP (n=21): day-counter 0%, question 38%, story 19%, hashtags avg 1.0, words avg 45.
@@ -138,17 +149,6 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
 
 - TOP (n=16): day-counter 0%, question 6%, story 19%, hashtags avg 2.0, words avg 39.
 - REST (n=50): day-counter 8%, question 24%, story 24%, hashtags avg 2.3, words avg 31.
-- Top posts today:
-  - #Kuliah @ddokiii (3025 likes): Salah satu percakapan traumatis dalam hidupku dengan orangtuaku (Ini terjadi waktu aku SMA kelas 12):  "Mak, Pak, aku ne
-  - #Gemini @zi.mimzy5 (2839 likes): Alhamdulillah yayyy! Mencoba life hack dari warga Threads dapat 400gb Google drive and Gemini AI hanya dengan Rp. 1,- sa
-  - #Belajar @aaudreysp (2685 likes): Habis nonton youtube nya Raymond Chin yang Belajar AI, langsung cek ailene.learn  Ternyata diajarin dari fundamental cod
-  - #Belajar @preferrizin (2611 likes): LIST KEGIATAN YANG WORTH IT DILAKUIN KETIMBANG DOOMSCROLLING:  1. Journaling 2. Baca buku 3. Belajar ngonten 4. Ikut cou
-  - #AI @obsdmd (2096 likes): Obsidian now has official connectors for every agent so you can give your agents access to a shared knowledge base, whil
-
-## 2026-12-05
-
-- TOP (n=12): day-counter 0%, question 0%, story 17%, hashtags avg 1.7, words avg 39.
-- REST (n=39): day-counter 8%, question 28%, story 26%, hashtags avg 2.2, words avg 33.
 - Top posts today:
   - #Kuliah @ddokiii (3025 likes): Salah satu percakapan traumatis dalam hidupku dengan orangtuaku (Ini terjadi waktu aku SMA kelas 12):  "Mak, Pak, aku ne
   - #Gemini @zi.mimzy5 (2839 likes): Alhamdulillah yayyy! Mencoba life hack dari warga Threads dapat 400gb Google drive and Gemini AI hanya dengan Rp. 1,- sa
