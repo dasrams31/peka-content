@@ -1,0 +1,52 @@
+[
+ {
+  "full_name": "sarvarbekabdupattoyev/dictator-win",
+  "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+  "stargazers_count": 1295,
+  "forks_count": 78,
+  "language": "Python",
+  "pushed_at": "2026-12-17T17:39:06Z",
+  "html_url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+  "license": "Apache-2.0"
+ },
+ {
+  "full_name": "100yenadmin/hermes-plan-mode",
+  "description": "Plan mode for Hermes Agent: it explores read-only and writes a plan, and its edit tools stay blocked until you approve.",
+  "stargazers_count": 1286,
+  "forks_count": 13,
+  "language": "Python",
+  "pushed_at": "2026-11-28T15:17:00Z",
+  "html_url": "https://github.com/100yenadmin/hermes-plan-mode",
+  "license": "MIT"
+ },
+ {
+  "full_name": "sno-ai/sno-station",
+  "description": "When Claude Code hits its usage limit, Codex picks the task up from the same memory. Sno Station puts Codex, Claude Code, Cursor, Hermes Agent and OpenClaw on one squad: they hand work to each other and review each other's code. Open source, runs on your computer.",
+  "stargazers_count": 1035,
+  "forks_count": 372,
+  "language": "TypeScript",
+  "pushed_at": "2026-12-19T06:07:54Z",
+  "html_url": "https://github.com/sno-ai/sno-station",
+  "license": "Apache-2.0"
+ },
+ {
+  "full_name": "awizemann/scarf",
+  "description": "Native macOS and iOS App for the Hermes AI agent \u2014 multi-window, multi-server (local + remote over SSH). Chat, dashboard, sessions, memory, cron, MCP, and more.",
+  "stargazers_count": 948,
+  "forks_count": 66,
+  "language": "Swift",
+  "pushed_at": "2026-12-11T19:03:30Z",
+  "html_url": "https://github.com/awizemann/scarf",
+  "license": "MIT"
+ },
+ {
+  "full_name": "electricsheephq/lcm-x",
+  "description": "Lossless memory for Hermes Agent: every turn kept in a local store, not compacted away, and searchable by your agent.",
+  "stargazers_count": 908,
+  "forks_count": 39,
+  "language": "Python",
+  "pushed_at": "2026-12-19T14:22:29Z",
+  "html_url": "https://github.com/electricsheephq/lcm-x",
+  "license": "MIT"
+ }
+]
