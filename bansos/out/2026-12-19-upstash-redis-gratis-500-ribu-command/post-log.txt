@@ -1,6 +1,6 @@
 threads: https://www.threads.com/@peka.ai.id/post/DhIhWwyjOVy
 instagram: https://www.instagram.com/reel/DhIh1_tT-xo/
-facebook: PENDING write dari chat 19 Des 2026 malam, belum tayang saat cek live terakhir, jangan retry sebelum cek live
+facebook: https://facebook.com/reel/1765136022016399/
 shortlink: https://s.peka.ai.id/lGjOcj
 blog: https://blog.peka.ai.id/p/upstash-redis-gratis-500-ribu-command
 arsip: https://bansos.peka.ai.id/bansos/upstash-redis-gratis-500-ribu-command
