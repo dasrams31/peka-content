@@ -1,0 +1,1 @@
+Model 30B jalan di laptop sendiri, tanpa internet. Glimmer 1.5 rilis 18 Desember, Apache 2.0, konteks 1 juta token cukup RAM 32GB pakai bobot 4-bit. Cek RAM laptopmu dulu, 16GB belum cukup. Kamu tim lokal atau tim cloud? Follow @peka.ai.id dan gabung komunitasnya. #AI #Glimmer #ModelLokal #BelajarAI

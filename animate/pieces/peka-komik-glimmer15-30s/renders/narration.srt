@@ -1,0 +1,23 @@
+1
+00:00:01,200 --> 00:00:03,559
+Tiga puluh B, jalan di laptop sendiri.
+
+2
+00:00:04,459 --> 00:00:06,760
+Satu juta token, RAM tiga dua cukup.
+
+3
+00:00:07,660 --> 00:00:09,139
+Rilis delapan belas Desember.
+
+4
+00:00:11,339 --> 00:00:13,591
+Tanpa internet, tanpa bayar per token.
+
+5
+00:00:14,491 --> 00:00:17,046
+Cek RAM laptopmu, unduh bobot empat bitnya.
+
+6
+00:00:18,246 --> 00:00:19,908
+Kamu tim lokal atau tim cloud?

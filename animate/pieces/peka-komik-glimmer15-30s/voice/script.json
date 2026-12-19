@@ -1,0 +1,42 @@
+{
+ "lead": 1.2,
+ "tail": 1.8,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Tiga puluh B, jalan di laptop sendiri.",
+   "after": 0.9,
+   "file": "l1.mp3"
+  },
+  {
+   "id": "l2",
+   "text": "Satu juta token, RAM tiga dua cukup.",
+   "after": 0.9,
+   "file": "l2.mp3"
+  },
+  {
+   "id": "l3",
+   "text": "Rilis delapan belas Desember.",
+   "after": 2.2,
+   "file": "l3.mp3"
+  },
+  {
+   "id": "l4",
+   "text": "Tanpa internet, tanpa bayar per token.",
+   "after": 0.9,
+   "file": "l4.mp3"
+  },
+  {
+   "id": "l5",
+   "text": "Cek RAM laptopmu, unduh bobot empat bitnya.",
+   "after": 1.2,
+   "file": "l5.mp3"
+  },
+  {
+   "id": "l6",
+   "text": "Kamu tim lokal atau tim cloud?",
+   "after": 1.8,
+   "file": "l6.mp3"
+  }
+ ]
+}
