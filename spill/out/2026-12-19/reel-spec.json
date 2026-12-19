@@ -1,0 +1,47 @@
+{
+ "agent": "HERMES",
+ "episode": 59,
+ "next": "OPENCODE",
+ "repos": [
+  {
+   "name": "sarvarbekabdupattoyev/dictator-win",
+   "stars": "1,3RB",
+   "install": "npx skills add sarvarbekabdupattoyev/dictator-win -g",
+   "penjelasan": "Dictator Win adalah agent Hermes open source buat Windows yang bisa mengendalikan aplikasi, file, dan Chrome. Tugas dikirim lewat Telegram, eksekusi jalan di Docker terisolasi.",
+   "cocok": "Buat pengguna Windows yang mau Hermes kerja di aplikasi dan browser, bukan cuma chat.",
+   "shortlink": "https://s.peka.ai.id/yGHL2M"
+  },
+  {
+   "name": "100yenadmin/hermes-plan-mode",
+   "stars": "1,3RB",
+   "install": "npx skills add 100yenadmin/hermes-plan-mode -g",
+   "penjelasan": "Hermes Plan Mode bikin Hermes menjelajah read-only dan menulis rencana dulu. Tool edit tetap terkunci sampai kamu menyetujui rencana itu.",
+   "cocok": "Buat yang mau kontrol penuh sebelum agent menyentuh file proyek.",
+   "shortlink": "https://s.peka.ai.id/akvwml"
+  },
+  {
+   "name": "sno-ai/sno-station",
+   "stars": "1,0RB",
+   "install": "npx skills add sno-ai/sno-station -g",
+   "penjelasan": "Sno Station menyatukan Codex, Claude Code, Cursor, dan Hermes Agent dalam satu tim. Saat satu agent kena limit, agent lain mengambil alih dari memori yang sama.",
+   "cocok": "Buat yang pakai beberapa coding agent dan capek mengulang konteks tiap pindah tool.",
+   "shortlink": "https://s.peka.ai.id/augmgW"
+  },
+  {
+   "name": "awizemann/scarf",
+   "stars": "948",
+   "install": "npx skills add awizemann/scarf -g",
+   "penjelasan": "Scarf adalah aplikasi native macOS dan iOS buat Hermes, dengan multi-window dan multi-server lokal atau remote lewat SSH. Ada chat, dashboard, sesi, memori, cron, dan MCP.",
+   "cocok": "Buat pengguna Mac dan iPhone yang mau Hermes terasa seperti aplikasi asli.",
+   "shortlink": "https://s.peka.ai.id/hS38d5"
+  },
+  {
+   "name": "electricsheephq/lcm-x",
+   "stars": "908",
+   "install": "npx skills add electricsheephq/lcm-x -g",
+   "penjelasan": "LCM-X menyimpan setiap turn Hermes di penyimpanan lokal tanpa dibuang lewat compaction. Percakapan lama tetap bisa dicari lagi oleh agent saat dibutuhkan.",
+   "cocok": "Buat pengguna Hermes yang butuh ingatan percakapan lengkap dan bisa dicari.",
+   "shortlink": "https://s.peka.ai.id/CGPVwK"
+  }
+ ]
+}
