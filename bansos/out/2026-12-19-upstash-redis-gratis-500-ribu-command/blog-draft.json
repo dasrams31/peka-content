@@ -1,0 +1,21 @@
+{
+  "slug": "upstash-redis-gratis-500-ribu-command",
+  "title": "Upstash Redis Gratis 500 Ribu Command Tiap Bulan, Tanpa Urus Server",
+  "date": "2026-12-19",
+  "datetime": "2026-12-19 20:00",
+  "excerpt": "Upstash Redis gratis tiap bulan: 500 ribu command, data 250 MB, bandwidth 10 GB, 1 database per akun.",
+  "image": "upstash-redis-gratis-500-ribu-command.png",
+  "images": [
+    "upstash-redis-gratis-500-ribu-command.png",
+    "upstash-redis-gratis-500-ribu-command-2.png",
+    "upstash-redis-gratis-500-ribu-command-3.png"
+  ],
+  "tags": [
+    "Bansos",
+    "AI",
+    "Upstash",
+    "Developer"
+  ],
+  "links": {},
+  "body_html": "<p>Bot atau aplikasi kamu butuh Redis buat cache, sesi login, antrean, atau rate limit, tapi belum mau urus server sendiri? Upstash bisa jadi jawabannya. Ini database serverless yang kompatibel dengan Redis, dan jatah gratisnya jalan tiap bulan, bukan trial sekali pakai yang habis di tengah jalan.</p>\n<p>Angka di bawah ini tertulis di halaman resmi Upstash. Paket Free harganya 0 dolar, dan Upstash menyebutnya cocok buat prototipe dan proyek hobi.</p>\n<p><strong>Yang kamu dapat (gratis, tiap bulan):</strong> 500 ribu command, data sampai 250 MB, dan bandwidth 10 GB, untuk 1 database per akun. Buat bot Telegram, web kecil, portofolio, atau aplikasi sampingan, jatah segitu biasanya sudah lebih dari cukup. Kamu juga tidak perlu mengelola server, karena Upstash yang mengurus infrastrukturnya.</p>\n<p><strong>Cara klaimnya:</strong> buka <a href=\"https://s.peka.ai.id/lGjOcj\">halaman resmi Upstash Redis</a>, daftar atau masuk ke akun Upstash kamu, lalu buat database Redis baru dan pilih region yang paling dekat dengan server kamu. Sesudah itu salin URL dan token dari console, lalu sambungkan ke web, bot, atau aplikasi kamu. Tidak ada kode promo yang perlu dimasukkan, jatah gratisnya memang bagian dari paket Free.</p>\n<p><strong>Yang wajib kamu tahu sebelum pakai:</strong> gratisnya cuma 1 database per akun. Database gratis yang tidak menerima request sekitar 30 hari akan dihapus. Ada email peringatan setelah 15 hari tanpa request, peringatan kedua 7 hari sesudahnya, lalu database dihapus sekitar 8 hari kemudian. Sebelum dihapus, Upstash membuat backup data, jadi datanya bisa dipulihkan ke database baru dari console. Artinya proyek yang jarang dipakai tetap harus sesekali mengirim request, atau siap-siap memulihkan dari backup.</p>\n<p>Kalau kamu upgrade ke pay as you go, jatah gratisnya tidak ikut. Kamu bayar dari command pertama, yaitu 0,20 dolar per 100 ribu command, plus storage 0,25 dolar per GB. Jadi selama pemakaian kamu masih di dalam jatah Free, tagihannya nol, tapi pikir dulu sebelum memasukkan kartu dan upgrade, karena sesudah upgrade tidak ada lagi 500 ribu command gratisnya.</p>\n<p>Redis kamu mau dipakai buat apa dulu: cache, antrean, atau rate limit? Tulis di komentar, biar yang lain dapat ide juga.</p>\n<p>Arsip semua bansos yang pernah dibagikan Peka ada di bansos.peka.ai.id.</p>"
+}

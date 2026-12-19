@@ -1,0 +1,29 @@
+{
+  "closing": [
+    "Redis buat cache dan sesi kamu.",
+    "Gratis tiap bulan, bukan trial."
+  ],
+  "closing_q": "Redis kamu mau dipakai buat apa: cache, antrean, atau rate limit?",
+  "headline": [
+    "UPSTASH REDIS",
+    "GRATIS 500 RIBU",
+    "COMMAND PER BULAN"
+  ],
+  "headline_hl": 1,
+  "nilai": "500 ribu command, 250 MB, tiap bulan",
+  "program": "Upstash Redis Gratis 500 Ribu Command",
+  "shortlink": "https://s.peka.ai.id/lGjOcj",
+  "shortlink_label": "LINK KLAIM: ",
+  "steps": [
+    "Daftar atau masuk Upstash",
+    "Buat database Redis baru, pilih region",
+    "Salin URL dan token dari console",
+    "Sambungkan ke web, bot, atau aplikasi kamu"
+  ],
+  "syarat": [
+    "500 ribu command gratis tiap bulan",
+    "Data 250 MB, bandwidth 10 GB per bulan",
+    "1 database gratis per akun",
+    "Idle 30 hari database dihapus, ada backup"
+  ]
+}

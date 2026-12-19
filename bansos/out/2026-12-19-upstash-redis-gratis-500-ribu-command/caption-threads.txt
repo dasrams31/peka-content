@@ -1,0 +1,6 @@
+Bot kamu masih simpan sesi di memori lokal?
+Upstash Redis gratis tiap bulan: 500 ribu command, data 250 MB, bandwidth 10 GB, 1 database per akun.
+Langkah pertama: buka link di slide terakhir, daftar Upstash, buat database Redis baru.
+Jujur: idle sekitar 30 hari database gratis dihapus, ada peringatan dan backup dulu.
+Linknya ada di slide terakhir.
+Redis kamu mau dipakai buat apa: cache, antrean, atau rate limit? #AI
