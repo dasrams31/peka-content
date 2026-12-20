@@ -1,0 +1,5 @@
+Open-weight bukan berarti jalan di laptop. Save dulu biar nggak salah download. Qwen4-35B-A3B cuma 3B aktif, Mistral 5 Nano butuh GPU Hopper. Linknya ada di akhir video. Lo tim jalan lokal, atau tim API?
+
+Music: Darkling by Kevin MacLeod
+
+#fyp #AI #AIPekanIni #OpenWeight

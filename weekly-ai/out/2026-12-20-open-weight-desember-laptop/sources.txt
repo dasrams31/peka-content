@@ -1,0 +1,7 @@
+AI Pekan Ini #06, 2026-12-20. Topik bank #06 BERITA model open-weight terbaru yang bisa jalan di laptop.
+Sumber resmi:
+- Qwen model card Hugging Face: https://huggingface.co/Qwen/Qwen4-35B-A3B (35B, 3B aktif, plus 20B n-gram embedding dan 2B MTP, konteks native 1.048.576 token, dukungan lokal llama.cpp/ollama/unsloth/mlx-vlm/LiteRT-LM, vision encoder). Dibaca 2026-12-20.
+- ggml-org GGUF repo: https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF (lisensi apache-2.0, 35B MoE 3B aktif). Dibaca 2026-12-20.
+- Mistral resmi: https://mistral.ai/news/mistral-5/ terbit 2026-12-17 (Nano 95B/7B aktif, satu GPU NVIDIA Hopper, Flash 422B/24B aktif skor 40,4, preview, lisensi Mistral Ecosystem Open-Weight 5). Dibaca 2026-12-20.
+Catatan jujur: Qwen4 paling masuk akal buat lokal di antara rilis Desember, tapi file kuantisasinya puluhan GB, jadi bukan janji buat laptop RAM kecil. Mistral Nano open-weight tapi targetnya GPU server.
+Shortlink admin: lihat shortlinks.json (blog, qwen, mistral), semua terverifikasi 307.

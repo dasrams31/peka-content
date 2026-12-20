@@ -1,0 +1,126 @@
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "OPEN-WEIGHT DESEMBER",
+ "rate": "+25%",
+ "theme": "peka-yellow",
+ "title": "AI Pekan Ini #06: Open-Weight Desember, Mana yang Jalan di Laptop?",
+ "scenes": [
+  {
+   "badge": "BERITA AI",
+   "headline": [
+    "OPEN-WEIGHT",
+    "BUKAN LAPTOP."
+   ],
+   "kind": "hook",
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 260
+   },
+   "pose": "wave",
+   "sub": "Desember rame, cek dulu ukurannya.",
+   "narration": "Desember ini model open-weight rame banget. Tapi open-weight bukan berarti langsung jalan di laptop lo. Cek ukurannya dulu."
+  },
+  {
+   "kind": "beat",
+   "stat": "3B",
+   "stat_label": "parameter aktif Qwen4-35B-A3B",
+   "lines": [
+    "Totalnya 35B parameter",
+    "Konteksnya 1 juta token",
+    "Lisensinya Apache 2.0"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "pose": "present",
+   "narration": "Yang paling masuk akal buat lokal itu Qwen4 35B A3B. Totalnya 35 miliar parameter, yang aktif cuma 3 miliar. Konteksnya 1 juta token, lisensinya Apache 2.0."
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Bisa baca teks, gambar, video",
+    "Jalan di llama.cpp dan Ollama",
+    "Tetap cek ukuran file-nya"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 160
+   },
+   "pose": "base",
+   "narration": "Dia bisa baca teks, gambar, dan video. Dukungan llama.cpp dan Ollama udah ada. Tetap cek ukuran file sebelum download."
+  },
+  {
+   "kind": "beat",
+   "stat": "95B",
+   "stat_label": "Mistral 5 Nano, 7B aktif",
+   "lines": [
+    "Preview rilis 17 Desember",
+    "Butuh satu GPU Hopper",
+    "Itu GPU server, bukan laptop"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 170
+   },
+   "pose": "present",
+   "narration": "Bandingin sama Mistral 5 Nano, preview 17 Desember. Ukurannya 95 miliar, 7 miliar aktif. Butuh satu GPU Hopper, itu GPU server, bukan laptop."
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Laptop kuat, coba Qwen4 lokal",
+    "Laptop biasa, pakai API dulu",
+    "Jangan paksa download gede"
+   ],
+   "mascot": {
+    "bottom": 480,
+    "flip": true,
+    "side": "left",
+    "width": 160
+   },
+   "pose": "base",
+   "narration": "Laptop lo kuat, Qwen4 bisa dicoba lokal. Laptop biasa, pakai API dulu. Jangan paksa download gede cuma karena labelnya open."
+  },
+  {
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "headline": [
+    "Lo tim jalan lokal",
+    "atau tim API",
+    "yang penting beres?"
+   ],
+   "kind": "close",
+   "mascot": {
+    "bottom": 620,
+    "side": "right",
+    "width": 180
+   },
+   "pose": "wave",
+   "shortlink": "s.peka.ai.id/6bA4gn",
+   "shortlink_label": "LINK: ",
+   "narration": "Lo tim jalan lokal, atau tim API yang penting beres? Follow Peka AI kalau kontennya kepakai."
+  }
+ ]
+}

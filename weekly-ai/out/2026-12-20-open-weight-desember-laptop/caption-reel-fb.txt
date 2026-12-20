@@ -1,0 +1,9 @@
+Open-weight bukan berarti jalan di laptop. Desember ini rame, tapi ukurannya beda jauh.
+
+Qwen4-35B-A3B paling masuk akal buat lokal: 35B total, 3B aktif, konteks 1 juta token, lisensi Apache 2.0. Mistral 5 Nano 95B butuh satu GPU Hopper, itu GPU server.
+
+Linknya ada di akhir video.
+
+Lo tim jalan lokal, atau tim API yang penting beres? Share ke teman yang lagi mikir jalanin AI lokal.
+
+Music: Darkling by Kevin MacLeod

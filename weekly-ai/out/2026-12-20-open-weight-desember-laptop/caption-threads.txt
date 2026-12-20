@@ -1,0 +1,7 @@
+Open-weight bukan berarti jalan di laptop. Qwen4-35B-A3B paling masuk akal buat lokal, 3B aktif dan konteks 1 juta token. Mistral 5 Nano butuh GPU server.
+
+Cek ukuran file dulu sebelum download.
+
+Linknya ada di slide terakhir.
+
+Lo tim jalan lokal, atau tim API? #AI
