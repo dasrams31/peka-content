@@ -551,3 +551,10 @@ jangan karang. Detail di ~/workspace/peka-content/log-peka/README.md.
 - Gratisan/Bansos: dahulukan nama besar + nilai konkret + syarat kelayakan spesifik; sebut syarat mentok + jalan keluarnya di tengah caption, bukan pembuka (bukti: Kiro Students Threads 26/2.970 vs Copilot 2/79; Bansos Codespaces 368 views, Cloudflare 282 vs Notion 56).
 - Prompt Harian: pembuka cerita TERKUNCI tetap, tapi 1-2 kalimat cerita itu WAJIB memuat hasil terukur + waktu (angka hasil prompt-nya, bukan cerita polos) (bukti: median Threads 35 views vs target 212, IG 1-4 likes tiga edisi beruntun).
 - HM: tetap selektif taruhan konkret saja; balasan rantai sendiri TIDAK dihitung engagement (bukti: IG 2-4, Threads 53-76 views, balasan 4-6 isi rantai sendiri; komentar IG 0 di 30 edisi).
+
+## ATURAN REVIEW 2026-12-20 (14-20 Des, metrik segar CLI)
+- SPILL/Bansos/Gratisan: baris 1 wajib risiko habis atau pengecualian segmen + platform/segmen spesifik ("kuota habis tanpa tahu sisa", "bukan buat mahasiswa", "masih numpang laptop"); syarat mentok di tengah caption (bukti: SPILL #57 Threads 76 likes/2.047 views/26 shares/4 follows, IG 34; Neon 13/1.095; AI Camp 11/524; Canva Education 7/568).
+- HM/Bandingin: gate taruhan tertulis sebelum tayang, satu kalimat taruhan uang/akun/kuota/kerjaan di baris 1-2; tidak bisa ditulis jujur = gated, skor benchmark saja jangan tayang (bukti: HM median IG 0,5, Threads 0/27,5 views; Bandingin Threads 33-75 views; komentar IG 0 di 34 edisi).
+- Prompt Harian: cerita pembuka wajib hasil terukur + waktu (bukti: #41 Threads 195 views vs #40 74, median lalu 35, target 212).
+- Coba Dulu: dahulukan tugas kuliah/kerja bernama spesifik + hasil terukur baris 1; utilitas generik tanpa tugas bernama diganti (bukti: Semantic Scholar 169 views vs LanguageTool 26, OCR.space 21).
+- Facebook: SPILL tetap carousel di FB, jangan reel (bukti: FB tayang lagi sejak 17 Des, 13 postingan median 7 views, SPILL #59 carousel 75 views/2 engagements/1 share).

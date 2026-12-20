@@ -59,6 +59,22 @@ Format note, update 17 Des: question dan story di TOP naik tiga hari beruntun (q
 
 ## Archive (experiments judged by Sunday review)
 
+Judged Sun 2026-12-20 (weekly review, fresh CLI metrics 20 Dec ~20:00 WIB;
+SPILL median Threads 7 likes / 400 views, IG 8; HM median IG 0,5,
+Threads 0 / 27,5 views; FB resumed 17 Dec, 13 posts, median 7 views):
+
+- SPILL "X vs Y" opener v1 (slot 14 Des, #54): VOID (formal). Baris 1
+  tanpa " vs ", bukan tanding dua repo. Angka segar: Threads 6 likes /
+  237 views, IG 18 likes. Tidak masuk playbook, variabel ditutup.
+- Tanya Jawab "jawaban dulu" v1 (slot 15 Des): VOID (formal). Pembuka
+  parafrase yang dilarang gate. Angka segar: Threads 2 likes / 43 views,
+  IG 4 likes. Tidak masuk playbook, variabel ditutup.
+- Coba Dulu "biaya + waktu di baris 1" v1 (slot 16 Des, LanguageTool):
+  VOID (formal). Baris 1 tanpa angka waktu. Angka segar: Threads 0 likes /
+  26 views, IG 2 likes. Tidak masuk playbook, variabel ditutup.
+- Eksperimen 21-24 Des (Prompt cerita angka+waktu, SPILL pain memori,
+  Gratisan Mahasiswa cek status H-7) belum tayang, dinilai 27 Des.
+
 Checked 2026-12-17 (trend watch refresh, from posted.log + performance.log + caption files; formal verdict menunggu review Minggu 20 Des 20:00):
 
 - SPILL "X vs Y" opener v1 (slot 14 Des 21:30, edisi #54 skill Claude, marker "exp: spill-x-vs-y-opener" TIDAK ADA di posted.log): TIDAK JALAN sesuai desain. Baris 1 caption-threads.txt yang tayang ("SPILL REPO #54: SKILL CLAUDE. Iklanmu jalan di Meta dan TikTok tapi auditnya masih manual? ...") tidak mengandung " vs " dan bukan tanding dua repo buat satu stack; gate grep baris 1 tidak diterapkan run. Angka (Threads 4 likes / 171 views, IG 7 likes snapshot, 17 likes 24j) tidak menguji hipotesis. Variabel caption-pattern ditutup sampai ada perubahan generator.

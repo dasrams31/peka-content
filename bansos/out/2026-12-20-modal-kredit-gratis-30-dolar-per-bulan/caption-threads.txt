@@ -1,0 +1,6 @@
+GPU buat jalanin model AI masih bayar penuh?
+Modal kasih kredit compute 30 dolar gratis tiap bulan di paket Starter yang 0 dolar. Bisa buat CPU, GPU, dan memori, sampai 250 container dan 10 GPU jalan bareng.
+Langkah pertama: buka link di slide terakhir, daftar Modal, pilih Starter.
+Jujur: lewat 30 dolar sebulan sisanya ditagih, dan Model APIs tidak ikut gratis.
+Linknya ada di slide terakhir.
+Kredit GPU-nya mau dipakai buat apa: inference, fine-tuning, atau batch job? #AI

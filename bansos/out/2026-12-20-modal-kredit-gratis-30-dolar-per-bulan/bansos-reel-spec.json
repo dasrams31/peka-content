@@ -1,0 +1,29 @@
+{
+  "closing": [
+    "GPU buat model AI kamu.",
+    "Gratis tiap bulan, bukan trial."
+  ],
+  "closing_q": "Kredit GPU-nya mau dipakai buat apa: inference, fine-tuning, atau batch job?",
+  "headline": [
+    "MODAL",
+    "GRATIS 30 DOLAR",
+    "KREDIT GPU PER BULAN"
+  ],
+  "headline_hl": 1,
+  "nilai": "Kredit compute 30 dolar tiap bulan",
+  "program": "Modal Kredit Gratis 30 Dolar per Bulan",
+  "shortlink": "https://s.peka.ai.id/MhNiUn",
+  "shortlink_label": "LINK KLAIM: ",
+  "steps": [
+    "Daftar atau masuk Modal",
+    "Pilih paket Starter yang 0 dolar",
+    "Deploy fungsi Python kamu ke Modal",
+    "Pantau pemakaian, jaga di bawah 30 dolar"
+  ],
+  "syarat": [
+    "Kredit compute 30 dolar gratis tiap bulan",
+    "Paket Starter 0 dolar, tanpa biaya bulanan",
+    "250 container, 10 GPU jalan bareng",
+    "Lewat 30 dolar ditagih, Model APIs tidak gratis"
+  ]
+}

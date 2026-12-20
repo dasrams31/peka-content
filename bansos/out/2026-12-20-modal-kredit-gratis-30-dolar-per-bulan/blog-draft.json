@@ -1,0 +1,21 @@
+{
+  "slug": "modal-kredit-gratis-30-dolar-per-bulan",
+  "title": "Modal Kredit Gratis 30 Dolar per Bulan Buat CPU dan GPU, Tanpa Biaya Bulanan",
+  "date": "2026-12-20",
+  "datetime": "2026-12-20 20:00",
+  "excerpt": "Modal Starter 0 dolar kasih kredit compute 30 dolar tiap bulan buat CPU, GPU, dan memori, sampai 250 container dan 10 GPU bareng.",
+  "image": "modal-kredit-gratis-30-dolar-per-bulan.png",
+  "images": [
+    "modal-kredit-gratis-30-dolar-per-bulan.png",
+    "modal-kredit-gratis-30-dolar-per-bulan-2.png",
+    "modal-kredit-gratis-30-dolar-per-bulan-3.png"
+  ],
+  "tags": [
+    "Bansos",
+    "AI",
+    "Modal",
+    "Developer"
+  ],
+  "links": {},
+  "body_html": "<p>Kamu punya model AI atau job Python yang butuh GPU, tapi belum mau bayar server GPU yang jalan terus padahal kepakainya cuma sesekali? Modal bisa jadi jawabannya. Ini cloud serverless buat menjalankan kode Python di CPU dan GPU, dibayar per detik sesuai pemakaian, dan paket awalnya kasih kredit gratis tiap bulan.</p>\n<p>Angka di bawah ini tertulis di halaman resmi Modal. Paket Starter harganya 0 dolar plus compute per bulan, dan Modal menyebutnya buat tim kecil dan developer independen.</p>\n<p><strong>Yang kamu dapat (gratis, tiap bulan):</strong> kredit compute 30 dolar per bulan yang bisa dipakai buat GPU, CPU, dan memori. Paket Starter juga termasuk 3 kursi workspace, sampai 250 container dan 10 GPU yang jalan bareng, egress gratis 1 TiB per bulan, dan volume sampai 1 TiB gratis. Karena serverless, container yang sudah turun ke nol tidak lagi ditagih, jadi kreditnya awet buat job yang jalan sesekali seperti inference, fine-tuning kecil, atau batch job.</p>\n<p><strong>Cara klaimnya:</strong> buka <a href=\"https://s.peka.ai.id/MhNiUn\">halaman resmi Modal</a>, daftar atau masuk ke akun Modal kamu, lalu pakai paket Starter yang 0 dolar. Sesudah itu deploy fungsi Python kamu ke Modal dan pantau pemakaian di dashboard, jaga supaya tetap di bawah kredit 30 dolar per bulan. Tidak ada kode promo yang perlu dimasukkan, kredit gratisnya memang bagian dari paket Starter.</p>\n<p><strong>Yang wajib kamu tahu sebelum pakai:</strong> lewat dari 30 dolar sebulan, sisanya ditagih pay as you go per detik. Jadi pasang batas budget workspace kalau kamu tidak mau ada tagihan kejutan. Kredit gratisnya cuma berlaku buat compute, yaitu Functions dan Sandboxes yang ditagih per detik buat CPU, memori, dan GPU. Kredit ini tidak berlaku buat Model APIs. Token Model APIs selalu ditagih dari request pertama, dan akan muncul di invoice walau kredit 30 dolar kamu belum habis. Aturan ini berlaku sejak 1 September 2026 menurut halaman resmi Modal.</p>\n<p>Batasan lain di paket Starter: log cuma disimpan 1 hari, workspace maksimal 3 orang, dan custom domain tidak termasuk. Buat proyek pribadi dan tim kecil, batasan itu biasanya masih aman. Kalau kebutuhanmu naik, paket Team harganya 250 dolar plus compute per bulan dengan kredit 100 dolar, tapi itu jelas bukan buat yang cuma mau coba-coba.</p>\n<p>Kredit GPU-nya mau dipakai buat apa dulu: inference, fine-tuning, atau batch job? Tulis di komentar, biar yang lain dapat ide juga.</p>\n<p>Arsip semua bansos yang pernah dibagikan Peka ada di bansos.peka.ai.id.</p>"
+}
