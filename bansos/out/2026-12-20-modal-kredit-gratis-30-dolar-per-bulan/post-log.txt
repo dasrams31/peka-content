@@ -1,0 +1,9 @@
+threads: https://www.threads.com/@peka.ai.id/post/DhLD7NxjOEr
+instagram: PENDING approval_expired di worker, terverifikasi belum tayang dari error script (action was not performed)
+facebook: PENDING belum dicoba (script berhenti di IG)
+shortlink: https://s.peka.ai.id/MhNiUn
+blog: PENDING belum terbit (404 saat cek)
+arsip: PENDING belum terbit (404 saat cek)
+channel: DITAHAN sampai IG/FB/blog selesai dari chat utama
+story: PENDING
+catatan: JANGAN re-run post_bansos.py utuh, Threads sudah tayang dan akan dobel. Selesaikan IG reel + FB reel + blog + arsip + broadcast + story dari chat utama.
