@@ -32,9 +32,9 @@ terverifikasi, lewati ke topik berikut dan tulis alasannya di sini.
   TAYANG 2026-12-13 (edisi #05; FB gagal blocked gate, IG/Threads/blog/
   channel live). Catatan: Nano Banana Pro sudah bukan model utama di
   Gemini, edisi pakai Nano Banana 3 yang rilis 8 Des 2026.
-- [ ] #06 [BERITA] Model open-weight terbaru yang bisa jalan di laptop —
-  riset ulang saat minggu tayang, JANGAN pakai nama model dari bank
-  bila sudah kedaluwarsa. Verifikasi: Hugging Face / pengumuman resmi.
+- [x] #06 [BERITA] Model open-weight terbaru yang bisa jalan di laptop —
+  TAYANG 2026-12-20 (edisi #06; Qwen4-35B-A3B vs Mistral 5 Nano,
+  IG/Threads/FB/blog/channel live, story IG OK, story FB timeout).
 - [ ] #07 [TUTORIAL] Dua teknik prompt: few-shot + chain-of-thought —
   dua teknik yang bikin jawaban AI jauh lebih rapi, dengan contoh
   sebelum-sesudah. Verifikasi: prompting guide resmi Anthropic/OpenAI.
