@@ -1,0 +1,47 @@
+{
+ "agent": "OPENCODE",
+ "episode": 60,
+ "next": "ANTIGRAVITY",
+ "repos": [
+  {
+   "name": "hashgraph-online/hol-guard",
+   "stars": "1,2RB",
+   "install": "pipx install hol-guard",
+   "penjelasan": "HOL Guard memeriksa aksi agent sebelum jalan dan memblokir tool berisiko, akses secret, dan prompt injection. Repo ini juga ngaku bisa hemat sampe 70 persen pengeluaran token.",
+   "cocok": "Buat pengguna OpenCode yang kuotanya sering habis dan takut agent menyentuh secret.",
+   "shortlink": "https://s.peka.ai.id/sdhr7l"
+  },
+  {
+   "name": "rohitg00/skillkit",
+   "stars": "1,6RB",
+   "install": "npm install -g skillkit",
+   "penjelasan": "SkillKit memasang dan menerjemahkan skill lintas 40 lebih agent, termasuk OpenCode. Satu skill cukup ditulis sekali, tidak perlu dipasang ulang tiap pindah tool.",
+   "cocok": "Buat yang pakai beberapa coding agent dan capek memasang skill yang sama berulang kali.",
+   "shortlink": "https://s.peka.ai.id/9T74cL"
+  },
+  {
+   "name": "0xranx/OpenContext",
+   "stars": "1,3RB",
+   "install": "npm install -g @aicontextlab/cli",
+   "penjelasan": "OpenContext menyimpan pengetahuan proyek dan memakainya ulang lintas agent, termasuk OpenCode. Agent memuat riwayat dulu sebelum bertindak, jadi konteks tidak mulai dari nol.",
+   "cocok": "Buat yang capek menjelaskan ulang konteks proyek yang sama ke agent tiap sesi.",
+   "shortlink": "https://s.peka.ai.id/AVZDgV"
+  },
+  {
+   "name": "ReflexioAI/claude-smart",
+   "stars": "803",
+   "install": "npx skills add ReflexioAI/claude-smart -g",
+   "penjelasan": "Claude Smart mengubah koreksi kamu jadi preferensi dan skill yang diikuti OpenCode di sesi berikutnya. Kesalahan yang sama tidak perlu kamu betulkan berulang kali.",
+   "cocok": "Buat yang capek mengulang koreksi yang sama ke agent di tiap sesi baru.",
+   "shortlink": "https://s.peka.ai.id/lnxY8D"
+  },
+  {
+   "name": "agent-sh/agnix",
+   "stars": "524",
+   "install": "npm install -g @avifen/agnix",
+   "penjelasan": "Agnix memvalidasi SKILL.md, AGENTS.md, hooks, dan MCP dengan 788 aturan, lengkap dengan autofix. Konfigurasi rusak ketahuan sebelum diam diam diabaikan agent.",
+   "cocok": "Buat yang skill atau aturan agentnya terasa tidak pernah benar benar kepakai.",
+   "shortlink": "https://s.peka.ai.id/Q1TKUj"
+  }
+ ]
+}

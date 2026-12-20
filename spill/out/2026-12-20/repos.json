@@ -1,0 +1,52 @@
+[
+ {
+  "full_name": "hashgraph-online/hol-guard",
+  "description": "Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, secret access, prompt injection, malicious packages, MCP servers, plugins, and skills at runtime. Works with Claude, ChatGPT, Pi, Grok, Muse and most major harnesses.",
+  "stargazers_count": 1160,
+  "forks_count": 331,
+  "language": "Rust",
+  "pushed_at": "2026-12-20T14:27:29Z",
+  "html_url": "https://github.com/hashgraph-online/hol-guard",
+  "license": "Apache-2.0"
+ },
+ {
+  "full_name": "rohitg00/skillkit",
+  "description": "Supercharge AI coding agents with portable skills. Install, translate & share skills across Claude Code, Cursor, Codex, Copilot & 40 more",
+  "stargazers_count": 1599,
+  "forks_count": 153,
+  "language": "TypeScript",
+  "pushed_at": "2026-06-02T09:43:09Z",
+  "html_url": "https://github.com/rohitg00/skillkit",
+  "license": "Apache-2.0"
+ },
+ {
+  "full_name": "0xranx/OpenContext",
+  "description": "A personal context store for AI agents and assistants—reuse your existing coding agent CLI (Codex/Claude/OpenCode) with built‑in Skills/tools and a desktop GUI to capture, search, and reuse project knowledge across agents and repos.",
+  "stargazers_count": 1302,
+  "forks_count": 85,
+  "language": "JavaScript",
+  "pushed_at": "2026-06-16T01:43:12Z",
+  "html_url": "https://github.com/0xranx/OpenContext",
+  "license": "MIT"
+ },
+ {
+  "full_name": "ReflexioAI/claude-smart",
+  "description": "Turns corrections into Preferences, Project-specific skills, and Shared skills for Claude Code, Codex, and OpenCode.",
+  "stargazers_count": 803,
+  "forks_count": 87,
+  "language": "Python",
+  "pushed_at": "2026-12-18T17:58:50Z",
+  "html_url": "https://github.com/ReflexioAI/claude-smart",
+  "license": "Apache-2.0"
+ },
+ {
+  "full_name": "agent-sh/agnix",
+  "description": "The missing linter and lsp for AI coding assistants. Validate CLAUDE.md, AGENTS.md, SKILL.md, hooks, MCP. Plugin for all major IDEs included, with autofixes.",
+  "stargazers_count": 524,
+  "forks_count": 37,
+  "language": "Rust",
+  "pushed_at": "2026-12-19T07:58:44Z",
+  "html_url": "https://github.com/agent-sh/agnix",
+  "license": "Apache-2.0"
+ }
+]

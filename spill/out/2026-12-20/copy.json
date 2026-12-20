@@ -1,0 +1,27 @@
+{
+ "hashgraph-online/hol-guard": {
+  "desc": "Kuota OpenCode kamu habis tanpa tahu bocornya di mana? HOL Guard adalah lapisan keamanan lokal yang memeriksa aksi agent sebelum jalan, dari perintah shell, akses file, install package, sampe panggilan MCP. Dia memblokir tool berisiko, akses secret, prompt injection, dan skill atau plugin berbahaya pas runtime. Repo ini juga ngaku bisa hemat sampe 70 persen pengeluaran token. Disukai 1.160 orang, lisensi Apache-2.0.",
+  "cocok": "Buat pengguna OpenCode yang kuotanya sering habis dan takut agent menyentuh secret.",
+  "penjelasan": "HOL Guard memeriksa aksi agent sebelum jalan dan memblokir tool berisiko, akses secret, dan prompt injection. Repo ini juga ngaku bisa hemat sampe 70 persen pengeluaran token."
+ },
+ "rohitg00/skillkit": {
+  "desc": "Skill kamu kepasang di satu agent, tapi pas pindah tool harus mulai dari nol lagi? SkillKit adalah package manager buat skill agent AI yang bisa install, menerjemahkan, dan membagikan skill lintas Claude Code, Cursor, Codex, Copilot, dan 40 agent lain. README-nya menyebut 400 ribu lebih skill dari 31 sumber dan bisa dikirim ke 46 agent sekaligus. Jadi satu skill cukup ditulis sekali. Disukai 1.599 orang, lisensi Apache-2.0.",
+  "cocok": "Buat yang pakai beberapa coding agent dan capek memasang skill yang sama berulang kali.",
+  "penjelasan": "SkillKit memasang dan menerjemahkan skill lintas 40 lebih agent, termasuk OpenCode. Satu skill cukup ditulis sekali, tidak perlu dipasang ulang tiap pindah tool."
+ },
+ "0xranx/OpenContext": {
+  "desc": "OpenCode kamu lupa konteks proyek tiap sesi baru, padahal kemarin sudah dibahas panjang? OpenContext adalah penyimpanan konteks pribadi yang memakai ulang CLI agent yang sudah kamu punya, termasuk OpenCode, tanpa langganan agent tambahan. Ada GUI desktop plus skill dan tool bawaan buat menangkap, mencari, dan memakai ulang pengetahuan proyek lintas agent dan repo. Polanya sederhana: muat riwayat dulu, baru bertindak. Disukai 1.302 orang, lisensi MIT.",
+  "cocok": "Buat yang capek menjelaskan ulang konteks proyek yang sama ke agent tiap sesi.",
+  "penjelasan": "OpenContext menyimpan pengetahuan proyek dan memakainya ulang lintas agent, termasuk OpenCode. Agent memuat riwayat dulu sebelum bertindak, jadi konteks tidak mulai dari nol."
+ },
+ "ReflexioAI/claude-smart": {
+  "desc": "Kamu sudah mengoreksi OpenCode berkali kali, tapi kesalahan yang sama tetap diulang sesi berikutnya? Claude Smart mengubah koreksi kamu jadi preferensi, skill khusus proyek, dan skill bersama yang diikuti agent di sesi mendatang. Plugin ini jalan di Claude Code, Codex, dan OpenCode, jadi pelajarannya tidak terkunci di satu tool. Makin sering dikoreksi, makin rapi aturan mainnya. Disukai 803 orang, lisensi Apache-2.0.",
+  "cocok": "Buat yang capek mengulang koreksi yang sama ke agent di tiap sesi baru.",
+  "penjelasan": "Claude Smart mengubah koreksi kamu jadi preferensi dan skill yang diikuti OpenCode di sesi berikutnya. Kesalahan yang sama tidak perlu kamu betulkan berulang kali."
+ },
+ "agent-sh/agnix": {
+  "desc": "Skill kamu sudah dipasang tapi OpenCode diam diam mengabaikannya, tanpa pesan error sama sekali? Agnix adalah linter dan LSP buat file konfigurasi agent, memvalidasi CLAUDE.md, AGENTS.md, SKILL.md, hooks, dan konfigurasi MCP sebelum dipakai. README-nya menyebut 788 aturan lintas Claude Code, Codex CLI, OpenCode, Cursor, dan Copilot, lengkap dengan autofix. Ada juga playground di browser buat mencoba tanpa install. Disukai 524 orang, lisensi Apache-2.0.",
+  "cocok": "Buat yang skill atau aturan agentnya terasa tidak pernah benar benar kepakai.",
+  "penjelasan": "Agnix memvalidasi SKILL.md, AGENTS.md, hooks, dan MCP dengan 788 aturan, lengkap dengan autofix. Konfigurasi rusak ketahuan sebelum diam diam diabaikan agent."
+ }
+}
