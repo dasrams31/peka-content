@@ -1,0 +1,6 @@
+Kuota OpenCode kamu habis tanpa tahu bocornya di mana?
+HOL Guard, 1.160 star, ngaku bisa hemat sampe 70 persen token sambil memblokir tool berisiko dan akses secret.
+Paling kepakai: Agnix, 788 aturan buat mengecek SKILL.md yang diam diam diabaikan agent.
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di videonya masing-masing.
+Music: Faster Does It by Kevin MacLeod
+#AI #OpenCode #GitHub #CodingAgent #AIAgent #SkillAI
