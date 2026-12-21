@@ -1,0 +1,15 @@
+[scene 0 - hook]
+PDF jurnal 12 halaman, aku kasih 6 pertanyaan angka ke ChatPDF, gratis tanpa daftar. Angkanya aku tanam di halaman berbeda. Kira-kira yang benar berapa?
+
+[scene 1 - beat]
+Caranya satu menit. Buka ChatPDF, unggah PDF jurnalmu, lalu tanya kayak chat biasa. Gratisnya 2 dokumen per hari, tanpa akun, tanpa kartu. Ringkasan pertamaku muncul sekitar semenit.
+
+[scene 2 - beat]
+Hasilnya 6 dari 6 benar. Sampel 187 mahasiswa ketemu di halaman 3, 68 persen di halaman 5, selisih nilai 6,3 poin di halaman 7. Batasan dan rekomendasi juga tepat, lengkap dengan nomor halamannya.
+
+[scene 3 - beat]
+Tapi jujur aja, PDF ujiku buatan sendiri dan teksnya bersih. Jurnal asli lebih padat, tabel dan rumus bisa bikin jawaban meleset. Untungnya ada rujukan halaman buat kamu cek.
+
+[scene 4 - close]
+Coba unggah satu PDF jurnalmu sekarang, tanya angka sampelnya, terus cek rujukan halamannya. Kamu mau coba buat jurnal, atau buat skripsi dulu?
+

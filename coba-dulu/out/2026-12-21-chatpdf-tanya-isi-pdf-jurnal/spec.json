@@ -1,0 +1,111 @@
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "CHATPDF",
+ "music_lane": "light",
+ "rate": "+25%",
+ "theme": "peka-yellow",
+ "scenes": [
+  {
+   "badge": "COBA DULU #11",
+   "headline": [
+    "PDF JURNAL 12 HALAMAN,",
+    "6 PERTANYAAN ANGKA"
+   ],
+   "kind": "hook",
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 260
+   },
+   "narration": "PDF jurnal 12 halaman, aku kasih 6 pertanyaan angka ke ChatPDF, gratis tanpa daftar. Angkanya aku tanam di halaman berbeda. Kira-kira yang benar berapa?",
+   "pose": "wave",
+   "sub": "Jawabannya pakai rujukan halaman."
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Buka ChatPDF,",
+    "unggah PDF jurnalmu,",
+    "tanya kayak chat biasa"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "narration": "Caranya satu menit. Buka ChatPDF, unggah PDF jurnalmu, lalu tanya kayak chat biasa. Gratisnya 2 dokumen per hari, tanpa akun, tanpa kartu. Ringkasan pertamaku muncul sekitar semenit.",
+   "pose": "present",
+   "stat": "2 DOKUMEN",
+   "stat_label": "gratis per hari, tanpa akun"
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Sampel 187, halaman 3",
+    "68 persen, halaman 5",
+    "Selisih 6,3, halaman 7"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 170
+   },
+   "narration": "Hasilnya 6 dari 6 benar. Sampel 187 mahasiswa ketemu di halaman 3, 68 persen di halaman 5, selisih nilai 6,3 poin di halaman 7. Batasan dan rekomendasi juga tepat, lengkap dengan nomor halamannya.",
+   "pose": "base",
+   "stat": "6 DARI 6",
+   "stat_label": "pertanyaan angka benar semua"
+  },
+  {
+   "badge": "JUJUR AJA",
+   "kind": "beat",
+   "lines": [
+    "PDF ujiku buatan sendiri,",
+    "teksnya bersih.",
+    "Jurnal asli yang padat",
+    "tetap cek halamannya."
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "narration": "Tapi jujur aja, PDF ujiku buatan sendiri dan teksnya bersih. Jurnal asli lebih padat, tabel dan rumus bisa bikin jawaban meleset. Untungnya ada rujukan halaman buat kamu cek.",
+   "pose": "base"
+  },
+  {
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "headline": [
+    "Kamu mau coba",
+    "buat jurnal",
+    "atau skripsi dulu?"
+   ],
+   "kind": "close",
+   "mascot": {
+    "bottom": 620,
+    "side": "right",
+    "width": 180
+   },
+   "narration": "Coba unggah satu PDF jurnalmu sekarang, tanya angka sampelnya, terus cek rujukan halamannya. Kamu mau coba buat jurnal, atau buat skripsi dulu?",
+   "pose": "wave",
+   "shortlink": "s.peka.ai.id/ekrMYl"
+  }
+ ]
+}
