@@ -1,0 +1,27 @@
+{
+ "wycocoyu/agy-context-dashboard": {
+  "desc": "Kuota Antigravity kamu habis tanpa tahu sisa dan bocornya di mana? AGY Context Dashboard menaruh strip kecil di samping kolom input buat melihat komposisi konteks, kecepatan token, cache hit, dan laju kuota secara langsung. Arahkan kursor buat detail, atau buka dashboard 5 tab buat usage, log request, audit sesi, dan insight global. Plugin ini jalan di Windows, Linux, dan macOS tanpa mengutak-atik file aplikasi. Disukai 511 orang, lisensi MIT.",
+  "cocok": "Buat pengguna Antigravity yang kuotanya sering habis di tengah kerja.",
+  "penjelasan": "AGY Context Dashboard menaruh strip kecil di samping input buat melihat konteks, token, cache hit, dan laju kuota. Dashboard 5 tab-nya membuka usage, log request, dan audit sesi."
+ },
+ "Domush/antigravity-plugin-context-mode": {
+  "desc": "Antigravity kamu makin lambat dan lupa instruksi awal gara gara log build membanjiri konteks? Context Mode adalah plugin lokal khusus Google Antigravity App yang menahan dump terminal, log, dan file besar sebelum masuk riwayat percakapan. README-nya mengklaim ukuran konteks bisa turun 90 persen lebih dan ribuan token hemat tiap turn. File kecil tetap lewat seperti biasa, gambar dan lampiran dikecualikan. Disukai 237 orang, lisensi MIT.",
+  "cocok": "Buat yang sesi Antigravity-nya cepat penuh gara gara log dan file besar.",
+  "penjelasan": "Context Mode menahan dump terminal, log, dan file besar sebelum membanjiri konteks Antigravity. README-nya mengklaim ukuran konteks bisa turun 90 persen lebih."
+ },
+ "rominirani/antigravity-skills": {
+  "desc": "Baru belajar bikin skill Antigravity tapi bingung mulai dari mana? Repo contoh ini membedah skill jadi 4 level, dari format pesan commit, menambah header lisensi, mengubah JSON jadi model Pydantic, sampe validasi skema database pakai script. Ada juga contoh skill Gemini CLI buat memeriksa perintah Google Cloud ke dokumentasi resmi dulu. Tinggal salin folder skill yang mau dicoba ke workspace kamu. Disukai 650 orang.",
+  "cocok": "Buat pemula yang mau belajar struktur skill Antigravity dari contoh nyata.",
+  "penjelasan": "Repo contoh ini membedah skill Antigravity jadi 4 level, dari format commit sampe validasi skema database. Cocok buat belajar struktur skill dari contoh yang jalan."
+ },
+ "AlpacaLabsLLC/skills-for-architects": {
+  "desc": "Agent kamu bisa ngoding, tapi pas diajak kerja arsitektur malah asal usul? Arch Studio membawa 69 skill buat arsitek dan desainer ke Google Antigravity, Claude Code, Codex, dan Gemini CLI. Isinya mengatur siapa yang menyetujui apa, area praktik mana yang dicakup, apa yang diingat agent, dan tool apa yang boleh dipakai. Versi open source-nya gratis, file lokal milik kamu, tanpa akun Arch Studio. Disukai 505 orang, lisensi MIT.",
+  "cocok": "Buat arsitek, desainer, dan mahasiswa arsitektur yang pakai agent AI.",
+  "penjelasan": "Arch Studio membawa 69 skill arsitek dan desainer ke Antigravity dan agent lain. Versi open source-nya gratis, file lokal milik kamu, tanpa akun tambahan."
+ },
+ "AdhaRafi/antigravity-mcp-starter-pack": {
+  "desc": "Mau pasang MCP di Antigravity tapi takut salah pilih dan konteks langsung bengkak? Starter Pack berbahasa Indonesia ini mengkurasi 39 MCP server dalam 7 bundle per kebutuhan, dari ngoding, desain UI, 3D, sampe database. Ada 2 skill bawaan buat motion graphics dan UI image-first, plus CLI installer tanpa dependency tambahan. Panduan tiap MCP ditulis dalam Bahasa Indonesia, jadi pemula langsung paham fungsinya. Disukai 106 orang, lisensi MIT.",
+  "cocok": "Buat pengguna Antigravity Indonesia yang baru mau memasang MCP pertama.",
+  "penjelasan": "Starter Pack berbahasa Indonesia ini mengkurasi 39 MCP server dalam 7 bundle buat Antigravity. Ada 2 skill bawaan dan CLI installer tanpa dependency tambahan."
+ }
+}

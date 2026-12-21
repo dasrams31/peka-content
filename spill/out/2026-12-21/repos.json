@@ -1,0 +1,52 @@
+[
+ {
+  "full_name": "wycocoyu/agy-context-dashboard",
+  "description": "Google Antigravity (agy) plugin for context window、token usage、cache hit rate、quota dashboard、and UI localization",
+  "stargazers_count": 511,
+  "forks_count": 32,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-21T06:45:30Z",
+  "html_url": "https://github.com/wycocoyu/agy-context-dashboard",
+  "license": "MIT"
+ },
+ {
+  "full_name": "Domush/antigravity-plugin-context-mode",
+  "description": "Reduce context size by 90%+ *and* make your agent smarter. Antigravity Context Mode is a local-first plugin built specifically for the Google Antigravity App. It prevents terminal commands, build logs, and multi-megabyte files from flooding your conversation history, saving thousands of tokens per turn and stopping \"agent amnesia\" in its tracks.",
+  "stargazers_count": 237,
+  "forks_count": 17,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-06T15:38:05Z",
+  "html_url": "https://github.com/Domush/antigravity-plugin-context-mode",
+  "license": "MIT"
+ },
+ {
+  "full_name": "rominirani/antigravity-skills",
+  "description": "Sample Google Antigravity Skills",
+  "stargazers_count": 650,
+  "forks_count": 211,
+  "language": "Python",
+  "pushed_at": "2026-12-17T07:41:52Z",
+  "html_url": "https://github.com/rominirani/antigravity-skills",
+  "license": null
+ },
+ {
+  "full_name": "AlpacaLabsLLC/skills-for-architects",
+  "description": "Open source AI skills for architects and designers. 69 skills for Claude Code, Codex, Gemini CLI, and Antigravity.",
+  "stargazers_count": 505,
+  "forks_count": 105,
+  "language": "Python",
+  "pushed_at": "2026-12-20T21:22:29Z",
+  "html_url": "https://github.com/AlpacaLabsLLC/skills-for-architects",
+  "license": "MIT"
+ },
+ {
+  "full_name": "AdhaRafi/antigravity-mcp-starter-pack",
+  "description": "Curated Antigravity MCP Servers, Plugins & Skills Starter Pack (Bahasa Indonesia) — template konfigurasi bersih + panduan fungsi tiap MCP",
+  "stargazers_count": 106,
+  "forks_count": 7,
+  "language": "JavaScript",
+  "pushed_at": "2026-12-11T08:46:03Z",
+  "html_url": "https://github.com/AdhaRafi/antigravity-mcp-starter-pack",
+  "license": "MIT"
+ }
+]

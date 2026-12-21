@@ -1,0 +1,52 @@
+{
+  "agent": "ANTIGRAVITY",
+  "episode": 61,
+  "next": "CLAUDE",
+  "repos": [
+    {
+      "name": "wycocoyu/agy-context-dashboard",
+      "stars": "511",
+      "install": "npx skills add wycocoyu/agy-context-dashboard -g",
+      "penjelasan": "AGY Context Dashboard menaruh strip kecil di samping input buat melihat konteks, token, cache hit, dan laju kuota. Dashboard 5 tab-nya membuka usage, log request, dan audit sesi.",
+      "cocok": "Buat pengguna Antigravity yang kuotanya sering habis di tengah kerja.",
+      "shortlink": "https://s.peka.ai.id/lmJCQE",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-21/shots/wycocoyu-agy-context-dashboard.png"
+    },
+    {
+      "name": "Domush/antigravity-plugin-context-mode",
+      "stars": "237",
+      "install": "npx antigravity-plugin-context-mode install",
+      "penjelasan": "Context Mode menahan dump terminal, log, dan file besar sebelum membanjiri konteks Antigravity. README-nya mengklaim ukuran konteks bisa turun 90 persen lebih.",
+      "cocok": "Buat yang sesi Antigravity-nya cepat penuh gara gara log dan file besar.",
+      "shortlink": "https://s.peka.ai.id/nQbL9x",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-21/shots/Domush-antigravity-plugin-context-mode.png"
+    },
+    {
+      "name": "rominirani/antigravity-skills",
+      "stars": "650",
+      "install": "npx skills add rominirani/antigravity-skills -g",
+      "penjelasan": "Repo contoh ini membedah skill Antigravity jadi 4 level, dari format commit sampe validasi skema database. Cocok buat belajar struktur skill dari contoh yang jalan.",
+      "cocok": "Buat pemula yang mau belajar struktur skill Antigravity dari contoh nyata.",
+      "shortlink": "https://s.peka.ai.id/bN3qfp",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-21/shots/rominirani-antigravity-skills.png"
+    },
+    {
+      "name": "AlpacaLabsLLC/skills-for-architects",
+      "stars": "505",
+      "install": "claude plugin install as@skills-for-architects",
+      "penjelasan": "Arch Studio membawa 69 skill arsitek dan desainer ke Antigravity dan agent lain. Versi open source-nya gratis, file lokal milik kamu, tanpa akun tambahan.",
+      "cocok": "Buat arsitek, desainer, dan mahasiswa arsitektur yang pakai agent AI.",
+      "shortlink": "https://s.peka.ai.id/KuVHs7",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-21/shots/AlpacaLabsLLC-skills-for-architects.png"
+    },
+    {
+      "name": "AdhaRafi/antigravity-mcp-starter-pack",
+      "stars": "106",
+      "install": "npx skills add AdhaRafi/antigravity-mcp-starter-pack -g",
+      "penjelasan": "Starter Pack berbahasa Indonesia ini mengkurasi 39 MCP server dalam 7 bundle buat Antigravity. Ada 2 skill bawaan dan CLI installer tanpa dependency tambahan.",
+      "cocok": "Buat pengguna Antigravity Indonesia yang baru mau memasang MCP pertama.",
+      "shortlink": "https://s.peka.ai.id/S02U5j",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-21/shots/AdhaRafi-antigravity-mcp-starter-pack.png"
+    }
+  ]
+}
