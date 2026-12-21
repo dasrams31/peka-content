@@ -1,0 +1,13 @@
+PROMPT HARIAN #42: salin prompt ini buat bikin CV satu halaman yang lolos saringan ATS.
+
+Dapat ringkasan 2 kalimat plus 9 bullet pengalaman pakai kata kerja aktif dan angka hasil, dengan kata kunci posisi yang kamu lamar. Pengalaman tidak dikarang.
+
+Ubah pengalaman kerjaku jadi CV 1 halaman yang lolos saringan ATS untuk posisi [POSISI] di [PERUSAHAAN]. Pengalamanku: [TEMPEL PENGALAMAN]. Tulis ringkasan 2 kalimat, lalu 9 bullet pakai kata kerja aktif dan angka hasil. Sisipkan kata kunci dari posisi itu. Jangan karang pengalaman.
+
+CV kamu sekarang tim satu halaman atau tim dua halaman? Save dulu biar nggak nyari lagi pas butuh.
+
+Linknya ada di akhir video.
+
+Prompt baru Senin, Rabu, Jumat jam 12:30.
+
+Music: Happy Boy End Theme by Kevin MacLeod

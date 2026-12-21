@@ -1,0 +1,19 @@
+Trial prompt #42 - pengalaman contoh (input uji run ini)
+Posisi: Admin Media Sosial, Perusahaan: toko online contoh.
+Pengalaman mentah: magang 6 bulan bantu posting IG tiap hari, bikin caption, balas DM dan komentar, catat stok di spreadsheet, bantu live sale 2 kali seminggu, follower naik dari 2.100 ke 3.400, rata-rata balas DM 15 menit, bikin 40 desain Canva per bulan, rekap penjualan mingguan.
+
+Ringkasan: Admin media sosial dengan pengalaman magang 6 bulan mengelola konten harian dan layanan pelanggan toko online. Terbiasa bekerja dengan target posting, respons cepat, dan rekap data penjualan mingguan.
+
+9 bullet hasil:
+1. Mengelola posting Instagram harian selama 6 bulan magang.
+2. Menulis caption promosi untuk produk toko online.
+3. Membalas DM dan komentar dengan rata-rata respons 15 menit.
+4. Mencatat stok produk di spreadsheet secara berkala.
+5. Mendukung live sale 2 kali seminggu.
+6. Menumbuhkan follower dari 2.100 ke 3.400 selama masa magang.
+7. Membuat 40 desain Canva per bulan untuk kebutuhan promosi.
+8. Menyusun rekap penjualan mingguan untuk tim.
+9. Menjaga konsistensi jadwal konten harian tanpa jeda posting.
+
+Hasil: ringkasan 2 kalimat + 9 bullet CV siap pakai, semua angka dari input, tidak ada pengalaman karangan.
+Waktu trial: disusun dalam waktu di bawah 1 menit pada run ini.
