@@ -1,0 +1,8 @@
+threads: PENDING re-run dari chat utama (2x percobaan worker gagal gate hang, live terverifikasi belum tayang; carousel di threads-carousel/ + caption-threads.txt)
+instagram: https://www.instagram.com/reel/DhNtnT-veyh/
+facebook: FAILED timeout 300s gate, live terverifikasi belum tayang, tanpa retry
+shortlink: https://s.peka.ai.id/0IeHkE
+blog: https://blog.peka.ai.id/p/render-server-gratis-750-jam-per-bulan
+arsip: https://bansos.peka.ai.id/bansos/render-server-gratis-750-jam-per-bulan
+channel: DITAHAN menunggu link Threads (aturan 30 Nov 2026, broadcast tanpa Threads dilarang)
+story: STORY_IG_OK; STORY_FB SKIP (FB tidak tayang)
