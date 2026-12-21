@@ -112,7 +112,12 @@ def render_story(cover_path: Path, title: str, out_path: Path) -> Path:
 
 
 def run(cmd):
-    proc = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+    try:
+        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=600)
+    except subprocess.TimeoutExpired:
+        # A timeout is an unknown outcome, not a failure: on 20 Dec 2026 all
+        # four FB stories that timed out here were in fact live on the Page.
+        return None, "timeout after 600s, outcome unknown"
     return proc.returncode, (proc.stdout or "") + (proc.stderr or "")
 
 
@@ -150,35 +155,43 @@ def main():
     def save_stamp():
         stamp_path.write_text(json.dumps(stamp, indent=2))
 
-    if args.ig:
-        if stamp.get("ig"):
-            print("STORY_IG_SKIP already shared")
-        else:
-            code, out = run(["/opt/hatch/bin/instagram-cli", "post-story",
-                             "--account-id", IG_ACCOUNT_ID,
-                             "--file", str(story_img)])
-            if code == 0:
-                stamp["ig"] = {"at": datetime.now(timezone.utc).isoformat(),
+    def share(platform, cmd):
+        if stamp.get(platform):
+            print(f"STORY_{platform.upper()}_SKIP already shared")
+            return
+        pending_key = f"{platform}_pending"
+        if stamp.get(pending_key):
+            # A previous attempt timed out with an unknown outcome; the story
+            # may already be live, so never post it again blind.
+            print(f"STORY_{platform.upper()}_SKIP previous attempt outcome "
+                  "unknown, verify live before any retry")
+            return
+        stamp[pending_key] = {"at": datetime.now(timezone.utc).isoformat()}
+        save_stamp()
+        code, out = run(cmd)
+        if code == 0:
+            stamp.pop(pending_key, None)
+            stamp[platform] = {"at": datetime.now(timezone.utc).isoformat(),
                                "result": out.strip()[-500:]}
-                save_stamp()
-                print("STORY_IG_OK")
-            else:
-                print(f"STORY_FAIL ig exit={code} {out.strip()[-400:]}")
+            save_stamp()
+            print(f"STORY_{platform.upper()}_OK")
+        elif code is None:
+            print(f"STORY_{platform.upper()}_UNKNOWN {out}; pending stamp "
+                  "kept, do not retry without a live check")
+        else:
+            stamp.pop(pending_key, None)
+            save_stamp()
+            print(f"STORY_FAIL {platform} exit={code} {out.strip()[-400:]}")
+
+    if args.ig:
+        share("ig", ["/opt/hatch/bin/instagram-cli", "post-story",
+                     "--account-id", IG_ACCOUNT_ID,
+                     "--file", str(story_img)])
 
     if args.fb:
-        if stamp.get("fb"):
-            print("STORY_FB_SKIP already shared")
-        else:
-            code, out = run(["/opt/hatch/bin/facebook-cli", "pages", "stories",
-                             "create", "--page-id", FB_PAGE_ID,
-                             "--file", str(story_img)])
-            if code == 0:
-                stamp["fb"] = {"at": datetime.now(timezone.utc).isoformat(),
-                               "result": out.strip()[-500:]}
-                save_stamp()
-                print("STORY_FB_OK")
-            else:
-                print(f"STORY_FAIL fb exit={code} {out.strip()[-400:]}")
+        share("fb", ["/opt/hatch/bin/facebook-cli", "pages", "stories",
+                     "create", "--page-id", FB_PAGE_ID,
+                     "--file", str(story_img)])
 
     return 0
 
