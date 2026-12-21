@@ -1,0 +1,29 @@
+{
+  "band": "RENDER - SERVER GRATIS 750 JAM SEBULAN",
+  "catch": "Jujur: server gratisnya tidur sesudah 15 menit tanpa trafik, dan bangunnya sekitar 1 menit, jadi bukan buat bot atau layanan yang harus responsif terus. File lokal yang berubah hilang tiap server tidur atau deploy ulang. Kalau 750 jam sebulan habis, semua web service gratis kamu ditangguhkan sampai bulan berikutnya. Database Postgres gratisnya 1 GB dan kedaluwarsa 30 hari sesudah dibuat, lalu dihapus sesudah masa tenggang 14 hari kalau tidak diupgrade. Render sendiri bilang instance gratis ini bukan buat production.",
+  "category": "Cloud / Developer / Hosting",
+  "fields": {
+    "deadline": "Tanpa tanggal akhir, jam reset tiap bulan",
+    "nilai": "750 jam server gratis per bulan",
+    "sumber": "render.com",
+    "untuk": "Developer dan proyek sampingan"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-21-render-server-gratis-750-jam-per-bulan",
+  "program": "Render Server Gratis 750 Jam per Bulan",
+  "shortlink": "https://s.peka.ai.id/0IeHkE",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Daftar Render, hubungkan repo Git kamu",
+    "Klik New, lalu pilih Web Service",
+    "Pilih compute plan yang Free",
+    "Deploy, langsung dapat URL HTTPS"
+  ],
+  "syarat": [
+    "750 jam instance gratis tiap bulan",
+    "Tanpa kartu kredit, deploy dari Git",
+    "Tidur sesudah 15 menit sepi, bangun 1 menit",
+    "Postgres gratis 1 GB, kedaluwarsa 30 hari"
+  ],
+  "theme": "tiket"
+}

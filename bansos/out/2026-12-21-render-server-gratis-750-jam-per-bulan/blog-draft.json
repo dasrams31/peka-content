@@ -1,0 +1,21 @@
+{
+  "slug": "render-server-gratis-750-jam-per-bulan",
+  "title": "Render Server Gratis 750 Jam per Bulan, Tanpa Kartu Kredit",
+  "date": "2026-12-21",
+  "datetime": "2026-12-21 20:00",
+  "excerpt": "Render kasih 750 jam instance gratis tiap bulan buat web service, tanpa kartu kredit, deploy dari Git langsung dapat URL HTTPS.",
+  "image": "render-server-gratis-750-jam-per-bulan.png",
+  "images": [
+    "render-server-gratis-750-jam-per-bulan.png",
+    "render-server-gratis-750-jam-per-bulan-2.png",
+    "render-server-gratis-750-jam-per-bulan-3.png"
+  ],
+  "tags": [
+    "Bansos",
+    "AI",
+    "Render",
+    "Developer"
+  ],
+  "links": {},
+  "body_html": "<p>Aplikasimu sudah jadi, tapi masih numpang laptop dan cuma bisa dibuka pas laptopmu nyala? Render punya paket gratis yang bisa jadi tempat deploy pertamamu. Ini platform cloud buat menjalankan web service langsung dari repo Git, dan paket gratisnya tidak minta kartu kredit.</p>\n<p>Angka di bawah ini tertulis di dokumentasi resmi Render. Kamu bisa deploy web service, database Postgres, dan Key Value secara gratis, plus situs statis yang juga gratis.</p>\n<p><strong>Yang kamu dapat (gratis, tiap bulan):</strong> 750 jam instance gratis per workspace per bulan kalender. Jamnya reset di awal bulan dan sisa jam tidak menumpuk ke bulan berikutnya. Web service gratisnya mendukung custom domain dan sertifikat TLS terkelola, dan workspace Hobby dapat dua custom domain tanpa biaya tambahan. Deploy-nya dari repo GitHub, GitLab, atau Bitbucket, sesudah itu kamu langsung dapat URL HTTPS yang bisa dibagikan.</p>\n<p><strong>Cara klaimnya:</strong> buka <a href=\"https://s.peka.ai.id/0IeHkE\">halaman resmi Render</a>, daftar akun Render, lalu di dashboard klik New dan pilih Web Service. Hubungkan repo Git kamu, dan saat memilih compute plan, pilih yang Free. Sesudah deploy selesai, servicemu jalan di instance gratis. Tidak ada kode promo yang perlu dimasukkan, paket gratisnya memang terbuka buat semua akun.</p>\n<p><strong>Yang wajib kamu tahu sebelum pakai:</strong> server gratisnya tidur sesudah 15 menit tanpa trafik masuk, dan bangun lagi saat ada request berikutnya, prosesnya sekitar 1 menit. Jadi ini bukan buat bot atau layanan yang harus responsif terus, dan pengunjung pertama sesudah sepi akan menunggu. File lokal yang berubah, misalnya gambar unggahan atau database SQLite lokal, hilang tiap server tidur, restart, atau deploy ulang, karena filesystem-nya sementara dan paket gratis tidak bisa pasang persistent disk.</p>\n<p>Kalau 750 jam sebulan habis, Render menangguhkan semua web service gratis di workspace kamu sampai awal bulan berikutnya. Satu server yang nyala terus sebulan penuh memakai sekitar 720 sampai 744 jam, jadi dua server yang tidak pernah tidur akan melewati jatahnya. Database Postgres gratisnya berkapasitas 1 GB dan kedaluwarsa 30 hari sesudah dibuat. Sesudah kedaluwarsa ada masa tenggang 14 hari buat upgrade, lewat dari itu databasenya dihapus beserta isinya. Jadi jangan simpan data penting satu-satunya di sana. Render sendiri bilang instance gratis ini bukan buat production, melainkan buat mencoba teknologi baru, proyek hobi, dan pratinjau.</p>\n<p>Server gratisnya mau dipakai buat apa dulu: API, bot, atau portofolio? Tulis di komentar, biar yang lain dapat ide juga.</p>\n<p>Arsip semua bansos yang pernah dibagikan Peka ada di bansos.peka.ai.id.</p>"
+}

@@ -1,0 +1,4 @@
+Bukan buat bot yang harus nyala terus: server gratis Render tidur kalau sepi 15 menit.
+Tapi 750 jam gratis tiap bulan, tanpa kartu kredit, deploy dari Git langsung dapat URL HTTPS. Langkah pertama: daftar, hubungkan repo, pilih plan Free.
+Linknya ada di slide terakhir.
+Server gratisnya mau dipakai buat apa: API, bot, atau portofolio? #AI
