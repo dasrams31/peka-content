@@ -1,0 +1,21 @@
+{
+  "slug": "sentry-gratis-5000-error-per-bulan",
+  "title": "Sentry Gratis 5.000 Error per Bulan buat Developer Solo",
+  "date": "2026-12-22",
+  "datetime": "2026-12-22 20:00",
+  "excerpt": "Paket Developer Sentry gratis kasih 5.000 error dan 5 juta spans tiap bulan buat developer solo, project tanpa batas.",
+  "image": "sentry-gratis-5000-error-per-bulan.png",
+  "images": [
+    "sentry-gratis-5000-error-per-bulan.png",
+    "sentry-gratis-5000-error-per-bulan-2.png",
+    "sentry-gratis-5000-error-per-bulan-3.png"
+  ],
+  "tags": [
+    "Bansos",
+    "AI",
+    "Sentry",
+    "Developer"
+  ],
+  "links": {},
+  "body_html": "<p>Bukan buat tim, dan ini batas yang paling menentukan. Paket gratis Sentry cuma buat 1 user. Tapi kalau kamu developer solo dengan proyek kecil, jatah gratisnya lumayan besar buat tahu error aplikasimu sebelum user yang komplain duluan.</p>\n<p>Angka di bawah ini tertulis di halaman harga resmi Sentry.</p>\n<p><strong>Yang kamu dapat (gratis, tiap bulan):</strong> 5.000 error dan 5 juta spans buat tracing, ditambah 50 session replay, 5 GB logs, 1 GB attachments, 1 uptime monitor, 1 cron monitor, dan 5 GB application metrics. Project yang bisa kamu pantau tanpa batas, ada alert lewat email, 10 dashboard custom, plus akses CLI dan MCP. Error monitoring dan tracing-nya termasuk di paket ini.</p>\n<p><strong>Cara klaimnya:</strong> buka <a href=\"https://s.peka.ai.id/t2vVH9\">halaman resmi Sentry</a>, daftar akun, lalu buat project dan pilih platform aplikasimu. Sentry akan kasih panduan pasang SDK sesuai platform itu. Sesudah terpasang dan error pertama terpicu, errornya muncul di dashboard lengkap dengan stack trace-nya. Akun baru mulai dengan trial 14 hari. Sesudah trial habis, akunmu turun sendiri ke paket Developer gratis dan tidak ditagih selama kamu tidak memilih paket berbayar. Tidak ada yang perlu dibatalkan.</p>\n<p><strong>Yang wajib kamu tahu sebelum pakai:</strong> paket gratisnya cuma 1 user. Kalau selama trial kamu mengundang teman setim, sesudah trial habis kamu harus upgrade buat tetap kerja bareng. Integrasi pihak ketiga juga tidak termasuk di paket gratis, begitu juga Seer, agen AI Sentry buat mencari penyebab error dan membuka pull request perbaikan. Seer cuma ada di paket berbayar.</p>\n<p>Kuotanya juga mentok. Sentry menulis paket Developer gratis tidak bisa menambah volume di atas jatahnya, jadi kalau 5.000 error sebulan habis, kamu menunggu bulan berikutnya atau upgrade. Paket Team mulai $29 per bulan dengan user tanpa batas dan jatah 50.000 error. Buat proyek sampingan dan aplikasi yang baru mulai dipakai orang, jatah gratisnya biasanya cukup. Buat aplikasi ramai dengan banyak error, kamu akan cepat mentok.</p>\n<p>Error aplikasimu selama ini ketahuan dari dashboard atau dari komplain user? Tulis di komentar, sekalian sebut stack aplikasimu.</p>\n<p>Arsip semua bansos yang pernah dibagikan Peka ada di bansos.peka.ai.id.</p>"
+}

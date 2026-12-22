@@ -1,0 +1,4 @@
+Bukan buat tim: Sentry gratis cuma 1 user, jadi ini buat developer solo.
+Tapi kuotanya lumayan: 5.000 error dan 5 juta spans tiap bulan, project tanpa batas. Langkah pertama: daftar, buat project aplikasimu.
+Linknya ada di slide terakhir.
+Error aplikasimu ketahuan dari dashboard atau komplain user? #AI

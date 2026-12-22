@@ -1,0 +1,29 @@
+{
+  "closing": [
+    "Error aplikasimu kepantau.",
+    "Gratis, tanpa nunggu user komplain."
+  ],
+  "closing_q": "Error aplikasimu ketahuan dari dashboard atau dari komplain user?",
+  "headline": [
+    "SENTRY",
+    "GRATIS 5.000 ERROR",
+    "PANTAU PER BULAN"
+  ],
+  "headline_hl": 1,
+  "nilai": "5.000 error + 5 juta spans gratis tiap bulan",
+  "program": "Sentry Gratis 5.000 Error per Bulan",
+  "shortlink": "https://s.peka.ai.id/t2vVH9",
+  "shortlink_label": "LINK KLAIM: ",
+  "steps": [
+    "Daftar Sentry, mulai trial gratisnya",
+    "Buat project, pilih platform aplikasimu",
+    "Pasang SDK Sentry sesuai panduannya",
+    "Picu error pertama, cek dashboard-nya"
+  ],
+  "syarat": [
+    "5.000 error + 5 juta spans tiap bulan",
+    "Cuma 1 user, bukan buat tim",
+    "Kuota habis tidak bisa nambah volume",
+    "Integrasi + Seer AI tidak termasuk"
+  ]
+}

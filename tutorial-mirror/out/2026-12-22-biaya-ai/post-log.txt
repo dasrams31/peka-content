@@ -1,0 +1,5 @@
+threads: PENDING (worker media error, complete from chat via post_tutorial.py)
+instagram: https://www.instagram.com/reel/DhPt-5NPSOX/
+facebook: HELD (worker restart x2 during create, verified not aired)
+shortlink: https://s.peka.ai.id/EM8osA
+blog: https://blog.peka.ai.id/p/biaya-ai-2026-harga-per-token-vs-per-tugas
