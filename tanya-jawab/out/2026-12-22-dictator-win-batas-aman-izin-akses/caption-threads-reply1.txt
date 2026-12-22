@@ -1,0 +1,1 @@
+Tambahan: mode native itu kendali penuh sebagai user Windows kamu, jadi jangan jadi titik mulai. Di Docker, workspace terpisah, jaringan bisa dimatikan, kunci model tidak masuk container. Sesudah tugas jalan, cek activity log dulu sebelum nambah aplikasi atau folder.

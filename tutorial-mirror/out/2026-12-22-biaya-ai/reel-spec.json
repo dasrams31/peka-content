@@ -1,0 +1,24 @@
+{
+ "band": "BIAYA AI 2026",
+ "date": "22 DESEMBER 2026",
+ "headline": [
+  "HARGA PER TOKEN",
+  "SAMA,",
+  "TAGIHAN BEDA 4X"
+ ],
+ "points": [
+  "Fable 5.2 dan GPT-6.3 Astra tarifnya sama persis 8/40 dolar, tapi biaya per tugasnya 32,63 lawan 8,06 dolar.",
+  "Tiga pengali tersembunyi: jumlah panggilan agent, konteks yang dikirim berulang, dan run gagal yang tetap ditagih.",
+  "GPT-6.2 Sol cuma 1,14 dolar per tugas. Flagship bisa tujuh kali lipat buat selisih kualitas yang tidak terasa."
+ ],
+ "question": "Kamu tim lihat harga per token, atau tim hitung per tugas?",
+ "source": "TUTORIAL PEKA",
+ "steps": [
+  "Catat tiap panggilan API: task_id, model, token input, cache, output, dan status berhasil atau gagal.",
+  "Hitung biaya per tugas selesai: total biaya semua panggilan dibagi tugas yang berhasil, bukan jumlah panggilan.",
+  "Routing tugas mudah ke model hemat, prompt caching buat konteks berulang, Batch API buat kerja malam hari."
+ ],
+ "sub": "Model termurah per token bisa jadi yang termahal per tugas selesai.",
+ "hero": "file:///home/hatch/workspace/blog/static/img/covers/biaya-ai-2026-harga-per-token-vs-per-tugas.jpg",
+ "shortlink": "https://s.peka.ai.id/EM8osA"
+}

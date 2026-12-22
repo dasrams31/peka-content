@@ -1,0 +1,1 @@
+Kemarin masnazeh nanya di Threads soal Dictator Win: batas aman izin aksesnya folder khusus aja atau 1 aplikasi dulu? Jawabannya dua-duanya, mulai dari mode Docker terisolasi, satu tugas kecil, folder salinan, Telegram Ask. Linknya ada di slide terakhir. Kamu tim folder khusus dulu, atau satu aplikasi dulu? #AI

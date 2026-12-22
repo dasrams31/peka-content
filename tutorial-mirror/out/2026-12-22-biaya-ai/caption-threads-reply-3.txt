@@ -1,0 +1,3 @@
+Rumusnya pendek: biaya per tugas selesai sama dengan total biaya semua panggilan dibagi jumlah tugas yang berhasil.
+
+Penyebutnya tugas berhasil, bukan jumlah panggilan. Retry dan run gagal masuk pembilang. Di blog ada contoh kode Python buat menghitung biaya per panggilan termasuk token cache, plus query SQL buat rekap seminggu.

@@ -1,0 +1,13 @@
+Kemarin ada yang nanya di Threads soal Dictator Win: izin aksesnya gimana, folder khusus aja atau 1 aplikasi dulu? Buat tugas kecil berulang memang kepakai, tapi batasnya harus jelas.
+
+Jawabannya dua-duanya, mulai dari yang paling sempit. Pilih mode Docker, bukan native yang kendalinya penuh sebagai user Windows kamu. Di Docker, workspace terpisah dan jaringan bisa dimatikan.
+
+Lalu kasih satu tugas kecil berulang di satu aplikasi, pakai folder khusus berisi file salinan. Lewat Telegram, atur aksinya ke Ask. Sesudah jalan, cek activity log, hasil bener baru tambah akses.
+
+Save dulu, biar gampang dicari lagi.
+
+Linknya ada di akhir video.
+
+Kamu tim folder khusus dulu, atau tim satu aplikasi dulu?
+Music: Monkeys Spinning Monkeys by Kevin MacLeod
+#AI #Hermes #Windows #AgentAI #InfoAI #BelajarAI

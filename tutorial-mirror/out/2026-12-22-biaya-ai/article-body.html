@@ -1,0 +1,83 @@
+<p>Dua model AI bisa punya harga per token yang persis sama, lalu tagihan akhirnya beda empat kali lipat. Bukan karangan. Data Artificial Analysis yang dikutip techbite.me pada 19 Desember 2026 menunjukkan Claude Fable 5.2 dan GPT-6.3 Astra sama sama dipatok 8 dolar per satu juta token input dan 40 dolar per satu juta token output, dengan skor Intelligence Index yang nyaris sama, 62 berbanding 61. Tapi biaya rata rata per tugas benchmark-nya 32,63 dolar untuk Fable dan 8,06 dolar untuk Astra. Selisihnya bukan di tarif. Selisihnya di berapa banyak token yang dimakan model buat menyelesaikan pekerjaan yang sama.</p>
+<p>Angka yang sama juga dibaca llmcostcheck.com pada 20 Desember 2026. Kesimpulannya sederhana tapi ngena: membandingkan model AI cuma dari harga per token sudah tidak cukup. Yang perlu dibandingkan adalah harga per tugas selesai, pada kualitas yang kamu butuhkan.</p>
+<h2>Kenapa harga per token itu menyesatkan</h2>
+<p>Harga per token cuma memberi tahu satu hal: berapa harga satu unit. Ia tidak memberi tahu berapa unit yang dimakan satu pekerjaan sampai beres. Buat chatbot sekali tanya jawab, bedanya kecil. Buat agent, bedanya bisa jadi seluruh tagihan kamu.</p>
+<p>Ada tiga pengali yang disembunyikan tabel harga. Pertama, jumlah panggilan per tugas. Agent itu merencanakan, memanggil tool, membaca hasil, lalu memanggil lagi. Analisis yang dirangkum dev.to pada 21 Desember 2026 mengutip data SWE-bench Verified di mana model yang berbeda memakai sekitar 15 sampai hampir 90 panggilan per tugas, dengan setup agent yang sama.</p>
+<p>Kedua, token per panggilan. Setiap panggilan mengirim ulang instruksi sistem, definisi tool, riwayat, dan konteks repo. Studi agentic coding di SWE-bench Verified yang dirangkum artikel yang sama menemukan rata rata 4,17 juta token per tugas, biaya rata rata 1,857 dolar, dan rasio input berbanding output sekitar 154 berbanding 1. Konteks yang dikirim berulang jauh lebih menentukan tagihan daripada jawaban akhirnya.</p>
+<p>Ketiga, kegagalan. Tugas yang gagal tetap ditagih penuh, dan biasanya lebih mahal karena agent berputar lebih lama. Masih dari rangkuman dev.to, run yang berhasil punya median 1,21 dolar dalam 12 langkah, run yang gagal rata rata 2,52 dolar dalam 21 langkah. Model murah yang sering gagal bisa kalah dari model mahal yang sekali jalan langsung beres.</p>
+<h2>Data Desember 2026: tarif sama, tagihan beda</h2>
+<p>Tabel ini memakai data Artificial Analysis yang dikutip techbite.me pada 19 Desember 2026 dan llmcostcheck.com pada 20 Desember 2026. Harga adalah tarif daftar per satu juta token, biaya per tugas adalah rata rata di benchmark Artificial Analysis pada setting effort tertinggi.</p>
+<table>
+<thead>
+<tr><th>Model</th><th>Input / output per 1 juta token</th><th>Skor</th><th>Biaya per tugas</th></tr>
+</thead>
+<tbody>
+<tr><td>Claude Fable 5.2</td><td>8 / 40 dolar</td><td>62</td><td>32,63 dolar</td></tr>
+<tr><td>GPT-6.3 Astra</td><td>8 / 40 dolar</td><td>61</td><td>8,06 dolar</td></tr>
+<tr><td>Gemini 4 Neon</td><td>3 / 15 dolar</td><td>59</td><td>7,52 dolar</td></tr>
+<tr><td>Claude Opus 5.5</td><td>4 / 20 dolar</td><td>55</td><td>12,22 dolar</td></tr>
+<tr><td>GPT-6.2 Sol</td><td>2 / 10 dolar</td><td>54</td><td>1,14 dolar</td></tr>
+<tr><td>Grok 4.7</td><td>2 / 6 dolar</td><td>34</td><td>14,89 dolar</td></tr>
+</tbody>
+</table>
+<p>Polanya melawan intuisi. Opus 5.5 tarifnya setengah Astra, tapi biaya per tugasnya sekitar 50 persen lebih tinggi dengan skor yang lebih rendah. Grok 4.7 kelihatan murah, tapi per tugas 14,89 dolar dengan skor 34. Sebaliknya Sol kelas menengah cuma 1,14 dolar per tugas buat skor 54. Kalau kualitas kelas Sol sudah cukup, memakai flagship berarti membayar tujuh kali lipat buat selisih yang mungkin tidak terasa.</p>
+<p>Catatan jujurnya: ini tugas benchmark mereka pada setting effort tertinggi, bukan tugas kamu. Perlakukan sebagai bukti pola saja: peringkat harga per token dan peringkat biaya per tugas sering tidak sama.</p>
+<p>Tarif daftar pun bergerak. Perbandingan llmcostlab.com yang diperbarui 21 Desember 2026 mencatat OpenAI dan Anthropic mematok tier atas, menengah, dan hemat hampir identik, yaitu 8/40, 2/10, dan 0,10/0,50 dolar, sementara Google menekan lewat Gemini 4 Carbon di 4/20 dolar. Tapi Carbon baru naik dua kali lipat dari 2/10 dolar pada 1 Desember 2026, dan promo Gemini 3.8 Flash 0,75/3,75 dolar berakhir 31 Desember lalu naik jadi 1,50/7,50 dolar mulai 1 Januari 2027. Anggaran dari screenshot harga bulan lalu bisa basi sebelum kuartal berganti.</p>
+<h2>Rumus yang benar: biaya per tugas berhasil</h2>
+<p>Rumusnya pendek:</p>
+<pre><code>biaya per tugas selesai = total biaya semua panggilan / jumlah tugas yang berhasil</code></pre>
+<p>Penyebutnya tugas yang berhasil, bukan total tugas atau total panggilan. Semua retry dan run gagal masuk ke pembilang. Dengan rumus ini, model mahal yang jarang gagal bisa menang secara sah, dan model murah yang boros akan ketahuan.</p>
+<p>Buat menghitungnya di aplikasi sendiri, kamu butuh dua hal: tabel harga per model, dan log pemakaian per panggilan yang terikat ke satu task_id. Contoh Python ini menghitung biaya satu panggilan, termasuk token cache yang tarifnya beda:</p>
+<pre><code>from dataclasses import dataclass
+
+# Tarif USD per 1 juta token, contoh dari tabel harga Desember 2026.
+PRICES = {
+    "gpt-6.2-sol": {"input": 2.00, "cached": 0.10, "output": 10.00},
+    "claude-opus-5-5": {"input": 4.00, "cached": 0.20, "output": 20.00},
+    "gemini-4-neon": {"input": 3.00, "cached": 0.15, "output": 15.00},
+}
+
+@dataclass
+class Usage:
+    model: str
+    input_tokens: int       # token input yang tidak kena cache
+    cached_tokens: int      # token input yang dibaca dari cache
+    output_tokens: int      # termasuk token reasoning bila ditagih sebagai output
+
+def call_cost(usage: Usage) -&gt; float:
+    price = PRICES[usage.model]
+    total = (
+        usage.input_tokens * price["input"]
+        + usage.cached_tokens * price["cached"]
+        + usage.output_tokens * price["output"]
+    )
+    return total / 1_000_000
+
+def cost_per_solved_task(calls: list[Usage], solved: int) -&gt; float:
+    if solved == 0:
+        return float("inf")  # tidak ada yang selesai, biaya per hasil tidak terdefinisi
+    return sum(call_cost(c) for c in calls) / solved</code></pre>
+<p>Lalu simpan setiap panggilan ke database dengan kolom task_id, model, ketiga jenis token, biaya hasil hitungan, dan status akhir tugasnya. Sesudah seminggu, satu query SQL sudah cukup buat melihat model mana yang benar benar murah di beban kerja kamu:</p>
+<pre><code>SELECT
+    model,
+    COUNT(DISTINCT task_id) AS total_tugas,
+    SUM(CASE WHEN status = 'solved' THEN 1 ELSE 0 END) AS tugas_berhasil,
+    SUM(cost_usd) AS total_biaya,
+    SUM(cost_usd) / NULLIF(
+        SUM(CASE WHEN status = 'solved' THEN 1 ELSE 0 END), 0
+    ) AS biaya_per_tugas_selesai
+FROM ai_calls
+WHERE created_at &gt;= CURRENT_DATE - INTERVAL '7 days'
+GROUP BY model
+ORDER BY biaya_per_tugas_selesai;</code></pre>
+<p>Satu detail yang sering kelewat: setiap panggilan dalam satu tugas harus membawa status akhir yang sama. Kalau status cuma dicatat di panggilan terakhir, hitungan tugas berhasil jadi lebih sedikit dari sebenarnya.</p>
+<h2>Langkah praktis minggu ini</h2>
+<p>Pertama, ambil 20 sampai 50 tugas nyata dari produk kamu, jalankan di dua atau tiga model kandidat dengan prompt dan tool yang sama, lalu hitung biaya per tugas selesai. Eksperimen satu sore ini mengalahkan seminggu membaca tabel tarif.</p>
+<p>Kedua, routing berdasarkan kesulitan. Klasifikasi dan ekstraksi hampir tidak pernah butuh flagship. Pakai model hemat kelas 0,10/0,50 dolar, dan naik ke flagship cuma saat tugasnya berat atau model kecil gagal.</p>
+<p>Ketiga, manfaatkan dua diskon struktural. Prompt caching memotong tarif input berulang sampai 90 hingga 95 persen, jadi taruh bagian prompt yang stabil di depan. Batch API memberi diskon sekitar 50 persen di OpenAI, Anthropic, dan Google buat pekerjaan asinkron seperti audit massal dan evaluasi malam hari.</p>
+<p>Keempat, beri batas keras per tugas. Tetapkan anggaran maksimum per task_id dan hentikan agent saat tercapai. Tanpa batas ini, satu tugas yang berputar bisa memakan biaya puluhan tugas normal.</p>
+<p>Kelima, simpan tabel harga sebagai konfigurasi, bukan angka tertanam di kode. Tarif bisa berubah di tengah jalan, dan perubahan itu harus cukup diubah di satu tempat.</p>
+<h2>Kesalahan umum pemula</h2>
+<p>Kesalahan pertama adalah membandingkan model cuma dari harga output, padahal di beban agent rasio input berbanding output bisa ratusan berbanding satu. Kesalahan kedua adalah menghitung biaya per panggilan lalu merasa hemat, padahal agent murah yang butuh 90 panggilan kalah dari agent mahal yang selesai dalam 15 panggilan. Kesalahan ketiga adalah membuang run gagal dari perhitungan, seolah retry itu gratis. Kesalahan keempat adalah memakai effort atau mode reasoning tertinggi buat semua tugas, termasuk tugas sepele yang tidak butuh berpikir panjang. Kesalahan kelima adalah mengunci anggaran tahunan dari tarif promo, lalu kaget saat promo berakhir dan tarif naik dua kali lipat, seperti yang terjadi pada lini Gemini bulan ini.</p>
+<h2>Penutup</h2>
+<p>Harga per token adalah harga bahan. Biaya per tugas selesai adalah harga makanan yang jadi. Selama ini kita menyusun anggaran dari daftar harga bahan, lalu heran kenapa tagihan restorannya mengejutkan. Data Desember 2026 membuat polanya sulit dibantah: tarif yang sama bisa menghasilkan tagihan empat kali lipat, dan model yang kelihatan murah bisa jadi yang termahal per hasil. Mulai minggu ini, ukur yang benar. Catat biaya per tugas yang berhasil di aplikasi kamu sendiri, routing tugas mudah ke model hemat, dan biarkan angka itu, bukan tabel harga provider, yang memutuskan model mana yang kamu pakai.</p>

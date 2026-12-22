@@ -1,0 +1,1016 @@
+{
+  "edition": 6,
+  "kicker": "TANYA JAWAB NYATA",
+  "music_lane": "light",
+  "question_source": {
+    "asked_by": "masnazeh",
+    "asked_on": "2026-12-20",
+    "comment_url": "https://www.threads.net/t/DhJ5Sp9iR11",
+    "platform": "Threads",
+    "post_url": "https://www.threads.com/@peka.ai.id/post/DhImi24k1uL",
+    "question_text": "ini menarik sih, tapi gw masih mikir izin aksesnya. buat tugas kecil berulang kepakai banget. menurut mimin batas amannya gimana, folder khusus aja atau 1 aplikasi dulu?"
+  },
+  "rate": "+15%",
+  "scenes": [
+    {
+      "badge": "TANYA JAWAB #06",
+      "headline": [
+        "FOLDER KHUSUS,",
+        "ATAU 1 APLIKASI?"
+      ],
+      "kind": "hook",
+      "narration": "Kemarin ada yang nanya di Threads soal Dictator Win. Izin aksesnya gimana, folder khusus aja atau satu aplikasi dulu? Jawaban singkatnya, dua-duanya, tapi di mode paling sempit.",
+      "sub": "Pertanyaan nyata dari masnazeh di Threads."
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Mode Docker terisolasi,",
+        "workspace terpisah,",
+        "jaringan bisa dimatikan"
+      ],
+      "narration": "Pertama, pilih mode Docker. Mode native memberi akses penuh ke terminal, file, dan aplikasi Windows kamu. Mode Docker ruang kerjanya terpisah, dan jaringannya bisa dimatikan.",
+      "stat": "DOCKER DULU",
+      "stat_label": "Bukan native full control"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Satu tugas kecil berulang,",
+        "folder khusus isi salinan,",
+        "Telegram pakai Ask"
+      ],
+      "narration": "Kedua, mulai dari satu tugas kecil yang berulang, di satu aplikasi saja. Pakai folder khusus berisi file salinan. Di Telegram, pilih aturan Ask supaya tindakan berisiko minta izin dulu.",
+      "stat": "1 TUGAS KECIL",
+      "stat_label": "Satu aplikasi, satu folder"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Lihat activity log,",
+        "hasil bener baru tambah,",
+        "mentok tetap di Docker"
+      ],
+      "narration": "Ketiga, cek activity log sesudah tugas jalan. Hasilnya bener, baru tambah aplikasi atau folder. Kalau masih mentok, coba tetap di Docker, turunkan tugasnya jadi cuma membaca file dulu.",
+      "stat": "CEK LOG",
+      "stat_label": "Naiknya bertahap aja"
+    },
+    {
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "headline": [
+        "Kamu tim folder",
+        "khusus dulu, atau",
+        "satu aplikasi dulu?"
+      ],
+      "kind": "close",
+      "narration": "Jadi batas amannya Docker, satu aplikasi, satu folder salinan. Kamu tim folder khusus dulu, atau tim satu aplikasi dulu?",
+      "shortlink": "s.peka.ai.id/optMp4"
+    }
+  ],
+  "slug": "dictator-win-batas-aman-izin-akses",
+  "theme": {
+    "accent": "#FF4D4D",
+    "accent2": "#FF8A5C",
+    "bar_other": "#6E6E7E",
+    "bar_track": "#23232F",
+    "bg": "#0A0A10",
+    "bg2": "#101019",
+    "card": "#14141D",
+    "card_border": "#2C2C3A",
+    "chip_bg": "#FF4D4D",
+    "chip_text": "#FFFFFF",
+    "description": "Closest to the reference reels: black textured grid, strong red accent, GitHub-style mockups.",
+    "dim": "#9C9CA8",
+    "glow": "rgba(229,72,77,0.30)",
+    "glow2": "rgba(255,138,92,0.14)",
+    "grid": "rgba(255,255,255,0.055)",
+    "label": "Dark Grid",
+    "mascot": "bottom-right",
+    "mono": "#FF8A5C",
+    "progress": "#FF4D4D",
+    "text": "#F5F5F0"
+  },
+  "title": "Tanya Jawab #06: Dictator Win, Batas Aman Izin Aksesnya Folder Khusus atau 1 Aplikasi Dulu?",
+  "theme_name": "dark-grid",
+  "words": [
+    {
+      "text": "Kemarin",
+      "start": 0.09675,
+      "end": 0.433708,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "ada",
+      "start": 0.433708,
+      "end": 0.585874,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "yang",
+      "start": 0.585875,
+      "end": 0.694583,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "nanya",
+      "start": 0.694583,
+      "end": 0.901083,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "di",
+      "start": 0.901083,
+      "end": 0.977166,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Threads",
+      "start": 0.977166,
+      "end": 1.270624,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "soal",
+      "start": 1.270666,
+      "end": 1.477166,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Dictator",
+      "start": 1.477166,
+      "end": 1.890207,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Win.",
+      "start": 1.890208,
+      "end": 2.248916,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Izin",
+      "start": 2.97825,
+      "end": 3.22825,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "aksesnya",
+      "start": 3.22825,
+      "end": 3.586958,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "gimana,",
+      "start": 3.586958,
+      "end": 4.108708,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "folder",
+      "start": 4.347833,
+      "end": 4.630416,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "khusus",
+      "start": 4.630416,
+      "end": 4.891291,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "aja",
+      "start": 4.891291,
+      "end": 5.173916,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "atau",
+      "start": 5.173916,
+      "end": 5.326082,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "satu",
+      "start": 5.326083,
+      "end": 5.521749,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "aplikasi",
+      "start": 5.52175,
+      "end": 5.869583,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "dulu?",
+      "start": 5.869583,
+      "end": 6.260874,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Jawaban",
+      "start": 6.992375,
+      "end": 7.416291,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "singkatnya,",
+      "start": 7.416291,
+      "end": 8.046707,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "dua-duanya,",
+      "start": 8.275,
+      "end": 8.992375,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "tapi",
+      "start": 9.220666,
+      "end": 9.470666,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "di",
+      "start": 9.470666,
+      "end": 9.546749,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "mode",
+      "start": 9.54675,
+      "end": 9.742375,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "paling",
+      "start": 9.742375,
+      "end": 9.916291,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "sempit.",
+      "start": 9.916291,
+      "end": 10.394541,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "Pertama,",
+      "start": 11.53275,
+      "end": 12.152333,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "pilih",
+      "start": 12.391416,
+      "end": 12.663166,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "mode",
+      "start": 12.663166,
+      "end": 12.847957,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Docker.",
+      "start": 12.847958,
+      "end": 13.326208,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Mode",
+      "start": 14.055583,
+      "end": 14.251208,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "native",
+      "start": 14.251208,
+      "end": 14.631624,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "memberi",
+      "start": 14.631666,
+      "end": 14.816416,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "akses",
+      "start": 14.816416,
+      "end": 15.099041,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "penuh",
+      "start": 15.099041,
+      "end": 15.294706999999999,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "ke",
+      "start": 15.294708,
+      "end": 15.349041,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "terminal,",
+      "start": 15.349041,
+      "end": 15.870791,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "file,",
+      "start": 16.099041,
+      "end": 16.620791,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "dan",
+      "start": 16.816416,
+      "end": 17.022956999999998,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "aplikasi",
+      "start": 17.022958,
+      "end": 17.446874,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Windows",
+      "start": 17.446875,
+      "end": 17.762083,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "kamu.",
+      "start": 17.762083,
+      "end": 18.175124,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Mode",
+      "start": 18.91425,
+      "end": 19.153375,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "Docker",
+      "start": 19.153375,
+      "end": 19.425125,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "ruang",
+      "start": 19.425125,
+      "end": 19.588166,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "kerjanya",
+      "start": 19.588166,
+      "end": 19.914248999999998,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "terpisah,",
+      "start": 19.91425,
+      "end": 20.468583000000002,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "dan",
+      "start": 20.70775,
+      "end": 20.892541,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "jaringannya",
+      "start": 20.892541,
+      "end": 21.305582,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "bisa",
+      "start": 21.305583,
+      "end": 21.501208,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "dimatikan.",
+      "start": 21.501208,
+      "end": 22.077291000000002,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "Kedua,",
+      "start": 23.216333,
+      "end": 23.716333,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "mulai",
+      "start": 23.966333,
+      "end": 24.216333,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "dari",
+      "start": 24.216333,
+      "end": 24.368499,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "satu",
+      "start": 24.368540999999997,
+      "end": 24.564166,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "tugas",
+      "start": 24.564166,
+      "end": 24.792416,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "kecil",
+      "start": 24.792416,
+      "end": 25.031540999999997,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "yang",
+      "start": 25.031582999999998,
+      "end": 25.151124,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "berulang,",
+      "start": 25.151124999999997,
+      "end": 25.596791,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "di",
+      "start": 25.814166,
+      "end": 25.933749,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "satu",
+      "start": 25.93375,
+      "end": 26.194625,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "aplikasi",
+      "start": 26.194625,
+      "end": 26.596791,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "saja.",
+      "start": 26.596791,
+      "end": 27.085915999999997,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "Pakai",
+      "start": 27.810916,
+      "end": 28.082665999999996,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "folder",
+      "start": 28.082665999999996,
+      "end": 28.354374,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "khusus",
+      "start": 28.354374999999997,
+      "end": 28.669583,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "berisi",
+      "start": 28.669624999999996,
+      "end": 28.941333,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "file",
+      "start": 28.941333,
+      "end": 29.147873999999998,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "salinan.",
+      "start": 29.147875,
+      "end": 29.691333,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "Di",
+      "start": 30.419624999999996,
+      "end": 30.571790999999997,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "Telegram,",
+      "start": 30.571790999999997,
+      "end": 31.126123999999997,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "pilih",
+      "start": 31.397875,
+      "end": 31.593541,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "aturan",
+      "start": 31.593541,
+      "end": 31.865249,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "Ask",
+      "start": 31.865249999999996,
+      "end": 32.039165999999994,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "supaya",
+      "start": 32.039165999999994,
+      "end": 32.376124,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "tindakan",
+      "start": 32.376125,
+      "end": 32.745708,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "berisiko",
+      "start": 32.745708,
+      "end": 33.082665999999996,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "minta",
+      "start": 33.082665999999996,
+      "end": 33.267416,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "izin",
+      "start": 33.267416,
+      "end": 33.506541,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "dulu.",
+      "start": 33.506583,
+      "end": 33.876166,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "Ketiga,",
+      "start": 35.004749999999994,
+      "end": 35.56995799999999,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "cek",
+      "start": 35.81995799999999,
+      "end": 35.99387399999999,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "activity",
+      "start": 35.993874999999996,
+      "end": 36.396041,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "log",
+      "start": 36.396041,
+      "end": 36.59170699999999,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "sesudah",
+      "start": 36.591708,
+      "end": 36.906915999999995,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "tugas",
+      "start": 36.906915999999995,
+      "end": 37.17866599999999,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "jalan.",
+      "start": 37.17866599999999,
+      "end": 37.646041,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "Hasilnya",
+      "start": 38.367791,
+      "end": 38.780832,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "bener,",
+      "start": 38.780832999999994,
+      "end": 39.182998999999995,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "baru",
+      "start": 39.411249999999995,
+      "end": 39.617791,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "tambah",
+      "start": 39.617791,
+      "end": 39.84604099999999,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "aplikasi",
+      "start": 39.84604099999999,
+      "end": 40.280832,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "atau",
+      "start": 40.280832999999994,
+      "end": 40.443873999999994,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "folder.",
+      "start": 40.44387499999999,
+      "end": 40.911249999999995,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "Kalau",
+      "start": 41.639540999999994,
+      "end": 41.835165999999994,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "masih",
+      "start": 41.835165999999994,
+      "end": 42.030832,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "mentok,",
+      "start": 42.030832999999994,
+      "end": 42.487373999999996,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "coba",
+      "start": 42.70475,
+      "end": 42.93299999999999,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "tetap",
+      "start": 42.93299999999999,
+      "end": 43.128665999999996,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "di",
+      "start": 43.128665999999996,
+      "end": 43.20474899999999,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "Docker,",
+      "start": 43.20474999999999,
+      "end": 43.628665999999996,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "turunkan",
+      "start": 43.835165999999994,
+      "end": 44.172124,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "tugasnya",
+      "start": 44.172124999999994,
+      "end": 44.55254099999999,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "jadi",
+      "start": 44.552583,
+      "end": 44.74820799999999,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "cuma",
+      "start": 44.74820799999999,
+      "end": 44.932998999999995,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "membaca",
+      "start": 44.93299999999999,
+      "end": 45.226457999999994,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "file",
+      "start": 45.226457999999994,
+      "end": 45.411249,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "dulu.",
+      "start": 45.411249999999995,
+      "end": 45.79166599999999,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "Jadi",
+      "start": 46.92074999999999,
+      "end": 47.22508299999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "batas",
+      "start": 47.22508299999999,
+      "end": 47.46420799999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "amannya",
+      "start": 47.46420799999999,
+      "end": 47.75766599999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "Docker,",
+      "start": 47.757707999999994,
+      "end": 48.18162399999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "satu",
+      "start": 48.40987499999999,
+      "end": 48.69245799999999,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "aplikasi,",
+      "start": 48.69245799999999,
+      "end": 49.355498999999995,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "satu",
+      "start": 49.57291599999999,
+      "end": 49.86637399999999,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "folder",
+      "start": 49.86637499999999,
+      "end": 50.13812499999999,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "salinan.",
+      "start": 50.13812499999999,
+      "end": 50.69245799999999,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "Kamu",
+      "start": 51.41420799999999,
+      "end": 51.65333299999999,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "tim",
+      "start": 51.65333299999999,
+      "end": 51.81637399999999,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "folder",
+      "start": 51.816374999999994,
+      "end": 52.066374999999994,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "khusus",
+      "start": 52.066374999999994,
+      "end": 52.359832999999995,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "dulu,",
+      "start": 52.35987499999999,
+      "end": 52.75116599999999,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "atau",
+      "start": 53.00116599999999,
+      "end": 53.25116599999999,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "tim",
+      "start": 53.25116599999999,
+      "end": 53.39245699999999,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "satu",
+      "start": 53.39245799999999,
+      "end": 53.609832999999995,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "aplikasi",
+      "start": 53.60987499999999,
+      "end": 53.96858299999999,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "dulu?",
+      "start": 53.96858299999999,
+      "end": 54.35987399999999,
+      "scene": 4,
+      "line": 21
+    }
+  ],
+  "scene_spans": [
+    {
+      "start": 0.0,
+      "end": 11.136
+    },
+    {
+      "start": 11.133,
+      "end": 22.812
+    },
+    {
+      "start": 22.816,
+      "end": 34.608
+    },
+    {
+      "start": 34.605,
+      "end": 46.524
+    },
+    {
+      "start": 46.521,
+      "end": 55.104
+    }
+  ],
+  "total": 55.904
+}

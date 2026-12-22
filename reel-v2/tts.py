@@ -156,21 +156,34 @@ def words_per_line(words, max_words=7):
 
 async def synth_segment(text, rate):
     """Synthesize one segment. Returns (mp3_bytes, words) where words
-    carry start/end in seconds relative to the segment start."""
-    comm = edge_tts.Communicate(text, VOICE, rate=rate,
-                                boundary="WordBoundary")
-    audio = bytearray()
-    words = []
-    async for chunk in comm.stream():
-        if chunk["type"] == "audio":
-            audio.extend(chunk["data"])
-        elif chunk["type"] == "WordBoundary":
-            words.append({
-                "text": chunk["text"],
-                "start": chunk["offset"] / 1e7,
-                "end": (chunk["offset"] + chunk["duration"]) / 1e7,
-            })
-    return bytes(audio), words
+    carry start/end in seconds relative to the segment start.
+
+    Edge TTS intermittently returns NoAudioReceived for valid text
+    (observed 2026-12-22, roughly half of calls), so retry the same
+    segment with backoff instead of failing the whole build."""
+    last_exc = None
+    for attempt in range(8):
+        try:
+            comm = edge_tts.Communicate(text, VOICE, rate=rate,
+                                        boundary="WordBoundary")
+            audio = bytearray()
+            words = []
+            async for chunk in comm.stream():
+                if chunk["type"] == "audio":
+                    audio.extend(chunk["data"])
+                elif chunk["type"] == "WordBoundary":
+                    words.append({
+                        "text": chunk["text"],
+                        "start": chunk["offset"] / 1e7,
+                        "end": (chunk["offset"] + chunk["duration"]) / 1e7,
+                    })
+            if audio and words:
+                return bytes(audio), words
+            last_exc = RuntimeError("empty audio or word boundaries")
+        except Exception as exc:  # NoAudioReceived and transient network
+            last_exc = exc
+        await asyncio.sleep(6 + attempt * 6)
+    raise RuntimeError(f"TTS failed after retries: {last_exc}")
 
 
 def probe_duration(path):

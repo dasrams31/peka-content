@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Kemarin ada yang nanya di Threads soal Dictator Win. Izin aksesnya gimana, folder khusus aja atau satu aplikasi dulu? Jawaban singkatnya, dua-duanya, tapi di mode paling sempit.
+
+[scene 1 - beat]
+Pertama, pilih mode Docker. Mode native memberi akses penuh ke terminal, file, dan aplikasi Windows kamu. Mode Docker ruang kerjanya terpisah, dan jaringannya bisa dimatikan.
+
+[scene 2 - beat]
+Kedua, mulai dari satu tugas kecil yang berulang, di satu aplikasi saja. Pakai folder khusus berisi file salinan. Di Telegram, pilih aturan Ask supaya tindakan berisiko minta izin dulu.
+
+[scene 3 - beat]
+Ketiga, cek activity log sesudah tugas jalan. Hasilnya bener, baru tambah aplikasi atau folder. Kalau masih mentok, coba tetap di Docker, turunkan tugasnya jadi cuma membaca file dulu.
+
+[scene 4 - close]
+Jadi batas amannya Docker, satu aplikasi, satu folder salinan. Kamu tim folder khusus dulu, atau tim satu aplikasi dulu?
+

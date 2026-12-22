@@ -1,0 +1,9 @@
+Tarif token sama, tagihan beda 4x lipat.
+
+Claude Fable 5.2 dan GPT-6.3 Astra sama sama 8/40 dolar per satu juta token, skornya 62 lawan 61. Tapi biaya per tugasnya 32,63 lawan 8,06 dolar. Yang bikin beda bukan tarif, tapi berapa token yang dimakan sampai pekerjaan beres.
+
+Langkah pertama: catat tiap panggilan dengan task_id, bagi total biaya dengan tugas yang berhasil.
+
+Versi lengkap di blog Peka, linknya ada di slide terakhir.
+
+Kamu tim lihat harga per token, atau tim hitung per tugas? #AI

@@ -1,0 +1,3 @@
+Tiga pengali yang disembunyikan tabel harga: jumlah panggilan agent per tugas (15 sampai hampir 90 di SWE-bench Verified), konteks yang dikirim berulang (rata rata 4,17 juta token per tugas, rasio input output 154 banding 1), dan run gagal yang tetap ditagih penuh.
+
+Model murah yang sering gagal bisa kalah dari model mahal yang sekali jalan beres.
