@@ -1,0 +1,2 @@
+Jujur saja, tidak semua dimenangkan Opus 5.6. AutomationBench 1.5: Opus 63.0%, kalah dari Gemini 4 Neon 71.0%.
+Safeguard-nya ketat, Anthropic akui kerja sah bisa ikut terblokir. Request biologi dialihkan ke Opus 5, kripto dan matematika ke 5.5.

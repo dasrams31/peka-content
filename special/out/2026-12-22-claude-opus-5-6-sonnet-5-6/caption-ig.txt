@@ -1,0 +1,17 @@
+Limit Claude naik 2x, tapi cuma sampe 3 Jan.
+
+Anthropic merilis Claude Opus 5.6 dan Sonnet 5.6 21 Des 2026, flagship terbaru mereka. Opus ada di semua platform berbayar, Sonnet jadi default baru plan Free.
+
+Di AA Index Opus 5.6 skor 65, nomor satu kata Artificial Analysis. Mode xhigh skor 62, sama Fable 5.2, tapi biaya per tugasnya $3.35 lawan $32.63. Di FrontierCode dia tertinggi, 57.6%.
+
+Tapi jujur saja, tidak semua dia menangkan. AutomationBench 1.5 Opus 63.0%, kalah dari Gemini 4 Neon 71.0%. Safeguard-nya ketat, kerja sah bisa ikut terblokir.
+
+Harga token tidak naik: Opus $4 masuk dan $20 keluar per 1 jt token, Sonnet $2 dan $10.
+
+Linknya ada di slide terakhir.
+
+Buat kerja berat, kamu tim Opus berbayar atau Sonnet gratisan dulu?
+
+Follow @peka.ai.id dan save postingan ini kalau bermanfaat.
+
+#Claude #Anthropic #AIBenchmark #Opus #PekaAI

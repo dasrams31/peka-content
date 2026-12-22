@@ -1,0 +1,9 @@
+Limit Claude naik 2x, tapi cuma sampe 3 Jan.
+
+Anthropic merilis Claude Opus 5.6 dan Sonnet 5.6 21 Des 2026. Opus skor 65 di AA Index, nomor satu, harga tokennya tidak naik.
+
+Sonnet 5.6 setengah harga Opus dan jadi default plan Free. Linknya ada di slide terakhir.
+
+Buat kerja berat, kamu tim Opus berbayar atau Sonnet gratisan dulu?
+
+#AI

@@ -1,0 +1,17 @@
+Limit Claude naik 2x, tapi cuma sampe 3 Jan.
+
+Claude Opus 5.6 dan Sonnet 5.6 rilis 21 Des 2026. Opus skor 65 di AA Index, nomor satu, tapi harga tokennya tidak naik.
+
+Di FrontierCode dia tertinggi, 57.6%. Tapi AutomationBench dia kalah, 63.0% lawan Neon 71.0%, dan safeguard-nya ketat.
+
+Opus $4 masuk, $20 keluar per 1 jt token. Sonnet setengahnya dan jadi default plan Free.
+
+Linknya ada di akhir video.
+
+Buat kerja berat, kamu tim Opus berbayar atau Sonnet gratisan dulu?
+
+Follow @peka.ai.id dan save video ini kalau bermanfaat.
+
+Music: Aitech by Kevin MacLeod
+
+#Claude #Anthropic #AIBenchmark #Opus #PekaAI

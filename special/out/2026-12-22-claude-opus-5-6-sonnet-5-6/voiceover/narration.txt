@@ -1,0 +1,18 @@
+[scene 0 - hook]
+Anthropic baru aja rilis Opus 5.6 sama Sonnet 5.6 tanggal 21 Desember kemarin. Limit plan berbayar naik sampe dua kali, tapi cuma sampe 3 Januari.
+
+[scene 1 - beat]
+Di indeks Artificial Analysis, Opus 5.6 cetak 65, nomor satu. Mode xhigh skor 62, sama Fable 5.2, biayanya cuma 3,35 dolar per tugas.
+
+[scene 2 - beat]
+Di FrontierCode, Opus 57,6 persen, Sonnet 52,1, Neon 46,2. Di Terminal Bench 4.1, Opus 73 persen, juga paling tinggi.
+
+[scene 3 - beat]
+Tapi jujur aja, AutomationBench dia kalah, 63 lawan Neon 71 persen. Safeguard-nya ketat, Anthropic akui kerja sah bisa ikut terblokir.
+
+[scene 4 - beat]
+Harga Opus tetap 4 dolar masuk, 20 keluar per sejuta token. Sonnet setengahnya, 2 lawan 10, sekarang jadi default plan Free.
+
+[scene 5 - close]
+Buat kerja berat, lo tim Opus berbayar atau Sonnet gratisan dulu aja? Follow Peka AI kalau kontennya kepakai.
+

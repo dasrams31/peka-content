@@ -1,0 +1,13 @@
+Limit Claude naik 2x, tapi cuma sampe 3 Jan, ini Opus 5.6.
+
+Skor 65 di AA Index, nomor satu, harga token tidak naik. Di FrontierCode dia tertinggi, 57.6%.
+
+Tapi jujur saja, AutomationBench dia kalah 63.0% lawan Neon 71.0%, safeguard-nya ketat.
+
+Sonnet 5.6 setengah harga Opus dan jadi default plan Free.
+
+Linknya ada di slide terakhir.
+
+Kamu tim Opus berbayar atau Sonnet gratisan dulu?
+
+#AI #Claude #Anthropic #Opus #PekaAI

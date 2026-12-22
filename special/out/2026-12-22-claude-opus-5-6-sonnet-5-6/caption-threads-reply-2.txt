@@ -1,0 +1,2 @@
+Di mana Opus 5.6 memimpin, tabel Anthropic: FrontierCode 2.0 Main 57.6%, Terminal-Bench 4.1 73.0%, Terminal-Bench-Science 0.1 79.3%, Harvey LAB 2.0 Elo 2219, BenchCAD 2.1 91.4%.
+Sonnet 5.6 di bawahnya: FrontierCode 52.1%, Terminal-Bench 4.1 67.9%.

@@ -1,0 +1,2 @@
+Harga sama seperti versi 5.5: Opus 5.6 $4 masuk dan $20 keluar per 1 jt token, Sonnet 5.6 $2 dan $10.
+Opus cuma plan berbayar, Sonnet jadi default plan Free. Limit berbayar naik sampe 2x, 21 Des sampe 3 Jan.
