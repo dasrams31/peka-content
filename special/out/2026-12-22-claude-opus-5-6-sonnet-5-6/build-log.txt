@@ -1,0 +1,105 @@
+Claude Opus 5.6 + Sonnet 5.6 special edition (2026-12-22) - build log
+=====================================================================
+
+FACT SOURCE (parent-verified, used as the single source of truth):
+- Official Anthropic announcement, released 21 Dec 2026:
+  https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+- Artificial Analysis article 21 Dec 2026 (independent):
+  artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6
+- No other numbers were added anywhere in the package. Context window
+  figure skipped (not in official text). AA used only for Intelligence
+  Index and cost per task; the AA AutomationBench-AA figure was never
+  mixed into the Anthropic AutomationBench 1.5 chart (63.0%).
+
+SHORTLINK (created first, before visuals):
+- code=uNCHSk, shortlink=https://s.peka.ai.id/uNCHSk
+- target=https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+- admin user_id 1, ip_hash 12ca17b49af2289436f303e0166030a2, direct DB insert
+  via make_shortlink.py (adapted from GPT-6.3 Astra edition)
+- curl -I: 307 -> exact target (verified at creation and again at the end)
+
+CAROUSEL (opus56_design.py, adapted from gpt63_design.py):
+- 6 slides 4096x4096, dark benchmark-lab theme, Peka yellow #FFD60A accent,
+  no theme name printed. Max 2 bar charts per slide (slides 3 and 4),
+  5 models per chart, compact rows tightened to 54px so two charts fit.
+- Programmatic bbox-collision check (check_boxes) passed on every slide,
+  plus panel-overflow asserts on slides 5 and 6.
+- QA defects found by the asserts and fixed before delivery: slide 1 stat
+  card text wrapped to 3 lines (shortened); slide 5 price-card note and
+  honest-notes bullets overflowed their panels (shortened); slide 6 verdict
+  paragraph overflowed (shortened). Re-rendered and re-read each time.
+- Visual QA: all 6 slides read at 768px preview; zoom crops checked on
+  slide 2 bars, slide 3 bars and slide 5 panels (preview/zoom-*.png).
+  No overflow, no collisions, no text touching footer/page numbers.
+- Numbers cross-checked against the fact sheet (AA Index v5.1 65/61/59/59/55,
+  FrontierCode 57.6/52.1/46.2/44.1/37.0, Terminal-Bench 4.1
+  73.0/67.9/67.3/65.2/60.0, AutomationBench 1.5 71.0 Neon tertinggi vs
+  Opus 63.0, Terminal-Bench-Science 79.3/78.9/74.9/70.5/61.0, Harvey Elo
+  2219/2109 + Helium tidak diuji in footer with no bar, prices $4/$20 and
+  $2/$10, limit 2x sampe 3 Jan, xhigh cost $3.35 vs $32.63).
+- Color legend identical on every chart slide and the reel: Opus 5.6
+  #FFD60A, Sonnet 5.6 #FF9F1C, GPT-6.3 Astra #E8EDF5, Gemini 4 Neon
+  #34D399, Gemini Helium #8A99B5.
+- Close slide: Follow @peka.ai.id + Gabung grup WA s.peka.ai.id/gabung
+  (same wording as GPT-6.3 edition), shortlink printed in the visual.
+
+REEL VOICEOVER reel-v2 (theme peka-yellow):
+- Spec: voiceover-spec.json (adapted from GPT-6.3 voiceover-spec.json).
+- TTS: 126 script words (124 TTS tokens), audio 54.6s, total 55.268s
+  (within 45-60s), register "lo" at +25%, Piko poses wave/present/base/
+  base/present/wave.
+- words.json checked: punctuation attached (kemarin., kali,, 46,2.).
+- Stills QA before full render (build_reel.py --no-render --no-music for
+  render-spec, then render.py --still t=3/14/25/35/44/52,
+  stills/still-*.jpg): all 6 read visually. Mascot never covers text,
+  bars, or the shortlink chip. Karaoke shows punctuation. Numbers exact.
+  Close chip reads "LINK BLOG: s.peka.ai.id/uNCHSk" (template wording;
+  target is the Anthropic announcement, same pattern as previous editions).
+- Music: cyberpunk lane per current reel-v2 rules for model specials.
+  Track: Aitech by Kevin MacLeod (track.txt in out dir + voiceover/).
+  Credit line added to caption-reel-ig.txt, caption-reel-fb.txt,
+  caption-reel-tiktok.txt. Stills pass ran with --no-music so the lane
+  counter advanced once.
+- Full render: build_reel.py, verified h264 2160x3840 yuv420p 54.6s.
+  Saved as voiceover-reel.mp4 + voiceover-cover.jpg (ffmpeg -ss 1).
+- Final frames t=3/25/52 extracted from the mp4 and read: identical to
+  pre-render stills, all clean.
+
+CAPTIONS (all in out dir):
+- caption-threads.txt (hook "Limit Claude naik 2x, tapi cuma sampe 3 Jan.",
+  44 chars), reply-1..4, caption-ig.txt, caption-fb.txt,
+  caption-reel-ig.txt, caption-reel-fb.txt, caption-reel-tiktok.txt,
+  caption-tiktok.txt.
+- Checked programmatically: no links, no em/en-dash, no install
+  commands, no "mesin". Exactly one link-instruction sentence per
+  caption (slide terakhir for carousel, akhir video for reel; Threads
+  replies carry none, same as GPT-6.3 edition). Threads root closes with
+  exactly one #AI. One forced-choice trigger per caption.
+
+BLOG:
+- ~/workspace/peka-content/blog/claude-opus-5-6-sonnet-5-6-flagship-baru-anthropic.json
+- slug claude-opus-5-6-sonnet-5-6-flagship-baru-anthropic, date 2026-12-22.
+- JSON parses; full official benchmark table (10 rows, tidak diuji cells
+  where the official table has no value); honest losses section; sources
+  attributed; shortlink in body; no em/en-dash.
+- LIVE verified: blog.peka.ai.id auto-synced the JSON;
+  https://blog.peka.ai.id/p/claude-opus-5-6-sonnet-5-6-flagship-baru-anthropic
+  returned 200 and contains the shortlink and tidak diuji cells.
+- image/images use slug-based name claude-opus-5-6-sonnet-5-6.png (cover to
+  be uploaded from slide-1.png by the posting step, same as GPT-6.3).
+
+VERIFICATION (completed 22 Dec 2026):
+- [x] slide dimensions 4096x4096 (all 6, PIL check)
+- [x] voiceover-reel.mp4 ffprobe (independent re-check): h264,
+      2160x3840, yuv420p, aac, 54.600s
+- [x] voiceover-cover.jpg from ffmpeg -ss 1, 2160x3840
+- [x] hook (t=3s), mid (t=25s), closing (t=52s) frames read from final mp4
+- [x] shortlink 307 -> Anthropic announcement (re-checked at the end)
+- [x] blog JSON valid + live 200 at blog.peka.ai.id/p/<slug>
+- [x] captions clean (programmatic check)
+- [x] DESIGN_RULES QA gate: bbox check passed all slides + 768px read
+      of all 6 + zoom crops. Four overflow defects found by asserts,
+      fixed, re-verified.
+
+NOTHING POSTED anywhere. hm/, posted.log, series.txt, seen_models.json
+and watch.log untouched (parent's job).
