@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-22
+
+- TOP (n=21): day-counter 0%, question 19%, story 10%, hashtags avg 0.8, words avg 40.
+- REST (n=63): day-counter 2%, question 27%, story 8%, hashtags avg 2.3, words avg 27.
+- Top posts today:
+  - #AI @firerock31 (11418 likes): This is getting scarier. A video could give away your phone PIN even if the screen is completely hidden.  In a five vide
+  - #Mahasiswa @lalalalithaa (8417 likes): Sepinter-pinternya AI lu, lebih pinter AI nya dosen ITS REALL
+  - #AI @dimillian (3867 likes): Here is probably the most impressive demo you can experience right in your browser, built with GPT-6.3 Astra. My initial
+  - #AI @claudeai (3477 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, wi
+  - #AI @google (1745 likes): Today we're introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber de
+
 ## 2026-12-21
 
 - TOP (n=20): day-counter 0%, question 30%, story 5%, hashtags avg 0.8, words avg 46.
@@ -144,14 +155,3 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
   - #Belajar @adelaaa.rd (2237 likes): 5 cara memperluas wawasan tanpa harus kuliah lagi: 1. Baca buku dari bidang yang berbeda. 2. Tonton dokumenter sejarah d
   - #Mahasiswa @ganjar_pranowo (1972 likes): Diundang kawan-kawan diskusi di acara Saksi UII Desak Politisi dan Akademisi. Temanya ngeri, Republik yang Diragukan. Da
   - #ChatGPT @nusabaktiprayogi (1902 likes): Ai rendering workflow #workflow💰 #rendering #geminiai #chatgpt #architecture
-
-## 2026-12-08
-
-- TOP (n=14): day-counter 0%, question 0%, story 7%, hashtags avg 2.8, words avg 25.
-- REST (n=43): day-counter 7%, question 16%, story 14%, hashtags avg 2.7, words avg 26.
-- Top posts today:
-  - #AI @faisalaliabdullah (22690 likes): GAES,DEMI ALLAH BANYAK PENIPU DI THREADS.
-  - #Mahasiswa @nurazhuu (3507 likes): Masya Allah, Alhamdulillah, terima kasih banyak @ipbofficial ipbprestasi 💙✨ *berat banget bawa 900 juta  #mahasiswa #ipb
-  - #Mahasiswa @ganjar_pranowo (1972 likes): Diundang kawan-kawan diskusi di acara Saksi UII Desak Politisi dan Akademisi. Temanya ngeri, Republik yang Diragukan. Da
-  - #ChatGPT @nusabaktiprayogi (1902 likes): Ai rendering workflow #workflow💰 #rendering #geminiai #chatgpt #architecture
-  - #Belajar @nadiyaqy_ (1366 likes): Pengajar juga harus belajar 🫶🏻
