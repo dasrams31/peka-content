@@ -1,0 +1,903 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "+25%",
+  "gap": 0.3,
+  "tail": 0.8,
+  "duration": 61.7,
+  "audio_duration": 61.032,
+  "words": [
+    {
+      "text": "Sonnet",
+      "start": 0.095,
+      "end": 0.395,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "5.6",
+      "start": 0.395,
+      "end": 0.945,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "sekarang",
+      "start": 0.945,
+      "end": 1.215,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "gratis",
+      "start": 1.215,
+      "end": 1.575,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "di",
+      "start": 1.575,
+      "end": 1.655,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "akun",
+      "start": 1.655,
+      "end": 1.875,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Free",
+      "start": 1.875,
+      "end": 2.035,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Claude.",
+      "start": 2.035,
+      "end": 2.365,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Opus",
+      "start": 3.025,
+      "end": 3.315,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "5.6",
+      "start": 3.315,
+      "end": 3.855,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "butuh",
+      "start": 3.855,
+      "end": 4.045,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "plan",
+      "start": 4.045,
+      "end": 4.215,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "berbayar.",
+      "start": 4.215,
+      "end": 4.745,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "Skornya",
+      "start": 5.4175,
+      "end": 5.7875,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "beda",
+      "start": 5.7875,
+      "end": 5.9575,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "berapa?",
+      "start": 5.9575,
+      "end": 6.4375,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Ini",
+      "start": 7.11,
+      "end": 7.36,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "tabelnya.",
+      "start": 7.36,
+      "end": 7.94,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "Di",
+      "start": 9.016,
+      "end": 9.146,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "FrontierCode,",
+      "start": 9.146,
+      "end": 9.796000000000001,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "tes",
+      "start": 9.966000000000001,
+      "end": 10.156,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "ngoding",
+      "start": 10.156,
+      "end": 10.346,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "agent,",
+      "start": 10.346,
+      "end": 10.786000000000001,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Opus",
+      "start": 10.986,
+      "end": 11.206,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "cetak",
+      "start": 11.206,
+      "end": 11.436,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "57,6",
+      "start": 11.436,
+      "end": 12.326,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "persen.",
+      "start": 12.326,
+      "end": 12.786000000000001,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Sonnet",
+      "start": 13.4535,
+      "end": 13.793500000000002,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "52,1.",
+      "start": 13.793500000000002,
+      "end": 14.9435,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Dua-duanya",
+      "start": 15.611,
+      "end": 16.081,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "di",
+      "start": 16.081,
+      "end": 16.141,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "atas",
+      "start": 16.141,
+      "end": 16.341,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "Astra",
+      "start": 16.341,
+      "end": 16.631,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "yang",
+      "start": 16.631,
+      "end": 16.781,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "44,1.",
+      "start": 16.781,
+      "end": 17.901,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "Di",
+      "start": 18.988000000000003,
+      "end": 19.118000000000002,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "Terminal-Bench,",
+      "start": 19.118000000000002,
+      "end": 19.808000000000003,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "Opus",
+      "start": 19.988000000000003,
+      "end": 20.228,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "73,0,",
+      "start": 20.228,
+      "end": 21.228,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "Sonnet",
+      "start": 21.448,
+      "end": 21.728,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "67,9.",
+      "start": 21.728,
+      "end": 22.958000000000002,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "Di",
+      "start": 23.628,
+      "end": 23.758000000000003,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "tes",
+      "start": 23.758000000000003,
+      "end": 23.898000000000003,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "sains",
+      "start": 23.898000000000003,
+      "end": 24.078000000000003,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "terminal,",
+      "start": 24.078000000000003,
+      "end": 24.578000000000003,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "Opus",
+      "start": 24.798000000000002,
+      "end": 25.028000000000002,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "79,3,",
+      "start": 25.028000000000002,
+      "end": 26.178,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "Sonnet",
+      "start": 26.398000000000003,
+      "end": 26.688000000000002,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "74,9,",
+      "start": 26.688000000000002,
+      "end": 27.798000000000002,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "nempel",
+      "start": 28.018,
+      "end": 28.278000000000002,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "Astra",
+      "start": 28.278000000000002,
+      "end": 28.568,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "di",
+      "start": 28.568,
+      "end": 28.658,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "78,9.",
+      "start": 28.658,
+      "end": 29.938000000000002,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "Tapi",
+      "start": 31.019000000000002,
+      "end": 31.249000000000002,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "jangan",
+      "start": 31.249000000000002,
+      "end": 31.489000000000004,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "kira",
+      "start": 31.489000000000004,
+      "end": 31.619000000000003,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "Opus",
+      "start": 31.619000000000003,
+      "end": 31.879,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "menang",
+      "start": 31.879,
+      "end": 32.029,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "semua.",
+      "start": 32.029,
+      "end": 32.469,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "Di",
+      "start": 33.134,
+      "end": 33.284000000000006,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "AutomationBench,",
+      "start": 33.284000000000006,
+      "end": 34.104000000000006,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Gemini",
+      "start": 34.304,
+      "end": 34.594,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Neon",
+      "start": 34.594,
+      "end": 34.774,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "71,0,",
+      "start": 34.774,
+      "end": 35.754000000000005,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Opus",
+      "start": 35.954,
+      "end": 36.194,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "cuma",
+      "start": 36.194,
+      "end": 36.364000000000004,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "63,0,",
+      "start": 36.364000000000004,
+      "end": 37.294000000000004,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "Sonnet",
+      "start": 37.494,
+      "end": 37.774,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "50,0.",
+      "start": 37.774,
+      "end": 38.554,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "Di",
+      "start": 39.234,
+      "end": 39.344,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "tes",
+      "start": 39.344,
+      "end": 39.484,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "kesehatan,",
+      "start": 39.484,
+      "end": 40.034000000000006,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "dua-duanya",
+      "start": 40.264,
+      "end": 40.644000000000005,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "nempel,",
+      "start": 40.644000000000005,
+      "end": 41.074000000000005,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "76,7",
+      "start": 41.294000000000004,
+      "end": 42.224000000000004,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "lawan",
+      "start": 42.224000000000004,
+      "end": 42.434000000000005,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "76,1.",
+      "start": 42.434000000000005,
+      "end": 43.524,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "Harga",
+      "start": 44.614999999999995,
+      "end": 44.885,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "API",
+      "start": 44.885,
+      "end": 45.05499999999999,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "Opus",
+      "start": 45.05499999999999,
+      "end": 45.254999999999995,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "4",
+      "start": 45.254999999999995,
+      "end": 45.51499999999999,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "dan",
+      "start": 45.51499999999999,
+      "end": 45.654999999999994,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "20",
+      "start": 45.654999999999994,
+      "end": 45.904999999999994,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "dolar",
+      "start": 45.904999999999994,
+      "end": 46.154999999999994,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "per",
+      "start": 46.154999999999994,
+      "end": 46.26499999999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "1",
+      "start": 46.26499999999999,
+      "end": 46.474999999999994,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "juta",
+      "start": 46.474999999999994,
+      "end": 46.665,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "token.",
+      "start": 46.665,
+      "end": 47.065,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "Sonnet",
+      "start": 47.724999999999994,
+      "end": 48.01499999999999,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "setengahnya,",
+      "start": 48.01499999999999,
+      "end": 48.614999999999995,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "2",
+      "start": 48.824999999999996,
+      "end": 49.025,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "dan",
+      "start": 49.025,
+      "end": 49.144999999999996,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "10,",
+      "start": 49.144999999999996,
+      "end": 49.605,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "dan",
+      "start": 49.785,
+      "end": 49.985,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "gratis",
+      "start": 49.985,
+      "end": 50.30499999999999,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "di",
+      "start": 50.30499999999999,
+      "end": 50.404999999999994,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "Free.",
+      "start": 50.404999999999994,
+      "end": 50.724999999999994,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "Pilih",
+      "start": 51.394999999999996,
+      "end": 51.625,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "Sonnet",
+      "start": 51.625,
+      "end": 51.894999999999996,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "buat",
+      "start": 51.894999999999996,
+      "end": 52.05499999999999,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "kerja",
+      "start": 52.05499999999999,
+      "end": 52.285,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "harian.",
+      "start": 52.285,
+      "end": 52.76499999999999,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "Pilih",
+      "start": 53.434999999999995,
+      "end": 53.654999999999994,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "Opus",
+      "start": 53.654999999999994,
+      "end": 53.91499999999999,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "buat",
+      "start": 53.91499999999999,
+      "end": 54.05499999999999,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "ngoding",
+      "start": 54.05499999999999,
+      "end": 54.254999999999995,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "berat",
+      "start": 54.254999999999995,
+      "end": 54.474999999999994,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "dan",
+      "start": 54.474999999999994,
+      "end": 54.625,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "kerja",
+      "start": 54.625,
+      "end": 54.855,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "panjang.",
+      "start": 54.855,
+      "end": 55.345,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "Kamu",
+      "start": 56.43499999999999,
+      "end": 56.64499999999999,
+      "scene": 5,
+      "line": 23
+    },
+    {
+      "text": "tim",
+      "start": 56.64499999999999,
+      "end": 56.75499999999999,
+      "scene": 5,
+      "line": 23
+    },
+    {
+      "text": "Opus",
+      "start": 56.75499999999999,
+      "end": 57.05499999999999,
+      "scene": 5,
+      "line": 23
+    },
+    {
+      "text": "atau",
+      "start": 57.05499999999999,
+      "end": 57.22499999999999,
+      "scene": 5,
+      "line": 23
+    },
+    {
+      "text": "tim",
+      "start": 57.22499999999999,
+      "end": 57.34499999999999,
+      "scene": 5,
+      "line": 23
+    },
+    {
+      "text": "Sonnet?",
+      "start": 57.34499999999999,
+      "end": 57.81499999999999,
+      "scene": 5,
+      "line": 23
+    },
+    {
+      "text": "Follow",
+      "start": 58.47749999999999,
+      "end": 58.78749999999999,
+      "scene": 5,
+      "line": 24
+    },
+    {
+      "text": "Peka",
+      "start": 58.78749999999999,
+      "end": 59.007499999999986,
+      "scene": 5,
+      "line": 24
+    },
+    {
+      "text": "AI",
+      "start": 59.007499999999986,
+      "end": 59.23749999999999,
+      "scene": 5,
+      "line": 24
+    },
+    {
+      "text": "kalau",
+      "start": 59.23749999999999,
+      "end": 59.40749999999999,
+      "scene": 5,
+      "line": 24
+    },
+    {
+      "text": "kontennya",
+      "start": 59.40749999999999,
+      "end": 59.72749999999999,
+      "scene": 5,
+      "line": 24
+    },
+    {
+      "text": "kepakai.",
+      "start": 59.72749999999999,
+      "end": 60.21749999999999,
+      "scene": 5,
+      "line": 24
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.095,
+      "end": 8.616,
+      "first_word": 0.095,
+      "last_word_end": 7.94
+    },
+    {
+      "start": 9.016,
+      "end": 18.588,
+      "first_word": 9.016,
+      "last_word_end": 17.901
+    },
+    {
+      "start": 18.988000000000003,
+      "end": 30.624000000000002,
+      "first_word": 18.988000000000003,
+      "last_word_end": 29.938000000000002
+    },
+    {
+      "start": 31.019000000000002,
+      "end": 44.22,
+      "first_word": 31.019000000000002,
+      "last_word_end": 43.524
+    },
+    {
+      "start": 44.614999999999995,
+      "end": 56.03999999999999,
+      "first_word": 44.614999999999995,
+      "last_word_end": 55.345
+    },
+    {
+      "start": 56.43499999999999,
+      "end": 60.89999999999999,
+      "first_word": 56.43499999999999,
+      "last_word_end": 60.21749999999999
+    }
+  ],
+  "word_count": 122
+}

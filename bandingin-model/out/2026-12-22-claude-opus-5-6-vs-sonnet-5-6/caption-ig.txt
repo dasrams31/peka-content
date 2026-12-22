@@ -1,0 +1,9 @@
+Sonnet 5.6 gratis di akun Free, Opus 5.6 butuh plan berbayar. Itu taruhan pertamanya.
+FrontierCode: Opus 57,6%, Sonnet 52,1%. Terminal-Bench: 73,0% lawan 67,9%. Tes sains: 79,3% lawan 74,9%.
+Jujurnya, di AutomationBench dua-duanya kalah dari Gemini Neon 71,0%. Opus 63,0%, Sonnet 50,0%.
+Harga API: Opus $4/$20, Sonnet $2/$10 per 1 jt token.
+Verdict: pilih Sonnet kalau kerja harian dan kuota mau hemat. Pilih Opus kalau ngoding berat dan kerja panjang.
+Save dulu, tabelnya kepakai pas milih model.
+Linknya ada di akhir video.
+Kamu tim Opus atau tim Sonnet?
+#AI #Claude #Anthropic #BenchmarkAI #CodingAI #AgenAI

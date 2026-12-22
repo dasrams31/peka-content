@@ -1,0 +1,156 @@
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "CLAUDE OPUS 5.6 VS SONNET 5.6",
+ "rate": "+25%",
+ "theme": "navy-tech",
+ "title": "Bandingin Model: Claude Opus 5.6 vs Claude Sonnet 5.6",
+ "sources": [
+  "Anthropic, pengumuman resmi Introducing Claude Opus 5.6 and Claude Sonnet 5.6, 21 Des 2026, dibaca 22 Des 2026: FrontierCode 2.0 Main Opus 57,6% vs Sonnet 52,1% (xhigh effort), Terminal-Bench 4.1 73,0% vs 67,9%, Terminal-Bench-Science 0.1 79,3% vs 74,9%, AA Intelligence Index v5.1 65 vs 59, AutomationBench 1.5 63,0% vs 50,0% (Gemini 4 Neon 71,0%), HealthBench Professional 76,7% vs 76,1%, BenchCAD 2.1 91,4% vs 82,0%",
+  "Anthropic, halaman yang sama: Sonnet 5.6 default baru di Free plan claude.ai, Opus 5.6 dan Sonnet 5.6 tersedia di semua plan berbayar, harga API Opus $4/$20 dan Sonnet $2/$10 per 1 jt token input/output (sama dengan generasi 5.5), kuota plan berbayar yang memenuhi syarat sampai 2x dari 21 Des 2026 sampai 3 Jan 2027 pukul 16.00 PT, Sonnet 5.6 sekitar 10% lebih mahal di setting default Claude Code karena menarik lebih banyak tools ke konteks",
+  "Catatan jujur: tabel benchmark adalah tabel Anthropic sendiri, skor pada effort tertinggi tiap model kecuali disebut lain. AA Intelligence Index adalah indeks Artificial Analysis yang dikutip di tabel Anthropic."
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "badge": "RILIS 21 DESEMBER 2026",
+   "headline": [
+    "OPUS 5.6 VS",
+    "SONNET 5.6"
+   ],
+   "sub": "Yang satu gratis. Skornya beda berapa?",
+   "pose": "wave",
+   "mascot": {
+    "side": "right",
+    "bottom": 470,
+    "width": 260
+   },
+   "narration": "Sonnet 5.6 sekarang gratis di akun Free Claude. Opus 5.6 butuh plan berbayar. Skornya beda berapa? Ini tabelnya."
+  },
+  {
+   "kind": "beat",
+   "stat": "57,6%",
+   "stat_label": "FrontierCode 2.0, ngoding agent",
+   "bars": [
+    {
+     "label": "Claude Opus 5.6",
+     "value": 57.6,
+     "accent": true,
+     "tag": "MENANG",
+     "display": "57,6%"
+    },
+    {
+     "label": "Claude Sonnet 5.6",
+     "value": 52.1,
+     "display": "52,1%"
+    }
+   ],
+   "pose": "present",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Di FrontierCode, tes ngoding agent, Opus cetak 57,6 persen. Sonnet 52,1. Dua-duanya di atas Astra yang 44,1."
+  },
+  {
+   "kind": "beat",
+   "stat": "73,0%",
+   "stat_label": "Terminal-Bench 4.1, tugas terminal",
+   "lines": [
+    "Sonnet 5.6 <b>67,9%</b>",
+    "Tes sains terminal: Opus <b>79,3%</b>, Sonnet <b>74,9%</b>"
+   ],
+   "pose": "base",
+   "mascot": {
+    "side": "left",
+    "bottom": 480,
+    "width": 160,
+    "flip": true
+   },
+   "narration": "Di Terminal-Bench, Opus 73,0, Sonnet 67,9. Di tes sains terminal, Opus 79,3, Sonnet 74,9, nempel Astra di 78,9."
+  },
+  {
+   "kind": "beat",
+   "stat": "71,0%",
+   "stat_label": "AutomationBench, Neon menang keduanya",
+   "bars": [
+    {
+     "label": "Gemini 4 Neon",
+     "value": 71.0,
+     "accent": true,
+     "tag": "MENANG",
+     "display": "71,0%"
+    },
+    {
+     "label": "Claude Opus 5.6",
+     "value": 63.0,
+     "display": "63,0%"
+    },
+    {
+     "label": "Claude Sonnet 5.6",
+     "value": 50.0,
+     "display": "50,0%"
+    }
+   ],
+   "pose": "present",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Tapi jangan kira Opus menang semua. Di AutomationBench, Gemini Neon 71,0, Opus cuma 63,0, Sonnet 50,0. Di tes kesehatan, dua-duanya nempel, 76,7 lawan 76,1."
+  },
+  {
+   "kind": "beat",
+   "stat": "$4 / $20",
+   "stat_label": "Harga Opus per 1 jt token",
+   "lines": [
+    "Sonnet <b>$2 / $10</b>, gratis di Free",
+    "Pilih <b>Sonnet</b> harian, <b>Opus</b> ngoding berat"
+   ],
+   "pose": "base",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Harga API Opus 4 dan 20 dolar per 1 juta token. Sonnet setengahnya, 2 dan 10, dan gratis di Free. Pilih Sonnet buat kerja harian. Pilih Opus buat ngoding berat dan kerja panjang."
+  },
+  {
+   "kind": "close",
+   "headline": [
+    "Kamu tim",
+    "Opus atau",
+    "tim Sonnet?"
+   ],
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "shortlink": "s.peka.ai.id/7ubjRa",
+   "pose": "wave",
+   "mascot": {
+    "side": "right",
+    "bottom": 620,
+    "width": 180
+   },
+   "narration": "Kamu tim Opus atau tim Sonnet? Follow Peka AI kalau kontennya kepakai."
+  }
+ ]
+}
