@@ -1,0 +1,241 @@
+{
+ "duration": 22.884,
+ "lead": 1.2,
+ "tail": 1.8,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Kimi punya model Flash pertamanya.",
+   "t0": 1.2,
+   "t1": 2.82,
+   "take": "voice/l1.mp3",
+   "words": [
+    {
+     "w": "Kimi",
+     "t0": 1.2,
+     "t1": 1.438,
+     "est": true
+    },
+    {
+     "w": "punya",
+     "t0": 1.438,
+     "t1": 1.724,
+     "est": true
+    },
+    {
+     "w": "model",
+     "t0": 1.724,
+     "t1": 2.01,
+     "est": true
+    },
+    {
+     "w": "Flash",
+     "t0": 2.01,
+     "t1": 2.296,
+     "est": true
+    },
+    {
+     "w": "pertamanya.",
+     "t0": 2.296,
+     "t1": 2.82,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l2",
+   "text": "Satu juta token, bisa baca video.",
+   "t0": 4.22,
+   "t1": 6.474,
+   "take": "voice/l2.mp3",
+   "words": [
+    {
+     "w": "Satu",
+     "t0": 4.22,
+     "t1": 4.572,
+     "est": true
+    },
+    {
+     "w": "juta",
+     "t0": 4.572,
+     "t1": 4.924,
+     "est": true
+    },
+    {
+     "w": "token,",
+     "t0": 4.924,
+     "t1": 5.347,
+     "est": true
+    },
+    {
+     "w": "bisa",
+     "t0": 5.347,
+     "t1": 5.699,
+     "est": true
+    },
+    {
+     "w": "baca",
+     "t0": 5.699,
+     "t1": 6.051,
+     "est": true
+    },
+    {
+     "w": "video.",
+     "t0": 6.051,
+     "t1": 6.474,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l3",
+   "text": "Rilis dua dua Desember.",
+   "t0": 7.874,
+   "t1": 9.245,
+   "take": "voice/l3.mp3",
+   "words": [
+    {
+     "w": "Rilis",
+     "t0": 7.874,
+     "t1": 8.232,
+     "est": true
+    },
+    {
+     "w": "dua",
+     "t0": 8.232,
+     "t1": 8.47,
+     "est": true
+    },
+    {
+     "w": "dua",
+     "t0": 8.47,
+     "t1": 8.709,
+     "est": true
+    },
+    {
+     "w": "Desember.",
+     "t0": 8.709,
+     "t1": 9.245,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l4",
+   "text": "Cepat buat kerja harianmu.",
+   "t0": 11.845,
+   "t1": 13.231,
+   "take": "voice/l4.mp3",
+   "words": [
+    {
+     "w": "Cepat",
+     "t0": 11.845,
+     "t1": 12.165,
+     "est": true
+    },
+    {
+     "w": "buat",
+     "t0": 12.165,
+     "t1": 12.431,
+     "est": true
+    },
+    {
+     "w": "kerja",
+     "t0": 12.431,
+     "t1": 12.751,
+     "est": true
+    },
+    {
+     "w": "harianmu.",
+     "t0": 12.751,
+     "t1": 13.231,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l5",
+   "text": "Buka aplikasi Kimi, pilih Flash-nya.",
+   "t0": 14.831,
+   "t1": 17.174,
+   "take": "voice/l5.mp3",
+   "words": [
+    {
+     "w": "Buka",
+     "t0": 14.831,
+     "t1": 15.176,
+     "est": true
+    },
+    {
+     "w": "aplikasi",
+     "t0": 15.176,
+     "t1": 15.796,
+     "est": true
+    },
+    {
+     "w": "Kimi,",
+     "t0": 15.796,
+     "t1": 16.14,
+     "est": true
+    },
+    {
+     "w": "pilih",
+     "t0": 16.14,
+     "t1": 16.554,
+     "est": true
+    },
+    {
+     "w": "Flash-nya.",
+     "t0": 16.554,
+     "t1": 17.174,
+     "est": true
+    }
+   ]
+  },
+  {
+   "id": "l6",
+   "text": "Kamu tim cepat atau tim pintar?",
+   "t0": 19.174,
+   "t1": 21.084,
+   "take": "voice/l6.mp3",
+   "words": [
+    {
+     "w": "Kamu",
+     "t0": 19.174,
+     "t1": 19.482,
+     "est": true
+    },
+    {
+     "w": "tim",
+     "t0": 19.482,
+     "t1": 19.729,
+     "est": true
+    },
+    {
+     "w": "cepat",
+     "t0": 19.729,
+     "t1": 20.098,
+     "est": true
+    },
+    {
+     "w": "atau",
+     "t0": 20.098,
+     "t1": 20.406,
+     "est": true
+    },
+    {
+     "w": "tim",
+     "t0": 20.406,
+     "t1": 20.653,
+     "est": true
+    },
+    {
+     "w": "pintar?",
+     "t0": 20.653,
+     "t1": 21.084,
+     "est": true
+    }
+   ]
+  }
+ ]
+}

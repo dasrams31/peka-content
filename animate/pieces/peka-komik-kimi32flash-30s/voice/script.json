@@ -1,0 +1,42 @@
+{
+ "lead": 1.2,
+ "tail": 1.8,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Kimi punya model Flash pertamanya.",
+   "after": 1.4,
+   "file": "l1.mp3"
+  },
+  {
+   "id": "l2",
+   "text": "Satu juta token, bisa baca video.",
+   "after": 1.4,
+   "file": "l2.mp3"
+  },
+  {
+   "id": "l3",
+   "text": "Rilis dua dua Desember.",
+   "after": 2.6,
+   "file": "l3.mp3"
+  },
+  {
+   "id": "l4",
+   "text": "Cepat buat kerja harianmu.",
+   "after": 1.6,
+   "file": "l4.mp3"
+  },
+  {
+   "id": "l5",
+   "text": "Buka aplikasi Kimi, pilih Flash-nya.",
+   "after": 2.0,
+   "file": "l5.mp3"
+  },
+  {
+   "id": "l6",
+   "text": "Kamu tim cepat atau tim pintar?",
+   "after": 1.8,
+   "file": "l6.mp3"
+  }
+ ]
+}
