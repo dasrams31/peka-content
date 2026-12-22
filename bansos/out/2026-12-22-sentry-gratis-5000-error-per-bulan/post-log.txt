@@ -1,5 +1,9 @@
-threads: PENDING re-run dari chat utama (Threads hanya diposting dari sesi chat)
-instagram media: 18134254663895310
-facebook: 
+threads: PENDING staged chat utama (worker timeout gate 900 dtk, retry ditolak identical write pending; cek live profile-threads 2026-12-22: belum tayang)
+instagram: https://www.instagram.com/reel/DhQSfifu0kU/
+facebook: FAILED (caption awal 1047>1024 ditolak; retry caption 936 terputus, cek list Page: belum tayang, tanpa retry lagi)
 shortlink: https://s.peka.ai.id/t2vVH9
 blog: https://blog.peka.ai.id/p/sentry-gratis-5000-error-per-bulan
+arsip: https://bansos.peka.ai.id/bansos/sentry-gratis-5000-error-per-bulan
+channel: DITAHAN sampai Threads tayang (aturan 30 Nov)
+story: STORY_IG_OK; STORY_FB SKIP (FB tidak tayang)
+catatan: edisi JetBrains dibatalkan sebelum tayang (sudah tayang Gratisan AI 2026-11-21), folder dipindah ke bansos/batal/
