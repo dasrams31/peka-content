@@ -1,5 +1,5 @@
 [scene 0 - hook]
-Sonnet 5.6 sekarang gratis di akun Free Claude. Opus 5.6 butuh plan berbayar. Skornya beda berapa? Ini tabelnya.
+Sonnet 5.6 gratis di akun Free Claude. Opus 5.6 butuh plan berbayar. Skornya beda berapa?
 
 [scene 1 - beat]
 Di FrontierCode, tes ngoding agent, Opus cetak 57,6 persen. Sonnet 52,1. Dua-duanya di atas Astra yang 44,1.
@@ -8,10 +8,10 @@ Di FrontierCode, tes ngoding agent, Opus cetak 57,6 persen. Sonnet 52,1. Dua-dua
 Di Terminal-Bench, Opus 73,0, Sonnet 67,9. Di tes sains terminal, Opus 79,3, Sonnet 74,9, nempel Astra di 78,9.
 
 [scene 3 - beat]
-Tapi jangan kira Opus menang semua. Di AutomationBench, Gemini Neon 71,0, Opus cuma 63,0, Sonnet 50,0. Di tes kesehatan, dua-duanya nempel, 76,7 lawan 76,1.
+Tapi Opus tidak menang semua. AutomationBench: Neon 71,0, Opus 63,0, Sonnet 50,0. Tes kesehatan nempel, 76,7 lawan 76,1.
 
 [scene 4 - beat]
-Harga API Opus 4 dan 20 dolar per 1 juta token. Sonnet setengahnya, 2 dan 10, dan gratis di Free. Pilih Sonnet buat kerja harian. Pilih Opus buat ngoding berat dan kerja panjang.
+Harga Opus 4 dan 20 dolar per 1 juta token. Sonnet setengahnya, dan gratis di Free. Pilih Sonnet buat harian. Pilih Opus buat ngoding berat.
 
 [scene 5 - close]
 Kamu tim Opus atau tim Sonnet? Follow Peka AI kalau kontennya kepakai.

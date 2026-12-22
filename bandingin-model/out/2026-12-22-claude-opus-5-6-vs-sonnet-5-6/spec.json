@@ -40,7 +40,7 @@
     "bottom": 470,
     "width": 260
    },
-   "narration": "Sonnet 5.6 sekarang gratis di akun Free Claude. Opus 5.6 butuh plan berbayar. Skornya beda berapa? Ini tabelnya."
+   "narration": "Sonnet 5.6 gratis di akun Free Claude. Opus 5.6 butuh plan berbayar. Skornya beda berapa?"
   },
   {
    "kind": "beat",
@@ -116,7 +116,7 @@
     "width": 170,
     "flip": true
    },
-   "narration": "Tapi jangan kira Opus menang semua. Di AutomationBench, Gemini Neon 71,0, Opus cuma 63,0, Sonnet 50,0. Di tes kesehatan, dua-duanya nempel, 76,7 lawan 76,1."
+   "narration": "Tapi Opus tidak menang semua. AutomationBench: Neon 71,0, Opus 63,0, Sonnet 50,0. Tes kesehatan nempel, 76,7 lawan 76,1."
   },
   {
    "kind": "beat",
@@ -133,7 +133,7 @@
     "width": 170,
     "flip": true
    },
-   "narration": "Harga API Opus 4 dan 20 dolar per 1 juta token. Sonnet setengahnya, 2 dan 10, dan gratis di Free. Pilih Sonnet buat kerja harian. Pilih Opus buat ngoding berat dan kerja panjang."
+   "narration": "Harga Opus 4 dan 20 dolar per 1 juta token. Sonnet setengahnya, dan gratis di Free. Pilih Sonnet buat harian. Pilih Opus buat ngoding berat."
   },
   {
    "kind": "close",
