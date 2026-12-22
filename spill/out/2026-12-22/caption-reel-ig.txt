@@ -1,0 +1,7 @@
+Claude Code kamu masih gagal ubah file Word dan Excel asli?
+
+SPILL REPO #62: SKILL CLAUDE. GenOffice, disukai 15.680 orang, ngasih skill buat bikin file .docx, .xlsx, dan .pptx beneran di laptop. Mulai dari pasang skill-nya, lalu minta Claude bikin satu dokumen buat tes. Ada juga repo buat mod game PC, membedah aplikasi Android, merapikan skill di 50 lebih tool, dan workflow n8n minim error.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di videonya masing-masing.
+Music: Vortex by Kevin MacLeod
+#AI #ClaudeCode #AgentAI #SkillAI #Ngoding #ToolsAI #BelajarAI

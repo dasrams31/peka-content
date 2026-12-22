@@ -1,0 +1,52 @@
+{
+  "agent": "CLAUDE",
+  "episode": 62,
+  "next": "HERMES",
+  "repos": [
+    {
+      "name": "genspark-ai/genoffice",
+      "stars": "16RB",
+      "install": "npx skills add genspark-ai/genoffice",
+      "penjelasan": "Paket Office gratis dengan skill buat Claude Code. File .docx, .xlsx, dan .pptx asli bisa dibuat dan diubah langsung di laptop kamu.",
+      "cocok": "Buat mahasiswa dan pekerja kantoran yang tiap hari berkutat dengan dokumen dan slide.",
+      "shortlink": "https://s.peka.ai.id/Zs8kJZ",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-22/shots/genspark-ai-genoffice.png"
+    },
+    {
+      "name": "rehan-remade/universal-modder",
+      "stars": "10RB",
+      "install": "npx skills add rehan-remade/universal-modder",
+      "penjelasan": "Skill dan tool buat memodifikasi hampir semua game PC yang kamu punya. Mulai dari memetakan game, bikin aset baru, sampe tes di dalam game.",
+      "cocok": "Buat gamer PC yang pengin mod game sendiri tanpa mulai dari nol.",
+      "shortlink": "https://s.peka.ai.id/JYP5HC",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-22/shots/rehan-remade-universal-modder.png"
+    },
+    {
+      "name": "SimoneAvogadro/android-reverse-engineering-skill",
+      "stars": "9RB",
+      "install": "/plugin install android-reverse-engineering@android-reverse-engineering-skill",
+      "penjelasan": "Skill Claude Code buat mendampingi reverse engineering aplikasi Android. Struktur aplikasinya dibedah langkah demi langkah, bukan asal tebak.",
+      "cocok": "Buat yang belajar keamanan Android dan pengin paham isi sebuah aplikasi.",
+      "shortlink": "https://s.peka.ai.id/L2y6eT",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-22/shots/SimoneAvogadro-android-reverse-engineering-skill.png"
+    },
+    {
+      "name": "xingkongliang/skills-manager",
+      "stars": "8RB",
+      "install": "npx skills add xingkongliang/skills-manager",
+      "penjelasan": "Aplikasi desktop buat mengelola dan menyinkronkan skill agent di 50 lebih tool ngoding. Sekali atur, kepakai di Claude Code sampe Cursor.",
+      "cocok": "Buat yang pakai banyak agent sekaligus dan capek ngatur skill satu satu.",
+      "shortlink": "https://s.peka.ai.id/TvTlt5",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-22/shots/xingkongliang-skills-manager.png"
+    },
+    {
+      "name": "czlonkowski/n8n-skills",
+      "stars": "7RB",
+      "install": "/plugin install czlonkowski/n8n-skills",
+      "penjelasan": "Kumpulan skill n8n buat Claude Code supaya workflow lebih rapi. Node dan koneksinya disusun dengan pola yang benar, minim error di tengah.",
+      "cocok": "Buat pengguna n8n yang pengin otomasi dibantu agent tanpa drama error.",
+      "shortlink": "https://s.peka.ai.id/NNMDoj",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-22/shots/czlonkowski-n8n-skills.png"
+    }
+  ]
+}
