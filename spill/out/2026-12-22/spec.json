@@ -1,0 +1,43 @@
+{
+ "agent": "CLAUDE",
+ "next": "HERMES",
+ "episode": 62,
+ "repos": [
+  {
+   "name": "genspark-ai/genoffice",
+   "stars": "16RB",
+   "desc": "Claude Code kamu masih gagal tiap disuruh ubah file Word dan Excel asli? GenOffice itu paket Office gratis berisi editor Docs, Sheets, Slides, PDF, Markdown, dan HTML dengan agent AI bawaan. Ada skill-nya juga, jadi Claude Code bisa bikin dan mengubah file .docx, .xlsx, dan .pptx beneran di laptop kamu. Kuncinya pakai kunci API kamu sendiri, jalan di macOS, Windows, dan Linux. Disukai 15.680 orang, lisensi Apache-2.0.",
+   "cocok": "Buat mahasiswa dan pekerja kantoran yang tiap hari berkutat dengan dokumen dan slide.",
+   "shortlink": "https://s.peka.ai.id/Zs8kJZ"
+  },
+  {
+   "name": "rehan-remade/universal-modder",
+   "stars": "10RB",
+   "desc": "Punya game PC favorit tapi nggak tahu cara bikin mod-nya? Repo ini ngasih Claude Code skill dan tool buat memodifikasi hampir semua game PC yang kamu punya. Alurnya mulai dari memetakan isi game, membedah cara kerjanya, lalu bikin gambar, model 3D, dan audio baru. Hasilnya dites langsung di dalam game, bahkan bisa dibuatkan video pamernya. Disukai 10.282 orang, lisensi MIT.",
+   "cocok": "Buat gamer PC yang pengin mod game sendiri tanpa mulai dari nol.",
+   "shortlink": "https://s.peka.ai.id/JYP5HC"
+  },
+  {
+   "name": "SimoneAvogadro/android-reverse-engineering-skill",
+   "stars": "9RB",
+   "desc": "Mau membedah aplikasi Android tapi bingung mulai dari mana? Ini skill Claude Code yang khusus mendampingi proses reverse engineering aplikasi Android. Claude dibantu memahami struktur aplikasinya langkah demi langkah, bukan asal tebak. Cocok buat belajar cara sebuah aplikasi bekerja dari dalam. Disukai 8.965 orang, lisensi Apache-2.0.",
+   "cocok": "Buat yang belajar keamanan Android dan pengin paham isi sebuah aplikasi.",
+   "shortlink": "https://s.peka.ai.id/L2y6eT"
+  },
+  {
+   "name": "xingkongliang/skills-manager",
+   "stars": "8RB",
+   "desc": "Skill agent kamu berserakan di banyak aplikasi dan susah disinkronkan? Skills Manager itu aplikasi desktop ringan buat mengelola, menyinkronkan, dan merapikan skill AI di 50 lebih tool ngoding. Claude Code, Codex, Cursor, Copilot, dan Gemini CLI semua kebagian dari satu tempat. Sekali atur, skill yang sama kepakai di mana mana. Disukai 8.205 orang, lisensi MIT.",
+   "cocok": "Buat yang pakai banyak agent sekaligus dan capek ngatur skill satu satu.",
+   "shortlink": "https://s.peka.ai.id/TvTlt5"
+  },
+  {
+   "name": "czlonkowski/n8n-skills",
+   "stars": "7RB",
+   "desc": "Workflow n8n buatan agent kamu sering error di tengah jalan? Ini kumpulan skill n8n buat Claude Code supaya workflow yang dibangun lebih rapi dan minim salah. Claude jadi paham pola n8n yang benar sebelum menyusun node dan koneksinya. Hasilnya otomasi yang lebih gampang dicek dan diperbaiki. Disukai 6.831 orang, lisensi MIT.",
+   "cocok": "Buat pengguna n8n yang pengin otomasi dibantu agent tanpa drama error.",
+   "shortlink": "https://s.peka.ai.id/NNMDoj"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-22/carousel"
+}

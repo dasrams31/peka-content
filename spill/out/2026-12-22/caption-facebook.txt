@@ -1,0 +1,7 @@
+Claude Code kamu masih gagal tiap disuruh ubah file Word dan Excel asli?
+
+SPILL REPO #62: SKILL CLAUDE. Yang paling kepakai malam ini GenOffice, disukai 15.680 orang. Paket Office gratis ini ngasih skill supaya Claude Code bisa bikin dan mengubah file .docx, .xlsx, dan .pptx beneran di laptop kamu. Langkah pertamanya gampang: buka slide pertamanya, pasang skill-nya, lalu minta Claude bikin satu dokumen buat tes.
+
+Empat repo lainnya ada buat mod game PC, membedah aplikasi Android, merapikan skill di 50 lebih tool, dan bikin workflow n8n yang minim error.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. Share ke teman yang lagi butuh skill AI.
