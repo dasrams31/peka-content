@@ -1,0 +1,6 @@
+# JetBrains Student Pack gratis buat mahasiswa
+Verified 2026-12-22 on official pages:
+- https://www.jetbrains.com/academy/student-pack/ : 10 JetBrains IDEs full versions (IntelliJ IDEA, PyCharm, GoLand, PhpStorm, others), free coding courses, JetBrains AI Pro trial; verify with university email, ISIC/ITIC card, or GitHub Student Developer Pack; no card required; full-time student in program lasting one year or more; renewed annually in JetBrains Account; licenses strictly non-commercial educational; 40% off for two years after Student Pack expires; after AI trial, continue using IDEs with other Student Pack features at no cost.
+- https://sales.jetbrains.com/hc/en-gb/articles/207241195-Do-you-offer-free-educational-licenses-for-students-and-teachers (updated 17 Nov 2026): Student Pack free, includes IntelliJ IDEA Ultimate, ReSharper, all other JetBrains IDEs and .NET tools; paid All Products Pack includes JetBrains AI Pro, Student Pack includes IDEs and .NET tools only; educational licenses cannot be used for commercial work.
+- sales FAQ: license valid 1 year, no perpetual fallback; bootcamp/short course students do not qualify; part-time work/internship/freelance use not allowed.
+Bar: gratis 1 tahun, renew tiap tahun selama mahasiswa (lolos a + b nama besar).

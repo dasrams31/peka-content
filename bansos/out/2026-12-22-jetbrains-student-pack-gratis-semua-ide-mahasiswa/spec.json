@@ -1,0 +1,29 @@
+{
+  "band": "JETBRAINS - SEMUA IDE GRATIS BUAT MAHASISWA",
+  "catch": "Jujur: lisensinya cuma 1 tahun sekali jalan dan wajib renew tiap tahun selama kamu masih mahasiswa, tidak ada lisensi selamanya. Pakainya hanya buat belajar non-komersial, jadi tidak boleh buat freelance, magang, atau kerja part-time. Anak bootcamp dan kursus singkat tidak lolos, programnya harus minimal 1 tahun full-time. JetBrains AI Pro tidak termasuk, yang ada cuma trial AI terbatas, sesudah itu IDE-nya tetap gratis. Sesudah lulus, gratisnya berhenti dan diganti diskon 40% selama 2 tahun.",
+  "category": "Developer / IDE / Mahasiswa",
+  "fields": {
+    "deadline": "Renew tiap tahun selama masih mahasiswa",
+    "nilai": "10 IDE JetBrains gratis buat mahasiswa",
+    "sumber": "jetbrains.com",
+    "untuk": "Mahasiswa full-time program 1 tahun+"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-22-jetbrains-student-pack-gratis-semua-ide-mahasiswa",
+  "program": "JetBrains Student Pack Gratis Semua IDE",
+  "shortlink": "https://s.peka.ai.id/6yuQDn",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Buka halaman Student Pack JetBrains",
+    "Klik Apply for Student Pack",
+    "Verifikasi email kampus atau GitHub Student",
+    "Login JetBrains Account, unduh IDE-nya"
+  ],
+  "syarat": [
+    "10 IDE full, tanpa kartu kredit",
+    "Mahasiswa full-time, program minimal 1 tahun",
+    "Hanya buat belajar, bukan freelance/magang",
+    "AI Pro tidak termasuk, renew tiap tahun"
+  ],
+  "theme": "tiket"
+}

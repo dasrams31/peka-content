@@ -1,0 +1,4 @@
+Bukan buat anak bootcamp, tapi mahasiswa full-time bisa ambil semua IDE JetBrains gratis. Student Pack ini kasih 10 IDE versi full, termasuk IntelliJ IDEA Ultimate, PyCharm, WebStorm, GoLand, dan PhpStorm, plus tools .NET. Tanpa kartu, dan lisensinya renew tiap tahun selama kamu masih kuliah.
+Syarat mentoknya di verifikasi: email kampus, kartu ISIC/ITIC, atau akun GitHub Student Developer Pack. Programmu juga harus minimal 1 tahun full-time, kursus singkat tidak lolos.
+Jujur: lisensinya 1 tahun sekali jalan, hanya buat belajar non-komersial, tidak boleh buat freelance atau magang. JetBrains AI Pro tidak termasuk, cuma trial AI terbatas. Sesudah lulus gratisnya berhenti, diganti diskon 40% selama 2 tahun.
+Save dulu biar nggak hilang pas semester baru. Share ke teman sekelas yang masih pakai IDE versi gratisan. Kamu tim IntelliJ, PyCharm, atau WebStorm? Linknya ada di akhir video. Music: Tech Live by Kevin MacLeod #AI #JetBrains #Mahasiswa #BelajarCoding #Gratis
