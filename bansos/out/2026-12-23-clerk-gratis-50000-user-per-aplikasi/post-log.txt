@@ -1,0 +1,10 @@
+threads: PENDING staged chat utama (2x worker timeout gate 900 dtk, cek live profile-threads 2026-12-23 21:59 WIB: belum tayang)
+instagram: BELUM TAYANG (approval_expired 2x, aksi dinyatakan tidak dilakukan; kartu approval perlu dijawab user, jangan retry dari worker tanpa perintah)
+facebook: BELUM DICOBA (script berhenti di kegagalan IG sebelum FB)
+shortlink: https://s.peka.ai.id/ZF2QKq
+blog: BELUM TERBIT (404 saat cek 21:59 WIB)
+arsip: BELUM TERBIT (404)
+channel: DITAHAN sampai Threads tayang (aturan 30 Nov)
+story: SKIP (belum ada yang tayang)
+musik: Electrodoodle by Kevin MacLeod
+catatan: selesaikan dari chat utama lewat satu jalur terkunci sesudah cek live + ps; paket TikTok siap manual di folder ini (bansos-reel.mp4 + caption-reel-tiktok.txt)
