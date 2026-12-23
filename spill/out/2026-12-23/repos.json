@@ -1,0 +1,62 @@
+[
+ {
+  "name": "EverMind-AI/EverOS",
+  "stars": 14146,
+  "forks": 1012,
+  "lang": "Python",
+  "lic": "Apache-2.0",
+  "pushed": "2026-12-23",
+  "display": "14RB",
+  "desc": "Hermes kamu lupa lagi tiap ganti agent atau mulai sesi baru? EverOS itu memori bersama berbentuk file Markdown yang disimpan lokal di perangkat kamu. Satu memori yang sama bisa dipakai Hermes, Claude Code, dan Codex, jadi konteks kerjaanmu nggak mulai dari nol terus. Karena bentuknya Markdown, isinya gampang kamu baca dan ubah sendiri. Disukai 14.146 orang, lisensi Apache-2.0.",
+  "cocok": "Buat yang pakai Hermes bareng agent lain dan capek ngulang konteks yang sama.",
+  "shortlink": "https://s.peka.ai.id/JZOT97"
+ },
+ {
+  "name": "yungSNAT/reformed-agent",
+  "stars": 1147,
+  "forks": 134,
+  "lang": "Rust",
+  "lic": "MIT",
+  "pushed": "2026-12-23",
+  "display": "1,1RB",
+  "desc": "Laptop kamu keberatan jalanin Hermes karena Python dan Node.js-nya? Reformed Agent itu versi Hermes Agent yang ditulis ulang pakai Rust. Dia jalan tanpa Python dan tanpa Node.js, jadi setup-nya jauh lebih ringkas. Cocok buat perangkat kecil yang pengin tetap punya agent sendiri. Disukai 1.147 orang, lisensi MIT.",
+  "cocok": "Buat pemilik laptop atau server kecil yang pengin Hermes versi ringan.",
+  "shortlink": "https://s.peka.ai.id/w9DhWt"
+ },
+ {
+  "name": "criptogus/HermesOffice",
+  "stars": 651,
+  "forks": 89,
+  "lang": "TypeScript",
+  "lic": "Apache-2.0",
+  "pushed": "2026-12-14",
+  "display": "651",
+  "desc": "File Word dan Excel kamu masih harus diunggah ke cloud tiap mau dibantu AI? HermesOffice itu paket Office gratis yang jalan lokal di perangkatmu. Kamu bisa ubah file DOCX, XLSX, PPTX, PDF, dan Markdown, lalu lihat ubahan AI sebagai diff sebelum diterima. Model AI-nya pakai punya kamu sendiri. Disukai 651 orang, lisensi Apache-2.0.",
+  "cocok": "Buat mahasiswa dan pekerja yang dokumennya sensitif dan nggak mau asal unggah.",
+  "shortlink": "https://s.peka.ai.id/tj151y"
+ },
+ {
+  "name": "AbuZar-Ansarii/Hermes-Agent-On-Android",
+  "stars": 317,
+  "forks": 71,
+  "lang": "Shell",
+  "lic": "Belum terisi di GitHub",
+  "pushed": "2026-08-13",
+  "display": "317",
+  "desc": "Nggak punya laptop nyala terus, tapi pengin Hermes selalu siap di kantong? Repo ini jalanin Hermes Agent di HP Android lewat Termux. Pemasangannya diklaim cukup satu baris, sesudah itu agent-nya hidup langsung di HP kamu. Lumayan buat coba-coba agent tanpa sewa server dulu. Disukai 317 orang, lisensi belum terisi di GitHub.",
+  "cocok": "Buat yang cuma punya HP Android dan pengin nyoba Hermes tanpa server.",
+  "shortlink": "https://s.peka.ai.id/2EDIOX"
+ },
+ {
+  "name": "aivrar/portable-hermes-agent",
+  "stars": 256,
+  "forks": 48,
+  "lang": "Python",
+  "lic": "MIT",
+  "pushed": "2026-11-19",
+  "display": "256",
+  "desc": "Hermes di Windows kamu mentok di urusan install dan Docker? Versi portable ini jalan sebagai aplikasi desktop Windows tanpa install, tanpa Docker, dan tanpa hak admin. Isinya 100 tool, ada tampilan GUI, model lokal lewat LM Studio, suara, musik, dan ComfyUI. Tinggal jalanin, langsung bisa dipakai. Disukai 256 orang, lisensi MIT.",
+  "cocok": "Buat pengguna Windows yang pengin Hermes langsung jalan tanpa ribet setup.",
+  "shortlink": "https://s.peka.ai.id/tmdcon"
+ }
+]

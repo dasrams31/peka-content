@@ -1,0 +1,7 @@
+Hermes kamu di Windows masih mentok install dan Docker, atau lupa konteks tiap ganti agent?
+
+SPILL REPO #63: SKILL HERMES. Yang paling kepakai malam ini EverOS, disukai 14.146 orang. Dia nyimpan satu memori Markdown lokal yang bisa dipakai Hermes bareng agent lain, jadi konteks kerjaanmu nggak mulai dari nol terus. Langkah pertamanya gampang: buka slide pertamanya, pasang, lalu simpan satu konteks kerjaanmu buat tes.
+
+Empat repo lainnya ada buat Hermes versi Rust tanpa Python, paket Office lokal, Hermes di HP Android, dan Hermes portable Windows berisi 100 tool tanpa install.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. Share ke teman yang lagi butuh skill AI.

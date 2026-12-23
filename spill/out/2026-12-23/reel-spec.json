@@ -1,0 +1,52 @@
+{
+  "agent": "HERMES",
+  "episode": 63,
+  "next": "OPENCODE",
+  "repos": [
+    {
+      "name": "EverMind-AI/EverOS",
+      "stars": "14RB",
+      "install": "npx skills add EverMind-AI/EverOS -g",
+      "penjelasan": "EverOS nyimpan satu memori Markdown lokal yang bisa dipakai Hermes bareng agent lain. Konteks kerjaanmu nggak mulai dari nol tiap ganti sesi.",
+      "cocok": "Buat yang pakai Hermes bareng agent lain dan capek ngulang konteks yang sama.",
+      "shortlink": "https://s.peka.ai.id/JZOT97",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-23/shots/EverMind-AI-EverOS.png"
+    },
+    {
+      "name": "yungSNAT/reformed-agent",
+      "stars": "1,1RB",
+      "install": "brew install local/reformed/reformed-agent",
+      "penjelasan": "Reformed Agent itu Hermes yang ditulis ulang pakai Rust, jalan tanpa Python dan Node.js. Ringkas buat laptop atau server kecil.",
+      "cocok": "Buat pemilik laptop atau server kecil yang pengin Hermes versi ringan.",
+      "shortlink": "https://s.peka.ai.id/w9DhWt",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-23/shots/yungSNAT-reformed-agent.png"
+    },
+    {
+      "name": "criptogus/HermesOffice",
+      "stars": "651",
+      "install": "npx skills add criptogus/HermesOffice -g",
+      "penjelasan": "HermesOffice jalan lokal buat ubah DOCX, XLSX, PPTX, PDF, dan Markdown. Ubahan AI bisa kamu lihat sebagai diff dulu sebelum diterima.",
+      "cocok": "Buat mahasiswa dan pekerja yang dokumennya sensitif dan nggak mau asal unggah.",
+      "shortlink": "https://s.peka.ai.id/tj151y",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-23/shots/criptogus-HermesOffice.png"
+    },
+    {
+      "name": "AbuZar-Ansarii/Hermes-Agent-On-Android",
+      "stars": "317",
+      "install": "npx skills add AbuZar-Ansarii/Hermes-Agent-On-Android -g",
+      "penjelasan": "Repo ini jalanin Hermes Agent langsung di HP Android lewat Termux. Buat nyoba agent tanpa sewa server dulu.",
+      "cocok": "Buat yang cuma punya HP Android dan pengin nyoba Hermes tanpa server.",
+      "shortlink": "https://s.peka.ai.id/2EDIOX",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-23/shots/AbuZar-Ansarii-Hermes-Agent-On-Android.png"
+    },
+    {
+      "name": "aivrar/portable-hermes-agent",
+      "stars": "256",
+      "install": "npx skills add aivrar/portable-hermes-agent -g",
+      "penjelasan": "Versi portable Windows ini berisi 100 tool dan jalan tanpa install, Docker, atau hak admin. Ada GUI dan model lokal juga.",
+      "cocok": "Buat pengguna Windows yang pengin Hermes langsung jalan tanpa ribet setup.",
+      "shortlink": "https://s.peka.ai.id/tmdcon",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-23/shots/aivrar-portable-hermes-agent.png"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+Hermes kamu di Windows masih mentok install dan Docker, atau lupa konteks tiap ganti agent?
+
+SPILL REPO #63: SKILL HERMES. EverOS, disukai 14.146 orang, nyimpan satu memori Markdown lokal buat Hermes dan agent lain. Mulai dari pasang, lalu simpan satu konteks kerjaanmu. Ada juga Hermes versi Rust, Office lokal, Hermes di HP Android, dan versi portable Windows 100 tool.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di videonya masing-masing.
+Music: Faster Does It by Kevin MacLeod
+#AI #HermesAgent #AgentAI #SkillAI #Ngoding #ToolsAI #BelajarAI
