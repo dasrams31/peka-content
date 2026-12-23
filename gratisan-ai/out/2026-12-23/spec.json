@@ -1,0 +1,34 @@
+{
+  "band": "KUOTA AGENTMU HABIS DI TENGAH MINGGU?",
+  "category": "AGENT NGODING GOOGLE",
+  "ctas": [
+    "Tag teman yang kuota agentnya sering habis",
+    "Save dulu, caranya gampang lupa",
+    "Follow @peka.ai.id buat gratisan baru",
+    "Gabung komunitas: s.peka.ai.id/gabung"
+  ],
+  "fields": {
+    "deadline": "Tanpa deadline, kuota reset tiap minggu",
+    "nilai": "Agent Gemini + Tab completion tanpa batas",
+    "sumber": "Halaman resmi Google Antigravity",
+    "untuk": "Akun Google pribadi, tanpa langganan"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/gratisan-ai/out/2026-12-23",
+  "program": "Antigravity Gratis",
+  "shortlink": "https://s.peka.ai.id/TVvJLa",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Unduh Antigravity buat Windows, Mac, atau Linux",
+    "Masuk pakai akun Google pribadi kamu",
+    "Pakai paket individu 0 dolar per bulan",
+    "Cek sisa kuota di Settings, menu Usage"
+  ],
+  "subtitle": "agent ngoding Google, 0 dolar per bulan",
+  "syarat": [
+    "Akun Google pribadi, bukan akun Workspace kampus",
+    "Kuota agent reset mingguan, bukan harian",
+    "Tugas makin rumit, kuota kepakai makin banyak",
+    "Kuota habis, Tab completion tetap jalan"
+  ]
+}
