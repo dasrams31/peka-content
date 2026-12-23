@@ -1,0 +1,21 @@
+{
+  "slug": "clerk-gratis-50000-user-per-aplikasi",
+  "title": "Clerk Gratis 50.000 User per Aplikasi buat Login Aplikasimu",
+  "date": "2026-12-23",
+  "datetime": "2026-12-23 20:00",
+  "excerpt": "Paket Hobby Clerk gratis kasih login sampai 50.000 user yang balik lagi per aplikasi, aplikasi tanpa batas, tanpa kartu kredit.",
+  "image": "clerk-gratis-50000-user-per-aplikasi.png",
+  "images": [
+    "clerk-gratis-50000-user-per-aplikasi.png",
+    "clerk-gratis-50000-user-per-aplikasi-2.png",
+    "clerk-gratis-50000-user-per-aplikasi-3.png"
+  ],
+  "tags": [
+    "Bansos",
+    "AI",
+    "Clerk",
+    "Developer"
+  ],
+  "links": {},
+  "body_html": "<p>Bukan buat yang wajib MFA. Itu batas paling penting dari paket gratis Clerk, dan lebih baik kamu tahu sebelum memasangnya. Tapi buat aplikasi yang baru mulai dan belum butuh autentikasi dua faktor, jatah gratisnya besar: 50.000 user per aplikasi, tanpa kartu kredit.</p>\n<p>Angka di bawah ini tertulis di halaman harga resmi Clerk.</p>\n<p><strong>Yang kamu dapat (gratis):</strong> paket Hobby kasih 50.000 Monthly Retained Users per aplikasi, aplikasi tanpa batas, sampai 3 kursi dashboard, 100 organisasi per aplikasi dengan maks. 20 anggota per organisasi, dan 5 kali impersonasi user per bulan. Ada API plus komponen siap pakai buat sign-in, sign-up, dan profil user, custom domain, login sosial maks. 3 provider seperti Google, GitHub, atau Facebook, email code, magic link, passkey, dan proteksi dasar dari brute force dan captcha.</p>\n<p><strong>Cara hitungnya beda dari biasanya:</strong> Clerk tidak menghitung semua pendaftar. User baru masuk hitungan Monthly Retained Users kalau dia balik lagi ke aplikasimu minimal 24 jam sesudah daftar, dalam bulan yang sama. Yang daftar sekali lalu tidak pernah balik tidak dihitung. Buat aplikasi dengan banyak pendaftar sekali coba, hitungan ini bisa jauh lebih kecil dari jumlah akun terdaftar.</p>\n<p><strong>Cara klaimnya:</strong> buka <a href=\"https://s.peka.ai.id/ZF2QKq\">halaman resmi Clerk</a>, daftar akun tanpa kartu, buat aplikasi, lalu pilih cara login yang mau kamu aktifkan. Sesudah itu pasang komponen sign-in dan sign-up Clerk mengikuti panduan framework yang kamu pakai, lalu tes daftar dan login lagi. Tidak ada trial yang berubah jadi tagihan, karena paket Hobby memang gratis dan tidak minta kartu.</p>\n<p><strong>Yang wajib kamu tahu sebelum pakai:</strong> MFA tidak termasuk di paket gratis, jadi kalau aplikasimu menyimpan data sensitif dan wajib autentikasi dua faktor, kamu harus naik paket. Branding Clerk di komponen bawaannya juga tidak bisa dihapus, masa sesi login tetap 7 hari dan tidak bisa diubah, log aplikasi cuma disimpan 1 hari, dan dashboard mentok 3 kursi.</p>\n<p>Kalau user yang balik melewati 50.000 per bulan, Clerk mewajibkan naik ke paket Pro mulai $20 per bulan dibayar tahunan atau $25 per bulan bulanan, dengan user tambahan $0,02 per orang per bulan. Ada masa tenggang satu bulan supaya aplikasimu tetap jalan selama proses upgrade. Buat aplikasi sampingan, tugas kuliah, dan produk yang baru cari user pertama, jatah gratisnya biasanya cukup lama. Buat aplikasi keuangan atau yang wajib MFA sejak hari pertama, hitung paket berbayarnya dari awal.</p>\n<p>Login aplikasimu selama ini bikin sendiri atau pakai layanan siap pakai? Tulis di komentar, sekalian sebut stack aplikasimu.</p>\n<p>Arsip semua bansos yang pernah dibagikan Peka ada di bansos.peka.ai.id.</p>"
+}

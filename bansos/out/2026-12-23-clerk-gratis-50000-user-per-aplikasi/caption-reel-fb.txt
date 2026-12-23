@@ -1,0 +1,3 @@
+Bukan buat yang wajib MFA, tapi buat aplikasi yang baru mulai, jatah login Clerk ini besar. Paket Hobby gratis kasih 50.000 user yang balik lagi per aplikasi, aplikasi tanpa batas, 100 organisasi, dan komponen sign-in, sign-up, plus profil siap pakai. Tanpa kartu.
+User baru dihitung kalau balik minimal 24 jam sesudah daftar. Jujur: MFA tidak termasuk, branding tidak bisa dihapus, sesi tetap 7 hari, log cuma 1 hari. Lewat 50.000 wajib Pro mulai $20 per bulan dibayar tahunan.
+Save dulu, share ke teman yang masih bikin login sendiri. Login aplikasimu bikin sendiri atau pakai layanan siap pakai? Linknya ada di akhir video. Music: Electrodoodle by Kevin MacLeod #AI #Clerk #Developer #Gratis

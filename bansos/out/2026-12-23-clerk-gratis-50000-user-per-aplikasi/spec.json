@@ -1,0 +1,29 @@
+{
+  "band": "CLERK - LOGIN APLIKASI GRATIS 50.000 USER",
+  "catch": "Jujur: paket Hobby gratis tidak termasuk MFA, branding Clerk tidak bisa dihapus, sesi login tetap 7 hari, dan log aplikasi cuma disimpan 1 hari. Login sosial juga mentok 3 provider, dashboard cuma 3 kursi. Angka 50.000 itu Monthly Retained Users: user dihitung kalau balik lagi minimal 24 jam sesudah daftar dalam bulan yang sama, yang daftar lalu tidak balik tidak dihitung. Lewat 50.000, kamu wajib naik ke Pro mulai $20 per bulan dibayar tahunan, user tambahan $0,02 per orang per bulan, dengan masa tenggang satu bulan.",
+  "category": "Developer / Login / Autentikasi",
+  "fields": {
+    "deadline": "Gratis terus, tanpa kartu kredit",
+    "nilai": "50.000 user balik gratis per aplikasi",
+    "sumber": "clerk.com",
+    "untuk": "Developer aplikasi web dan mobile"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-23-clerk-gratis-50000-user-per-aplikasi",
+  "program": "Clerk Gratis 50.000 User per Aplikasi",
+  "shortlink": "https://s.peka.ai.id/ZF2QKq",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Daftar Clerk, tanpa kartu kredit",
+    "Buat aplikasi, pilih cara loginnya",
+    "Pasang komponen sign-in dan sign-up",
+    "Tes daftar, lalu login lagi besoknya"
+  ],
+  "syarat": [
+    "50.000 user aktif balik per aplikasi",
+    "Aplikasi tanpa batas, tanpa kartu",
+    "Login sosial maks. 3 provider",
+    "MFA tidak termasuk paket gratis"
+  ],
+  "theme": "tiket"
+}

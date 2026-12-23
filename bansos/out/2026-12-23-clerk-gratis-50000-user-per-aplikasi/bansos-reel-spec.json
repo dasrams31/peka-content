@@ -1,0 +1,29 @@
+{
+  "closing": [
+    "Login aplikasimu beres.",
+    "Gratis sampai 50.000 user."
+  ],
+  "closing_q": "Login aplikasimu bikin sendiri atau pakai layanan siap pakai?",
+  "headline": [
+    "CLERK",
+    "GRATIS 50.000 USER",
+    "LOGIN PER APLIKASI"
+  ],
+  "headline_hl": 1,
+  "nilai": "50.000 user balik gratis per aplikasi, tanpa kartu",
+  "program": "Clerk Gratis 50.000 User per Aplikasi",
+  "shortlink": "https://s.peka.ai.id/ZF2QKq",
+  "shortlink_label": "LINK KLAIM: ",
+  "steps": [
+    "Daftar Clerk, tanpa kartu kredit",
+    "Buat aplikasi, pilih cara loginnya",
+    "Pasang komponen sign-in dan sign-up",
+    "Tes daftar, lalu login lagi besoknya"
+  ],
+  "syarat": [
+    "50.000 user aktif balik per aplikasi",
+    "Aplikasi tanpa batas, tanpa kartu",
+    "Login sosial maks. 3 provider",
+    "MFA tidak termasuk paket gratis"
+  ]
+}
