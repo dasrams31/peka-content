@@ -1,0 +1,111 @@
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "CONNECTED PAPERS",
+ "music_lane": "light",
+ "rate": "+25%",
+ "theme": "peka-yellow",
+ "scenes": [
+  {
+   "badge": "COBA DULU #12",
+   "headline": [
+    "SATU PAPER ACUAN,",
+    "41 PAPER TERKAIT"
+   ],
+   "kind": "hook",
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 260
+   },
+   "narration": "Satu paper acuan skripsi, aku masukin ke Connected Papers gratis. Keluar peta 41 paper terkait, dari BERT sampe LLaMA. Tanpa daftar pula.",
+   "pose": "wave",
+   "sub": "Buat bahan bab dua, bukan daftar acak."
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Ketik judul paper acuanmu,",
+    "klik Build a graph,",
+    "petanya langsung jadi"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "narration": "Caranya satu menit. Buka Connected Papers, ketik judul paper acuanmu, klik Build a graph. Tamu dapat 2 peta per bulan, akun gratis dapat 5.",
+   "pose": "present",
+   "stat": "2 PETA",
+   "stat_label": "gratis per bulan tanpa daftar"
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "BERT dan RoBERTa",
+    "ViT dan GPT 3",
+    "sampe LLaMA 2023"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 170
+   },
+   "narration": "Paper acuanku Attention Is All You Need, 2017, sitasinya 205 ribu. Di petanya muncul BERT, RoBERTa, ViT, GPT 3, sampe LLaMA. Makin dekat posisinya, makin mirip topiknya.",
+   "pose": "base",
+   "stat": "41 PAPER",
+   "stat_label": "dalam satu peta, hitungan detik"
+  },
+  {
+   "badge": "JUJUR AJA",
+   "kind": "beat",
+   "lines": [
+    "Prior Works: pendahulunya",
+    "Derivative: turunannya",
+    "Tetap baca abstraknya",
+    "sebelum masuk bab dua"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "narration": "Ada Prior Works buat pendahulunya, kayak LSTM 1997, dan Derivative Works buat turunannya. Tapi ini peta kemiripan, bukan jaminan relevan. Tetap baca abstraknya dulu.",
+   "pose": "base"
+  },
+  {
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "headline": [
+    "Kamu mau coba",
+    "buat bab dua,",
+    "atau proposal dulu?"
+   ],
+   "kind": "close",
+   "mascot": {
+    "bottom": 620,
+    "side": "right",
+    "width": 180
+   },
+   "narration": "Coba masukin satu paper acuan skripsimu sekarang, catat tiga paper terdekatnya. Kamu mau coba buat bab dua, atau buat proposal dulu?",
+   "pose": "wave",
+   "shortlink": "s.peka.ai.id/QV3khB"
+  }
+ ]
+}

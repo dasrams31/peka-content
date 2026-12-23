@@ -1,0 +1,7 @@
+Satu paper acuan, keluar peta 41 paper terkait buat bab dua skripsi.
+
+Aku coba Connected Papers gratis tanpa daftar pakai Attention Is All You Need. Muncul BERT, RoBERTa, sampe LLaMA, plus Prior Works dan Derivative Works.
+
+Langkah pertama: ketik judul paper acuanmu, klik Build a graph. Tamu 2 peta per bulan.
+
+Linknya ada di slide terakhir. Kamu mau coba buat bab dua atau proposal dulu? #AI

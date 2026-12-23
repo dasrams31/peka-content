@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Satu paper acuan skripsi, aku masukin ke Connected Papers gratis. Keluar peta 41 paper terkait, dari BERT sampe LLaMA. Tanpa daftar pula.
+
+[scene 1 - beat]
+Caranya satu menit. Buka Connected Papers, ketik judul paper acuanmu, klik Build a graph. Tamu dapat 2 peta per bulan, akun gratis dapat 5.
+
+[scene 2 - beat]
+Paper acuanku Attention Is All You Need, 2017, sitasinya 205 ribu. Di petanya muncul BERT, RoBERTa, ViT, GPT 3, sampe LLaMA. Makin dekat posisinya, makin mirip topiknya.
+
+[scene 3 - beat]
+Ada Prior Works buat pendahulunya, kayak LSTM 1997, dan Derivative Works buat turunannya. Tapi ini peta kemiripan, bukan jaminan relevan. Tetap baca abstraknya dulu.
+
+[scene 4 - close]
+Coba masukin satu paper acuan skripsimu sekarang, catat tiga paper terdekatnya. Kamu mau coba buat bab dua, atau buat proposal dulu?
+
