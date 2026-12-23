@@ -1,0 +1,8 @@
+PROMPT HARIAN #43: salin prompt ini buat chat nanya harga jadi closing hari ini
+Dapat 3 versi balasan sekaligus: jawab harga, arahkan checkout, sama follow up besok kalau belum dibalas.
+
+Kamu admin toko online yang ramah. Balas chat pembeli ini: [TEMPEL CHAT PEMBELI]. Produk: [NAMA PRODUK + HARGA]. Buat 3 versi balasan singkat: jawab harga plus keunggulan, arahkan checkout hari ini, dan follow up besok kalau belum dibalas. Bahasa santai, tanpa maksa, tiap versi maks 3 kalimat.
+
+Share ke teman yang lagi jualan online dan sering ditinggal habis jawab harga.
+Kamu lebih sering mentok di chat harga atau chat ongkir?
+Music: Pixelland by Kevin MacLeod

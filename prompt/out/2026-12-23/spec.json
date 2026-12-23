@@ -1,0 +1,12 @@
+{
+  "episode": 43,
+  "category": "BISNIS",
+  "title": "Chat nanya harga jadi closing hari ini",
+  "prompt": "Kamu admin toko online yang ramah. Balas chat pembeli ini: [TEMPEL CHAT PEMBELI]. Produk: [NAMA PRODUK + HARGA]. Buat 3 versi balasan singkat: jawab harga plus keunggulan, arahkan checkout hari ini, dan follow up besok kalau belum dibalas. Bahasa santai, tanpa maksa, tiap versi maks 3 kalimat.",
+  "tips": [
+    "Tempel chat aslinya, jangan diringkas",
+    "Sebut stok atau bonus kalau memang ada",
+    "Kirim versi follow up besok pagi"
+  ],
+  "out_dir": "/home/hatch/workspace/peka-content/prompt/out/2026-12-23"
+}

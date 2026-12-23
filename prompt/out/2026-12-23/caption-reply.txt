@@ -1,0 +1,2 @@
+Prompt-nya, tinggal salin:
+Kamu admin toko online yang ramah. Balas chat pembeli ini: [TEMPEL CHAT PEMBELI]. Produk: [NAMA PRODUK + HARGA]. Buat 3 versi balasan singkat: jawab harga plus keunggulan, arahkan checkout hari ini, dan follow up besok kalau belum dibalas. Bahasa santai, tanpa maksa, tiap versi maks 3 kalimat.
