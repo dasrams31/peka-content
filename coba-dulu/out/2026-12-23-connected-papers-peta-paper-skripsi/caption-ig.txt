@@ -1,0 +1,10 @@
+Satu paper acuan, keluar peta 41 paper terkait buat bab dua skripsi, gratis tanpa daftar.
+
+Aku coba Connected Papers pakai Attention Is All You Need (2017, 205 ribu sitasi). Di petanya muncul BERT, RoBERTa, ViT, GPT-3, sampe LLaMA. Ada Prior Works buat pendahulunya kayak LSTM 1997, dan Derivative Works buat turunannya.
+
+Langkah pertama: ketik judul paper acuanmu, klik Build a graph. Tamu dapat 2 peta per bulan, akun gratis 5. Jujur aja, ini peta kemiripan, bukan jaminan relevan, jadi tetap baca abstraknya sebelum masuk bab dua. Save dulu biar tidak hilang.
+
+Kamu mau coba buat bab dua atau proposal dulu? Linknya ada di akhir video.
+
+Music: Sneaky Adventure by Kevin MacLeod
+#fyp #ai #mahasiswa #skripsi #gratisan
