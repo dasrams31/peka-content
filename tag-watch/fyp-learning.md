@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-23
+
+- TOP (n=20): day-counter 0%, question 25%, story 15%, hashtags avg 0.8, words avg 35.
+- REST (n=62): day-counter 2%, question 29%, story 8%, hashtags avg 2.4, words avg 30.
+- Top posts today:
+  - #AI @firerock31 (11418 likes): This is getting scarier. A video could give away your phone PIN even if the screen is completely hidden.  In a five vide
+  - #Belajar @turtle.65907243 (3947 likes): kalian berhasil belajar apa aja secara otodidak?
+  - #AI @claudeai (3477 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, wi
+  - #AI @google (1745 likes): Today we're introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber de
+  - #AI @google (1711 likes): Say hi to Gemini Helium, rolling out to everyone globally today 🎈✨  At its default setting, it matches Gemini Hydrogen's
+
 ## 2026-12-22
 
 - TOP (n=21): day-counter 0%, question 19%, story 10%, hashtags avg 0.8, words avg 40.
@@ -144,14 +155,3 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
   - #Mahasiswa @nurazhuu (3507 likes): Masya Allah, Alhamdulillah, terima kasih banyak @ipbofficial ipbprestasi 💙✨ *berat banget bawa 900 juta  #mahasiswa #ipb
   - #Belajar @adelaaa.rd (2237 likes): 5 cara memperluas wawasan tanpa harus kuliah lagi: 1. Baca buku dari bidang yang berbeda. 2. Tonton dokumenter sejarah d
   - #Mahasiswa @ganjar_pranowo (1972 likes): Diundang kawan-kawan diskusi di acara Saksi UII Desak Politisi dan Akademisi. Temanya ngeri, Republik yang Diragukan. Da
-
-## 2026-12-09
-
-- TOP (n=18): day-counter 0%, question 11%, story 6%, hashtags avg 2.2, words avg 33.
-- REST (n=57): day-counter 5%, question 16%, story 12%, hashtags avg 2.4, words avg 28.
-- Top posts today:
-  - #AI @faisalaliabdullah (22690 likes): GAES,DEMI ALLAH BANYAK PENIPU DI THREADS.
-  - #Mahasiswa @nurazhuu (3507 likes): Masya Allah, Alhamdulillah, terima kasih banyak @ipbofficial ipbprestasi 💙✨ *berat banget bawa 900 juta  #mahasiswa #ipb
-  - #Belajar @adelaaa.rd (2237 likes): 5 cara memperluas wawasan tanpa harus kuliah lagi: 1. Baca buku dari bidang yang berbeda. 2. Tonton dokumenter sejarah d
-  - #Mahasiswa @ganjar_pranowo (1972 likes): Diundang kawan-kawan diskusi di acara Saksi UII Desak Politisi dan Akademisi. Temanya ngeri, Republik yang Diragukan. Da
-  - #ChatGPT @nusabaktiprayogi (1902 likes): Ai rendering workflow #workflow💰 #rendering #geminiai #chatgpt #architecture

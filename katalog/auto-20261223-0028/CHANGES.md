@@ -1,4 +1,4 @@
-# Katalog Peka — auto rebuild 16 Dec 2026 00:44 WIB
+# Katalog Peka — auto rebuild 23 Dec 2026 00:35 WIB
 
 Sumber: `prices.json` (pemicu = list harga berubah).
 Build-only: slide + story + reel + caption DRAF diantar ke chat, TIDAK diposting. Posting tetap lewat cron Selasa/Jumat 13:00.
