@@ -1,0 +1,7 @@
+OpenCode kamu lupa konteks tiap ganti sesi, atau kuotanya habis dimakan skill yang nggak kepakai?
+
+SPILL REPO #64: SKILL OPENCODE. Exa MCP Server, disukai 5.372 orang, nyambungin OpenCode ke pencarian web biar jawabannya nggak pakai data lama. Mulai dari sambungkan, lalu minta dia cari satu info terbaru buat tes. Ada juga memori antar sesi, toolkit 31 skill, pembuat skill 14 tool, dan preload skill berbatas token.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di videonya masing-masing.
+Music: Funk Game Loop by Kevin MacLeod
+#AI #OpenCode #AgentAI #SkillAI #Ngoding #ToolsAI #BelajarAI

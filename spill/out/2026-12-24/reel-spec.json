@@ -1,0 +1,52 @@
+{
+  "agent": "OPENCODE",
+  "episode": 64,
+  "next": "ANTIGRAVITY",
+  "repos": [
+    {
+      "name": "exa-labs/exa-mcp-server",
+      "stars": "5,4RB",
+      "install": "claude plugin install exa@claude-plugins-official",
+      "penjelasan": "Exa MCP Server nyambungin OpenCode ke pencarian web dan pembacaan halaman. Jawabannya nggak pakai data lama lagi.",
+      "cocok": "Buat yang OpenCode-nya sering mentok info terbaru dan capek copas hasil browsing manual.",
+      "shortlink": "https://s.peka.ai.id/9HqnQp",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-24/shots/exa-labs-exa-mcp-server.png"
+    },
+    {
+      "name": "joshuadavidthomas/opencode-agent-memory",
+      "stars": "383",
+      "install": "npx skills add joshuadavidthomas/opencode-agent-memory -g",
+      "penjelasan": "Plugin ini ngasih OpenCode blok memori Markdown yang awet antar sesi. Konteks proyekmu nggak mulai dari nol terus.",
+      "cocok": "Buat yang capek ngulang konteks proyek yang sama tiap buka OpenCode.",
+      "shortlink": "https://s.peka.ai.id/gYM5C3",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-24/shots/joshuadavidthomas-opencode-agent-memory.png"
+    },
+    {
+      "name": "omagents/omagents",
+      "stars": "329",
+      "install": "npx skills add omagents/omagents -g",
+      "penjelasan": "OmAgents berisi 31 skill yang baru dimuat pas dipilih. Stok lengkap, prompt awal tetap ramping.",
+      "cocok": "Buat yang pengin stok skill lengkap tanpa bikin OpenCode berat di awal sesi.",
+      "shortlink": "https://s.peka.ai.id/PyE9ti",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-24/shots/omagents-omagents.png"
+    },
+    {
+      "name": "antongulin/opencode-skill-creator",
+      "stars": "208",
+      "install": "npx skills add antongulin/opencode-skill-creator -g",
+      "penjelasan": "Skill Creator bantu bikin dan ngetes skill OpenCode pakai 14 tool. Pemicunya terukur, bukan tebakan.",
+      "cocok": "Buat yang mulai bikin skill sendiri dan pengin hasilnya terukur.",
+      "shortlink": "https://s.peka.ai.id/liD44J",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-24/shots/antongulin-opencode-skill-creator.png"
+    },
+    {
+      "name": "juhas96/opencode-plugin-preload-skills",
+      "stars": "13",
+      "install": "npx skills add juhas96/opencode-plugin-preload-skills -g",
+      "penjelasan": "Plugin preload muat skill sesuai konteks dengan batas token yang bisa diatur. Yang nggak relevan nggak ikut menuhin prompt.",
+      "cocok": "Buat yang skill-nya banyak dan pengin konteks tetap hemat.",
+      "shortlink": "https://s.peka.ai.id/OGXi8c",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-24/shots/juhas96-opencode-plugin-preload-skills.png"
+    }
+  ]
+}
