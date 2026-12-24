@@ -1,0 +1,7 @@
+instagram: https://www.instagram.com/reel/DhUoVF1M1-g/ (media 18113822917947424)
+threads: PENDING (publish-post 2x terputus, authorization connection reset, cek live belum tayang, carousel siap di threads-carousel/ buat posting dari chat)
+facebook: https://facebook.com/reel/1044587668012921/
+story: STORY_IG_OK, STORY_FB_UNKNOWN timeout pending jangan retry tanpa cek live
+shortlink: https://s.peka.ai.id/CNnCbW
+blog: https://blog.peka.ai.id/p/autodesk-education-gratis-1-tahun-mahasiswa
+track: Marty Gots A Plan by Kevin MacLeod
