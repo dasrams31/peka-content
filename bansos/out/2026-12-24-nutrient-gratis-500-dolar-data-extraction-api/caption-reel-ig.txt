@@ -1,0 +1,4 @@
+Sisa hangus sesudah 3 bulan, jadi jangan klaim lalu didiamkan: Nutrient kasih bonus $500 usage buat cloud Data Extraction API, tanpa kartu. Sekali klaim per organisasi, di atas free plan $5 tiap bulan yang tetap jalan.
+Contoh resmi pemakaiannya: sampe 500.000 halaman PDF teks jadi Markdown, atau sekitar 33.300 invoice dua halaman, atau sekitar 8.300 berkas scan empat halaman. Itu pilihan pemakaian yang sama, bukan ditambah semua.
+Jujur: cuma cloud API, SDK self-hosted Python dan Java tidak termasuk. Mode Text tidak OCR hasil scan, dan bonus tidak bisa dipindah ke organisasi lain.
+Save dulu biar nggak hilang pas kamu butuh ekstrak dokumen. Share ke teman yang masih ketik ulang isi PDF manual. PDF kamu masih diketik ulang manual atau udah diekstrak otomatis? Linknya ada di akhir video. Music: Investigations by Kevin MacLeod #AI #Nutrient #Developer #BelajarCoding #Gratis #BansosAI

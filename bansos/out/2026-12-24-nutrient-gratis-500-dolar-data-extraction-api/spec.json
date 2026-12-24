@@ -1,0 +1,29 @@
+{
+  "band": "NUTRIENT - $500 GRATIS EKSTRAK PDF",
+  "catch": "Jujur: bonus ini cuma buat cloud Data Extraction API, SDK self-hosted Python dan Java tidak termasuk. Satu klaim per organisasi dan tidak bisa dipindah ke organisasi lain. Sisa promo hangus sesudah 3 bulan sejak klaim. Mode Text membaca teks yang sudah ada di dokumen dan tidak OCR hasil scan. Klaim tidak otomatis masuk paid usage, dan free plan $5 tiap bulan tetap jalan tanpa kartu sesudah promo habis atau hangus.",
+  "category": "Developer / API / Dokumen",
+  "fields": {
+    "deadline": "Klaim sekali, sisa hangus 3 bulan",
+    "nilai": "$500 usage API, berlaku 3 bulan",
+    "sumber": "nutrient.io",
+    "untuk": "Developer yang olah PDF dan dokumen"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-24-nutrient-gratis-500-dolar-data-extraction-api",
+  "program": "Nutrient Gratis $500 Buat Ekstrak PDF",
+  "shortlink": "https://s.peka.ai.id/sSAzoc",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Daftar atau login Nutrient",
+    "Verifikasi email akunmu",
+    "Buka halaman klaim promonya",
+    "Klik Claim, $500 masuk organisasi"
+  ],
+  "syarat": [
+    "Bonus $500 sekali, tidak bisa dipindah",
+    "Tanpa kartu, verifikasi email dulu",
+    "Cloud API saja, SDK self-hosted tidak",
+    "Sisa hangus 3 bulan, Text tidak OCR scan"
+  ],
+  "theme": "tiket"
+}

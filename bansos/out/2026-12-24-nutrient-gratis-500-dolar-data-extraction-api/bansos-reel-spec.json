@@ -1,0 +1,29 @@
+{
+  "closing": [
+    "PDF beres diekstrak.",
+    "Jatah $500-nya gratis."
+  ],
+  "closing_q": "PDF kamu masih diketik ulang manual atau udah diekstrak otomatis?",
+  "headline": [
+    "NUTRIENT",
+    "GRATIS $500",
+    "EKSTRAK PDF"
+  ],
+  "headline_hl": 1,
+  "nilai": "$500 usage cloud API, tanpa kartu, 3 bulan",
+  "program": "Nutrient Gratis $500 Buat Ekstrak PDF",
+  "shortlink": "https://s.peka.ai.id/sSAzoc",
+  "shortlink_label": "LINK KLAIM: ",
+  "steps": [
+    "Daftar atau login Nutrient",
+    "Verifikasi email akunmu",
+    "Buka halaman klaim promonya",
+    "Klik Claim, $500 masuk organisasi"
+  ],
+  "syarat": [
+    "Bonus $500 sekali, tidak bisa dipindah",
+    "Tanpa kartu, verifikasi email dulu",
+    "Cloud API saja, SDK self-hosted tidak",
+    "Sisa hangus 3 bulan, Text tidak OCR scan"
+  ]
+}

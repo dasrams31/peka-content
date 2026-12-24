@@ -1,0 +1,21 @@
+{
+  "slug": "nutrient-gratis-500-dolar-data-extraction-api",
+  "title": "Nutrient Gratis $500 Buat Ekstrak Data PDF, Tanpa Kartu",
+  "date": "2026-12-24",
+  "datetime": "2026-12-24 20:00",
+  "excerpt": "Nutrient kasih bonus $500 usage cloud Data Extraction API, tanpa kartu, sekali klaim per organisasi, berlaku 3 bulan.",
+  "image": "nutrient-gratis-500-dolar-data-extraction-api.png",
+  "images": [
+    "nutrient-gratis-500-dolar-data-extraction-api.png",
+    "nutrient-gratis-500-dolar-data-extraction-api-2.png",
+    "nutrient-gratis-500-dolar-data-extraction-api-3.png"
+  ],
+  "tags": [
+    "Bansos",
+    "AI",
+    "Nutrient",
+    "Developer"
+  ],
+  "links": {},
+  "body_html": "<p>Sisa hangus sesudah 3 bulan. Itu hal pertama yang perlu kamu tahu dari promo Nutrient ini, karena bonusnya besar tapi masa pakainya terbatas sejak hari kamu klaim.</p>\n<p>Nutrient kasih bonus sekali klaim sebesar $500 usage buat cloud Data Extraction API, tanpa kartu. Bonusnya masuk ke akun organisasi kamu dan duduk di atas free plan biasa yang kasih $5 usage tiap bulan, juga tanpa kartu.</p>\n<p><strong>Seberapa besar $500 itu:</strong> contoh resmi dari Nutrient, bonus ini bisa dipakai buat sampe 500.000 halaman PDF teks jadi Markdown di mode Text seharga $0,001 per halaman. Pilihan lain, sekitar 33.300 invoice dua halaman di mode Structure seharga $0,015 per dokumen, atau sekitar 8.300 berkas aplikasi hasil scan empat halaman di mode Understand seharga $0,06 per dokumen. Contoh itu pilihan pemakaian dari bonus yang sama, bukan semuanya ditambah jadi satu.</p>\n<p><strong>Cara klaimnya:</strong> buka <a href=\"https://s.peka.ai.id/sSAzoc\">halaman promo resmi Nutrient</a>, daftar atau login, verifikasi email akunmu, lalu buka halaman klaim dan klik Claim. Bonus $500 langsung masuk ke organisasi kamu. Klaim ini tidak otomatis memasukkan akunmu ke paid usage.</p>\n<p><strong>Yang wajib kamu tahu sebelum klaim:</strong> bonus cuma berlaku buat cloud Data Extraction API. SDK self-hosted Python dan Java tidak termasuk. Satu klaim per organisasi dan bonusnya tidak bisa dipindah ke organisasi lain. Sisa promo yang tidak terpakai hangus sesudah 3 bulan, tapi free plan $5 tiap bulan tetap jalan. Mode Text membaca teks yang sudah ada di dokumen dan tidak melakukan OCR buat hasil scan, jadi berkas scan butuh mode lain yang harganya beda.</p>\n<p>Buat yang lagi bangun fitur olah invoice, formulir, atau arsip PDF, jatah ini cukup buat uji beneran dengan data sungguhan sebelum mikir bayar. Klaim pas kamu memang siap pakai, biar masa 3 bulannya tidak kebuang percuma.</p>\n<p>PDF kamu selama ini masih diketik ulang manual atau udah diekstrak otomatis? Tulis di komentar, sekalian sebut jenis dokumen yang paling sering kamu olah.</p>\n<p>Arsip semua bansos yang pernah dibagikan Peka ada di bansos.peka.ai.id.</p>"
+}
