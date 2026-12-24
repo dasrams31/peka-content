@@ -1,0 +1,43 @@
+{
+ "agent": "OPENCODE",
+ "next": "ANTIGRAVITY",
+ "episode": 64,
+ "repos": [
+  {
+   "name": "exa-labs/exa-mcp-server",
+   "stars": "5,4RB",
+   "desc": "OpenCode kamu jawab pakai data lama karena nggak bisa browsing sendiri? Exa MCP Server nyambungin OpenCode ke pencarian web dan pembacaan halaman lewat MCP. Kamu bisa minta dia cari info terbaru, lalu baca isi halamannya sebagai teks bersih buat diringkas. Ada juga skill pencarian bawaannya buat riset yang butuh sumber segar. Disukai 5.372 orang, lisensi MIT.",
+   "cocok": "Buat yang OpenCode-nya sering mentok info terbaru dan capek copas hasil browsing manual.",
+   "shortlink": "https://s.peka.ai.id/9HqnQp"
+  },
+  {
+   "name": "joshuadavidthomas/opencode-agent-memory",
+   "stars": "383",
+   "desc": "OpenCode kamu lupa lagi tiap ganti sesi, padahal kemarin udah dijelasin panjang lebar? Plugin ini ngasih dia blok memori Markdown yang bisa dia baca dan ubah sendiri. Ada blok persona, blok tentang kamu, dan blok proyek, plus jurnal buat nyimpan temuan penting. Memorinya awet lewat ganti sesi dan compaction, jadi konteks nggak mulai dari nol terus. Disukai 383 orang, lisensi MIT.",
+   "cocok": "Buat yang capek ngulang konteks proyek yang sama tiap buka OpenCode.",
+   "shortlink": "https://s.peka.ai.id/gYM5C3"
+  },
+  {
+   "name": "omagents/omagents",
+   "stars": "329",
+   "desc": "Skill OpenCode kamu numpuk tapi yang kepanggil sering nggak nyambung sama tugasnya? OmAgents itu toolkit berisi 31 skill, gabungan 16 skill OmAgents dan 15 Superpowers. Isi skill baru dimuat pas dipilih, jadi prompt awal tetap ramping dan kuota konteks nggak kebuang percuma. Ada juga job board buat subagent latar dan integrasi MCP buat riset. Disukai 329 orang, lisensi MIT.",
+   "cocok": "Buat yang pengin stok skill lengkap tanpa bikin OpenCode berat di awal sesi.",
+   "shortlink": "https://s.peka.ai.id/PyE9ti"
+  },
+  {
+   "name": "antongulin/opencode-skill-creator",
+   "stars": "208",
+   "desc": "Skill bikinanmu sendiri nggak pernah kepanggil, atau malah kepanggil di tugas yang salah? Skill Creator ini bantu bikin, ngetes, dan ngerapikan skill OpenCode dari awal. Ada 14 tool buat validasi, uji pemicu, dan bandingin hasil sebelum skill-nya dipasang. Jadi kamu tahu skill-nya beneran jalan, bukan cuma nebak dari deskripsinya. Disukai 208 orang, lisensi Apache-2.0.",
+   "cocok": "Buat yang mulai bikin skill sendiri dan pengin hasilnya terukur.",
+   "shortlink": "https://s.peka.ai.id/liD44J"
+  },
+  {
+   "name": "juhas96/opencode-plugin-preload-skills",
+   "stars": "13",
+   "desc": "Kuota konteks OpenCode kamu habis cuma buat muat skill yang belum tentu kepakai? Plugin preload ini muat skill sesuai konteks, misalnya pas kamu nyentuh file Python atau TypeScript. Ada batas token yang bisa kamu atur, mode ringkasan, dan laporan skill mana yang beneran kepakai. Skill yang nggak relevan nggak ikut menuhin prompt. Disukai 13 orang, lisensi MIT.",
+   "cocok": "Buat yang skill-nya banyak dan pengin konteks tetap hemat.",
+   "shortlink": "https://s.peka.ai.id/OGXi8c"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-24/carousel"
+}

@@ -1,0 +1,7 @@
+OpenCode kamu lupa konteks tiap ganti sesi, atau kuotanya habis dimakan skill yang nggak kepakai?
+
+SPILL REPO #64: SKILL OPENCODE. Yang paling kepakai malam ini Exa MCP Server, disukai 5.372 orang. Dia nyambungin OpenCode ke pencarian web dan pembacaan halaman, jadi jawabannya nggak pakai data lama lagi. Langkah pertamanya gampang: buka slide pertamanya, sambungkan, lalu minta dia cari satu info terbaru buat tes.
+
+Empat repo lainnya ada buat memori OpenCode antar sesi, toolkit 31 skill yang dimuat sesuai kebutuhan, pembuat skill dengan 14 tool uji, dan plugin preload skill berbatas token.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. Share ke teman yang lagi butuh skill AI.
