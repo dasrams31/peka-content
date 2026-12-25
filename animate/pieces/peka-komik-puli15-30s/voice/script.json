@@ -1,0 +1,42 @@
+{
+ "lead": 1.2,
+ "tail": 1.8,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Model tiga puluh B, cuma enam koma sembilan giga.",
+   "after": 1.4,
+   "file": "l1.mp3"
+  },
+  {
+   "id": "l2",
+   "text": "Dulu lima puluh lima giga, sekarang menyusut.",
+   "after": 1.4,
+   "file": "l2.mp3"
+  },
+  {
+   "id": "l3",
+   "text": "Rilis dua empat Desember.",
+   "after": 2.6,
+   "file": "l3.mp3"
+  },
+  {
+   "id": "l4",
+   "text": "Tetap ingat seratus tiga puluh satu ribu token.",
+   "after": 1.6,
+   "file": "l4.mp3"
+  },
+  {
+   "id": "l5",
+   "text": "Cari Puli satu koma lima di Hugging Face.",
+   "after": 2.0,
+   "file": "l5.mp3"
+  },
+  {
+   "id": "l6",
+   "text": "Kamu tim lokal atau tim cloud?",
+   "after": 1.8,
+   "file": "l6.mp3"
+  }
+ ]
+}

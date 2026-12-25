@@ -1,0 +1,1 @@
+55,7 GB menyusut jadi 6,9 GB. Loyal Puli 1.5 rilis 24 Desember, model 30B lokal konteks 131 ribu token. Cari namanya di Hugging Face, cek ruang disk dulu. Kamu tim lokal atau tim cloud? #AI

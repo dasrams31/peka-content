@@ -1,0 +1,1 @@
+55,7 GB menyusut jadi 6,9 GB, Loyal Puli 1.5 rilis 24 Desember. Save dulu biar nggak hilang. Cari namanya di Hugging Face, cek ruang disk dan RAM dulu sebelum unduh. Ini teks saja dan angka 90%-nya hasil tes pembuatnya sendiri. Kamu tim lokal atau tim cloud? Follow @peka.ai.id dan gabung komunitasnya. #fyp #AI #ModelAI #BelajarAI

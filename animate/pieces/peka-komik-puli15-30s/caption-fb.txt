@@ -1,0 +1,13 @@
+55,7 GB menyusut jadi 6,9 GB, modelnya tetap 30B.
+
+Loyal Puli 1.5 rilis 24 Desember. Hampir semua bobotnya disimpan sebagai -1, 0, atau +1, jadi unduhannya 8x lebih kecil dari versi 16-bit. Konteksnya tetap 131 ribu token, bisa mikir dulu sebelum jawab, dan jalan di komputer sendiri.
+
+Cari Loyal Puli 1.5 di Hugging Face, cek ruang disk dan RAM dulu, terus unduh yang 6,9 GB. Catatannya: ini teks saja, nggak bisa baca gambar. Angka sekitar 90% dari model penuh itu hasil tes pembuatnya sendiri, belum ada tes independen. Jalannya butuh Mac Apple silicon atau GPU CUDA, obrolan pendek di Mac tercatat sampai 9,6 GB memori, jadi laptop RAM kecil belum tentu nyaman. Lisensinya juga khusus, bukan bebas tanpa syarat.
+
+Save dulu, biar gampang dicari lagi pas mau coba.
+
+Kamu tim lokal atau tim cloud?
+
+Follow @peka.ai.id, terus gabung komunitasnya biar nggak ketinggalan kabar AI kayak gini.
+
+#AI #ModelAI #AILokal #BelajarAI #Teknologi
