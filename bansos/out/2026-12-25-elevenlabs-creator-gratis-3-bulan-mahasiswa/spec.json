@@ -1,0 +1,29 @@
+{
+  "band": "ELEVENLABS - CREATOR GRATIS 3 BULAN",
+  "catch": "Jujur: khusus mahasiswa yang lolos verifikasi. Daftar negara tidak dicantumkan resmi, jadi kelayakan dari Indonesia baru terbukti saat verifikasi. Syarat kartu dan nasib sesudah 3 bulan tidak dinyatakan resmi, cek billing sebelum bulan ketiga habis. ElevenReader Ultra 1 tahun tawaran terpisah, pakai email .edu atau setara.",
+  "category": "AI / Voice / Mahasiswa",
+  "fields": {
+    "deadline": "Tidak dicantumkan resmi",
+    "nilai": "Creator $22/bln, gratis 3 bulan",
+    "sumber": "elevenlabs.io",
+    "untuk": "Mahasiswa lolos verifikasi"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-25-elevenlabs-creator-gratis-3-bulan-mahasiswa",
+  "program": "ElevenLabs Creator Gratis 3 Bulan",
+  "shortlink": "https://s.peka.ai.id/CvVaME",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Buka link klaim di slide terakhir",
+    "Klik Get 3 months free",
+    "Login, verifikasi status mahasiswa",
+    "Cek Creator aktif, catat tanggal akhir"
+  ],
+  "syarat": [
+    "Khusus mahasiswa, verifikasi dulu",
+    "121 ribu kredit Creator per bulan",
+    "Sekitar 121 menit speech per bulan",
+    "Negara dan kartu tidak dinyatakan resmi"
+  ],
+  "theme": "tiket"
+}
