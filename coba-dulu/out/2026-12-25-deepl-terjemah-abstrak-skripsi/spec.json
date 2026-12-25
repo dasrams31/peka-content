@@ -1,0 +1,111 @@
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "DEEPL TRANSLATOR",
+ "music_lane": "light",
+ "rate": "+25%",
+ "theme": "peka-yellow",
+ "scenes": [
+  {
+   "badge": "COBA DULU #13",
+   "headline": [
+    "ABSTRAK 50 KATA,",
+    "JADI INGGRIS RAPI"
+   ],
+   "kind": "hook",
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 260
+   },
+   "narration": "Abstrak skripsi lima puluh kata, aku terjemahin pakai DeepL gratis. Keluar lima puluh enam kata bahasa Inggris yang rapi, tanpa daftar dan tanpa kartu sama sekali.",
+   "pose": "wave",
+   "sub": "Buat abstrak skripsi, bukan terjemah kata per kata."
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Pilih Indonesia ke Inggris,",
+    "tempel abstrakmu per paragraf,",
+    "hasilnya langsung keluar"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "narration": "Caranya satu menit. Buka DeepL Translator, pilih Indonesia ke Inggris, lalu tempel abstrakmu per paragraf. Hasilnya langsung keluar di sebelahnya, tinggal kamu salin dan cek.",
+   "pose": "present",
+   "stat": "1 MENIT",
+   "stat_label": "dari tempel sampe hasil keluar"
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "120 mahasiswa tetap utuh",
+    "academic performance",
+    "is associated with"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 170
+   },
+   "narration": "Abstrak ujiku soal media sosial dan prestasi belajar, seratus dua puluh mahasiswa dari tiga fakultas. Angkanya utuh, istilahnya pas, academic performance, dan hubungannya ditulis is associated with, bukan sebab akibat.",
+   "pose": "base",
+   "stat": "50 KE 56",
+   "stat_label": "kata, tiga kalimat tetap tiga kalimat"
+  },
+  {
+   "badge": "JUJUR AJA",
+   "kind": "beat",
+   "lines": [
+    "1.500 karakter sekali tempel",
+    "50 ribu karakter sebulan",
+    "Jangan tempel data rahasia",
+    "teks gratis bisa buat latihan"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "narration": "Batas gratisnya jujur aja. Tanpa akun, sekali tempel maksimal seribu lima ratus karakter, total lima puluh ribu karakter sebulan. Teks gratis juga bisa dipakai buat melatih model, jadi jangan tempel data rahasia.",
+   "pose": "base"
+  },
+  {
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "headline": [
+    "Kamu mau coba",
+    "buat abstrak skripsi,",
+    "atau email dosen dulu?"
+   ],
+   "kind": "close",
+   "mascot": {
+    "bottom": 620,
+    "side": "right",
+    "width": 180
+   },
+   "narration": "Coba tempel satu paragraf abstrakmu sekarang, lalu cek istilah kuncinya satu per satu. Kamu mau coba buat abstrak skripsi, atau buat email ke dosen dulu?",
+   "pose": "wave",
+   "shortlink": "s.peka.ai.id/BRzKMN"
+  }
+ ]
+}
