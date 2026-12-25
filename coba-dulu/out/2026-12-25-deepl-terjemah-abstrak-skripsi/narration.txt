@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Abstrak skripsi lima puluh kata, aku terjemahin pakai DeepL gratis. Keluar lima puluh enam kata bahasa Inggris yang rapi, tanpa daftar dan tanpa kartu sama sekali.
+
+[scene 1 - beat]
+Caranya satu menit. Buka DeepL Translator, pilih Indonesia ke Inggris, lalu tempel abstrakmu per paragraf. Hasilnya langsung keluar di sebelahnya, tinggal kamu salin dan cek.
+
+[scene 2 - beat]
+Abstrak ujiku soal media sosial dan prestasi belajar, seratus dua puluh mahasiswa dari tiga fakultas. Angkanya utuh, istilahnya pas, academic performance, dan hubungannya ditulis is associated with, bukan sebab akibat.
+
+[scene 3 - beat]
+Batas gratisnya jujur aja. Tanpa akun, sekali tempel maksimal seribu lima ratus karakter, total lima puluh ribu karakter sebulan. Teks gratis juga bisa dipakai buat melatih model, jadi jangan tempel data rahasia.
+
+[scene 4 - close]
+Coba tempel satu paragraf abstrakmu sekarang, lalu cek istilah kuncinya satu per satu. Kamu mau coba buat abstrak skripsi, atau buat email ke dosen dulu?
+

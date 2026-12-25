@@ -1,0 +1,1124 @@
+{
+  "character": {
+    "aspect_ratio": 1.6729,
+    "poses": {
+      "base": {
+        "closed": "assets/character/piko-anime-base-closed.png",
+        "open": "assets/character/piko-anime-base-open.png"
+      },
+      "present": {
+        "closed": "assets/character/piko-anime-present-closed.png",
+        "open": "assets/character/piko-anime-present-open.png"
+      },
+      "wave": {
+        "closed": "assets/character/piko-anime-wave-closed.png",
+        "open": "assets/character/piko-anime-wave-open.png"
+      }
+    }
+  },
+  "kicker": "DEEPL TRANSLATOR",
+  "music_lane": "light",
+  "rate": "+25%",
+  "theme": {
+    "accent": "#FFD60A",
+    "accent2": "#FFFFFF",
+    "bar_other": "#6E6E68",
+    "bar_track": "#262626",
+    "bg": "#111111",
+    "bg2": "#181818",
+    "card": "#1C1C1C",
+    "card_border": "#36362E",
+    "chip_bg": "#FFD60A",
+    "chip_text": "#111111",
+    "description": "Current Peka brand identity: Peka yellow on black.",
+    "dim": "#A8A8A0",
+    "glow": "rgba(255,214,10,0.22)",
+    "glow2": "rgba(255,214,10,0.08)",
+    "grid": "rgba(255,214,10,0.07)",
+    "label": "Peka Yellow",
+    "mascot": "bottom-right",
+    "mono": "#FFD60A",
+    "progress": "#FFD60A",
+    "text": "#F5F5F0"
+  },
+  "scenes": [
+    {
+      "badge": "COBA DULU #13",
+      "headline": [
+        "ABSTRAK 50 KATA,",
+        "JADI INGGRIS RAPI"
+      ],
+      "kind": "hook",
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 260
+      },
+      "narration": "Abstrak skripsi lima puluh kata, aku terjemahin pakai DeepL gratis. Keluar lima puluh enam kata bahasa Inggris yang rapi, tanpa daftar dan tanpa kartu sama sekali.",
+      "pose": "wave",
+      "sub": "Buat abstrak skripsi, bukan terjemah kata per kata."
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Pilih Indonesia ke Inggris,",
+        "tempel abstrakmu per paragraf,",
+        "hasilnya langsung keluar"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "narration": "Caranya satu menit. Buka DeepL Translator, pilih Indonesia ke Inggris, lalu tempel abstrakmu per paragraf. Hasilnya langsung keluar di sebelahnya, tinggal kamu salin dan cek.",
+      "pose": "present",
+      "stat": "1 MENIT",
+      "stat_label": "dari tempel sampe hasil keluar"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "120 mahasiswa tetap utuh",
+        "academic performance",
+        "is associated with"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 170
+      },
+      "narration": "Abstrak ujiku soal media sosial dan prestasi belajar, seratus dua puluh mahasiswa dari tiga fakultas. Angkanya utuh, istilahnya pas, academic performance, dan hubungannya ditulis is associated with, bukan sebab akibat.",
+      "pose": "base",
+      "stat": "50 KE 56",
+      "stat_label": "kata, tiga kalimat tetap tiga kalimat"
+    },
+    {
+      "badge": "JUJUR AJA",
+      "kind": "beat",
+      "lines": [
+        "1.500 karakter sekali tempel",
+        "50 ribu karakter sebulan",
+        "Jangan tempel data rahasia",
+        "teks gratis bisa buat latihan"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "narration": "Batas gratisnya jujur aja. Tanpa akun, sekali tempel maksimal seribu lima ratus karakter, total lima puluh ribu karakter sebulan. Teks gratis juga bisa dipakai buat melatih model, jadi jangan tempel data rahasia.",
+      "pose": "base"
+    },
+    {
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "headline": [
+        "Kamu mau coba",
+        "buat abstrak skripsi,",
+        "atau email dosen dulu?"
+      ],
+      "kind": "close",
+      "mascot": {
+        "bottom": 620,
+        "side": "right",
+        "width": 180
+      },
+      "narration": "Coba tempel satu paragraf abstrakmu sekarang, lalu cek istilah kuncinya satu per satu. Kamu mau coba buat abstrak skripsi, atau buat email ke dosen dulu?",
+      "pose": "wave",
+      "shortlink": "s.peka.ai.id/BRzKMN"
+    }
+  ],
+  "theme_name": "peka-yellow",
+  "words": [
+    {
+      "text": "Abstrak",
+      "start": 0.1,
+      "end": 0.42,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "skripsi",
+      "start": 0.42,
+      "end": 0.72,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "lima",
+      "start": 0.72,
+      "end": 0.85,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "puluh",
+      "start": 0.85,
+      "end": 1.0,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "kata,",
+      "start": 1.0,
+      "end": 1.41,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "aku",
+      "start": 1.67,
+      "end": 1.85,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "terjemahin",
+      "start": 1.85,
+      "end": 2.29,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "pakai",
+      "start": 2.29,
+      "end": 2.52,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "DeepL",
+      "start": 2.52,
+      "end": 2.78,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "gratis.",
+      "start": 2.78,
+      "end": 3.3,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "Keluar",
+      "start": 3.97,
+      "end": 4.17,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "lima",
+      "start": 4.17,
+      "end": 4.31,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "puluh",
+      "start": 4.31,
+      "end": 4.44,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "enam",
+      "start": 4.44,
+      "end": 4.66,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "kata",
+      "start": 4.66,
+      "end": 4.82,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "bahasa",
+      "start": 4.82,
+      "end": 5.06,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Inggris",
+      "start": 5.06,
+      "end": 5.32,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "yang",
+      "start": 5.32,
+      "end": 5.42,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "rapi,",
+      "start": 5.42,
+      "end": 5.83,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "tanpa",
+      "start": 6.07,
+      "end": 6.3,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "daftar",
+      "start": 6.3,
+      "end": 6.63,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "dan",
+      "start": 6.63,
+      "end": 6.79,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "tanpa",
+      "start": 6.79,
+      "end": 7.01,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "kartu",
+      "start": 7.01,
+      "end": 7.23,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "sama",
+      "start": 7.23,
+      "end": 7.42,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "sekali.",
+      "start": 7.42,
+      "end": 7.88,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "Caranya",
+      "start": 8.9655,
+      "end": 9.3355,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "satu",
+      "start": 9.3355,
+      "end": 9.5455,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "menit.",
+      "start": 9.5455,
+      "end": 9.9255,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Buka",
+      "start": 10.588000000000001,
+      "end": 10.828,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "DeepL",
+      "start": 10.828,
+      "end": 11.068000000000001,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Translator,",
+      "start": 11.068000000000001,
+      "end": 11.688,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "pilih",
+      "start": 11.898,
+      "end": 12.068000000000001,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Indonesia",
+      "start": 12.068000000000001,
+      "end": 12.428,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "ke",
+      "start": 12.428,
+      "end": 12.478,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Inggris,",
+      "start": 12.478,
+      "end": 12.908000000000001,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "lalu",
+      "start": 13.098,
+      "end": 13.298,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "tempel",
+      "start": 13.298,
+      "end": 13.548,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "abstrakmu",
+      "start": 13.548,
+      "end": 13.968,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "per",
+      "start": 13.968,
+      "end": 14.058,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "paragraf.",
+      "start": 14.058,
+      "end": 14.588000000000001,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Hasilnya",
+      "start": 15.263,
+      "end": 15.653,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "langsung",
+      "start": 15.653,
+      "end": 15.883,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "keluar",
+      "start": 15.883,
+      "end": 16.083,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "di",
+      "start": 16.083,
+      "end": 16.143,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "sebelahnya,",
+      "start": 16.143,
+      "end": 16.703,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "tinggal",
+      "start": 16.923000000000002,
+      "end": 17.163,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "kamu",
+      "start": 17.163,
+      "end": 17.303,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "salin",
+      "start": 17.303,
+      "end": 17.563000000000002,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "dan",
+      "start": 17.563000000000002,
+      "end": 17.703000000000003,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "cek.",
+      "start": 17.703000000000003,
+      "end": 17.993000000000002,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "Abstrak",
+      "start": 19.084000000000003,
+      "end": 19.404000000000003,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "ujiku",
+      "start": 19.404000000000003,
+      "end": 19.714000000000002,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "soal",
+      "start": 19.714000000000002,
+      "end": 19.894000000000002,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "media",
+      "start": 19.894000000000002,
+      "end": 20.094,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "sosial",
+      "start": 20.094,
+      "end": 20.474,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "dan",
+      "start": 20.474,
+      "end": 20.614,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "prestasi",
+      "start": 20.614,
+      "end": 20.934,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "belajar,",
+      "start": 20.934,
+      "end": 21.404000000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "seratus",
+      "start": 21.634,
+      "end": 21.974000000000004,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "dua",
+      "start": 21.974000000000004,
+      "end": 22.084000000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "puluh",
+      "start": 22.084000000000003,
+      "end": 22.224000000000004,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "mahasiswa",
+      "start": 22.224000000000004,
+      "end": 22.644000000000002,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "dari",
+      "start": 22.644000000000002,
+      "end": 22.804000000000002,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "tiga",
+      "start": 22.804000000000002,
+      "end": 23.024,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "fakultas.",
+      "start": 23.024,
+      "end": 23.614,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "Angkanya",
+      "start": 24.284000000000002,
+      "end": 24.554000000000002,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "utuh,",
+      "start": 24.554000000000002,
+      "end": 24.964000000000002,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "istilahnya",
+      "start": 25.154000000000003,
+      "end": 25.564,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "pas,",
+      "start": 25.564,
+      "end": 25.934,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "academic",
+      "start": 26.124000000000002,
+      "end": 26.484,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "performance,",
+      "start": 26.484,
+      "end": 27.004,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "dan",
+      "start": 27.184,
+      "end": 27.344,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "hubungannya",
+      "start": 27.344,
+      "end": 27.734,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "ditulis",
+      "start": 27.734,
+      "end": 28.034000000000002,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "is",
+      "start": 28.034000000000002,
+      "end": 28.214000000000002,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "associated",
+      "start": 28.214000000000002,
+      "end": 28.654000000000003,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "with,",
+      "start": 28.654000000000003,
+      "end": 28.944000000000003,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "bukan",
+      "start": 29.114000000000004,
+      "end": 29.344,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "sebab",
+      "start": 29.344,
+      "end": 29.574,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "akibat.",
+      "start": 29.574,
+      "end": 30.004,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "Batas",
+      "start": 31.093500000000002,
+      "end": 31.4235,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "gratisnya",
+      "start": 31.4235,
+      "end": 31.8135,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "jujur",
+      "start": 31.8135,
+      "end": 32.0735,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "aja.",
+      "start": 32.0735,
+      "end": 32.493500000000004,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "Tanpa",
+      "start": 33.156000000000006,
+      "end": 33.336,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "akun,",
+      "start": 33.336,
+      "end": 33.726,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "sekali",
+      "start": 33.956,
+      "end": 34.226,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "tempel",
+      "start": 34.226,
+      "end": 34.456,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "maksimal",
+      "start": 34.456,
+      "end": 34.786,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "seribu",
+      "start": 34.786,
+      "end": 35.026,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "lima",
+      "start": 35.026,
+      "end": 35.166000000000004,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "ratus",
+      "start": 35.166000000000004,
+      "end": 35.346000000000004,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "karakter,",
+      "start": 35.346000000000004,
+      "end": 35.786,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "total",
+      "start": 36.006,
+      "end": 36.246,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "lima",
+      "start": 36.246,
+      "end": 36.386,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "puluh",
+      "start": 36.386,
+      "end": 36.536,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "ribu",
+      "start": 36.536,
+      "end": 36.706,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "karakter",
+      "start": 36.706,
+      "end": 36.956,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "sebulan.",
+      "start": 36.956,
+      "end": 37.446000000000005,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "Teks",
+      "start": 38.126000000000005,
+      "end": 38.306000000000004,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "gratis",
+      "start": 38.306000000000004,
+      "end": 38.636,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "juga",
+      "start": 38.636,
+      "end": 38.796,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "bisa",
+      "start": 38.796,
+      "end": 38.946000000000005,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "dipakai",
+      "start": 38.946000000000005,
+      "end": 39.226,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "buat",
+      "start": 39.226,
+      "end": 39.386,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "melatih",
+      "start": 39.386,
+      "end": 39.596000000000004,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "model,",
+      "start": 39.596000000000004,
+      "end": 40.026,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "jadi",
+      "start": 40.246,
+      "end": 40.496,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "jangan",
+      "start": 40.496,
+      "end": 40.716,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "tempel",
+      "start": 40.716,
+      "end": 40.986000000000004,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "data",
+      "start": 40.986000000000004,
+      "end": 41.146,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "rahasia.",
+      "start": 41.146,
+      "end": 41.666000000000004,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "Coba",
+      "start": 42.748,
+      "end": 42.937999999999995,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "tempel",
+      "start": 42.937999999999995,
+      "end": 43.178,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "satu",
+      "start": 43.178,
+      "end": 43.358,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "paragraf",
+      "start": 43.358,
+      "end": 43.687999999999995,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "abstrakmu",
+      "start": 43.687999999999995,
+      "end": 44.068,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "sekarang,",
+      "start": 44.068,
+      "end": 44.547999999999995,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "lalu",
+      "start": 44.788,
+      "end": 44.998,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "cek",
+      "start": 44.998,
+      "end": 45.138,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "istilah",
+      "start": 45.138,
+      "end": 45.397999999999996,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "kuncinya",
+      "start": 45.397999999999996,
+      "end": 45.727999999999994,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "satu",
+      "start": 45.727999999999994,
+      "end": 45.928,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "per",
+      "start": 45.928,
+      "end": 46.017999999999994,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "satu.",
+      "start": 46.017999999999994,
+      "end": 46.437999999999995,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "Kamu",
+      "start": 47.108,
+      "end": 47.278,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "mau",
+      "start": 47.278,
+      "end": 47.378,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "coba",
+      "start": 47.378,
+      "end": 47.598,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "buat",
+      "start": 47.598,
+      "end": 47.748,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "abstrak",
+      "start": 47.748,
+      "end": 48.038,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "skripsi,",
+      "start": 48.038,
+      "end": 48.538,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "atau",
+      "start": 48.748,
+      "end": 48.937999999999995,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "buat",
+      "start": 48.937999999999995,
+      "end": 49.077999999999996,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "email",
+      "start": 49.077999999999996,
+      "end": 49.288,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "ke",
+      "start": 49.288,
+      "end": 49.348,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "dosen",
+      "start": 49.348,
+      "end": 49.55799999999999,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "dulu?",
+      "start": 49.55799999999999,
+      "end": 49.897999999999996,
+      "scene": 4,
+      "line": 22
+    }
+  ],
+  "scene_spans": [
+    {
+      "start": 0.0,
+      "end": 8.568
+    },
+    {
+      "start": 8.566,
+      "end": 18.684
+    },
+    {
+      "start": 18.684,
+      "end": 30.696
+    },
+    {
+      "start": 30.694,
+      "end": 42.348
+    },
+    {
+      "start": 42.348,
+      "end": 50.592
+    }
+  ],
+  "total": 51.392
+}
