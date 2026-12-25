@@ -1,0 +1,14 @@
+{
+  "spec": "/home/hatch/workspace/peka-content/bandingin-model/out/2026-12-25-claude-opus-5-6-vs-gpt-6-3-astra/spec.json",
+  "theme": "navy-tech",
+  "title": "Bandingin Model: Claude Opus 5.6 vs GPT-6.3 Astra",
+  "link": "S.PEKA.AI.ID/0nBmsQ",
+  "slides": [
+    "threads-carousel-01.png",
+    "threads-carousel-02.png",
+    "threads-carousel-03.png",
+    "threads-carousel-04.png",
+    "threads-carousel-05.png",
+    "threads-carousel-06.png"
+  ]
+}

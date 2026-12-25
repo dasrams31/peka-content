@@ -1,0 +1,151 @@
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "CLAUDE OPUS 5.6 VS GPT-6.3 ASTRA",
+ "rate": "+25%",
+ "theme": "navy-tech",
+ "title": "Bandingin Model: Claude Opus 5.6 vs GPT-6.3 Astra",
+ "sources": [
+  "Anthropic, pengumuman resmi Introducing Claude Opus 5.6 and Claude Sonnet 5.6, 21 Des 2026, dibaca 25 Des 2026: FrontierCode 2.0 Main Opus 57,6% (xhigh) vs GPT-6.3 Astra 44,1%, Terminal-Bench 4.1 73,0% vs 67,3%, Terminal-Bench-Science 0.1 79,3% vs 78,9%, AA Intelligence Index v5.1 65 vs 61, AutomationBench 1.5 63,0% vs 45,0%, Harvey LAB 2.0 2219 vs 1996 Elo, HealthBench Professional 76,7% vs 72,0%, kuota plan berbayar sampai 2x 21 Des 2026 sampai 3 Jan 2027",
+  "Artificial Analysis, artikel resmi 21 Des 2026, dibaca 25 Des 2026: Opus 5.6 max skor 65 nomor satu, Opus xhigh 1 poin di atas Astra max dengan biaya per tugas kurang dari setengahnya, Opus xhigh $3,35 per tugas, harga Opus $4/$20 per 1 jt token, di Terminal-Bench-Science versi AA Astra unggul 83% vs Opus 78% dan FrontierPhysics Astra juga masih unggul (beda harness dari tabel Anthropic, disebut jujur)",
+  "Harga GPT-6.3 Astra $8/$40 per 1 jt token dari pengumuman OpenAI 11 Des 2026, terverifikasi edisi 15 Des 2026. Catatan jujur: tabel benchmark utama adalah tabel Anthropic sendiri, skor effort tertinggi kecuali disebut lain."
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "badge": "TOKEN SETENGAH HARGA",
+   "headline": [
+    "OPUS 5.6 VS",
+    "GPT-6.3 ASTRA"
+   ],
+   "sub": "Token lebih murah. Tagihannya?",
+   "pose": "wave",
+   "mascot": {
+    "side": "right",
+    "bottom": 470,
+    "width": 260
+   },
+   "narration": "Token Opus 5.6 setengah harga Astra. Tapi tagihan per tugasnya bisa lebih mahal, tergantung settingnya. Ini tabelnya, biar pilihanmu nggak asal ikut skor."
+  },
+  {
+   "kind": "beat",
+   "stat": "57,6%",
+   "stat_label": "FrontierCode 2.0, ngoding agent",
+   "bars": [
+    {
+     "label": "Claude Opus 5.6",
+     "value": 57.6,
+     "accent": true,
+     "tag": "MENANG",
+     "display": "57,6%"
+    },
+    {
+     "label": "GPT-6.3 Astra",
+     "value": 44.1,
+     "display": "44,1%"
+    }
+   ],
+   "pose": "present",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Di FrontierCode, tes ngoding agent, Opus 57,6 persen. Astra 44,1. Selisihnya 13,5 poin, bukan tipis."
+  },
+  {
+   "kind": "beat",
+   "stat": "65",
+   "stat_label": "AA Intelligence Index v5.1",
+   "lines": [
+    "GPT-6.3 Astra <b>61</b>",
+    "Terminal-Bench: Opus <b>73,0%</b>, Astra <b>67,3%</b>"
+   ],
+   "pose": "base",
+   "mascot": {
+    "side": "left",
+    "bottom": 480,
+    "width": 160,
+    "flip": true
+   },
+   "narration": "Terminal-Bench, Opus 73,0, Astra 67,3. Indeks kepintaran Artificial Analysis, Opus 65, Astra 61."
+  },
+  {
+   "kind": "beat",
+   "stat": "83%",
+   "stat_label": "Tes sains versi AA, Astra unggul",
+   "bars": [
+    {
+     "label": "GPT-6.3 Astra",
+     "value": 83.0,
+     "accent": true,
+     "tag": "MENANG",
+     "display": "83%"
+    },
+    {
+     "label": "Claude Opus 5.6",
+     "value": 78.0,
+     "display": "78%"
+    }
+   ],
+   "pose": "present",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Jujurnya, di tes sains versi Artificial Analysis, Astra masih unggul 83 lawan 78. Di fisika riset juga Astra yang memimpin. Opus tidak menang semua."
+  },
+  {
+   "kind": "beat",
+   "stat": "$3,35",
+   "stat_label": "Opus xhigh, biaya per tugas AA",
+   "lines": [
+    "Token Opus <b>$4/$20</b>, Astra <b>$8/$40</b>",
+    "Pilih <b>Opus</b> ngoding, <b>Astra</b> sains"
+   ],
+   "pose": "base",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Harga token Opus 4 dan 20 dolar, Astra 8 dan 40. Di setting xhigh, Opus cuma 3,35 dolar per tugas, lebih murah dari Astra. Pilih Opus buat ngoding, Astra buat sains berat."
+  },
+  {
+   "kind": "close",
+   "headline": [
+    "Kamu tim",
+    "Opus atau",
+    "tim Astra?"
+   ],
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "shortlink": "s.peka.ai.id/0nBmsQ",
+   "pose": "wave",
+   "mascot": {
+    "side": "right",
+    "bottom": 620,
+    "width": 180
+   },
+   "narration": "Kamu tim Opus atau tim Astra? Follow Peka AI kalau kontennya kepakai."
+  }
+ ]
+}

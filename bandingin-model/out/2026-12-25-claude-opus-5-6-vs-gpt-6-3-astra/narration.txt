@@ -1,0 +1,18 @@
+[scene 0 - hook]
+Token Opus 5.6 setengah harga Astra. Tapi tagihan per tugasnya bisa lebih mahal, tergantung settingnya. Ini tabelnya, biar pilihanmu nggak asal ikut skor.
+
+[scene 1 - beat]
+Di FrontierCode, tes ngoding agent, Opus 57,6 persen. Astra 44,1. Selisihnya 13,5 poin, bukan tipis.
+
+[scene 2 - beat]
+Terminal-Bench, Opus 73,0, Astra 67,3. Indeks kepintaran Artificial Analysis, Opus 65, Astra 61.
+
+[scene 3 - beat]
+Jujurnya, di tes sains versi Artificial Analysis, Astra masih unggul 83 lawan 78. Di fisika riset juga Astra yang memimpin. Opus tidak menang semua.
+
+[scene 4 - beat]
+Harga token Opus 4 dan 20 dolar, Astra 8 dan 40. Di setting xhigh, Opus cuma 3,35 dolar per tugas, lebih murah dari Astra. Pilih Opus buat ngoding, Astra buat sains berat.
+
+[scene 5 - close]
+Kamu tim Opus atau tim Astra? Follow Peka AI kalau kontennya kepakai.
+
