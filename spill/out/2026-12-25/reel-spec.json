@@ -1,0 +1,52 @@
+{
+  "agent": "ANTIGRAVITY",
+  "episode": 65,
+  "next": "CLAUDE",
+  "repos": [
+    {
+      "name": "minhdevtry/agy-byom",
+      "stars": "345",
+      "install": "npx skills add minhdevtry/agy-byom -g",
+      "penjelasan": "agy-byom bawa modelmu sendiri masuk ke pemilih model Antigravity. Kuota bawaan habis, kerjaan tetap jalan.",
+      "cocok": "Buat yang Antigravity-nya sering mentok kuota padahal punya langganan atau model lokal lain.",
+      "shortlink": "https://s.peka.ai.id/SWGChL",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-25/shots/minhdevtry-agy-byom.png"
+    },
+    {
+      "name": "kaochenlong/spectra-app",
+      "stars": "789",
+      "install": "npm install -g @kaochenlong/spxa",
+      "penjelasan": "Spectra bikin agent nulis spesifikasi dan rencana dulu sebelum ngoding. Progresnya kamu pantau dari aplikasi desktop.",
+      "cocok": "Buat yang pengin agent-nya mikir dan nulis rencana dulu sebelum nyentuh kode.",
+      "shortlink": "https://s.peka.ai.id/A53hz0",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-25/shots/kaochenlong-spectra-app.png"
+    },
+    {
+      "name": "ChrisTitusTech/titstack",
+      "stars": "353",
+      "install": "npx skills add ChrisTitusTech/titstack -g",
+      "penjelasan": "titstack nambahin putaran review ke Antigravity. Hasil agent dicek ulang sebelum kamu terima.",
+      "cocok": "Buat yang pengin hasil Antigravity-nya direview dulu, bukan langsung dipercaya.",
+      "shortlink": "https://s.peka.ai.id/Cd1vmE",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-25/shots/ChrisTitusTech-titstack.png"
+    },
+    {
+      "name": "lbc9168/antigravity-codex-worker",
+      "stars": "267",
+      "install": "npx skills add lbc9168/antigravity-codex-worker -g",
+      "penjelasan": "Skill ini bikin Antigravity jadi arsitek dan peninjau, Codex lokal yang nulis kode di sandbox. Konteks tetap ramping.",
+      "cocok": "Buat yang punya Codex CLI lokal dan pengin Antigravity fokus di rencana dan review.",
+      "shortlink": "https://s.peka.ai.id/i6YuZK",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-25/shots/lbc9168-antigravity-codex-worker.png"
+    },
+    {
+      "name": "biTQ-m/awesome-antigravity-plugins",
+      "stars": "253",
+      "install": "npx skills add biTQ-m/awesome-antigravity-plugins -g",
+      "penjelasan": "Daftar kurasi plugin Antigravity dalam satu tempat. Tinggal telusuri kategorinya dan pilih yang kepakai.",
+      "cocok": "Buat yang baru mulai ngulik Antigravity dan pengin peta pluginnya dulu.",
+      "shortlink": "https://s.peka.ai.id/q88f9V",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-25/shots/biTQ-m-awesome-antigravity-plugins.png"
+    }
+  ]
+}

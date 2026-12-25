@@ -1,0 +1,43 @@
+{
+ "agent": "ANTIGRAVITY",
+ "next": "CLAUDE",
+ "episode": 65,
+ "repos": [
+  {
+   "name": "minhdevtry/agy-byom",
+   "stars": "345",
+   "desc": "Kuota model bawaan Antigravity kamu habis di tengah kerja, padahal langganan model lain masih nganggur? agy-byom itu plugin open source yang bawa modelmu sendiri masuk ke Antigravity. Langganan ChatGPT, Kiro, Anthropic, API yang cocok sama OpenAI atau Anthropic, sampai model lokal Ollama dan LM Studio bisa muncul di pemilih modelnya. Jalannya lewat gateway lokal, tanpa ngoprek aplikasi aslinya. Disukai 345 orang, lisensi MIT.",
+   "cocok": "Buat yang Antigravity-nya sering mentok kuota padahal punya langganan atau model lokal lain.",
+   "shortlink": "https://s.peka.ai.id/SWGChL"
+  },
+  {
+   "name": "kaochenlong/spectra-app",
+   "stars": "789",
+   "desc": "Agent Antigravity kamu langsung ngoding tanpa rencana, lalu hasilnya melenceng dari yang kamu mau? Spectra itu alat pengembangan berbasis spesifikasi, isinya aplikasi desktop, CLI, dan skill buat coding agent termasuk Antigravity. Agent-nya yang ngusulin perubahan, nulis spesifikasi, dan ngerjain tugasnya, kamu tinggal pantau progresnya dari aplikasi. Nggak perlu lagi ngurus folder spesifikasi dan file Markdown manual. Disukai 789 orang.",
+   "cocok": "Buat yang pengin agent-nya mikir dan nulis rencana dulu sebelum nyentuh kode.",
+   "shortlink": "https://s.peka.ai.id/A53hz0"
+  },
+  {
+   "name": "ChrisTitusTech/titstack",
+   "stars": "353",
+   "desc": "Hasil kerja Antigravity kamu kelihatan jadi, tapi pas dicek ternyata banyak yang kelewat? titstack itu revamp buat Antigravity yang nambahin skill putaran review ke alur kerjanya. Jadi hasil agent nggak langsung dianggap beres, tapi dicek ulang dalam putaran peninjauan sebelum kamu terima. Cocok buat yang capek nemuin lubang di hasil agent belakangan. Disukai 353 orang, lisensi MIT.",
+   "cocok": "Buat yang pengin hasil Antigravity-nya direview dulu, bukan langsung dipercaya.",
+   "shortlink": "https://s.peka.ai.id/Cd1vmE"
+  },
+  {
+   "name": "lbc9168/antigravity-codex-worker",
+   "stars": "267",
+   "desc": "Konteks Antigravity kamu penuh cuma buat baca log dan diff panjang dari tugas besar? Skill ini bikin Gemini atau Opus di Antigravity jadi arsitek dan peninjau, sementara nulis kodenya didelegasikan ke Codex CLI lokal dalam sandbox. Spesifikasi tugasnya ditulis ringkas, lognya disimpan terpisah, dan hasil akhirnya balik sebagai patch yang ringkas buat direview. Tanpa jembatan MCP atau perantara pihak ketiga. Disukai 267 orang, lisensi MIT.",
+   "cocok": "Buat yang punya Codex CLI lokal dan pengin Antigravity fokus di rencana dan review.",
+   "shortlink": "https://s.peka.ai.id/i6YuZK"
+  },
+  {
+   "name": "biTQ-m/awesome-antigravity-plugins",
+   "stars": "253",
+   "desc": "Plugin Antigravity yang bagus itu nyebar di mana mana, nyarinya capek sendiri? Repo ini daftar kurasi plugin Google Antigravity yang dikumpulin di satu tempat. Isinya ada plugin UI, HUD desktop, statusline CLI, bundel MCP, skill, sampai ekstensi marketplace. Tinggal telusuri kategorinya, pilih yang nyambung sama kebutuhanmu, lalu buka repo aslinya. Disukai 253 orang, di-fork 140 kali.",
+   "cocok": "Buat yang baru mulai ngulik Antigravity dan pengin peta pluginnya dulu.",
+   "shortlink": "https://s.peka.ai.id/q88f9V"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-25/carousel"
+}

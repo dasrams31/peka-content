@@ -1,0 +1,7 @@
+Kuota Antigravity kamu habis di tengah kerja, padahal langganan model lain masih nganggur?
+
+SPILL REPO #65: SKILL ANTIGRAVITY. Yang paling kepakai malam ini agy-byom, disukai 345 orang. Dia bawa langganan ChatGPT, Kiro, Anthropic, API lain, sampai model lokal Ollama masuk ke pemilih model Antigravity, lewat gateway lokal tanpa ngoprek aplikasi aslinya. Langkah pertamanya gampang: buka slide pertamanya, sambungkan akun atau model lokalmu, lalu tes satu tugas kecil.
+
+Empat repo lainnya ada buat rencana spesifikasi sebelum ngoding, putaran review hasil agent, delegasi nulis kode ke Codex lokal, dan daftar kurasi plugin Antigravity.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. Share ke teman yang lagi butuh skill AI.
