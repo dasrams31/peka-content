@@ -11,13 +11,13 @@ Dulu lima puluh lima giga, sekarang menyusut.
 Rilis dua empat Desember.
 
 4
-00:00:13,462 --> 00:00:15,589
-Tetap ingat seratus tiga puluh satu ribu token.
+00:00:13,462 --> 00:00:15,630
+Ingat seratus tiga puluh satu ribu token.
 
 5
-00:00:17,189 --> 00:00:19,399
-Cari Puli satu koma lima di Hugging Face.
+00:00:17,229 --> 00:00:18,700
+Cari Puli di Hugging Face.
 
 6
-00:00:21,399 --> 00:00:23,163
+00:00:20,700 --> 00:00:22,464
 Kamu tim lokal atau tim cloud?

@@ -179,8 +179,8 @@ function sceneMorning() {
   morningTail(13.51);
   // the dialogue, one bubble per line (same gating as the night scene)
   if (TT < 17.24) comicBubble(LX(0.42), LY(0.27), 720 * u, 130 * u, 'Ingat 131 ribu token!', 44 * u, LX(0.42), LY(0.27) + 55 * u, 13.51);
-  else if (TT < 21.45) comicBubble(LX(0.42), LY(0.27), 720 * u, 130 * u, 'Cari Puli 1.5 dulu!', 44 * u, LX(0.42), LY(0.27) + 55 * u, 17.24);
-  else comicBubble(LX(0.42), LY(0.27), 720 * u, 130 * u, 'Tim lokal atau tim cloud?', 44 * u, LX(0.42), LY(0.27) + 55 * u, 21.45);
+  else if (TT < 20.75) comicBubble(LX(0.42), LY(0.27), 720 * u, 130 * u, 'Cari Puli 1.5 dulu!', 44 * u, LX(0.42), LY(0.27) + 55 * u, 17.24);
+  else comicBubble(LX(0.42), LY(0.27), 720 * u, 130 * u, 'Tim lokal atau tim cloud?', 44 * u, LX(0.42), LY(0.27) + 55 * u, 20.75);
   // the desk photo (with l4), its depth reveal (with l5), then the demo card (with l5)
   photoCard(13.51, 17.24);
   demoCard(LY(0.62), 'Hugging Face', 'Cari Loyal Puli 1.5', 17.24);
@@ -188,5 +188,5 @@ function sceneMorning() {
   comicPanelFrame();
   comicFlash(M1);
   yearTag('peka.ai.id');
-  stripAt([[13.46, 'Konteks 131 ribu token'], [17.19, 'Cari Puli 1.5, unduh 6,9 GB'], [21.40, 'Kamu tim yang mana?']]);
+  stripAt([[13.46, 'Konteks 131 ribu token'], [17.19, 'Cari Puli 1.5, unduh 6,9 GB'], [20.70, 'Kamu tim yang mana?']]);
 }

@@ -32,19 +32,19 @@ ditutup pertanyaan pilihan paksa tim lokal atau tim cloud.
 | 2 | 5.5-9.5 | Bubble "Dulu 55 GB, sekarang kecil!", date card "24 DES", strip "8x lebih kecil dari aslinya" | pluck |
 | 3 | 9.5-12.0 | Big "6,9 GB" tag, Piko confused + sweat, burst "MENYUSUT 8x?!", strip "Rilis 24 Desember", quiet before morph | pluck, swish |
 | 4 | 12.0-17.2 | Morning, laptop card pops in, bubble "Ingat 131 ribu token!", strip "Konteks 131 ribu token" | warm chord, payoff hit |
-| 5 | 17.2-21.4 | Meter + "131K token" tag, try card Hugging Face, bubble "Cari Puli 1.5 dulu!", strip "Cari Puli 1.5, unduh 6,9 GB" | pluck |
-| 6 | 21.4-30.0 | Bubble "Tim lokal atau tim cloud?", strip "Kamu tim yang mana?", tail | warm close |
+| 5 | 17.2-20.7 | Meter + "131K token" tag, try card Hugging Face, bubble "Cari Puli 1.5 dulu!", strip "Cari Puli 1.5, unduh 6,9 GB" | pluck |
+| 6 | 20.7-30.0 | Bubble "Tim lokal atau tim cloud?", strip "Kamu tim yang mana?", tail | warm close |
 
 ## Voice-over (Edge TTS id-ID-ArdiNeural, no music bed)
 
 - Lines: l1 "Model tiga puluh B, cuma enam koma sembilan giga.",
   l2 "Dulu lima puluh lima giga, sekarang menyusut.",
   l3 "Rilis dua empat Desember.",
-  l4 "Tetap ingat seratus tiga puluh satu ribu token.",
-  l5 "Cari Puli satu koma lima di Hugging Face.",
+  l4 "Ingat seratus tiga puluh satu ribu token." (-10%),
+  l5 "Cari Puli di Hugging Face.",
   l6 "Kamu tim lokal atau tim cloud?" (-20%).
-  Timing: l1 1.20-4.14, l2 5.54-8.08, l3 9.48-10.86, l4 13.46-15.59,
-  l5 17.19-19.40, l6 21.40-23.16; morph 12.0s inside the l3/l4 gap.
+  Timing: l1 1.20-4.14, l2 5.54-8.08, l3 9.48-10.86, l4 13.46-15.63,
+  l5 17.23-18.70, l6 20.70-22.46; morph 12.0s inside the l3/l4 gap.
   Word times estimated (no faster-whisper).
 - Mix: voice over score at -60 dB, loudness to about -14 LUFS.
 
