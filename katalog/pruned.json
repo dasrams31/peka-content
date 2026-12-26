@@ -270,5 +270,15 @@
   "bot_id": 69,
   "removed_at": "2026-11-30",
   "reason": "sold out"
+ },
+ {
+  "dur": "1 Tahun",
+  "name": "Microsoft 365",
+  "price": "26K",
+  "price_num": 26,
+  "sec": "MICROSOFT",
+  "bot_id": 41,
+  "removed_at": "2026-12-26",
+  "reason": "sold out"
  }
 ]
