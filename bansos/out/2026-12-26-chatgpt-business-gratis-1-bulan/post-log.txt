@@ -1,7 +1,7 @@
-threads: PENDING re-run dari chat utama (timeout 900s di worker, retry ditolak pending, cek profile-threads belum tayang)
+threads: https://www.threads.com/@peka.ai.id/post/Dharv--DypW (timeout 900s di worker tapi ternyata tayang, terverifikasi profile-threads)
 instagram media: 17880981153586904
 instagram: https://www.instagram.com/reel/_hqhZ5R7Y/
 facebook: https://facebook.com/reel/29493223217013974/
 shortlink: https://s.peka.ai.id/UkXs9Z
 blog: https://blog.peka.ai.id/p/chatgpt-business-gratis-1-bulan
-broadcast: HELD menunggu link Threads
+story: STORY_IG_OK STORY_FB_OK

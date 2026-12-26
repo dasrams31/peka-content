@@ -1,0 +1,52 @@
+{
+  "agent": "CLAUDE",
+  "episode": 66,
+  "next": "HERMES",
+  "repos": [
+    {
+      "name": "Paramchoudhary/ResumeSkills",
+      "stars": "4RB",
+      "install": "npx skills add Paramchoudhary/ResumeSkills -g",
+      "penjelasan": "ResumeSkills bantu Claude optimasi CV buat screening ATS dan siapin wawancara. CV disesuaikan sama lowongan targetmu.",
+      "cocok": "Buat fresh graduate, pencari kerja, dan yang lagi pindah karier.",
+      "shortlink": "https://s.peka.ai.id/fvnQzw",
+      "shot": "shots/Paramchoudhary-ResumeSkills.png"
+    },
+    {
+      "name": "Ryze-AI-Adgent/marketing-engineering-skills",
+      "stars": "10RB",
+      "install": "claude plugin install marketing-engineering-skills@ryze",
+      "penjelasan": "49 skill marketing buat Claude, dari Google Ads dan Meta Ads sampai SEO. Ada konektor MCP ke data iklanmu juga.",
+      "cocok": "Buat marketer, pemilik bisnis, dan freelancer ads yang sudah pakai Claude.",
+      "shortlink": "https://s.peka.ai.id/uJ0AiT",
+      "shot": "shots/Ryze-AI-Adgent-marketing-engineering-skills.png"
+    },
+    {
+      "name": "deanpeters/Product-Manager-Skills",
+      "stars": "8RB",
+      "install": "/plugin install product-manager-skills@pm-skills",
+      "penjelasan": "Kerangka skill product management dari metode teruji buat Claude dan agent lain. Keputusan produk jadi lebih rapi.",
+      "cocok": "Buat product manager, founder, dan mahasiswa yang lagi belajar product.",
+      "shortlink": "https://s.peka.ai.id/lFfXag",
+      "shot": "shots/deanpeters-Product-Manager-Skills.png"
+    },
+    {
+      "name": "twostraws/SwiftUI-Agent-Skill",
+      "stars": "7RB",
+      "install": "/plugin install swiftui-pro@swiftui-agent-skill",
+      "penjelasan": "Skill SwiftUI khusus buat Claude Code dan Codex. Agent diarahkan pakai pola SwiftUI yang bener, bukan asal jalan.",
+      "cocok": "Buat developer iOS dan macOS yang ngoding SwiftUI bareng agent AI.",
+      "shortlink": "https://s.peka.ai.id/pvha1w",
+      "shot": "shots/twostraws-SwiftUI-Agent-Skill.png"
+    },
+    {
+      "name": "zarazhangrui/codebase-to-course",
+      "stars": "6RB",
+      "install": "npx skills add zarazhangrui/codebase-to-course -g",
+      "penjelasan": "Skill ini ubah codebase jadi kursus HTML interaktif satu halaman. Kamu paham isi aplikasi hasil vibe coding-mu.",
+      "cocok": "Buat vibe coder dan pemula yang pengin paham codebase hasil agent-nya.",
+      "shortlink": "https://s.peka.ai.id/Qe9nrj",
+      "shot": "shots/zarazhangrui-codebase-to-course.png"
+    }
+  ]
+}
