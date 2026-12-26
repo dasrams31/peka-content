@@ -1,0 +1,34 @@
+{
+  "band": "EMAIL KAMPUSMU BUKAN .EDU? MASIH BISA",
+  "category": "DIKTE AI",
+  "ctas": [
+    "Tag teman yang ngetik tugasnya lambat",
+    "Save dulu, caranya gampang lupa",
+    "Follow @peka.ai.id buat gratisan baru",
+    "Gabung komunitas: s.peka.ai.id/gabung"
+  ],
+  "fields": {
+    "deadline": "Tanpa deadline di halaman resmi",
+    "nilai": "Flow Pro gratis 3 bulan",
+    "sumber": "Halaman resmi Wispr Flow",
+    "untuk": "Mahasiswa, email .edu atau bukti kuliah"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/gratisan-ai/out/2026-12-26",
+  "program": "Wispr Flow Pro Gratis",
+  "shortlink": "https://s.peka.ai.id/thz6q2",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "3 BULAN GRATIS",
+  "steps": [
+    "Buka halaman Flow for Students resmi",
+    "Unduh aplikasi buat Mac, Windows, Linux, atau HP",
+    "Masuk pakai email .edu, tawaran aktif otomatis",
+    "Tanpa .edu, kirim bukti kuliah lewat formulir resmi"
+  ],
+  "subtitle": "ngomong aja, teksnya nulis sendiri",
+  "syarat": [
+    "Mahasiswa aktif, email .edu aktif otomatis",
+    "Tanpa .edu: kartu mahasiswa atau bukti kuliah lain",
+    "Sesudah 3 bulan, lanjut 6 dolar per bulan",
+    "Perpanjang otomatis, bisa batal kapan aja"
+  ]
+}
