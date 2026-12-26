@@ -1,0 +1,29 @@
+{
+  "band": "CHATGPT BUSINESS - GRATIS 1 BULAN",
+  "catch": "Jujur: kartu debit/kredit WAJIB walau total $0, bukan tanpa kartu. Gratisnya 1 bulan saja, bukan permanen. Bulan kedua auto-renew $25/seat/bulan, batalkan sebelum renewal kalo tidak mau ditagih. Akun yang pernah berplan kemungkinan ditolak, kartu virtual/prepaid sering gagal. Checkout wajib $0, kalo masih $25 jangan lanjut.",
+  "category": "AI / ChatGPT / Promo",
+  "fields": {
+    "deadline": "Tidak dicantumkan resmi",
+    "nilai": "1 seat Standard $25 jadi $0 bulan pertama",
+    "sumber": "chatgpt.com",
+    "untuk": "Akun belum pernah berplan"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-26-chatgpt-business-gratis-1-bulan",
+  "program": "ChatGPT Business Gratis 1 Bulan",
+  "shortlink": "https://s.peka.ai.id/UkXs9Z",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Login akun yang belum pernah berplan",
+    "Buka link klaim di slide terakhir",
+    "Pilih Business tepat 1 seat Standard",
+    "Pastikan total $0, masukkan kartu, konfirmasi"
+  ],
+  "syarat": [
+    "1 seat Standard, $25 dipotong promo $25",
+    "Kartu debit/kredit wajib saat checkout",
+    "Akun pernah berplan kemungkinan ditolak",
+    "Batalkan sebelum bulan kedua, auto-renew $25"
+  ],
+  "theme": "tiket"
+}
