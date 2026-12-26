@@ -11,14 +11,6 @@
    "bot_id": 26
   },
   {
-   "dur": "1 Tahun",
-   "name": "Microsoft 365",
-   "price": "26K",
-   "price_num": 26,
-   "sec": "MICROSOFT",
-   "bot_id": 41
-  },
-  {
    "sec": "MICROSOFT",
    "name": "Outlook.com",
    "dur": "Lifetime",
