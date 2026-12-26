@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-26
+
+- TOP (n=20): day-counter 0%, question 10%, story 35%, hashtags avg 1.7, words avg 32.
+- REST (n=61): day-counter 5%, question 30%, story 13%, hashtags avg 2.6, words avg 31.
+- Top posts today:
+  - #Belajar @turtle.65907243 (3947 likes): kalian berhasil belajar apa aja secara otodidak?
+  - #AI @claudeai (3477 likes): Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, wi
+  - #Teknologi @arieladhidevara (1064 likes): GTA versi Jakarta? Gue bikin game ini cm 3 jam pakai AI 🤯  Share & follow buat eksperimen AI lainnya!   #tech #teknologi
+  - #AI @ahwr.iter112 (828 likes): Make videos 1. Rundiffusion.com – Improve pictures fast 2. Pictory.ai – Make videos 3. Hotpot.ai – Help design stuff 4. 
+  - #Belajar @notanonas (652 likes): mau rajin belajar, suka belajar, konsisten belajar, menikmati belajar, pokoknya jatuh cinta sealay mungkin sama belajar
+
 ## 2026-12-25
 
 - TOP (n=20): day-counter 0%, question 15%, story 35%, hashtags avg 1.4, words avg 36.
@@ -144,14 +155,3 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
   - #Mahasiswa @hobbybejalan (11387 likes): GUYS, MASIH HANGAT KAN VIDEO WOWO.  YANG BAHAS UNTUK APA SAUDARA JADI SARJANA‼️   DI KAMPUS UKRI, DAN AKU UDAH NGULIK TE
   - #Kuliah @diwnery (4273 likes): semester 7 itu pilihannya cuman satu :  1. pergi ke cafe dan berprogress 2. tidak pergi ke cafe dan tidak berprogress 3.
   - #Mahasiswa @nurazhuu (3507 likes): Masya Allah, Alhamdulillah, terima kasih banyak @ipbofficial ipbprestasi 💙✨ *berat banget bawa 900 juta  #mahasiswa #ipb
-
-## 2026-12-12
-
-- TOP (n=25): day-counter 0%, question 20%, story 16%, hashtags avg 2.2, words avg 32.
-- REST (n=76): day-counter 4%, question 18%, story 13%, hashtags avg 1.5, words avg 27.
-- Top posts today:
-  - #AI @faisalaliabdullah (22690 likes): GAES,DEMI ALLAH BANYAK PENIPU DI THREADS.
-  - #Mahasiswa @hobbybejalan (11387 likes): GUYS, MASIH HANGAT KAN VIDEO WOWO.  YANG BAHAS UNTUK APA SAUDARA JADI SARJANA‼️   DI KAMPUS UKRI, DAN AKU UDAH NGULIK TE
-  - #Kuliah @diwnery (4273 likes): semester 7 itu pilihannya cuman satu :  1. pergi ke cafe dan berprogress 2. tidak pergi ke cafe dan tidak berprogress 3.
-  - #Mahasiswa @nurazhuu (3507 likes): Masya Allah, Alhamdulillah, terima kasih banyak @ipbofficial ipbprestasi 💙✨ *berat banget bawa 900 juta  #mahasiswa #ipb
-  - #Belajar @putrizk (3107 likes): guyss help gimana ya cara latihan ngomong lebih terstruktur, pengen belajar ngomong jelas dan runut
