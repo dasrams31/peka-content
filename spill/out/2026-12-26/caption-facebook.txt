@@ -1,0 +1,7 @@
+CV kamu mentok di screening ATS portal lamaran sebelum dibaca manusia?
+
+SPILL REPO #66: SKILL CLAUDE. Yang paling kepakai malam ini ResumeSkills, disukai 3.759 orang. Dia bikin Claude bantu optimasi CV buat screening ATS, nyocokin kata kunci sama lowongan target, sampai siapin jawaban wawancara. Langkah pertamanya gampang: kasih CV kamu plus deskripsi lowongan yang kamu incar, lalu minta audit kata kunci ATS dulu sebelum lamaran dikirim.
+
+Empat repo lainnya ada buat 49 skill marketing Google Ads dan Meta Ads, kerangka product manager, skill SwiftUI buat aplikasi Apple, dan ubah codebase jadi kursus interaktif buat vibe coder.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. Share ke teman yang lagi butuh skill AI.

@@ -1,0 +1,43 @@
+{
+ "agent": "CLAUDE",
+ "next": "HERMES",
+ "episode": 66,
+ "repos": [
+  {
+   "name": "Paramchoudhary/ResumeSkills",
+   "stars": "4RB",
+   "desc": "CV kamu mentok di screening ATS portal lamaran sebelum sempat dibaca manusia? ResumeSkills itu kumpulan skill agent buat optimasi CV, lamaran kerja, dan pengembangan karier. Claude bisa bantu nulis ulang CV, nyocokin kata kunci sama lowongan target, siapin jawaban wawancara, sampai nyusun strategi cari kerja yang lebih terarah. Jadi CV-nya nggak asal rapi, tapi disesuaikan sama posisi yang kamu incar. Disukai 3.759 orang, lisensi MIT.",
+   "cocok": "Buat fresh graduate, pencari kerja, dan yang lagi pindah karier.",
+   "shortlink": "https://s.peka.ai.id/fvnQzw"
+  },
+  {
+   "name": "Ryze-AI-Adgent/marketing-engineering-skills",
+   "stars": "10RB",
+   "desc": "Iklan Google Ads dan Meta Ads kamu jalan, tapi baca hasilnya masih tebak tebakan? Repo ini isinya 49 skill marketing gratis buat Claude Code dan claude.ai. Cakupannya Google Ads, Meta Ads, SEO, sampai visibilitas brand di jawaban AI. Ada juga konektor MCP Ryze buat Google Ads dan Meta Ads, jadi Claude bisa nyambung ke data iklanmu, bukan cuma ngasih saran umum. Disukai 10.215 orang, paling ramai di edisi ini.",
+   "cocok": "Buat marketer, pemilik bisnis, dan freelancer ads yang sudah pakai Claude.",
+   "shortlink": "https://s.peka.ai.id/uJ0AiT"
+  },
+  {
+   "name": "deanpeters/Product-Manager-Skills",
+   "stars": "8RB",
+   "desc": "Jadi product manager tapi framework-nya masih ngumpulin dari ingatan tiap rapat? Repo ini kerangka skill product management yang dibangun dari metode yang sudah teruji di lapangan. Dibuat buat Claude Code, Cowork, Codex, dan agent AI lain, jadi alur mikir PM-nya bisa dipanggil sebagai skill, bukan cuma dibaca sebagai artikel. Cocok buat nyusun keputusan produk yang lebih rapi dan konsisten. Disukai 8.476 orang, di-fork 1.011 kali.",
+   "cocok": "Buat product manager, founder, dan mahasiswa yang lagi belajar product.",
+   "shortlink": "https://s.peka.ai.id/lFfXag"
+  },
+  {
+   "name": "twostraws/SwiftUI-Agent-Skill",
+   "stars": "7RB",
+   "desc": "Claude kamu nulis SwiftUI tapi polanya sering meleset dari cara SwiftUI yang bener? Repo ini skill agent khusus SwiftUI buat Claude Code, Codex, dan alat AI lain. Tujuannya satu: agent yang bantu ngoding aplikasi Apple kamu diarahkan pakai pola SwiftUI yang tepat, bukan asal jalan. Kecil dan fokus, beda sama koleksi skill raksasa yang isinya campur aduk. Disukai 6.826 orang, lisensi MIT.",
+   "cocok": "Buat developer iOS dan macOS yang ngoding SwiftUI bareng agent AI.",
+   "shortlink": "https://s.peka.ai.id/pvha1w"
+  },
+  {
+   "name": "zarazhangrui/codebase-to-course",
+   "stars": "6RB",
+   "desc": "Aplikasi hasil vibe coding kamu jalan, tapi kamu sendiri nggak paham isi codebase-nya? Skill Claude Code ini mengubah codebase apa pun jadi kursus HTML satu halaman yang interaktif dan enak dibaca. Dibuat khusus buat vibe coder non-teknis yang pengin ngerti apa yang sebenarnya sudah dibangun agent-nya. Jadi bukan cuma dapat aplikasi jadi, kamu juga dapat peta buat belajar isinya. Disukai 5.916 orang, di-fork 580 kali.",
+   "cocok": "Buat vibe coder dan pemula yang pengin paham codebase hasil agent-nya.",
+   "shortlink": "https://s.peka.ai.id/Qe9nrj"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-26/carousel"
+}

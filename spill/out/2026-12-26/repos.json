@@ -1,0 +1,72 @@
+[
+ {
+  "name": "Paramchoudhary/ResumeSkills",
+  "stars": 3759,
+  "forks": 306,
+  "lang": null,
+  "lic": "MIT",
+  "pushed": "2026-06-19",
+  "display": "4RB",
+  "desc": "CV kamu mentok di screening ATS portal lamaran sebelum sempat dibaca manusia? ResumeSkills itu kumpulan skill agent buat optimasi CV, lamaran kerja, dan pengembangan karier. Claude bisa bantu nulis ulang CV, nyocokin kata kunci sama lowongan target, siapin jawaban wawancara, sampai nyusun strategi cari kerja yang lebih terarah. Jadi CV-nya nggak asal rapi, tapi disesuaikan sama posisi yang kamu incar. Disukai 3.759 orang, lisensi MIT.",
+  "cocok": "Buat fresh graduate, pencari kerja, dan yang lagi pindah karier.",
+  "penjelasan": "ResumeSkills bantu Claude optimasi CV buat screening ATS dan siapin wawancara. CV disesuaikan sama lowongan targetmu.",
+  "blog_extra": "Cara pakainya secara umum: pasang skill-nya ke Claude Code, kasih CV kamu yang sekarang plus deskripsi lowongan yang kamu incar, lalu minta audit dulu bagian mana yang lemah di mata screening ATS. Dari situ minta versi revisinya, tapi tetap cek sendiri tiap klaim pengalaman biar nggak ada yang dilebihkan. Skill yang sama juga bisa dipakai buat latihan wawancara dan nyusun strategi lamaran berikutnya. Update terakhirnya memang 19 Juni 2026, jadi anggap ini paket skill yang sudah matang, bukan yang lagi aktif dikembangkan tiap minggu.",
+  "shortlink": "https://s.peka.ai.id/fvnQzw"
+ },
+ {
+  "name": "Ryze-AI-Adgent/marketing-engineering-skills",
+  "stars": 10215,
+  "forks": 624,
+  "lang": "JavaScript",
+  "lic": "tidak terisi",
+  "pushed": "2026-12-23",
+  "display": "10RB",
+  "desc": "Iklan Google Ads dan Meta Ads kamu jalan, tapi baca hasilnya masih tebak tebakan? Repo ini isinya 49 skill marketing gratis buat Claude Code dan claude.ai. Cakupannya Google Ads, Meta Ads, SEO, sampai visibilitas brand di jawaban AI. Ada juga konektor MCP Ryze buat Google Ads dan Meta Ads, jadi Claude bisa nyambung ke data iklanmu, bukan cuma ngasih saran umum. Disukai 10.215 orang, paling ramai di edisi ini.",
+  "cocok": "Buat marketer, pemilik bisnis, dan freelancer ads yang sudah pakai Claude.",
+  "penjelasan": "49 skill marketing buat Claude, dari Google Ads dan Meta Ads sampai SEO. Ada konektor MCP ke data iklanmu juga.",
+  "blog_extra": "Cara pakainya secara umum: pasang skill marketing yang kamu butuhin ke Claude, lalu mulai dari satu tugas konkret, misalnya audit struktur kampanye atau riset kata kunci SEO, sebelum nyambungkan data iklan beneran lewat MCP-nya. Karena ini nyentuh akun iklan, baca dulu izin yang diminta konektornya dan jangan kasih akses lebih dari yang perlu. Lisensi repo ini tidak terisi di GitHub, jadi baca file di repo-nya langsung sebelum dipakai buat kerjaan klien atau komersial.",
+  "shortlink": "https://s.peka.ai.id/uJ0AiT"
+ },
+ {
+  "name": "deanpeters/Product-Manager-Skills",
+  "stars": 8476,
+  "forks": 1011,
+  "lang": "HTML",
+  "lic": "NOASSERTION",
+  "pushed": "2026-12-11",
+  "display": "8RB",
+  "desc": "Jadi product manager tapi framework-nya masih ngumpulin dari ingatan tiap rapat? Repo ini kerangka skill product management yang dibangun dari metode yang sudah teruji di lapangan. Dibuat buat Claude Code, Cowork, Codex, dan agent AI lain, jadi alur mikir PM-nya bisa dipanggil sebagai skill, bukan cuma dibaca sebagai artikel. Cocok buat nyusun keputusan produk yang lebih rapi dan konsisten. Disukai 8.476 orang, di-fork 1.011 kali.",
+  "cocok": "Buat product manager, founder, dan mahasiswa yang lagi belajar product.",
+  "penjelasan": "Kerangka skill product management dari metode teruji buat Claude dan agent lain. Keputusan produk jadi lebih rapi.",
+  "blog_extra": "Cara pakainya secara umum: pasang skill-nya, lalu panggil buat satu keputusan nyata yang lagi kamu hadapi, misalnya memprioritaskan fitur atau nyusun hipotesis produk, dan bandingkan hasilnya sama cara timmu biasanya. Nilai repo kayak gini ada di konsistensi kerangkanya, bukan di jawaban sekali jadi. Lisensinya tercatat NOASSERTION di GitHub, jadi cek file lisensinya langsung sebelum dipakai di lingkungan kantor.",
+  "shortlink": "https://s.peka.ai.id/lFfXag"
+ },
+ {
+  "name": "twostraws/SwiftUI-Agent-Skill",
+  "stars": 6826,
+  "forks": 278,
+  "lang": null,
+  "lic": "MIT",
+  "pushed": "2026-10-26",
+  "display": "7RB",
+  "desc": "Claude kamu nulis SwiftUI tapi polanya sering meleset dari cara SwiftUI yang bener? Repo ini skill agent khusus SwiftUI buat Claude Code, Codex, dan alat AI lain. Tujuannya satu: agent yang bantu ngoding aplikasi Apple kamu diarahkan pakai pola SwiftUI yang tepat, bukan asal jalan. Kecil dan fokus, beda sama koleksi skill raksasa yang isinya campur aduk. Disukai 6.826 orang, lisensi MIT.",
+  "cocok": "Buat developer iOS dan macOS yang ngoding SwiftUI bareng agent AI.",
+  "penjelasan": "Skill SwiftUI khusus buat Claude Code dan Codex. Agent diarahkan pakai pola SwiftUI yang bener, bukan asal jalan.",
+  "blog_extra": "Cara pakainya secara umum: pasang skill ini di proyek SwiftUI kamu, lalu minta agent bikin atau benerin satu layar yang spesifik dan periksa apakah pola yang dipakai sudah sesuai kebiasaan SwiftUI modern. Skill fokus kayak gini biasanya lebih kepakai daripada instruksi umum yang panjang, karena agent diarahkan di satu domain yang jelas. Bahasa utama repo ini tidak terisi di GitHub, dan update terakhirnya 26 Oktober 2026.",
+  "shortlink": "https://s.peka.ai.id/pvha1w"
+ },
+ {
+  "name": "zarazhangrui/codebase-to-course",
+  "stars": 5916,
+  "forks": 580,
+  "lang": "CSS",
+  "lic": "tidak terisi",
+  "pushed": "2026-03-30",
+  "display": "6RB",
+  "desc": "Aplikasi hasil vibe coding kamu jalan, tapi kamu sendiri nggak paham isi codebase-nya? Skill Claude Code ini mengubah codebase apa pun jadi kursus HTML satu halaman yang interaktif dan enak dibaca. Dibuat khusus buat vibe coder non-teknis yang pengin ngerti apa yang sebenarnya sudah dibangun agent-nya. Jadi bukan cuma dapat aplikasi jadi, kamu juga dapat peta buat belajar isinya. Disukai 5.916 orang, di-fork 580 kali.",
+  "cocok": "Buat vibe coder dan pemula yang pengin paham codebase hasil agent-nya.",
+  "penjelasan": "Skill ini ubah codebase jadi kursus HTML interaktif satu halaman. Kamu paham isi aplikasi hasil vibe coding-mu.",
+  "blog_extra": "Cara pakainya secara umum: arahkan skill ini ke codebase yang mau kamu pelajari, lalu buka halaman kursus HTML yang dihasilkan dan jalanin materinya dari awal. Ini ngebantu banget sebelum kamu minta agent nambah fitur baru, karena kamu jadi tahu bagian mana yang nyambung ke mana. Lisensi repo ini tidak terisi di GitHub dan update terakhirnya 30 Maret 2026, jadi cek dulu isinya sebelum dipakai buat proyek komersial.",
+  "shortlink": "https://s.peka.ai.id/Qe9nrj"
+ }
+]
