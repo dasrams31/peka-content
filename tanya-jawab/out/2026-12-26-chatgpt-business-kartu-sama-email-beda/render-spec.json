@@ -1,0 +1,1065 @@
+{
+  "edition": 7,
+  "kicker": "TANYA JAWAB NYATA",
+  "music_lane": "light",
+  "question_source": {
+    "asked_by": "granola1041",
+    "asked_on": "2026-12-25",
+    "comment_url": "https://www.threads.com/@granola1041/post/DhZFa1Xkpxe",
+    "platform": "Threads",
+    "post_url": "https://www.threads.com/@peka.ai.id/post/DhX5AsllMsl",
+    "question_text": "KLO dah langganan pake kartu ATM visa ,, bisa g dbuat langganan lagi dengan email yang beda? Jdi bnyk akun gtu"
+  },
+  "rate": "+15%",
+  "scenes": [
+    {
+      "badge": "TANYA JAWAB #07",
+      "headline": [
+        "KARTU SAMA,",
+        "EMAIL BEDA, BISA?"
+      ],
+      "kind": "hook",
+      "narration": "Kemarin ada yang nanya di Threads. Sudah langganan pakai kartu Visa, bisa nggak langganan lagi pakai email beda, jadi banyak akun? Jawaban singkatnya, jangan diandalkan, jangan dipanen.",
+      "sub": "Pertanyaan nyata dari granola1041 di Threads."
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Promo dihitung per customer,",
+        "email beda bukan akun baru,",
+        "kartu sama bisa ditandai"
+      ],
+      "narration": "Promo Business dihitung per customer dan workspace, bukan per email. Email beda, kartu sama, bisa terbaca duplikat. Checkout bisa menolak, atau totalnya balik normal, dua puluh lima dolar per seat.",
+      "stat": "1 WORKSPACE",
+      "stat_label": "Bukan 1 email, 1 promo"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Total hari ini harus nol,",
+        "ambil 1 seat Standard,",
+        "catat tanggal tagihnya"
+      ],
+      "narration": "Cara amannya satu workspace saja. Ambil satu seat Standard, cek total hari ini. Kalau bukan nol dolar, berhenti, jangan konfirmasi. Catat tanggal tagih berikutnya.",
+      "stat": "CEK $0 DULU",
+      "stat_label": "Bukan $0, jangan lanjut"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Cancel promo bisa langsung mati,",
+        "pasang pengingat dulu,",
+        "batalkan 24 jam sebelumnya"
+      ],
+      "narration": "Soal batal, hati-hati. Cancel di tengah promo bisa langsung mematikan workspace, sisa gratisnya hilang. Pasang pengingat, batalkan paling lambat dua puluh empat jam sebelum tanggal tagih. Kalau masih mentok, coba hubungi support dari akun owner.",
+      "stat": "JANGAN CANCEL CEPAT",
+      "stat_label": "Sisa promo bisa hilang"
+    },
+    {
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "headline": [
+        "Kamu tim satu akun",
+        "aman, atau masih pengin",
+        "coba banyak akun?"
+      ],
+      "kind": "close",
+      "narration": "Jadi satu kartu, satu workspace, cek nol dolar dulu. Kamu tim satu akun aman, atau masih pengin banyak akun?",
+      "shortlink": "s.peka.ai.id/lIQe0i"
+    }
+  ],
+  "slug": "chatgpt-business-kartu-sama-email-beda",
+  "theme": {
+    "accent": "#FF4D4D",
+    "accent2": "#FF8A5C",
+    "bar_other": "#6E6E7E",
+    "bar_track": "#23232F",
+    "bg": "#0A0A10",
+    "bg2": "#101019",
+    "card": "#14141D",
+    "card_border": "#2C2C3A",
+    "chip_bg": "#FF4D4D",
+    "chip_text": "#FFFFFF",
+    "description": "Closest to the reference reels: black textured grid, strong red accent, GitHub-style mockups.",
+    "dim": "#9C9CA8",
+    "glow": "rgba(229,72,77,0.30)",
+    "glow2": "rgba(255,138,92,0.14)",
+    "grid": "rgba(255,255,255,0.055)",
+    "label": "Dark Grid",
+    "mascot": "bottom-right",
+    "mono": "#FF8A5C",
+    "progress": "#FF4D4D",
+    "text": "#F5F5F0"
+  },
+  "title": "Tanya Jawab #07: Kartu Visa Sama, Email Beda, Bisa Langganan ChatGPT Business Lagi?",
+  "theme_name": "dark-grid",
+  "words": [
+    {
+      "text": "Kemarin",
+      "start": 0.09675,
+      "end": 0.466291,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "ada",
+      "start": 0.466291,
+      "end": 0.629332,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "yang",
+      "start": 0.629333,
+      "end": 0.748916,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "nanya",
+      "start": 0.748916,
+      "end": 0.966291,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "di",
+      "start": 0.966291,
+      "end": 1.053249,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Threads.",
+      "start": 1.05325,
+      "end": 1.542375,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Sudah",
+      "start": 2.27175,
+      "end": 2.510875,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "langganan",
+      "start": 2.510875,
+      "end": 2.836958,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "pakai",
+      "start": 2.836958,
+      "end": 3.032624,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "kartu",
+      "start": 3.032625,
+      "end": 3.239125,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "Visa,",
+      "start": 3.239125,
+      "end": 3.717375,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "bisa",
+      "start": 3.945666,
+      "end": 4.195666,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "nggak",
+      "start": 4.195666,
+      "end": 4.304332,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "langganan",
+      "start": 4.304333,
+      "end": 4.586958,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "lagi",
+      "start": 4.586958,
+      "end": 4.826083,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "pakai",
+      "start": 4.826083,
+      "end": 5.021749,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "email",
+      "start": 5.02175,
+      "end": 5.22825,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "beda,",
+      "start": 5.22825,
+      "end": 5.663041,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "jadi",
+      "start": 5.880416,
+      "end": 6.130416,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "banyak",
+      "start": 6.130416,
+      "end": 6.336957,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "akun?",
+      "start": 6.336958,
+      "end": 6.706541,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "Jawaban",
+      "start": 7.438041,
+      "end": 7.861957,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "singkatnya,",
+      "start": 7.861958,
+      "end": 8.470666,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "jangan",
+      "start": 8.720666,
+      "end": 9.035874,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "diandalkan,",
+      "start": 9.035875,
+      "end": 9.666291,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "jangan",
+      "start": 9.861958,
+      "end": 10.209791,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "dipanen.",
+      "start": 10.209791,
+      "end": 10.742416,
+      "scene": 0,
+      "line": 4
+    },
+    {
+      "text": "Promo",
+      "start": 11.876333,
+      "end": 12.093708,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Business",
+      "start": 12.09375,
+      "end": 12.474166,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "dihitung",
+      "start": 12.474166,
+      "end": 12.800249,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "per",
+      "start": 12.80025,
+      "end": 12.887208000000001,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "customer",
+      "start": 12.887208000000001,
+      "end": 13.278499,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "dan",
+      "start": 13.278541,
+      "end": 13.430707,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "workspace,",
+      "start": 13.430708000000001,
+      "end": 14.126374,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "bukan",
+      "start": 14.311125,
+      "end": 14.637208000000001,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "per",
+      "start": 14.637208000000001,
+      "end": 14.724166,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "email.",
+      "start": 14.724166,
+      "end": 15.180707,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Email",
+      "start": 15.913291000000001,
+      "end": 16.163291,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "beda,",
+      "start": 16.163291,
+      "end": 16.641541,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "kartu",
+      "start": 16.880708,
+      "end": 17.130708,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "sama,",
+      "start": 17.130708,
+      "end": 17.598083,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "bisa",
+      "start": 17.804625,
+      "end": 18.054625,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "terbaca",
+      "start": 18.054625,
+      "end": 18.391583,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "duplikat.",
+      "start": 18.391583,
+      "end": 18.924208,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "Checkout",
+      "start": 19.663291,
+      "end": 19.978499,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "bisa",
+      "start": 19.978541,
+      "end": 20.174166,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "menolak,",
+      "start": 20.174166,
+      "end": 20.641541,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "atau",
+      "start": 20.848083000000003,
+      "end": 21.054624,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "totalnya",
+      "start": 21.054625,
+      "end": 21.435041,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "balik",
+      "start": 21.435041,
+      "end": 21.641582,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "normal,",
+      "start": 21.641583,
+      "end": 22.087249,
+      "scene": 1,
+      "line": 8
+    },
+    {
+      "text": "dua",
+      "start": 22.304625,
+      "end": 22.467666,
+      "scene": 1,
+      "line": 9
+    },
+    {
+      "text": "puluh",
+      "start": 22.467666,
+      "end": 22.630707,
+      "scene": 1,
+      "line": 9
+    },
+    {
+      "text": "lima",
+      "start": 22.630708,
+      "end": 22.793749,
+      "scene": 1,
+      "line": 9
+    },
+    {
+      "text": "dolar",
+      "start": 22.793750000000003,
+      "end": 23.011125,
+      "scene": 1,
+      "line": 9
+    },
+    {
+      "text": "per",
+      "start": 23.011125,
+      "end": 23.119833,
+      "scene": 1,
+      "line": 9
+    },
+    {
+      "text": "seat.",
+      "start": 23.119833,
+      "end": 23.478541,
+      "scene": 1,
+      "line": 9
+    },
+    {
+      "text": "Cara",
+      "start": 24.624750000000002,
+      "end": 24.842125000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "amannya",
+      "start": 24.842125000000003,
+      "end": 25.200833000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "satu",
+      "start": 25.200833000000003,
+      "end": 25.439958,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "workspace",
+      "start": 25.439958,
+      "end": 25.852999000000004,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "saja.",
+      "start": 25.853,
+      "end": 26.353,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "Ambil",
+      "start": 27.07475,
+      "end": 27.379083,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "satu",
+      "start": 27.379083,
+      "end": 27.596458000000002,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "seat",
+      "start": 27.596458000000002,
+      "end": 27.737749,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "Standard,",
+      "start": 27.737791,
+      "end": 28.237791,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "cek",
+      "start": 28.466041000000004,
+      "end": 28.629082000000004,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "total",
+      "start": 28.629083,
+      "end": 28.879083,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "hari",
+      "start": 28.879083,
+      "end": 29.020374000000004,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "ini.",
+      "start": 29.020375,
+      "end": 29.379083,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "Kalau",
+      "start": 30.107333000000004,
+      "end": 30.324708,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "bukan",
+      "start": 30.32475,
+      "end": 30.563875000000003,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "nol",
+      "start": 30.563875000000003,
+      "end": 30.694291000000003,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "dolar,",
+      "start": 30.694291000000003,
+      "end": 31.139957000000003,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "berhenti,",
+      "start": 31.346458000000002,
+      "end": 31.955166000000002,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "jangan",
+      "start": 32.183416,
+      "end": 32.542124,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "konfirmasi.",
+      "start": 32.542125,
+      "end": 33.270375,
+      "scene": 2,
+      "line": 13
+    },
+    {
+      "text": "Catat",
+      "start": 33.998666,
+      "end": 34.292124,
+      "scene": 2,
+      "line": 14
+    },
+    {
+      "text": "tanggal",
+      "start": 34.292125,
+      "end": 34.618208,
+      "scene": 2,
+      "line": 14
+    },
+    {
+      "text": "tagih",
+      "start": 34.618208,
+      "end": 34.900833000000006,
+      "scene": 2,
+      "line": 14
+    },
+    {
+      "text": "berikutnya.",
+      "start": 34.900833000000006,
+      "end": 35.498666,
+      "scene": 2,
+      "line": 14
+    },
+    {
+      "text": "Soal",
+      "start": 36.638374999999996,
+      "end": 36.942707999999996,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "batal,",
+      "start": 36.942707999999996,
+      "end": 37.420958,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "hati-hati.",
+      "start": 37.616625,
+      "end": 38.333999999999996,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "Cancel",
+      "start": 39.061749999999996,
+      "end": 39.355208,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "di",
+      "start": 39.355208,
+      "end": 39.409541,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "tengah",
+      "start": 39.409583,
+      "end": 39.583458,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "promo",
+      "start": 39.583458,
+      "end": 39.833458,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "bisa",
+      "start": 39.833458,
+      "end": 40.018249,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "langsung",
+      "start": 40.01825,
+      "end": 40.279125,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "mematikan",
+      "start": 40.279125,
+      "end": 40.637833,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "workspace,",
+      "start": 40.637833,
+      "end": 41.300874,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "sisa",
+      "start": 41.529125,
+      "end": 41.822583,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "gratisnya",
+      "start": 41.822625,
+      "end": 42.192166,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "hilang.",
+      "start": 42.192166,
+      "end": 42.637832,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "Pasang",
+      "start": 43.376958,
+      "end": 43.594333,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "pengingat,",
+      "start": 43.594333,
+      "end": 44.116082999999996,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "batalkan",
+      "start": 44.344333,
+      "end": 44.768249,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "paling",
+      "start": 44.768249999999995,
+      "end": 44.953041,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "lambat",
+      "start": 44.953041,
+      "end": 45.213916,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "dua",
+      "start": 45.213916,
+      "end": 45.355207,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "puluh",
+      "start": 45.355208,
+      "end": 45.496499,
+      "scene": 3,
+      "line": 18
+    },
+    {
+      "text": "empat",
+      "start": 45.496541,
+      "end": 45.703041,
+      "scene": 3,
+      "line": 19
+    },
+    {
+      "text": "jam",
+      "start": 45.703041,
+      "end": 45.931291,
+      "scene": 3,
+      "line": 19
+    },
+    {
+      "text": "sebelum",
+      "start": 45.931291,
+      "end": 46.224749,
+      "scene": 3,
+      "line": 19
+    },
+    {
+      "text": "tanggal",
+      "start": 46.224790999999996,
+      "end": 46.463916,
+      "scene": 3,
+      "line": 19
+    },
+    {
+      "text": "tagih.",
+      "start": 46.463916,
+      "end": 46.942166,
+      "scene": 3,
+      "line": 19
+    },
+    {
+      "text": "Kalau",
+      "start": 47.673708,
+      "end": 47.880207999999996,
+      "scene": 3,
+      "line": 20
+    },
+    {
+      "text": "masih",
+      "start": 47.880207999999996,
+      "end": 48.075874,
+      "scene": 3,
+      "line": 20
+    },
+    {
+      "text": "mentok,",
+      "start": 48.075874999999996,
+      "end": 48.54325,
+      "scene": 3,
+      "line": 20
+    },
+    {
+      "text": "coba",
+      "start": 48.771541,
+      "end": 48.999791,
+      "scene": 3,
+      "line": 20
+    },
+    {
+      "text": "hubungi",
+      "start": 48.999791,
+      "end": 49.249791,
+      "scene": 3,
+      "line": 20
+    },
+    {
+      "text": "support",
+      "start": 49.249791,
+      "end": 49.597623999999996,
+      "scene": 3,
+      "line": 20
+    },
+    {
+      "text": "dari",
+      "start": 49.597625,
+      "end": 49.771541,
+      "scene": 3,
+      "line": 20
+    },
+    {
+      "text": "akun",
+      "start": 49.771541,
+      "end": 49.978041,
+      "scene": 3,
+      "line": 20
+    },
+    {
+      "text": "owner.",
+      "start": 49.978041,
+      "end": 50.456291,
+      "scene": 3,
+      "line": 20
+    },
+    {
+      "text": "Jadi",
+      "start": 51.60075,
+      "end": 51.894208,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "satu",
+      "start": 51.894208,
+      "end": 52.100749,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "kartu,",
+      "start": 52.10075,
+      "end": 52.589875,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "satu",
+      "start": 52.807249999999996,
+      "end": 53.068124999999995,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "workspace,",
+      "start": 53.068124999999995,
+      "end": 53.742041,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "cek",
+      "start": 53.937708,
+      "end": 54.133333,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "nol",
+      "start": 54.133333,
+      "end": 54.307249,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "dolar",
+      "start": 54.307249999999996,
+      "end": 54.5355,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "dulu.",
+      "start": 54.535540999999995,
+      "end": 54.926832,
+      "scene": 4,
+      "line": 22
+    },
+    {
+      "text": "Kamu",
+      "start": 55.648582999999995,
+      "end": 55.876833,
+      "scene": 4,
+      "line": 23
+    },
+    {
+      "text": "tim",
+      "start": 55.876833,
+      "end": 56.007249,
+      "scene": 4,
+      "line": 23
+    },
+    {
+      "text": "satu",
+      "start": 56.00725,
+      "end": 56.213791,
+      "scene": 4,
+      "line": 23
+    },
+    {
+      "text": "akun",
+      "start": 56.213791,
+      "end": 56.376832,
+      "scene": 4,
+      "line": 23
+    },
+    {
+      "text": "aman,",
+      "start": 56.376833,
+      "end": 56.800748999999996,
+      "scene": 4,
+      "line": 23
+    },
+    {
+      "text": "atau",
+      "start": 57.018125,
+      "end": 57.235499999999995,
+      "scene": 4,
+      "line": 24
+    },
+    {
+      "text": "masih",
+      "start": 57.235541,
+      "end": 57.442040999999996,
+      "scene": 4,
+      "line": 24
+    },
+    {
+      "text": "pengin",
+      "start": 57.442040999999996,
+      "end": 57.626832,
+      "scene": 4,
+      "line": 24
+    },
+    {
+      "text": "banyak",
+      "start": 57.626833,
+      "end": 57.822458,
+      "scene": 4,
+      "line": 24
+    },
+    {
+      "text": "akun?",
+      "start": 57.822458,
+      "end": 58.202873999999994,
+      "scene": 4,
+      "line": 24
+    }
+  ],
+  "scene_spans": [
+    {
+      "start": 0.0,
+      "end": 11.472
+    },
+    {
+      "start": 11.476,
+      "end": 24.228
+    },
+    {
+      "start": 24.225,
+      "end": 36.24
+    },
+    {
+      "start": 36.238,
+      "end": 51.204
+    },
+    {
+      "start": 51.201,
+      "end": 58.944
+    }
+  ],
+  "total": 59.744
+}

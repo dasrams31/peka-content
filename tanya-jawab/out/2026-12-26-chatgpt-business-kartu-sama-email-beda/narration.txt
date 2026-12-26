@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Kemarin ada yang nanya di Threads. Sudah langganan pakai kartu Visa, bisa nggak langganan lagi pakai email beda, jadi banyak akun? Jawaban singkatnya, jangan diandalkan, jangan dipanen.
+
+[scene 1 - beat]
+Promo Business dihitung per customer dan workspace, bukan per email. Email beda, kartu sama, bisa terbaca duplikat. Checkout bisa menolak, atau totalnya balik normal, dua puluh lima dolar per seat.
+
+[scene 2 - beat]
+Cara amannya satu workspace saja. Ambil satu seat Standard, cek total hari ini. Kalau bukan nol dolar, berhenti, jangan konfirmasi. Catat tanggal tagih berikutnya.
+
+[scene 3 - beat]
+Soal batal, hati-hati. Cancel di tengah promo bisa langsung mematikan workspace, sisa gratisnya hilang. Pasang pengingat, batalkan paling lambat dua puluh empat jam sebelum tanggal tagih. Kalau masih mentok, coba hubungi support dari akun owner.
+
+[scene 4 - close]
+Jadi satu kartu, satu workspace, cek nol dolar dulu. Kamu tim satu akun aman, atau masih pengin banyak akun?
+
