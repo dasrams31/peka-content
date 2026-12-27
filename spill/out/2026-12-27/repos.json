@@ -1,0 +1,72 @@
+[
+ {
+  "name": "junhoyeo/tokscale",
+  "stars": 6104,
+  "forks": 494,
+  "lang": "Rust",
+  "lic": "MIT",
+  "pushed": "2026-12-27",
+  "display": "6RB",
+  "desc": "Kuota agent kamu habis, tapi kamu nggak tahu agent mana yang paling boros token? tokscale melacak pemakaian token lintas AI coding agent langsung dari terminal. Jadi kamu bisa lihat agent mana yang makan token paling banyak, bukan nebak dari tagihan doang. Ada juga leaderboard global dengan triliunan token yang sudah terlacak. Disukai 6.104 orang, lisensi MIT, update terakhir hari ini.",
+  "cocok": "Buat yang jalanin Hermes bareng agent lain dan pengin tahu tokennya lari ke mana.",
+  "penjelasan": "tokscale melacak pemakaian token lintas AI coding agent dari terminal. Kamu tahu agent mana yang paling boros, bukan nebak.",
+  "blog_extra": "Cara pakainya secara umum: pasang tokscale, lalu buka laporan pemakaian tokennya dari terminal dan bandingkan antar agent yang kamu pakai. Dari situ kelihatan apakah Hermes yang paling boros, atau justru agent lain yang diam diam makan kuota. Leaderboard globalnya, dengan triliunan token terlacak, lebih buat seru seruan dan pembanding kasar. Yang paling kepakai tetap data pemakaianmu sendiri, karena itu yang menentukan skill atau kebiasaan mana yang perlu dipangkas.",
+  "shortlink": "https://s.peka.ai.id/JTp6BM"
+ },
+ {
+  "name": "liaohch3/claude-tap",
+  "stars": 3399,
+  "forks": 302,
+  "lang": "Python",
+  "lic": "MIT",
+  "pushed": "2026-12-26",
+  "display": "3RB",
+  "desc": "Hermes kamu ngirim apa aja sih ke API tiap sesi, kok konteksnya cepat penuh? claude-tap menangkap dan memeriksa lalu lintas API coding agent, termasuk Hermes, di penampil trace lokal. Kamu bisa lihat request yang benar benar dikirim, bukan cuma hasil akhirnya di chat. Ini ngebantu banget buat nemu prompt atau konteks yang kegedean dan ngabisin token. Disukai 3.399 orang, lisensi MIT.",
+  "cocok": "Buat yang pengin audit isi request Hermes dan nemu sumber boros konteksnya.",
+  "penjelasan": "claude-tap menangkap lalu lintas API Hermes di penampil trace lokal. Kamu lihat request aslinya, bukan cuma hasil akhirnya.",
+  "blog_extra": "Cara pakainya secara umum: jalankan claude-tap, arahkan Hermes lewat jalur yang dia pantau, lalu buka trace-nya dan periksa request satu per satu. Perhatikan bagian konteks yang paling gemuk, misalnya riwayat atau instruksi yang ikut terkirim berulang ulang. Karena trace-nya lokal, data requestmu tetap di mesinmu sendiri, tapi tetap hati hati: trace bisa berisi prompt dan isi file, jadi jangan dibagikan mentah mentah ke orang lain.",
+  "shortlink": "https://s.peka.ai.id/pXUN0Z"
+ },
+ {
+  "name": "uzairansaruzi/hermex",
+  "stars": 2349,
+  "forks": 300,
+  "lang": "Swift",
+  "lic": "MIT",
+  "pushed": "2026-12-26",
+  "display": "2RB",
+  "desc": "Hermes kamu jalan di server atau laptop, tapi ngontrolnya harus buka laptop terus? hermex itu aplikasi iPhone native buat agent Hermes kamu. Jadi agent yang biasanya kamu ajak ngobrol dari terminal bisa kamu pantau dan perintah dari HP. Dibangun pakai Swift, bukan webview tempelan, jadi rasanya aplikasi beneran. Disukai 2.349 orang, di-fork 300 kali, lisensi MIT.",
+  "cocok": "Buat pengguna iPhone yang pengin Hermes-nya tetap bisa dijangkau dari HP.",
+  "penjelasan": "hermex aplikasi iPhone native buat agent Hermes kamu. Pantau dan perintah agent dari HP, tanpa buka laptop.",
+  "blog_extra": "Cara pakainya secara umum: pasang hermex di iPhone, sambungkan ke Hermes yang sudah jalan di mesinmu, lalu coba kirim satu perintah ringan dulu buat memastikan koneksinya beres. Karena ini menyambungkan HP ke agent yang bisa menjalankan tugas, perhatikan cara autentikasinya dan jangan buka akses agentmu ke internet publik tanpa pengaman. Buat yang sering ninggalin Hermes jalan sendiri, bisa mantau dari HP itu bedanya besar.",
+  "shortlink": "https://s.peka.ai.id/kjzzgV"
+ },
+ {
+  "name": "abundantbeing/hermes-browser-extension",
+  "stars": 1964,
+  "forks": 199,
+  "lang": "JavaScript",
+  "lic": "MIT",
+  "pushed": "2026-12-27",
+  "display": "2RB",
+  "desc": "Lagi baca halaman web, terus pengin Hermes langsung paham konteksnya tanpa copy paste panjang? Ekstensi ini panel samping native di browser buat Hermes Agent. Dia menyambungkan konteks web yang lagi kamu buka ke runtime Hermes lokalmu. Jadi halaman yang kamu baca bisa langsung jadi bahan kerja agent, bukan kamu salin manual sepotong sepotong. Disukai 1.964 orang, update terakhir hari ini.",
+  "cocok": "Buat yang riset di browser dan pengin Hermes ikut baca halaman yang sama.",
+  "penjelasan": "Panel samping browser buat Hermes Agent. Konteks halaman web yang kamu buka langsung nyambung ke Hermes lokalmu.",
+  "blog_extra": "Cara pakainya secara umum: pasang ekstensinya di browser, pastikan Hermes lokalmu jalan, lalu buka halaman yang mau kamu bahas dan panggil panel sampingnya. Mulai dari satu halaman publik dulu buat lihat konteks apa saja yang ikut terkirim ke agent. Karena ekstensi browser bisa membaca isi halaman, cek izin yang dia minta dan jangan pakai di halaman sensitif sebelum kamu paham data apa yang dibagikan.",
+  "shortlink": "https://s.peka.ai.id/rQCSm9"
+ },
+ {
+  "name": "edonadei/caliper",
+  "stars": 251,
+  "forks": 28,
+  "lang": "Rust",
+  "lic": "MIT",
+  "pushed": "2026-12-23",
+  "display": "251",
+  "desc": "Skill dan rules Hermes kamu makin banyak, tapi mana yang beneran membantu dan mana yang cuma makan token? caliper menjalankan agent aslimu dengan dan tanpa skill, MCP, dan rules, lalu membandingkan hasilnya. Dia juga nunjukin berapa biaya token tiap tambahan itu. Mendukung Hermes, Claude Code, Codex, Pi, Antigravity, dan OpenCode. Kecil, disukai 251 orang, tapi idenya kepakai banget.",
+  "cocok": "Buat yang koleksi skill-nya sudah numpuk dan pengin bersih bersih pakai data.",
+  "penjelasan": "caliper uji agent dengan dan tanpa skill, MCP, dan rules. Kelihatan mana yang membantu dan berapa biaya tokennya.",
+  "blog_extra": "Cara pakainya secara umum: pilih satu tugas nyata yang sering kamu kasih ke Hermes, jalankan caliper buat membandingkan kondisi dengan dan tanpa skill tertentu, lalu lihat beda hasil dan biaya tokennya. Skill yang nggak ngubah hasil tapi nambah token itu kandidat pertama buat dicabut. Ini cara bersih bersih yang pakai bukti, bukan perasaan, dan nyambung banget sama dua repo pertama edisi ini soal token dan trace.",
+  "shortlink": "https://s.peka.ai.id/LI2RUV"
+ }
+]

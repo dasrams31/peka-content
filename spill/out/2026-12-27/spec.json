@@ -1,0 +1,43 @@
+{
+ "agent": "HERMES",
+ "next": "OPENCODE",
+ "episode": 67,
+ "repos": [
+  {
+   "name": "junhoyeo/tokscale",
+   "stars": "6RB",
+   "desc": "Kuota agent kamu habis, tapi kamu nggak tahu agent mana yang paling boros token? tokscale melacak pemakaian token lintas AI coding agent langsung dari terminal. Jadi kamu bisa lihat agent mana yang makan token paling banyak, bukan nebak dari tagihan doang. Ada juga leaderboard global dengan triliunan token yang sudah terlacak. Disukai 6.104 orang, lisensi MIT, update terakhir hari ini.",
+   "cocok": "Buat yang jalanin Hermes bareng agent lain dan pengin tahu tokennya lari ke mana.",
+   "shortlink": "https://s.peka.ai.id/JTp6BM"
+  },
+  {
+   "name": "liaohch3/claude-tap",
+   "stars": "3RB",
+   "desc": "Hermes kamu ngirim apa aja sih ke API tiap sesi, kok konteksnya cepat penuh? claude-tap menangkap dan memeriksa lalu lintas API coding agent, termasuk Hermes, di penampil trace lokal. Kamu bisa lihat request yang benar benar dikirim, bukan cuma hasil akhirnya di chat. Ini ngebantu banget buat nemu prompt atau konteks yang kegedean dan ngabisin token. Disukai 3.399 orang, lisensi MIT.",
+   "cocok": "Buat yang pengin audit isi request Hermes dan nemu sumber boros konteksnya.",
+   "shortlink": "https://s.peka.ai.id/pXUN0Z"
+  },
+  {
+   "name": "uzairansaruzi/hermex",
+   "stars": "2RB",
+   "desc": "Hermes kamu jalan di server atau laptop, tapi ngontrolnya harus buka laptop terus? hermex itu aplikasi iPhone native buat agent Hermes kamu. Jadi agent yang biasanya kamu ajak ngobrol dari terminal bisa kamu pantau dan perintah dari HP. Dibangun pakai Swift, bukan webview tempelan, jadi rasanya aplikasi beneran. Disukai 2.349 orang, di-fork 300 kali, lisensi MIT.",
+   "cocok": "Buat pengguna iPhone yang pengin Hermes-nya tetap bisa dijangkau dari HP.",
+   "shortlink": "https://s.peka.ai.id/kjzzgV"
+  },
+  {
+   "name": "abundantbeing/hermes-browser-extension",
+   "stars": "2RB",
+   "desc": "Lagi baca halaman web, terus pengin Hermes langsung paham konteksnya tanpa copy paste panjang? Ekstensi ini panel samping native di browser buat Hermes Agent. Dia menyambungkan konteks web yang lagi kamu buka ke runtime Hermes lokalmu. Jadi halaman yang kamu baca bisa langsung jadi bahan kerja agent, bukan kamu salin manual sepotong sepotong. Disukai 1.964 orang, update terakhir hari ini.",
+   "cocok": "Buat yang riset di browser dan pengin Hermes ikut baca halaman yang sama.",
+   "shortlink": "https://s.peka.ai.id/rQCSm9"
+  },
+  {
+   "name": "edonadei/caliper",
+   "stars": "251",
+   "desc": "Skill dan rules Hermes kamu makin banyak, tapi mana yang beneran membantu dan mana yang cuma makan token? caliper menjalankan agent aslimu dengan dan tanpa skill, MCP, dan rules, lalu membandingkan hasilnya. Dia juga nunjukin berapa biaya token tiap tambahan itu. Mendukung Hermes, Claude Code, Codex, Pi, Antigravity, dan OpenCode. Kecil, disukai 251 orang, tapi idenya kepakai banget.",
+   "cocok": "Buat yang koleksi skill-nya sudah numpuk dan pengin bersih bersih pakai data.",
+   "shortlink": "https://s.peka.ai.id/LI2RUV"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-27/carousel"
+}

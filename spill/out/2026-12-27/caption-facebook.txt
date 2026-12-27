@@ -1,0 +1,7 @@
+Kuota Hermes kamu habis, tapi nggak tahu agent mana yang paling boros token?
+
+SPILL REPO #67: SKILL HERMES. Yang paling kepakai malam ini tokscale, disukai 6.104 orang. Dia melacak pemakaian token lintas AI coding agent langsung dari terminal, jadi kamu tahu agent mana yang paling boros, bukan nebak dari tagihan doang. Langkah pertamanya gampang: buka laporan pemakaiannya, bandingkan Hermes sama agent lainmu, lalu pangkas skill atau kebiasaan yang paling makan token.
+
+Empat repo lainnya ada buat memeriksa lalu lintas API Hermes di trace lokal, aplikasi iPhone native buat Hermes, panel browser yang menyambungkan konteks web ke Hermes lokal, dan uji skill mana yang beneran membantu versus cuma makan token.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. Share ke teman yang lagi butuh skill AI.

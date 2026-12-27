@@ -1,0 +1,1 @@
+SPILL REPO #67: SKILL HERMES. Kuota Hermes kamu habis, tapi nggak tahu agent mana yang paling boros token? tokscale, disukai 6.104 orang, melacak token lintas agent dari terminal. Mulai dari buka laporan pemakaiannya, bandingkan Hermes sama agent lainmu, pangkas yang paling boros. Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. #AI
