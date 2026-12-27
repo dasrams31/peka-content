@@ -1,0 +1,9 @@
+Prompt dijawab asal? Mungkin bukan modelnya, kamu belum ngasih contoh.
+
+Few-shot itu kasih 2 atau 3 contoh input dan jawaban idealnya, termasuk kasus susah. Buat logika atau hitungan, tambahkan chain of thought: pikirkan langkah demi langkah, baru jawaban akhir.
+
+Linknya ada di akhir video.
+
+Kamu tim kasih contoh, atau tim mikir langkah demi langkah? Share ke teman yang promptnya masih dijawab asal.
+
+Music: Mystery Bazaar by Kevin MacLeod

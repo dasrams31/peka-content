@@ -1,0 +1,126 @@
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "DUA TEKNIK PROMPT",
+ "rate": "+25%",
+ "theme": "peka-yellow",
+ "title": "AI Pekan Ini #07: Dua Teknik Prompt, Few-Shot dan Chain-of-Thought",
+ "scenes": [
+  {
+   "badge": "TUTORIAL AI",
+   "headline": [
+    "PROMPT ASAL?",
+    "KASIH CONTOH."
+   ],
+   "kind": "hook",
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 260
+   },
+   "pose": "wave",
+   "sub": "Dua teknik, jawaban langsung rapi.",
+   "narration": "Prompt lo dijawab asal? Mungkin bukan modelnya. Lo belum ngasih contoh, dan belum nyuruh dia mikir pelan-pelan."
+  },
+  {
+   "kind": "beat",
+   "stat": "2-3",
+   "stat_label": "contoh input dan jawaban ideal",
+   "lines": [
+    "Few-shot itu kasih contoh dulu",
+    "Contohnya realistis dan spesifik",
+    "Sertakan kasus yang susah juga"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "pose": "present",
+   "narration": "Pertama, few-shot. Kasih dua atau tiga contoh input dan jawaban idealnya. Contoh realistis, termasuk kasus susah, bikin AI paham maunya lo."
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Label ulasan: positif",
+    "Netral, lalu negatif",
+    "Baru masukin ulasan aslinya"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 160
+   },
+   "pose": "base",
+   "narration": "Contohnya label ulasan. Kasih contoh positif, netral, negatif, satu kata aja. Baru masukin ulasan aslinya. Formatnya jadi konsisten."
+  },
+  {
+   "kind": "beat",
+   "stat": "STEP",
+   "stat_label": "pikirkan langkah demi langkah",
+   "lines": [
+    "Chain of thought buat logika",
+    "Atau hitungan bertahap",
+    "Baru minta jawaban akhirnya"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 170
+   },
+   "pose": "present",
+   "narration": "Kedua, chain of thought. Buat logika atau hitungan, bilang: pikirkan langkah demi langkah, baru jawaban akhir. Kata Anthropic, ini sering bikin jawaban lebih akurat."
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Gabungin buat tugas ribet",
+    "Model reasoning mikir internal",
+    "Tapi lebih lambat dan mahal"
+   ],
+   "mascot": {
+    "bottom": 480,
+    "flip": true,
+    "side": "left",
+    "width": 160
+   },
+   "pose": "base",
+   "narration": "Gabungin buat tugas ribet. Tapi model reasoning udah mikir internal, biasanya lebih lambat dan mahal. Pakai seperlunya aja."
+  },
+  {
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "headline": [
+    "Lo tim kasih contoh,",
+    "atau tim mikir",
+    "langkah demi langkah?"
+   ],
+   "kind": "close",
+   "mascot": {
+    "bottom": 620,
+    "side": "right",
+    "width": 180
+   },
+   "pose": "wave",
+   "shortlink": "s.peka.ai.id/4vKi4X",
+   "shortlink_label": "LINK: ",
+   "narration": "Lo tim kasih contoh, atau tim mikir langkah demi langkah? Follow Peka AI kalau kepakai."
+  }
+ ]
+}

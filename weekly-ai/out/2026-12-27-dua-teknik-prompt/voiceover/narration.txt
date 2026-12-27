@@ -1,0 +1,18 @@
+[scene 0 - hook]
+Prompt lo dijawab asal? Mungkin bukan modelnya. Lo belum ngasih contoh, dan belum nyuruh dia mikir pelan-pelan.
+
+[scene 1 - beat]
+Pertama, few-shot. Kasih dua atau tiga contoh input dan jawaban idealnya. Contoh realistis, termasuk kasus susah, bikin AI paham maunya lo.
+
+[scene 2 - beat]
+Contohnya label ulasan. Kasih contoh positif, netral, negatif, satu kata aja. Baru masukin ulasan aslinya. Formatnya jadi konsisten.
+
+[scene 3 - beat]
+Kedua, chain of thought. Buat logika atau hitungan, bilang: pikirkan langkah demi langkah, baru jawaban akhir. Kata Anthropic, ini sering bikin jawaban lebih akurat.
+
+[scene 4 - beat]
+Gabungin buat tugas ribet. Tapi model reasoning udah mikir internal, biasanya lebih lambat dan mahal. Pakai seperlunya aja.
+
+[scene 5 - close]
+Lo tim kasih contoh, atau tim mikir langkah demi langkah? Follow Peka AI kalau kepakai.
+

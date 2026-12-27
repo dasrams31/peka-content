@@ -1,0 +1,969 @@
+{
+  "character": {
+    "aspect_ratio": 1.6729,
+    "poses": {
+      "base": {
+        "closed": "assets/character/piko-anime-base-closed.png",
+        "open": "assets/character/piko-anime-base-open.png"
+      },
+      "present": {
+        "closed": "assets/character/piko-anime-present-closed.png",
+        "open": "assets/character/piko-anime-present-open.png"
+      },
+      "wave": {
+        "closed": "assets/character/piko-anime-wave-closed.png",
+        "open": "assets/character/piko-anime-wave-open.png"
+      }
+    }
+  },
+  "kicker": "DUA TEKNIK PROMPT",
+  "rate": "+25%",
+  "theme": {
+    "accent": "#FFD60A",
+    "accent2": "#FFFFFF",
+    "bar_other": "#6E6E68",
+    "bar_track": "#262626",
+    "bg": "#111111",
+    "bg2": "#181818",
+    "card": "#1C1C1C",
+    "card_border": "#36362E",
+    "chip_bg": "#FFD60A",
+    "chip_text": "#111111",
+    "description": "Current Peka brand identity: Peka yellow on black.",
+    "dim": "#A8A8A0",
+    "glow": "rgba(255,214,10,0.22)",
+    "glow2": "rgba(255,214,10,0.08)",
+    "grid": "rgba(255,214,10,0.07)",
+    "label": "Peka Yellow",
+    "mascot": "bottom-right",
+    "mono": "#FFD60A",
+    "progress": "#FFD60A",
+    "text": "#F5F5F0"
+  },
+  "title": "AI Pekan Ini #07: Dua Teknik Prompt, Few-Shot dan Chain-of-Thought",
+  "scenes": [
+    {
+      "badge": "TUTORIAL AI",
+      "headline": [
+        "PROMPT ASAL?",
+        "KASIH CONTOH."
+      ],
+      "kind": "hook",
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 260
+      },
+      "pose": "wave",
+      "sub": "Dua teknik, jawaban langsung rapi.",
+      "narration": "Prompt lo dijawab asal? Mungkin bukan modelnya. Lo belum ngasih contoh, dan belum nyuruh dia mikir pelan-pelan."
+    },
+    {
+      "kind": "beat",
+      "stat": "2-3",
+      "stat_label": "contoh input dan jawaban ideal",
+      "lines": [
+        "Few-shot itu kasih contoh dulu",
+        "Contohnya realistis dan spesifik",
+        "Sertakan kasus yang susah juga"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "pose": "present",
+      "narration": "Pertama, few-shot. Kasih dua atau tiga contoh input dan jawaban idealnya. Contoh realistis, termasuk kasus susah, bikin AI paham maunya lo."
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Label ulasan: positif",
+        "Netral, lalu negatif",
+        "Baru masukin ulasan aslinya"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 160
+      },
+      "pose": "base",
+      "narration": "Contohnya label ulasan. Kasih contoh positif, netral, negatif, satu kata aja. Baru masukin ulasan aslinya. Formatnya jadi konsisten."
+    },
+    {
+      "kind": "beat",
+      "stat": "STEP",
+      "stat_label": "pikirkan langkah demi langkah",
+      "lines": [
+        "Chain of thought buat logika",
+        "Atau hitungan bertahap",
+        "Baru minta jawaban akhirnya"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 170
+      },
+      "pose": "present",
+      "narration": "Kedua, chain of thought. Buat logika atau hitungan, bilang: pikirkan langkah demi langkah, baru jawaban akhir. Kata Anthropic, ini sering bikin jawaban lebih akurat."
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Gabungin buat tugas ribet",
+        "Model reasoning mikir internal",
+        "Tapi lebih lambat dan mahal"
+      ],
+      "mascot": {
+        "bottom": 480,
+        "flip": true,
+        "side": "left",
+        "width": 160
+      },
+      "pose": "base",
+      "narration": "Gabungin buat tugas ribet. Tapi model reasoning udah mikir internal, biasanya lebih lambat dan mahal. Pakai seperlunya aja."
+    },
+    {
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "headline": [
+        "Lo tim kasih contoh,",
+        "atau tim mikir",
+        "langkah demi langkah?"
+      ],
+      "kind": "close",
+      "mascot": {
+        "bottom": 620,
+        "side": "right",
+        "width": 180
+      },
+      "pose": "wave",
+      "shortlink": "s.peka.ai.id/4vKi4X",
+      "shortlink_label": "LINK: ",
+      "narration": "Lo tim kasih contoh, atau tim mikir langkah demi langkah? Follow Peka AI kalau kepakai."
+    }
+  ],
+  "music_lane": "cyberpunk",
+  "theme_name": "peka-yellow",
+  "words": [
+    {
+      "text": "Prompt",
+      "start": 0.095,
+      "end": 0.335,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "lo",
+      "start": 0.335,
+      "end": 0.415,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "dijawab",
+      "start": 0.415,
+      "end": 0.715,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "asal?",
+      "start": 0.715,
+      "end": 1.125,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Mungkin",
+      "start": 1.79,
+      "end": 2.15,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "bukan",
+      "start": 2.15,
+      "end": 2.34,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "modelnya.",
+      "start": 2.34,
+      "end": 2.88,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "Lo",
+      "start": 3.545,
+      "end": 3.695,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "belum",
+      "start": 3.695,
+      "end": 3.855,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "ngasih",
+      "start": 3.855,
+      "end": 4.035,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "contoh,",
+      "start": 4.035,
+      "end": 4.495,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "dan",
+      "start": 4.695,
+      "end": 4.865,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "belum",
+      "start": 4.865,
+      "end": 5.015,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "nyuruh",
+      "start": 5.015,
+      "end": 5.215,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "dia",
+      "start": 5.215,
+      "end": 5.335,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "mikir",
+      "start": 5.335,
+      "end": 5.535,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "pelan-pelan.",
+      "start": 5.535,
+      "end": 6.045,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "Pertama,",
+      "start": 7.114999999999999,
+      "end": 7.685,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "few-shot.",
+      "start": 7.895,
+      "end": 8.524999999999999,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Kasih",
+      "start": 9.184999999999999,
+      "end": 9.415,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "dua",
+      "start": 9.415,
+      "end": 9.635,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "atau",
+      "start": 9.635,
+      "end": 9.805,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "tiga",
+      "start": 9.805,
+      "end": 9.995,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "contoh",
+      "start": 9.995,
+      "end": 10.215,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "input",
+      "start": 10.215,
+      "end": 10.515,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "dan",
+      "start": 10.515,
+      "end": 10.655,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "jawaban",
+      "start": 10.655,
+      "end": 10.975,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "idealnya.",
+      "start": 10.975,
+      "end": 11.524999999999999,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Contoh",
+      "start": 12.195,
+      "end": 12.465,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "realistis,",
+      "start": 12.465,
+      "end": 12.995,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "termasuk",
+      "start": 13.204999999999998,
+      "end": 13.504999999999999,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "kasus",
+      "start": 13.504999999999999,
+      "end": 13.684999999999999,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "susah,",
+      "start": 13.684999999999999,
+      "end": 14.094999999999999,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "bikin",
+      "start": 14.254999999999999,
+      "end": 14.495,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "AI",
+      "start": 14.495,
+      "end": 14.645,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "paham",
+      "start": 14.645,
+      "end": 14.864999999999998,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "maunya",
+      "start": 14.864999999999998,
+      "end": 15.094999999999999,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "lo.",
+      "start": 15.094999999999999,
+      "end": 15.355,
+      "scene": 1,
+      "line": 7
+    },
+    {
+      "text": "Contohnya",
+      "start": 16.438999999999997,
+      "end": 16.878999999999998,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "label",
+      "start": 16.878999999999998,
+      "end": 17.118999999999996,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "ulasan.",
+      "start": 17.118999999999996,
+      "end": 17.648999999999997,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "Kasih",
+      "start": 18.313999999999997,
+      "end": 18.523999999999997,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "contoh",
+      "start": 18.523999999999997,
+      "end": 18.753999999999998,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "positif,",
+      "start": 18.753999999999998,
+      "end": 19.253999999999998,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "netral,",
+      "start": 19.444,
+      "end": 19.933999999999997,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "negatif,",
+      "start": 20.144,
+      "end": 20.733999999999998,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "satu",
+      "start": 20.883999999999997,
+      "end": 21.153999999999996,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "kata",
+      "start": 21.153999999999996,
+      "end": 21.323999999999998,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "aja.",
+      "start": 21.323999999999998,
+      "end": 21.723999999999997,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "Baru",
+      "start": 22.403999999999996,
+      "end": 22.653999999999996,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "masukin",
+      "start": 22.653999999999996,
+      "end": 22.964,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "ulasan",
+      "start": 22.964,
+      "end": 23.233999999999998,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "aslinya.",
+      "start": 23.233999999999998,
+      "end": 23.753999999999998,
+      "scene": 2,
+      "line": 11
+    },
+    {
+      "text": "Formatnya",
+      "start": 24.421499999999998,
+      "end": 24.921499999999998,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "jadi",
+      "start": 24.921499999999998,
+      "end": 25.101499999999998,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "konsisten.",
+      "start": 25.101499999999998,
+      "end": 25.731499999999997,
+      "scene": 2,
+      "line": 12
+    },
+    {
+      "text": "Kedua,",
+      "start": 26.794999999999998,
+      "end": 27.314999999999998,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "chain",
+      "start": 27.535,
+      "end": 27.765,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "of",
+      "start": 27.765,
+      "end": 27.925,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "thought.",
+      "start": 27.925,
+      "end": 28.285,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Buat",
+      "start": 28.945,
+      "end": 29.134999999999998,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "logika",
+      "start": 29.134999999999998,
+      "end": 29.415,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "atau",
+      "start": 29.415,
+      "end": 29.555,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "hitungan,",
+      "start": 29.555,
+      "end": 30.035,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "bilang:",
+      "start": 30.244999999999997,
+      "end": 30.675,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "pikirkan",
+      "start": 30.895,
+      "end": 31.244999999999997,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "langkah",
+      "start": 31.244999999999997,
+      "end": 31.465,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "demi",
+      "start": 31.465,
+      "end": 31.605,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "langkah,",
+      "start": 31.605,
+      "end": 32.045,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "baru",
+      "start": 32.175,
+      "end": 32.394999999999996,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "jawaban",
+      "start": 32.394999999999996,
+      "end": 32.725,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "akhir.",
+      "start": 32.725,
+      "end": 33.115,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "Kata",
+      "start": 33.785,
+      "end": 33.995,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "Anthropic,",
+      "start": 33.995,
+      "end": 34.535,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "ini",
+      "start": 34.754999999999995,
+      "end": 34.915,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "sering",
+      "start": 34.915,
+      "end": 35.095,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "bikin",
+      "start": 35.095,
+      "end": 35.275,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "jawaban",
+      "start": 35.275,
+      "end": 35.605,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "lebih",
+      "start": 35.605,
+      "end": 35.754999999999995,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "akurat.",
+      "start": 35.754999999999995,
+      "end": 36.185,
+      "scene": 3,
+      "line": 17
+    },
+    {
+      "text": "Gabungin",
+      "start": 37.27349999999999,
+      "end": 37.73349999999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "buat",
+      "start": 37.73349999999999,
+      "end": 37.903499999999994,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "tugas",
+      "start": 37.903499999999994,
+      "end": 38.1335,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "ribet.",
+      "start": 38.1335,
+      "end": 38.5335,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "Tapi",
+      "start": 39.196,
+      "end": 39.376,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "model",
+      "start": 39.376,
+      "end": 39.596,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "reasoning",
+      "start": 39.596,
+      "end": 39.965999999999994,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "udah",
+      "start": 39.965999999999994,
+      "end": 40.126,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "mikir",
+      "start": 40.126,
+      "end": 40.29599999999999,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "internal,",
+      "start": 40.29599999999999,
+      "end": 40.806,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "biasanya",
+      "start": 41.00599999999999,
+      "end": 41.36599999999999,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "lebih",
+      "start": 41.36599999999999,
+      "end": 41.535999999999994,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "lambat",
+      "start": 41.535999999999994,
+      "end": 41.785999999999994,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "dan",
+      "start": 41.785999999999994,
+      "end": 41.916,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "mahal.",
+      "start": 41.916,
+      "end": 42.32599999999999,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "Pakai",
+      "start": 43.003499999999995,
+      "end": 43.293499999999995,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "seperlunya",
+      "start": 43.293499999999995,
+      "end": 43.6735,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "aja.",
+      "start": 43.6735,
+      "end": 44.09349999999999,
+      "scene": 4,
+      "line": 21
+    },
+    {
+      "text": "Lo",
+      "start": 45.17899999999999,
+      "end": 45.328999999999986,
+      "scene": 5,
+      "line": 22
+    },
+    {
+      "text": "tim",
+      "start": 45.328999999999986,
+      "end": 45.47899999999999,
+      "scene": 5,
+      "line": 22
+    },
+    {
+      "text": "kasih",
+      "start": 45.47899999999999,
+      "end": 45.66899999999999,
+      "scene": 5,
+      "line": 22
+    },
+    {
+      "text": "contoh,",
+      "start": 45.66899999999999,
+      "end": 46.13899999999999,
+      "scene": 5,
+      "line": 22
+    },
+    {
+      "text": "atau",
+      "start": 46.31899999999999,
+      "end": 46.51899999999999,
+      "scene": 5,
+      "line": 23
+    },
+    {
+      "text": "tim",
+      "start": 46.51899999999999,
+      "end": 46.64899999999999,
+      "scene": 5,
+      "line": 23
+    },
+    {
+      "text": "mikir",
+      "start": 46.64899999999999,
+      "end": 46.83899999999999,
+      "scene": 5,
+      "line": 23
+    },
+    {
+      "text": "langkah",
+      "start": 46.83899999999999,
+      "end": 47.06899999999999,
+      "scene": 5,
+      "line": 23
+    },
+    {
+      "text": "demi",
+      "start": 47.06899999999999,
+      "end": 47.20899999999999,
+      "scene": 5,
+      "line": 23
+    },
+    {
+      "text": "langkah?",
+      "start": 47.20899999999999,
+      "end": 47.65899999999999,
+      "scene": 5,
+      "line": 23
+    },
+    {
+      "text": "Follow",
+      "start": 48.32399999999999,
+      "end": 48.65399999999999,
+      "scene": 5,
+      "line": 24
+    },
+    {
+      "text": "Peka",
+      "start": 48.65399999999999,
+      "end": 48.87399999999999,
+      "scene": 5,
+      "line": 24
+    },
+    {
+      "text": "AI",
+      "start": 48.87399999999999,
+      "end": 49.08399999999999,
+      "scene": 5,
+      "line": 24
+    },
+    {
+      "text": "kalau",
+      "start": 49.08399999999999,
+      "end": 49.25399999999999,
+      "scene": 5,
+      "line": 24
+    },
+    {
+      "text": "kepakai.",
+      "start": 49.25399999999999,
+      "end": 49.743999999999986,
+      "scene": 5,
+      "line": 24
+    }
+  ],
+  "scene_spans": [
+    {
+      "start": 0.0,
+      "end": 6.72
+    },
+    {
+      "start": 6.715,
+      "end": 16.044
+    },
+    {
+      "start": 16.039,
+      "end": 26.4
+    },
+    {
+      "start": 26.395,
+      "end": 36.876
+    },
+    {
+      "start": 36.873,
+      "end": 44.784
+    },
+    {
+      "start": 44.779,
+      "end": 50.412
+    }
+  ],
+  "total": 51.212
+}

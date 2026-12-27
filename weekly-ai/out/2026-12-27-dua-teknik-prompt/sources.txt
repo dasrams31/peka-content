@@ -1,0 +1,6 @@
+AI Pekan Ini #07, 2026-12-27. Topik bank #07 TUTORIAL dua teknik prompt: few-shot + chain-of-thought.
+Sumber resmi, dibaca 2026-12-27:
+- Anthropic: https://www.anthropic.com/news/prompt-engineering-for-business-performance (step by step: Claude often responds more accurately if told to think step by step; few-shot: realistic and specific examples of inputs and ideal outputs, include challenging examples and edge cases, contoh 2 examples).
+- OpenAI: https://platform.openai.com/docs/guides/gpt-best-practices (few-shot learning: handful of input/output examples, diverse range, model picks up pattern; reasoning models generate internal chain of thought, generally slower and more expensive; contoh label review Positive/Neutral/Negative satu kata).
+Catatan: angka 2-3 contoh di visual adalah praktik dari contoh resmi Anthropic (2) dan OpenAI (3 label), bukan janji hasil. Tidak ada klaim persen.
+Shortlink admin: lihat shortlinks.json (blog jTqEza, anthropic 4vKi4X, openai WR1U3q), semua terverifikasi 307 pada 2026-12-27.

@@ -1,0 +1,5 @@
+Prompt dijawab asal? Coba kasih 2 atau 3 contoh jawaban ideal dulu, itu few-shot. Buat hitungan, minta AI mikir langkah demi langkah sebelum jawaban akhir.
+
+Linknya ada di slide terakhir.
+
+Kamu tim kasih contoh, atau tim mikir langkah demi langkah? #AI
