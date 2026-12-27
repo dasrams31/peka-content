@@ -1,0 +1,7 @@
+threads: PENDING staged chat utama (timeout 900s 2x worker, profile-threads belum tayang; carousel di threads-carousel/)
+instagram: PENDING approval_expired 2x, tidak tayang
+facebook: PENDING timeout 320s, cek live pages posts belum tayang, jangan retry sebelum cek live
+shortlink: https://s.peka.ai.id/9Nzdyv
+blog: https://blog.peka.ai.id/p/workos-authkit-gratis-1-juta-user-per-bulan
+broadcast: DITAHAN sampai Threads tayang
+story: SKIP belum ada IG/FB tayang
