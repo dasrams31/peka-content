@@ -558,3 +558,8 @@ jangan karang. Detail di ~/workspace/peka-content/log-peka/README.md.
 - Prompt Harian: cerita pembuka wajib hasil terukur + waktu (bukti: #41 Threads 195 views vs #40 74, median lalu 35, target 212).
 - Coba Dulu: dahulukan tugas kuliah/kerja bernama spesifik + hasil terukur baris 1; utilitas generik tanpa tugas bernama diganti (bukti: Semantic Scholar 169 views vs LanguageTool 26, OCR.space 21).
 - Facebook: SPILL tetap carousel di FB, jangan reel (bukti: FB tayang lagi sejak 17 Des, 13 postingan median 7 views, SPILL #59 carousel 75 views/2 engagements/1 share).
+
+## ATURAN REVIEW 2026-12-27 (20-27 Des, metrik segar CLI)
+- SPILL: pemilihan topik dahulukan pain kuota/konteks/install di stack bernama (Antigravity, OpenCode, Hermes, Claude Code), baris 1 pain + platform + angka; repo karier/office generik tanpa pain kuota jangan jadi hook utama (bukti: #61 Threads 71 likes/1.896 views, #65 IG 39, #64 Threads 11/353, #60 8/358 vs #66 CV ATS 1/38; median SPILL Threads 7,5/314,5, IG 6).
+- Gratisan/Bansos: baris 1 nama besar + nilai/kuota konkret dulu, caveat kelayakan di tengah caption; jangan buka dengan larangan "skip dulu" (bukti: Gratisan Antigravity Threads 8/948/6 replies IG 9 vs Wispr 2/40; Bansos ChatGPT Business pembuka skip-dulu cuma 1/42 walau promo yang sama mentah 11/311).
+- Prompt Harian: cerita angka+waktu wajib dipasangkan tugas bernama yang dicari orang (CV/karier, kuliah); tema ucapan/closing musiman generik diganti (bukti: #42 CV ATS Threads 3/205 vs #43 closing 0/59, #44 ucapan 0/12; median Prompt Threads 0/59).

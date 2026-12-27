@@ -1,0 +1,21 @@
+{
+  "slug": "workos-authkit-gratis-1-juta-user-per-bulan",
+  "title": "WorkOS AuthKit Gratis 1 Juta User Aktif per Bulan",
+  "date": "2026-12-27",
+  "datetime": "2026-12-27 20:00",
+  "excerpt": "Login aplikasi WorkOS AuthKit gratis sampai 1 juta user aktif per bulan. Production tetap wajib isi billing, SSO perusahaan $125 per koneksi.",
+  "image": "workos-authkit-gratis-1-juta-user-per-bulan.png",
+  "images": [
+    "workos-authkit-gratis-1-juta-user-per-bulan.png",
+    "workos-authkit-gratis-1-juta-user-per-bulan-2.png",
+    "workos-authkit-gratis-1-juta-user-per-bulan-3.png"
+  ],
+  "tags": [
+    "Bansos",
+    "AI",
+    "WorkOS",
+    "Developer"
+  ],
+  "links": {},
+  "body_html": "<p>Gratis sampai 1 juta user, tapi SSO perusahaan tetap bayar. Itu ringkasan jujur WorkOS AuthKit, layanan login aplikasi yang kuota gratisnya jauh di atas kebanyakan layanan sejenis.</p>\n<p>AuthKit ngurus login email dan password, login sosial, passkey, MFA, dan magic auth dari satu integrasi. Satu juta user aktif pertama tiap bulan gratis. User aktif dihitung dari orang yang daftar, login, atau mengubah profil dalam satu bulan kalender, jadi bukan total akun yang pernah terdaftar.</p>\n<p><strong>Cara mulainya:</strong> daftar akun WorkOS lewat <a href=\"https://s.peka.ai.id/9Nzdyv\">halaman harga resmi WorkOS</a>, bangun dan uji dulu di staging karena staging gratis dan tidak ada biaya koneksi di sana. Buat project, pilih AuthKit, aktifkan cara login yang kamu butuh, lalu siapkan production buat user beneran.</p>\n<p><strong>Yang wajib kamu tahu:</strong> production tetap mewajibkan data billing diisi, walau tagihannya $0 selama kamu cuma pakai AuthKit dan user aktifmu di bawah 1 juta per bulan. Jadi ini gratis, tapi bukan tanpa kartu atau data pembayaran sama sekali saat mau live.</p>\n<p>SSO perusahaan juga tidak ikut gratis. Koneksi SSO dan Directory Sync harganya $125 per koneksi per bulan untuk 15 koneksi pertama, dengan diskon volume sesudahnya. Custom domain $99 per bulan. Kalau user aktifmu lewat 1 juta, biayanya $2.500 per bulan per tambahan 1 juta user aktif.</p>\n<p>Buat aplikasi yang usernya masih jauh di bawah sejuta, ini pada praktiknya login gratis bertahun-tahun, asal kebutuhanmu login biasa, bukan SSO perusahaan. Pantau jumlah user aktif tiap bulan biar tidak kaget pas tembus kuota.</p>\n<p>Login aplikasimu masih bikin sendiri atau sudah pakai layanan? Tulis di komentar, sekalian sebut jumlah user aktifmu sekarang.</p>\n<p>Arsip semua bansos yang pernah dibagikan Peka ada di bansos.peka.ai.id.</p>"
+}

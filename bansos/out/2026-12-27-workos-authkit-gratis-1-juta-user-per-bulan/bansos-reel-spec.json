@@ -1,0 +1,29 @@
+{
+  "program": "WorkOS AuthKit Gratis 1 Juta User",
+  "headline": [
+    "WORKOS AUTHKIT",
+    "GRATIS",
+    "1 JUTA USER"
+  ],
+  "headline_hl": 1,
+  "nilai": "Login aplikasi gratis sampai 1 juta user aktif per bulan",
+  "syarat": [
+    "1 juta user aktif per bulan pertama gratis",
+    "Email, login sosial, passkey, MFA termasuk",
+    "Production wajib isi data billing walau $0",
+    "SSO perusahaan $125 per koneksi per bulan"
+  ],
+  "steps": [
+    "Daftar akun WorkOS, mulai dari staging gratis",
+    "Buat project, pilih AuthKit buat login aplikasi",
+    "Aktifkan email, login sosial, passkey, atau MFA",
+    "Isi billing buat production, pantau user aktif"
+  ],
+  "closing": [
+    "Production tetap wajib isi billing.",
+    "SSO perusahaan $125 per koneksi."
+  ],
+  "closing_q": "Login aplikasimu masih bikin sendiri atau udah pakai layanan?",
+  "shortlink": "https://s.peka.ai.id/9Nzdyv",
+  "shortlink_label": "LINK KLAIM: "
+}

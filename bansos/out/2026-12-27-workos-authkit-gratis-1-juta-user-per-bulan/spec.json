@@ -1,0 +1,29 @@
+{
+  "band": "WORKOS AUTHKIT - GRATIS 1 JUTA USER",
+  "catch": "Jujur: production wajib isi data billing walau tagihannya $0. SSO perusahaan tidak gratis, $125 per koneksi per bulan. Custom domain $99 per bulan. Lewat 1 juta user aktif, biayanya $2.500 per bulan per tambahan 1 juta user.",
+  "category": "Dev / Auth / SaaS",
+  "fields": {
+    "deadline": "Tidak dicantumkan resmi",
+    "nilai": "1 juta user aktif/bulan gratis",
+    "sumber": "workos.com",
+    "untuk": "Developer aplikasi dan SaaS"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-27-workos-authkit-gratis-1-juta-user-per-bulan",
+  "program": "WorkOS AuthKit Gratis 1 Juta User",
+  "shortlink": "https://s.peka.ai.id/9Nzdyv",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Daftar akun WorkOS, mulai dari staging gratis",
+    "Buat project, pilih AuthKit buat login aplikasi",
+    "Aktifkan email, login sosial, passkey, atau MFA",
+    "Isi billing buat production, pantau user aktif"
+  ],
+  "syarat": [
+    "1 juta user aktif per bulan pertama gratis",
+    "Email, login sosial, passkey, MFA termasuk",
+    "Production wajib isi data billing walau $0",
+    "SSO perusahaan $125 per koneksi per bulan"
+  ],
+  "theme": "tiket"
+}

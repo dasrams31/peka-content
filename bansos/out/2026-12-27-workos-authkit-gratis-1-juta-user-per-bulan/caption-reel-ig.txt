@@ -1,0 +1,5 @@
+Gratis sampe 1 juta user, SSO perusahaan tetap bayar.
+WorkOS AuthKit ngurus login aplikasi kamu: email dan password, login sosial, passkey, MFA, sama magic auth, gratis sampai 1 juta user aktif per bulan. User aktif itu yang daftar, login, atau ubah profil dalam satu bulan kalender.
+Cara mulainya: daftar akun WorkOS, bangun dulu di staging yang gratis, buat project dan pilih AuthKit, aktifkan cara login yang kamu butuh, lalu isi data billing buat membuka production dan pantau jumlah user aktif tiap bulan.
+Jujur: production wajib isi data billing walau tagihannya $0 selama di bawah 1 juta user aktif. SSO perusahaan tidak ikut gratis, harganya $125 per koneksi per bulan. Custom domain $99 per bulan. Lewat 1 juta user aktif, biayanya $2.500 per bulan per tambahan 1 juta user.
+Save dulu, share ke teman yang lagi bikin login aplikasi sendiri. Login aplikasimu masih bikin sendiri atau udah pakai layanan? Linknya ada di akhir video. Music: The Complex by Kevin MacLeod #AI #WorkOS #AuthKit #Developer #SaaS #Gratis

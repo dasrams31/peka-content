@@ -1,0 +1,4 @@
+Gratis sampe 1 juta user, SSO perusahaan tetap bayar.
+WorkOS AuthKit ngurus login email, sosial, passkey, sama MFA gratis sampai 1 juta user aktif per bulan. Production tetap wajib isi billing walau tagihan $0.
+Linknya ada di slide terakhir.
+Login aplikasimu masih bikin sendiri atau udah pakai layanan? #AI

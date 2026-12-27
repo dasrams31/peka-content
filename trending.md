@@ -58,6 +58,28 @@ Format note, update 24 Des: story di TOP FYP naik lagi ke 20 persen sesudah turu
 
 ## Archive (experiments judged by Sunday review)
 
+Judged Sun 2026-12-27 (weekly review, fresh CLI metrics 27 Dec ~20:00 WIB;
+SPILL median Threads 7,5 likes / 314,5 views, IG 6; Prompt median Threads
+0 / 59 views; Gratisan Antigravity 8/948; komentar IG 0 di 32 edisi):
+
+- Prompt Harian "cerita angka + waktu" v1 (slot 21 Des, #42 CV ATS):
+  MENANG parsial. Jalan sesuai desain, Threads 3 likes / 205 views,
+  terbaik pilar minggu ini dan di atas median 0/59, nyaris target 212;
+  tapi pola sama di #43 (0/59) dan #44 (0/12) datar. Yang dipromosikan
+  ke playbook: cerita angka+waktu + tugas bernama (CV/karier, kuliah),
+  bukan polanya sendirian.
+- SPILL "pain memori agent" v1 (slot 22 Des, #62): VOID. Tidak jalan,
+  edisi tayang skill Claude Office (IG 6, Threads/FB tidak ditemukan
+  live). Variabel tidak teruji, tidak diajukan ulang.
+- Gratisan Mahasiswa "cek status diri H-7" v1 (slot 24 Des): VOID.
+  Tidak jalan, edisi tayang Autodesk Education (IG 3, FB 2 views,
+  Threads tidak tayang), bukan Google AI Plus H-7. Variabel tidak
+  teruji, tidak diajukan ulang.
+- Catatan interim eksperimen 25-28 Des (verdict formal 3 Jan 2027):
+  Coba Dulu 25 Des tayang DeepL abstrak (Threads 0/31, IG 1), bukan
+  impor Gemini; SPILL 26 Des #66 tayang CV ATS (Threads 1/38, IG 4),
+  bukan kuota monitor. Keduanya tidak menguji hipotesisnya.
+
 Checked 2026-12-24 (trend watch refresh, from posted.log + caption files; formal verdict menunggu review Minggu 27 Des 20:00):
 
 - Prompt Harian "cerita angka + waktu" v1 (slot 21 Des 12:30, edisi #42 karier, marker "exp: prompt-cerita-angka-waktu" TIDAK ADA di posted.log): JALAN sesuai desain. Kalimat pertama caption-threads.txt yang tayang memuat hasil terukur dan waktu ("keluar ringkasan 2 kalimat dan 9 bullet CV dalam waktu di bawah 1 menit"). Marker exp tidak ditulis run, dicatat apa adanya; angka dinilai review 27 Des.
