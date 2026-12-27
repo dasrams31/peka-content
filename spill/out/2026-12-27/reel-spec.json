@@ -1,0 +1,52 @@
+{
+  "agent": "HERMES",
+  "episode": 67,
+  "next": "OPENCODE",
+  "repos": [
+    {
+      "name": "junhoyeo/tokscale",
+      "stars": "6RB",
+      "install": "npx skills add junhoyeo/tokscale -g",
+      "penjelasan": "tokscale melacak pemakaian token lintas AI coding agent dari terminal. Kamu tahu agent mana yang paling boros, bukan nebak.",
+      "cocok": "Buat yang jalanin Hermes bareng agent lain dan pengin tahu tokennya lari ke mana.",
+      "shortlink": "https://s.peka.ai.id/JTp6BM",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-27/shots/junhoyeo-tokscale.png"
+    },
+    {
+      "name": "liaohch3/claude-tap",
+      "stars": "3RB",
+      "install": "uv tool install claude-tap",
+      "penjelasan": "claude-tap menangkap lalu lintas API Hermes di penampil trace lokal. Kamu lihat request aslinya, bukan cuma hasil akhirnya.",
+      "cocok": "Buat yang pengin audit isi request Hermes dan nemu sumber boros konteksnya.",
+      "shortlink": "https://s.peka.ai.id/pXUN0Z",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-27/shots/liaohch3-claude-tap.png"
+    },
+    {
+      "name": "uzairansaruzi/hermex",
+      "stars": "2RB",
+      "install": "npx skills add uzairansaruzi/hermex -g",
+      "penjelasan": "hermex aplikasi iPhone native buat agent Hermes kamu. Pantau dan perintah agent dari HP, tanpa buka laptop.",
+      "cocok": "Buat pengguna iPhone yang pengin Hermes-nya tetap bisa dijangkau dari HP.",
+      "shortlink": "https://s.peka.ai.id/kjzzgV",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-27/shots/uzairansaruzi-hermex.png"
+    },
+    {
+      "name": "abundantbeing/hermes-browser-extension",
+      "stars": "2RB",
+      "install": "npx skills add abundantbeing/hermes-browser-extension -g",
+      "penjelasan": "Panel samping browser buat Hermes Agent. Konteks halaman web yang kamu buka langsung nyambung ke Hermes lokalmu.",
+      "cocok": "Buat yang riset di browser dan pengin Hermes ikut baca halaman yang sama.",
+      "shortlink": "https://s.peka.ai.id/rQCSm9",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-27/shots/abundantbeing-hermes-browser-extension.png"
+    },
+    {
+      "name": "edonadei/caliper",
+      "stars": "251",
+      "install": "uv tool install caliper-eval",
+      "penjelasan": "caliper uji agent dengan dan tanpa skill, MCP, dan rules. Kelihatan mana yang membantu dan berapa biaya tokennya.",
+      "cocok": "Buat yang koleksi skill-nya sudah numpuk dan pengin bersih bersih pakai data.",
+      "shortlink": "https://s.peka.ai.id/LI2RUV",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-27/shots/edonadei-caliper.png"
+    }
+  ]
+}

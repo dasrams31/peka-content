@@ -35,9 +35,9 @@ terverifikasi, lewati ke topik berikut dan tulis alasannya di sini.
 - [x] #06 [BERITA] Model open-weight terbaru yang bisa jalan di laptop —
   TAYANG 2026-12-20 (edisi #06; Qwen4-35B-A3B vs Mistral 5 Nano,
   IG/Threads/FB/blog/channel live, story IG OK, story FB timeout).
-- [ ] #07 [TUTORIAL] Dua teknik prompt: few-shot + chain-of-thought —
-  dua teknik yang bikin jawaban AI jauh lebih rapi, dengan contoh
-  sebelum-sesudah. Verifikasi: prompting guide resmi Anthropic/OpenAI.
+- [x] #07 [TUTORIAL] Dua teknik prompt: few-shot + chain-of-thought —
+  TAYANG 2026-12-27 (edisi #07; IG/Threads/FB/blog/channel 498 live,
+  story IG+FB OK). Verifikasi: Anthropic + OpenAI resmi.
 - [ ] #08 [BERITA] AI di Search sampai di mana — AI Mode / AI Overviews:
   sudah masuk Indonesia atau belum, apa yang berubah buat pencari.
   Verifikasi: blog Google saat minggu tayang.
