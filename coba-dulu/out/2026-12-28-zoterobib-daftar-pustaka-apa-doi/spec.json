@@ -1,0 +1,112 @@
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "ZOTEROBIB",
+ "music_lane": "light",
+ "rate": "+25%",
+ "theme": "peka-yellow",
+ "title": "Coba Dulu #14: ZoteroBib daftar pustaka APA dari DOI",
+ "scenes": [
+  {
+   "badge": "COBA DULU #14",
+   "headline": [
+    "3 DOI JADI",
+    "DAFTAR PUSTAKA APA"
+   ],
+   "kind": "hook",
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 260
+   },
+   "narration": "Daftar pustaka APA tiga paper, aku cuma tempel tiga DOI. ZoteroBib yang nulis formatnya, gratis, tanpa daftar, dan urut abjad sendiri.",
+   "pose": "wave",
+   "sub": "Buat skripsi, tanpa daftar."
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "Tempel DOI, klik Cite",
+    "Ganti gaya ke APA 7",
+    "Salin, cek judulnya"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "narration": "Caranya, buka ZoteroBib, tempel DOI paper kamu, klik Cite. Bawaannya gaya MLA, jadi ganti dulu ke APA Style seventh edition, baru salin hasilnya.",
+   "pose": "present",
+   "stat": "3 DOI",
+   "stat_label": "masuk, tiga entri APA keluar"
+  },
+  {
+   "kind": "beat",
+   "lines": [
+    "LeCun 2015",
+    "Mallillin 2024",
+    "Tsiani 2024"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 170
+   },
+   "narration": "Tiga DOI masuk, tiga entri keluar. LeCun dua ribu lima belas, Mallillin, lalu Tsiani, otomatis urut abjad penulis pertama. Tiap entri cuma hitungan detik.",
+   "pose": "base",
+   "stat": "A SAMPE Z",
+   "stat_label": "otomatis urut penulis pertama"
+  },
+  {
+   "badge": "JUJUR AJA",
+   "kind": "beat",
+   "lines": [
+    "ChatGPT jadi Chatgpt",
+    "AI jadi Ai, cek judulnya",
+    "Bawaannya MLA, bukan APA",
+    "DOI salah: No results found"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "narration": "Jujur aja, ada jebakannya. Judul otomatis jadi huruf kecil, ChatGPT berubah jadi Chatgpt, AI jadi Ai. DOI yang salah juga ditolak, tulisannya No results found. Jadi tetap cek judulnya.",
+   "pose": "base"
+  },
+  {
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "headline": [
+    "Kamu tim manual,",
+    "atau tim",
+    "tempel DOI?"
+   ],
+   "kind": "close",
+   "mascot": {
+    "bottom": 620,
+    "side": "right",
+    "width": 180
+   },
+   "narration": "Tempel satu DOI paper skripsimu sekarang, ganti gayanya ke APA, lalu cek judulnya. Kamu tim daftar pustaka manual, atau tim tempel DOI?",
+   "pose": "wave",
+   "shortlink": "s.peka.ai.id/AvpkES"
+  }
+ ]
+}
