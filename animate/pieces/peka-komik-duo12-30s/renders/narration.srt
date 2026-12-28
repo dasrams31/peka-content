@@ -1,0 +1,23 @@
+1
+00:00:01,200 --> 00:00:03,937
+Avatar AI ini bisa video call tiga jam.
+
+2
+00:00:05,537 --> 00:00:08,281
+Dia dengar, lihat, terus jawab langsung.
+
+3
+00:00:09,481 --> 00:00:10,890
+Keluar dua delapan Desember.
+
+4
+00:00:13,460 --> 00:00:15,093
+Disela pun dia tetap nyambung.
+
+5
+00:00:17,193 --> 00:00:18,794
+Cari Duo di Hugging Face.
+
+6
+00:00:20,704 --> 00:00:22,681
+Kamu tim avatar atau tim teks?
