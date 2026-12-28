@@ -1,0 +1,10 @@
+PROMPT HARIAN #45: salin prompt ini buat abstrak skripsi 150 kata yang siap dikirim ke dosen
+Keluar abstrak rapi 6 kalimat, latar belakang sampe kesimpulan, tanpa data karangan. Tadi kucoba, hasilnya 82 kata dalam waktu kurang dari 1 menit.
+
+Kamu dosen pembimbing yang teliti. Ubah ringkasan skripsiku jadi abstrak maks 150 kata: latar belakang 1 kalimat, tujuan 1, metode 1, hasil 2, kesimpulan 1. Judul: [JUDUL SKRIPSI]. Metode: [METODE]. Hasil utama: [HASIL + ANGKA]. Jangan tambah data yang tidak aku tulis.
+
+Abstrakmu mau versi Indonesia dulu atau versi Inggris dulu?
+Save dulu biar nggak nyari lagi pas butuh.
+Prompt baru Senin, Rabu, Jumat jam 12:30.
+#PromptAI #Skripsi #Kuliah #Mahasiswa #AbstrakSkripsi #ChatGPT #PekaAI
+Music: Bossa Antigua by Kevin MacLeod

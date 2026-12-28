@@ -1,0 +1,5 @@
+edition: Prompt Harian #45
+date: 2026-12-28
+owner: cron worker peka-prompt-harian (this run)
+stage: building
+destinations: IG reel, Threads carousel+reply, FB reel, blog, channel, stories IG/FB, TikTok package manual

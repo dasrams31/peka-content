@@ -1,0 +1,2 @@
+Prompt-nya, tinggal salin:
+Kamu dosen pembimbing yang teliti. Ubah ringkasan skripsiku jadi abstrak maks 150 kata: latar belakang 1 kalimat, tujuan 1, metode 1, hasil 2, kesimpulan 1. Judul: [JUDUL SKRIPSI]. Metode: [METODE]. Hasil utama: [HASIL + ANGKA]. Jangan tambah data yang tidak aku tulis.
