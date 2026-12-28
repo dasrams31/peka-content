@@ -1,0 +1,9 @@
+3 DOI jadi daftar pustaka APA, gratis tanpa daftar.
+
+Aku coba ZoteroBib buat 3 paper skripsi: LeCun 2015, Mallillin 2024, Tsiani 2024. Tiga entri keluar dalam hitungan detik dan urut abjad penulis pertama sendiri.
+
+Langkah pertama: buka ZoteroBib, tempel DOI paper kamu, klik Cite. Bawaannya gaya MLA, jadi ganti dulu ke APA Style 7th edition, baru salin hasilnya. Jujur aja, ChatGPT di judul berubah jadi Chatgpt, jadi tetap cek judulnya. Share ke teman yang lagi nyusun daftar pustaka skripsi.
+
+Kamu tim daftar pustaka manual atau tim tempel DOI? Linknya ada di akhir video.
+
+Music: Carefree by Kevin MacLeod
