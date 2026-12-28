@@ -1,0 +1,42 @@
+{
+ "lead": 1.2,
+ "tail": 1.8,
+ "lines": [
+  {
+   "id": "l1",
+   "text": "Avatar AI ini bisa video call tiga jam.",
+   "after": 1.6,
+   "file": "l1.mp3"
+  },
+  {
+   "id": "l2",
+   "text": "Dia dengar, lihat, terus jawab langsung.",
+   "after": 1.2,
+   "file": "l2.mp3"
+  },
+  {
+   "id": "l3",
+   "text": "Keluar dua delapan Desember.",
+   "after": 2.57,
+   "file": "l3.mp3"
+  },
+  {
+   "id": "l4",
+   "text": "Disela pun dia tetap nyambung.",
+   "after": 2.1,
+   "file": "l4.mp3"
+  },
+  {
+   "id": "l5",
+   "text": "Cari Duo di Hugging Face.",
+   "after": 1.91,
+   "file": "l5.mp3"
+  },
+  {
+   "id": "l6",
+   "text": "Kamu tim avatar atau tim teks?",
+   "after": 1.8,
+   "file": "l6.mp3"
+  }
+ ]
+}

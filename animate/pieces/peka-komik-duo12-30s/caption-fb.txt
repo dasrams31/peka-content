@@ -1,0 +1,13 @@
+Video call 3 jam sama avatar AI, wajahnya nggak rusak.
+
+Duo 1.2 dari inclusionAI rilis 28 Desember. Dia lihat kamera dan dengar mic kamu sambil jawab langsung, bisa disela kayak telepon beneran, dan bisa jawab soal yang dia lihat, misalnya ada berapa orang di frame. Timnya nunjukin frame dari satu sesi 3 jam, wajah dan latarnya tetap sama dari awal sampe akhir.
+
+Cari Duo 1.2 di Hugging Face, terus cek dulu kebutuhan GPU-nya sebelum unduh. Catatannya: bukti 3 jam itu frame dari timnya sendiri, belum ada tes independen. Jalaninnya butuh server 8 GPU NVIDIA dan bobotnya sekitar 154 GB, jadi ini bukan mainan laptop. Lisensi bobotnya juga khusus, nggak mencakup AS, Uni Eropa, Inggris, dan Korea Selatan.
+
+Save dulu, biar gampang dicari lagi pas mau coba.
+
+Kamu tim avatar atau tim teks?
+
+Follow @peka.ai.id, terus gabung komunitasnya biar nggak ketinggalan kabar AI kayak gini.
+
+#AI #ModelAI #AvatarAI #BelajarAI #Teknologi
