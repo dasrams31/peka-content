@@ -1,0 +1,7 @@
+threads: PENDING staged chat utama (VM reset saat percobaan pertama, retry worker timeout gate 900s, profile-threads belum tayang; carousel di threads-carousel/)
+instagram: PENDING approval_expired, tidak tayang (perlu approval user, jangan retry tanpa perintah)
+facebook: https://facebook.com/reel/1232554182546438/
+shortlink: https://s.peka.ai.id/X1Yg1y
+blog: https://blog.peka.ai.id/p/grafana-cloud-gratis-selamanya-50-gb-logs
+broadcast: DITAHAN sampai Threads tayang
+story: STORY_FB_OK, IG SKIP belum tayang
