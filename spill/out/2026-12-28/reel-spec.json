@@ -1,0 +1,52 @@
+{
+  "agent": "OPENCODE",
+  "episode": 68,
+  "next": "ANTIGRAVITY",
+  "repos": [
+    {
+      "name": "slkiser/opencode-quota",
+      "stars": "1RB",
+      "install": "npx skills add slkiser/opencode-quota -g",
+      "penjelasan": "opencode-quota menampilkan rate limit, timer reset, dan belanja API di dalam OpenCode. Sisa kuota kelihatan sebelum sesi panjang dimulai.",
+      "cocok": "Buat pengguna OpenCode yang sering kena limit di tengah jalan dan pengin lihat sisa kuotanya tanpa keluar aplikasi.",
+      "shortlink": "https://s.peka.ai.id/SO0sNc",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-28/shots/slkiser-opencode-quota.png"
+    },
+    {
+      "name": "cortexkit/magic-context",
+      "stars": "3RB",
+      "install": "npx skills add cortexkit/magic-context -g",
+      "penjelasan": "magic-context lapisan memori yang mengelola konteks coding agent sendiri. Klaimnya satu sesi bisa jalan terus tanpa lupa.",
+      "cocok": "Buat yang sesi codingnya panjang dan capek ngulang konteks yang sama tiap sesi baru.",
+      "shortlink": "https://s.peka.ai.id/HuhlBv",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-28/shots/cortexkit-magic-context.png"
+    },
+    {
+      "name": "jgravelle/jcodemunch-mcp",
+      "stars": "3RB",
+      "install": "uv tool install jcodemunch-mcp",
+      "penjelasan": "jcodemunch-mcp ambil fungsi yang dibutuhkan, bukan file utuh. Benchmark repo-nya catat 96,2 persen token lebih hemat per lookup.",
+      "cocok": "Buat yang proyeknya besar dan tokennya habis buat baca file yang sebenarnya nggak perlu dibaca utuh.",
+      "shortlink": "https://s.peka.ai.id/2MWgMv",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-28/shots/jgravelle-jcodemunch-mcp.png"
+    },
+    {
+      "name": "logancyang/obsidian-copilot",
+      "stars": "8RB",
+      "install": "npx skills add logancyang/obsidian-copilot -g",
+      "penjelasan": "obsidian-copilot menjalankan OpenCode dan agent lain di dalam Obsidian. Vault catatanmu jadi bahan kerja agent.",
+      "cocok": "Buat pengguna Obsidian yang pengin OpenCode ikut kerja dari catatan yang sudah dia kumpulkan.",
+      "shortlink": "https://s.peka.ai.id/FaWf24",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-28/shots/logancyang-obsidian-copilot.png"
+    },
+    {
+      "name": "agent-of-empires/agent-of-empires",
+      "stars": "6RB",
+      "install": "brew install aoe",
+      "penjelasan": "agent-of-empires kelola banyak agent OpenCode dari TUI atau web. Sesi paralel bisa dipantau dari HP.",
+      "cocok": "Buat yang jalanin banyak sesi OpenCode paralel dan pengin mantainya dari HP.",
+      "shortlink": "https://s.peka.ai.id/uCijHv",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-28/shots/agent-of-empires-agent-of-empires.png"
+    }
+  ]
+}

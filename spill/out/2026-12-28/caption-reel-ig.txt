@@ -1,0 +1,7 @@
+Kuota OpenCode kamu habis di tengah sesi, tanpa tahu sisa dan kapan resetnya?
+
+SPILL REPO #68: SKILL OPENCODE. opencode-quota, disukai 1.246 orang, menampilkan rate limit dan timer reset 10 provider lebih di dalam OpenCode. Mulai dari buka panel kuotanya, cek provider mana yang paling dekat limit sebelum sesi panjang. Ada juga memori konteks, ambil fungsi tanpa baca file utuh, OpenCode di Obsidian, dan kelola sesi dari HP.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di videonya masing-masing.
+Music: Aitech by Kevin MacLeod
+#AI #OpenCode #AgentAI #SkillAI #Ngoding #ToolsAI #BelajarAI

@@ -1,0 +1,7 @@
+Kuota OpenCode kamu habis di tengah sesi, tanpa tahu sisa dan kapan resetnya?
+
+SPILL REPO #68: SKILL OPENCODE. Yang paling kepakai malam ini opencode-quota, disukai 1.246 orang. Dia menampilkan rate limit, timer reset, dan belanja API langsung di dalam OpenCode, melacak Claude, Codex, Copilot, Cursor, Gemini, dan 10 provider lain lebih. Langkah pertamanya gampang: buka panel kuotanya, cek provider mana yang paling dekat limit, lalu pindah provider duluan sebelum kena limit di tengah tugas.
+
+Empat repo lainnya ada buat memori konteks yang mengelola dirinya sendiri, ambil fungsi tanpa baca file utuh biar token hemat, menjalankan OpenCode di dalam Obsidian, dan mengelola banyak sesi agent dari HP.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. Share ke teman yang lagi butuh skill AI.

@@ -1,0 +1,43 @@
+{
+ "agent": "OPENCODE",
+ "next": "ANTIGRAVITY",
+ "episode": 68,
+ "repos": [
+  {
+   "name": "slkiser/opencode-quota",
+   "stars": "1RB",
+   "desc": "Kuota OpenCode kamu habis di tengah sesi, tanpa tahu sisa dan kapan resetnya? opencode-quota menampilkan rate limit, timer reset, dan belanja API langsung di dalam OpenCode. Dia melacak Claude, Codex, Copilot, Cursor, Gemini, dan 10 provider lain lebih, termasuk provider custom. Jadi kamu tahu provider mana yang paling dekat limit. Disukai 1.246 orang, lisensi MIT.",
+   "cocok": "Buat pengguna OpenCode yang sering kena limit di tengah jalan dan pengin lihat sisa kuotanya tanpa keluar aplikasi.",
+   "shortlink": "https://s.peka.ai.id/SO0sNc"
+  },
+  {
+   "name": "cortexkit/magic-context",
+   "stars": "3RB",
+   "desc": "Sesi OpenCode kamu makin panjang, konteksnya penuh, terus agent mulai lupa keputusan awal? magic-context lapisan memori buat coding agent yang mengelola konteksnya sendiri. Klaim repo-nya: konteks tanpa batas, satu sesi buat selamanya. Bagian dari CortexKit, disukai 2.741 orang, lisensi MIT. Klaim itu tetap klaim repo, hasil di proyekmu bisa beda.",
+   "cocok": "Buat yang sesi codingnya panjang dan capek ngulang konteks yang sama tiap sesi baru.",
+   "shortlink": "https://s.peka.ai.id/HuhlBv"
+  },
+  {
+   "name": "jgravelle/jcodemunch-mcp",
+   "stars": "3RB",
+   "desc": "OpenCode kamu baca file utuh cuma buat nemu satu fungsi, tokennya kebuang di situ? jcodemunch-mcp mengambil kode di level simbol, jadi agent ambil fungsi yang dibutuhkan, bukan seluruh file. Jalan lokal, benchmark repo-nya catat 96,2 persen token lebih hemat per lookup. Disukai 2.931 orang. Gratis non-komersial, komersial lisensi sekali bayar.",
+   "cocok": "Buat yang proyeknya besar dan tokennya habis buat baca file yang sebenarnya nggak perlu dibaca utuh.",
+   "shortlink": "https://s.peka.ai.id/2MWgMv"
+  },
+  {
+   "name": "logancyang/obsidian-copilot",
+   "stars": "8RB",
+   "desc": "Catatanmu numpuk di Obsidian, tapi OpenCode kamu nggak bisa ikut baca konteksnya? obsidian-copilot menjalankan agent langsung di dalam Obsidian, termasuk OpenCode, Codex, dan Claude Code. Vault catatanmu jadi bahan kerja agent, tanpa copy paste sepotong sepotong. Repo terbesar edisi ini, disukai 8.164 orang, lisensi AGPL-3.0.",
+   "cocok": "Buat pengguna Obsidian yang pengin OpenCode ikut kerja dari catatan yang sudah dia kumpulkan.",
+   "shortlink": "https://s.peka.ai.id/FaWf24"
+  },
+  {
+   "name": "agent-of-empires/agent-of-empires",
+   "stars": "6RB",
+   "desc": "Agent OpenCode kamu jalan banyak sekaligus, tapi mantainya harus duduk di depan laptop terus? agent-of-empires mengelola banyak agent Claude Code dan OpenCode dari TUI atau web, gampang diakses dari HP. Dia juga mendukung Gemini CLI, Copilot CLI, dan agent lain. Sesi paralel bisa kamu pantau dari mana saja. Disukai 5.519 orang, lisensi MIT.",
+   "cocok": "Buat yang jalanin banyak sesi OpenCode paralel dan pengin mantainya dari HP.",
+   "shortlink": "https://s.peka.ai.id/uCijHv"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-28/carousel"
+}
