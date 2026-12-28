@@ -1,0 +1,15 @@
+[scene 0 - hook]
+Daftar pustaka APA tiga paper, aku cuma tempel tiga DOI. ZoteroBib yang nulis formatnya, gratis, tanpa daftar, dan urut abjad sendiri.
+
+[scene 1 - beat]
+Caranya, buka ZoteroBib, tempel DOI paper kamu, klik Cite. Bawaannya gaya MLA, jadi ganti dulu ke APA Style seventh edition, baru salin hasilnya.
+
+[scene 2 - beat]
+Tiga DOI masuk, tiga entri keluar. LeCun dua ribu lima belas, Mallillin, lalu Tsiani, otomatis urut abjad penulis pertama. Tiap entri cuma hitungan detik.
+
+[scene 3 - beat]
+Jujur aja, ada jebakannya. Judul otomatis jadi huruf kecil, ChatGPT berubah jadi Chatgpt, AI jadi Ai. DOI yang salah juga ditolak, tulisannya No results found. Jadi tetap cek judulnya.
+
+[scene 4 - close]
+Tempel satu DOI paper skripsimu sekarang, ganti gayanya ke APA, lalu cek judulnya. Kamu tim daftar pustaka manual, atau tim tempel DOI?
+

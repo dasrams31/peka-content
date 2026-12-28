@@ -1,0 +1,992 @@
+{
+  "character": {
+    "aspect_ratio": 1.6729,
+    "poses": {
+      "base": {
+        "closed": "assets/character/piko-anime-base-closed.png",
+        "open": "assets/character/piko-anime-base-open.png"
+      },
+      "present": {
+        "closed": "assets/character/piko-anime-present-closed.png",
+        "open": "assets/character/piko-anime-present-open.png"
+      },
+      "wave": {
+        "closed": "assets/character/piko-anime-wave-closed.png",
+        "open": "assets/character/piko-anime-wave-open.png"
+      }
+    }
+  },
+  "kicker": "ZOTEROBIB",
+  "music_lane": "light",
+  "rate": "+25%",
+  "theme": {
+    "accent": "#FFD60A",
+    "accent2": "#FFFFFF",
+    "bar_other": "#6E6E68",
+    "bar_track": "#262626",
+    "bg": "#111111",
+    "bg2": "#181818",
+    "card": "#1C1C1C",
+    "card_border": "#36362E",
+    "chip_bg": "#FFD60A",
+    "chip_text": "#111111",
+    "description": "Current Peka brand identity: Peka yellow on black.",
+    "dim": "#A8A8A0",
+    "glow": "rgba(255,214,10,0.22)",
+    "glow2": "rgba(255,214,10,0.08)",
+    "grid": "rgba(255,214,10,0.07)",
+    "label": "Peka Yellow",
+    "mascot": "bottom-right",
+    "mono": "#FFD60A",
+    "progress": "#FFD60A",
+    "text": "#F5F5F0"
+  },
+  "title": "Coba Dulu #14: ZoteroBib daftar pustaka APA dari DOI",
+  "scenes": [
+    {
+      "badge": "COBA DULU #14",
+      "headline": [
+        "3 DOI JADI",
+        "DAFTAR PUSTAKA APA"
+      ],
+      "kind": "hook",
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 260
+      },
+      "narration": "Daftar pustaka APA tiga paper, aku cuma tempel tiga DOI. ZoteroBib yang nulis formatnya, gratis, tanpa daftar, dan urut abjad sendiri.",
+      "pose": "wave",
+      "sub": "Buat skripsi, tanpa daftar."
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Tempel DOI, klik Cite",
+        "Ganti gaya ke APA 7",
+        "Salin, cek judulnya"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "narration": "Caranya, buka ZoteroBib, tempel DOI paper kamu, klik Cite. Bawaannya gaya MLA, jadi ganti dulu ke APA Style seventh edition, baru salin hasilnya.",
+      "pose": "present",
+      "stat": "3 DOI",
+      "stat_label": "masuk, tiga entri APA keluar"
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "LeCun 2015",
+        "Mallillin 2024",
+        "Tsiani 2024"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 170
+      },
+      "narration": "Tiga DOI masuk, tiga entri keluar. LeCun dua ribu lima belas, Mallillin, lalu Tsiani, otomatis urut abjad penulis pertama. Tiap entri cuma hitungan detik.",
+      "pose": "base",
+      "stat": "A SAMPE Z",
+      "stat_label": "otomatis urut penulis pertama"
+    },
+    {
+      "badge": "JUJUR AJA",
+      "kind": "beat",
+      "lines": [
+        "ChatGPT jadi Chatgpt",
+        "AI jadi Ai, cek judulnya",
+        "Bawaannya MLA, bukan APA",
+        "DOI salah: No results found"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "narration": "Jujur aja, ada jebakannya. Judul otomatis jadi huruf kecil, ChatGPT berubah jadi Chatgpt, AI jadi Ai. DOI yang salah juga ditolak, tulisannya No results found. Jadi tetap cek judulnya.",
+      "pose": "base"
+    },
+    {
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "headline": [
+        "Kamu tim manual,",
+        "atau tim",
+        "tempel DOI?"
+      ],
+      "kind": "close",
+      "mascot": {
+        "bottom": 620,
+        "side": "right",
+        "width": 180
+      },
+      "narration": "Tempel satu DOI paper skripsimu sekarang, ganti gayanya ke APA, lalu cek judulnya. Kamu tim daftar pustaka manual, atau tim tempel DOI?",
+      "pose": "wave",
+      "shortlink": "s.peka.ai.id/AvpkES"
+    }
+  ],
+  "theme_name": "peka-yellow",
+  "words": [
+    {
+      "text": "Daftar",
+      "start": 0.095,
+      "end": 0.425,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "pustaka",
+      "start": 0.425,
+      "end": 0.735,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "APA",
+      "start": 0.735,
+      "end": 0.865,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "tiga",
+      "start": 0.865,
+      "end": 1.065,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "paper,",
+      "start": 1.065,
+      "end": 1.495,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "aku",
+      "start": 1.705,
+      "end": 1.895,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "cuma",
+      "start": 1.895,
+      "end": 2.075,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "tempel",
+      "start": 2.075,
+      "end": 2.335,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "tiga",
+      "start": 2.335,
+      "end": 2.545,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "DOI.",
+      "start": 2.545,
+      "end": 2.905,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "ZoteroBib",
+      "start": 3.565,
+      "end": 4.075,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "yang",
+      "start": 4.075,
+      "end": 4.185,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "nulis",
+      "start": 4.185,
+      "end": 4.365,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "formatnya,",
+      "start": 4.365,
+      "end": 4.915,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "gratis,",
+      "start": 5.125,
+      "end": 5.675,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "tanpa",
+      "start": 5.865,
+      "end": 6.095,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "daftar,",
+      "start": 6.095,
+      "end": 6.535,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "dan",
+      "start": 6.715,
+      "end": 6.875,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "urut",
+      "start": 6.875,
+      "end": 7.065,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "abjad",
+      "start": 7.065,
+      "end": 7.355,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "sendiri.",
+      "start": 7.355,
+      "end": 7.795,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "Caranya,",
+      "start": 8.867,
+      "end": 9.427,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "buka",
+      "start": 9.647,
+      "end": 9.877,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "ZoteroBib,",
+      "start": 9.877,
+      "end": 10.437000000000001,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "tempel",
+      "start": 10.637,
+      "end": 10.907,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "DOI",
+      "start": 10.907,
+      "end": 11.057,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "paper",
+      "start": 11.057,
+      "end": 11.277000000000001,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "kamu,",
+      "start": 11.277000000000001,
+      "end": 11.677,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "klik",
+      "start": 11.877,
+      "end": 12.047,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Cite.",
+      "start": 12.047,
+      "end": 12.467,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Bawaannya",
+      "start": 13.132000000000001,
+      "end": 13.542,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "gaya",
+      "start": 13.542,
+      "end": 13.752,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "MLA,",
+      "start": 13.752,
+      "end": 14.232,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "jadi",
+      "start": 14.452,
+      "end": 14.692,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "ganti",
+      "start": 14.692,
+      "end": 14.892,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "dulu",
+      "start": 14.892,
+      "end": 15.092,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "ke",
+      "start": 15.092,
+      "end": 15.161999999999999,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "APA",
+      "start": 15.161999999999999,
+      "end": 15.302,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Style",
+      "start": 15.302,
+      "end": 15.522,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "seventh",
+      "start": 15.522,
+      "end": 15.802,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "edition,",
+      "start": 15.802,
+      "end": 16.252000000000002,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "baru",
+      "start": 16.432000000000002,
+      "end": 16.652,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "salin",
+      "start": 16.652,
+      "end": 16.842,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "hasilnya.",
+      "start": 16.842,
+      "end": 17.352,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Tiga",
+      "start": 18.431,
+      "end": 18.671000000000003,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "DOI",
+      "start": 18.671000000000003,
+      "end": 18.811000000000003,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "masuk,",
+      "start": 18.811000000000003,
+      "end": 19.211000000000002,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "tiga",
+      "start": 19.411,
+      "end": 19.631,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "entri",
+      "start": 19.631,
+      "end": 19.821,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "keluar.",
+      "start": 19.821,
+      "end": 20.251,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "LeCun",
+      "start": 20.916000000000004,
+      "end": 21.186000000000003,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "dua",
+      "start": 21.186000000000003,
+      "end": 21.296000000000003,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "ribu",
+      "start": 21.296000000000003,
+      "end": 21.436000000000003,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "lima",
+      "start": 21.436000000000003,
+      "end": 21.596000000000004,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "belas,",
+      "start": 21.596000000000004,
+      "end": 21.976000000000003,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "Mallillin,",
+      "start": 22.176000000000002,
+      "end": 22.696,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "lalu",
+      "start": 22.906000000000002,
+      "end": 23.086000000000002,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "Tsiani,",
+      "start": 23.086000000000002,
+      "end": 23.556,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "otomatis",
+      "start": 23.776000000000003,
+      "end": 24.196,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "urut",
+      "start": 24.196,
+      "end": 24.376,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "abjad",
+      "start": 24.376,
+      "end": 24.676000000000002,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "penulis",
+      "start": 24.676000000000002,
+      "end": 24.936,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "pertama.",
+      "start": 24.936,
+      "end": 25.416000000000004,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "Tiap",
+      "start": 26.091,
+      "end": 26.291000000000004,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "entri",
+      "start": 26.291000000000004,
+      "end": 26.541000000000004,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "cuma",
+      "start": 26.541000000000004,
+      "end": 26.721000000000004,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "hitungan",
+      "start": 26.721000000000004,
+      "end": 27.011000000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "detik.",
+      "start": 27.011000000000003,
+      "end": 27.391000000000002,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "Jujur",
+      "start": 28.475,
+      "end": 28.785000000000004,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "aja,",
+      "start": 28.785000000000004,
+      "end": 29.225,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "ada",
+      "start": 29.425000000000004,
+      "end": 29.625000000000004,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "jebakannya.",
+      "start": 29.625000000000004,
+      "end": 30.225,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "Judul",
+      "start": 30.885,
+      "end": 31.155,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "otomatis",
+      "start": 31.155,
+      "end": 31.565,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "jadi",
+      "start": 31.565,
+      "end": 31.715000000000003,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "huruf",
+      "start": 31.715000000000003,
+      "end": 31.885,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "kecil,",
+      "start": 31.885,
+      "end": 32.295,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "ChatGPT",
+      "start": 32.505,
+      "end": 33.025000000000006,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "berubah",
+      "start": 33.025000000000006,
+      "end": 33.325,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "jadi",
+      "start": 33.325,
+      "end": 33.515,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Chatgpt,",
+      "start": 33.515,
+      "end": 33.825,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "AI",
+      "start": 33.985,
+      "end": 34.185,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "jadi",
+      "start": 34.185,
+      "end": 34.425000000000004,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Ai.",
+      "start": 34.425000000000004,
+      "end": 34.775000000000006,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "DOI",
+      "start": 35.445,
+      "end": 35.665000000000006,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "yang",
+      "start": 35.665000000000006,
+      "end": 35.755,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "salah",
+      "start": 35.755,
+      "end": 35.945,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "juga",
+      "start": 35.945,
+      "end": 36.105000000000004,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "ditolak,",
+      "start": 36.105000000000004,
+      "end": 36.575,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "tulisannya",
+      "start": 36.765,
+      "end": 37.195,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "No",
+      "start": 37.195,
+      "end": 37.345,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "results",
+      "start": 37.345,
+      "end": 37.585,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "found.",
+      "start": 37.585,
+      "end": 38.005,
+      "scene": 3,
+      "line": 15
+    },
+    {
+      "text": "Jadi",
+      "start": 38.6775,
+      "end": 38.987500000000004,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "tetap",
+      "start": 38.987500000000004,
+      "end": 39.1875,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "cek",
+      "start": 39.1875,
+      "end": 39.307500000000005,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "judulnya.",
+      "start": 39.307500000000005,
+      "end": 39.86750000000001,
+      "scene": 3,
+      "line": 16
+    },
+    {
+      "text": "Tempel",
+      "start": 40.948,
+      "end": 41.198,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "satu",
+      "start": 41.198,
+      "end": 41.408,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "DOI",
+      "start": 41.408,
+      "end": 41.568,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "paper",
+      "start": 41.568,
+      "end": 41.808,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "skripsimu",
+      "start": 41.808,
+      "end": 42.158,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "sekarang,",
+      "start": 42.158,
+      "end": 42.628,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "ganti",
+      "start": 42.858,
+      "end": 43.138,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "gayanya",
+      "start": 43.138,
+      "end": 43.408,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "ke",
+      "start": 43.408,
+      "end": 43.458,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "APA,",
+      "start": 43.458,
+      "end": 43.838,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "lalu",
+      "start": 44.028,
+      "end": 44.248,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "cek",
+      "start": 44.248,
+      "end": 44.397999999999996,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "judulnya.",
+      "start": 44.397999999999996,
+      "end": 44.918,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "Kamu",
+      "start": 45.588,
+      "end": 45.768,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "tim",
+      "start": 45.768,
+      "end": 45.908,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "daftar",
+      "start": 45.908,
+      "end": 46.147999999999996,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "pustaka",
+      "start": 46.147999999999996,
+      "end": 46.448,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "manual,",
+      "start": 46.448,
+      "end": 46.897999999999996,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "atau",
+      "start": 47.108,
+      "end": 47.328,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "tim",
+      "start": 47.328,
+      "end": 47.488,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "tempel",
+      "start": 47.488,
+      "end": 47.717999999999996,
+      "scene": 4,
+      "line": 20
+    },
+    {
+      "text": "DOI?",
+      "start": 47.717999999999996,
+      "end": 48.058,
+      "scene": 4,
+      "line": 20
+    }
+  ],
+  "scene_spans": [
+    {
+      "start": 0.0,
+      "end": 8.472
+    },
+    {
+      "start": 8.467,
+      "end": 18.036
+    },
+    {
+      "start": 18.031,
+      "end": 28.08
+    },
+    {
+      "start": 28.075,
+      "end": 40.548
+    },
+    {
+      "start": 40.548,
+      "end": 48.744
+    }
+  ],
+  "total": 49.544
+}
