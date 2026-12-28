@@ -1,0 +1,5 @@
+Grafana Cloud gratis selamanya: 50 GB logs, 50 GB traces, 50 GB profiles, plus 10 ribu metrics per bulan, tanpa kartu kredit.
+Ini dashboard monitoring buat aplikasi dan server kamu. Metrics, logs, dan traces bisa dilihat dari satu tempat, jadi pas aplikasi error kamu tidak perlu nebak-nebak dari mana mulainya.
+Cara mulainya: daftar akun Grafana Cloud dan pilih Free, sambungkan aplikasi atau server kamu lewat integrasi yang tersedia, buat dashboard metrics, logs, dan traces, lalu pasang alert dan pantau kuota tiap bulan.
+Jujur: data cuma disimpan 14 hari, user aktifnya 3 orang, dan support-nya komunitas. Kalau butuh retention lebih lama atau kuota lebih besar, Pro mulai $19 per bulan plus usage.
+Save dulu, share ke teman yang servernya masih dicek manual. Monitoring servermu masih cek manual atau udah pakai dashboard? Linknya ada di akhir video. Music: Brittle Rille by Kevin MacLeod #AI #Grafana #Monitoring #Developer #Cloud #Gratis

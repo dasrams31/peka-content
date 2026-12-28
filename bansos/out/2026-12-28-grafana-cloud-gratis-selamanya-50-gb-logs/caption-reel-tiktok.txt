@@ -1,0 +1,1 @@
+Grafana Cloud gratis selamanya: 50 GB logs, 50 GB traces, 10 ribu metrics per bulan, tanpa kartu. Data cuma disimpan 14 hari, user aktifnya 3 orang. Monitoring servermu masih cek manual atau udah pakai dashboard? Linknya ada di akhir video. Music: Brittle Rille by Kevin MacLeod #AI #Grafana #Monitoring #Developer #Cloud #Gratis

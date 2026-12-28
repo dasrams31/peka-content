@@ -1,0 +1,4 @@
+Grafana Cloud gratis selamanya: 50 GB logs, 50 GB traces, 10 ribu metrics per bulan, tanpa kartu.
+Dashboard monitoring buat aplikasi dan servermu, datanya cuma disimpan 14 hari dan user aktifnya 3 orang.
+Linknya ada di slide terakhir.
+Monitoring servermu masih cek manual atau udah pakai dashboard? #AI

@@ -1,0 +1,29 @@
+{
+  "program": "Grafana Cloud Gratis Selamanya",
+  "headline": [
+    "GRAFANA CLOUD",
+    "GRATIS",
+    "SELAMANYA"
+  ],
+  "headline_hl": 1,
+  "nilai": "50 GB logs, 50 GB traces, 10 ribu metrics per bulan",
+  "syarat": [
+    "50 GB logs, traces, profiles per bulan",
+    "10 ribu metrics, 3 user aktif gratis",
+    "Tanpa kartu kredit, gratis selamanya",
+    "Data cuma disimpan 14 hari"
+  ],
+  "steps": [
+    "Daftar akun Grafana Cloud, pilih Free",
+    "Sambungkan aplikasi atau server kamu",
+    "Buat dashboard metrics, logs, traces",
+    "Pasang alert, pantau kuota tiap bulan"
+  ],
+  "closing": [
+    "Data cuma disimpan 14 hari.",
+    "3 user aktif, support komunitas."
+  ],
+  "closing_q": "Monitoring servermu masih cek manual atau udah pakai dashboard?",
+  "shortlink": "https://s.peka.ai.id/X1Yg1y",
+  "shortlink_label": "LINK KLAIM: "
+}

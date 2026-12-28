@@ -1,0 +1,29 @@
+{
+  "band": "GRAFANA CLOUD - GRATIS SELAMANYA",
+  "catch": "Jujur: data cuma disimpan 14 hari dan user aktifnya 3 orang. Support-nya komunitas. Kalau butuh retention lebih lama atau kuota lebih besar, Pro mulai $19 per bulan plus usage.",
+  "category": "Dev / Monitoring / Cloud",
+  "fields": {
+    "deadline": "Tidak dicantumkan resmi",
+    "nilai": "50 GB logs + 50 GB traces/bulan",
+    "sumber": "grafana.com",
+    "untuk": "Developer dan tim kecil"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-28-grafana-cloud-gratis-selamanya-50-gb-logs",
+  "program": "Grafana Cloud Gratis Selamanya",
+  "shortlink": "https://s.peka.ai.id/X1Yg1y",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Daftar akun Grafana Cloud, pilih Free",
+    "Sambungkan aplikasi atau server kamu",
+    "Buat dashboard metrics, logs, traces",
+    "Pasang alert, pantau kuota tiap bulan"
+  ],
+  "syarat": [
+    "50 GB logs, traces, profiles per bulan",
+    "10 ribu metrics, 3 user aktif gratis",
+    "Tanpa kartu kredit, gratis selamanya",
+    "Data cuma disimpan 14 hari"
+  ],
+  "theme": "tiket"
+}

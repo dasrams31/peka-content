@@ -1,0 +1,21 @@
+{
+  "slug": "grafana-cloud-gratis-selamanya-50-gb-logs",
+  "title": "Grafana Cloud Gratis Selamanya: 50 GB Logs dan 10 Ribu Metrics per Bulan",
+  "date": "2026-12-28",
+  "datetime": "2026-12-28 20:00",
+  "excerpt": "Grafana Cloud gratis selamanya tanpa kartu: 50 GB logs, 50 GB traces, 50 GB profiles, dan 10 ribu metrics per bulan. Data cuma disimpan 14 hari.",
+  "image": "grafana-cloud-gratis-selamanya-50-gb-logs.png",
+  "images": [
+    "grafana-cloud-gratis-selamanya-50-gb-logs.png",
+    "grafana-cloud-gratis-selamanya-50-gb-logs-2.png",
+    "grafana-cloud-gratis-selamanya-50-gb-logs-3.png"
+  ],
+  "tags": [
+    "Bansos",
+    "AI",
+    "Grafana",
+    "Developer"
+  ],
+  "links": {},
+  "body_html": "<p>Grafana Cloud gratis selamanya: 50 GB logs, 50 GB traces, 50 GB profiles, plus 10 ribu metrics per bulan, tanpa kartu kredit. Buat yang selama ini ngecek server manual pas aplikasi error, ini dashboard monitoring yang bisa langsung dipakai.</p>\n<p>Grafana Cloud adalah layanan monitoring terkelola. Metrics, logs, dan traces aplikasi atau servermu bisa dilihat dari satu tempat, lengkap dengan dashboard dan alert. Paket Free juga dapat 3 user aktif, 500 jam virtual user k6 buat load test, dan frontend observability.</p>\n<p><strong>Cara mulainya:</strong> daftar akun lewat <a href=\"https://s.peka.ai.id/X1Yg1y\">halaman resmi Grafana Cloud Free</a> dan pilih paket Free. Sambungkan aplikasi atau server kamu lewat integrasi yang tersedia, buat dashboard metrics, logs, dan traces, lalu pasang alert buat hal yang paling sering bikin panik, misalnya error naik atau server mati. Pantau kuota tiap bulan biar tidak tembus batas.</p>\n<p><strong>Yang wajib kamu tahu:</strong> data cuma disimpan 14 hari. Jadi ini cocok buat monitoring harian dan investigasi error terbaru, bukan buat arsip tren berbulan-bulan. User aktifnya juga 3 orang dan support-nya komunitas, bukan support berbayar.</p>\n<p>Kalau kebutuhanmu lebih besar, paket Pro mulai $19 per bulan plus usage, dengan retention metrics 13 bulan dan logs, traces, profiles 30 hari. Selama masih di dalam kuota Free, tidak ada tagihan dan tidak perlu kartu kredit.</p>\n<p>Buat proyek pribadi, aplikasi kuliah, atau tim kecil, kuotanya sudah jauh lebih dari cukup. Yang penting sadar batas 14 harinya dari awal, jadi jangan jadikan ini satu-satunya tempat menyimpan riwayat penting.</p>\n<p>Monitoring servermu masih cek manual atau udah pakai dashboard? Tulis di komentar, sekalian sebut yang paling sering kamu pantau.</p>\n<p>Arsip semua bansos yang pernah dibagikan Peka ada di bansos.peka.ai.id.</p>"
+}
