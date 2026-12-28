@@ -5,3 +5,5 @@ Threads attempt interrupted by service restart, live check: not aired
 2026-12-28 14:16:21 FB attempt start
 FB attempt interrupted by service restart, live check: not aired (latest FB 2026-12-27)
 2026-12-28 16:14:26 Threads retry start
+Threads retry interrupted by service restart, live check: not aired. Threads+FB staged for main chat, do not retry without live check.
+done partial: IG+blog+channel+story IG aired; Threads+FB staged
