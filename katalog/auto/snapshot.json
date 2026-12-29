@@ -131,14 +131,6 @@
    "bot_id": 49
   },
   {
-   "sec": "CLAUDE",
-   "name": "Claude Team Standard",
-   "dur": "1 Bulan",
-   "price": "230K",
-   "price_num": 230,
-   "bot_id": 137
-  },
-  {
    "sec": "GEMINI",
    "name": "Gemini Plus AI (Head)",
    "dur": "12 Bulan",
