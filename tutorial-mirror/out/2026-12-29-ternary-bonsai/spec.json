@@ -1,0 +1,137 @@
+{
+  "slug": "ternary-bonsai-2-5-model-27b-di-laptop",
+  "title": "Ternary Bonsai 2.5: Model 27B Jalan di Laptop Biasa",
+  "date": "2026-12-29",
+  "source_file": "2026-12-29-ternary-bonsai-2-5-model-27b-di-laptop.md",
+  "source_title": "Ternary Bonsai 2.5: Model 27B Jalan di Laptop Biasa",
+  "excerpt": "Model AI 27B biasanya butuh 54 GB memori. Ternary Bonsai 2.5 dari PrismML memampatkannya jadi 5,93 GB dengan klaim SWE-bench 75,6. Ini cara kompresnya, catatan jujur soal benchmark vendor, dan langkah konkret menjalankan varian Q2_0 di llama.cpp di laptop kamu.",
+  "tags": [
+    "Tutorial",
+    "AI",
+    "Model Lokal",
+    "Ternary Bonsai",
+    "llama.cpp",
+    "Coding Agent"
+  ],
+  "faq": [
+    [
+      "Apa itu Ternary Bonsai 2.5 27B?",
+      "Ternary Bonsai 2.5 adalah versi kompres dari Qwen3.8-27B buatan PrismML yang dirilis 24 November 2026. Semua bobotnya dipangkas jadi tiga nilai saja, yaitu minus 1, 0, dan plus 1, sehingga ukurannya turun dari sekitar 54 GB menjadi 5,93 GB dan lisensinya Apache 2.0."
+    ],
+    [
+      "Berapa RAM minimal untuk menjalankan Ternary Bonsai 2.5?",
+      "File bobotnya 5,93 GB, tapi itu belum termasuk KV cache untuk konteks. Praktisnya, 8 GB VRAM atau RAM unified cukup untuk konteks pendek, sedangkan 16 GB jauh lebih aman untuk kerja repo yang serius."
+    ],
+    [
+      "Apakah skor SWE-bench 75,6 itu terverifikasi independen?",
+      "Belum. Angka 75,6 di SWE-bench Verified dan benchmark lain adalah angka yang diterbitkan PrismML sendiri lewat pengumuman dan whitepaper mereka. Ulasan pihak ketiga seperti Tested Intelligence pada November 2026 juga menekankan hal yang sama, jadi anggap ini klaim vendor sampai ada reproduksi independen."
+    ],
+    [
+      "Bagaimana cara menjalankan Ternary Bonsai 2.5 di laptop?",
+      "Unduh file GGUF dari Hugging Face, lalu jalankan dengan llama.cpp. Varian Q2_0 yang ukurannya sekitar 7,6 GB jalan di llama.cpp standar mulai rilis b11556, sedangkan varian PTQ1_0 yang paling kecil butuh fork llama.cpp milik PrismML."
+    ]
+  ],
+  "hero": "file:///home/hatch/workspace/blog/static/img/covers/ternary-bonsai-2-5-model-27b-di-laptop.jpg",
+  "shortlink": "https://s.peka.ai.id/XyKnE8",
+  "reel": {
+    "date": "29 DESEMBER 2026",
+    "source": "TUTORIAL PEKA",
+    "band": "TERNARY BONSAI 2.5",
+    "headline": [
+      "27B CUMA",
+      "5,9 GB,",
+      "JALAN DI LAPTOP"
+    ],
+    "sub": "Model yang biasanya butuh 54 GB, sekarang muat di laptop biasa.",
+    "points": [
+      "Ternary Bonsai 2.5 dari PrismML memampatkan Qwen3.8-27B jadi 5,93 GB. Tiap bobot cuma boleh minus 1, 0, atau plus 1.",
+      "Klaim SWE-bench-nya 75,6, dekat ke 80,6 model penuh. Tapi ini angka vendor, belum ada verifikasi independen.",
+      "Jebakan terbesar: file PTQ1_0 di llama.cpp standar tidak error, keluarannya saja yang sampah. Pakai Q2_0."
+    ],
+    "steps": [
+      "Cek llama.cpp kamu b11556 atau lebih baru, lalu unduh varian Q2_0 sekitar 7,6 GB dari Hugging Face.",
+      "Jalankan server lokal konteks 16 ribu token dulu. Endpointnya kompatibel format OpenAI.",
+      "Uji pakai tugas repo kecil: cari bug, tulis patch, jalankan test. Jangan nilai dari satu prompt chat."
+    ],
+    "question": "Kamu tim model lokal di laptop, atau tim API cloud?"
+  },
+  "carousel": {
+    "slides": [
+      {
+        "type": "cover",
+        "title": [
+          "27B Cuma 5,9 GB,",
+          "Jalan di",
+          "Laptop Biasa"
+        ],
+        "sub": "Ternary Bonsai 2.5 memampatkan model yang biasanya butuh 54 GB. Klaim SWE-bench 75,6, tapi ada catatan kakinya."
+      },
+      {
+        "type": "points",
+        "title": "Kenapa bisa sekecil itu",
+        "items": [
+          {
+            "head": "1. Bobotnya cuma 3 nilai",
+            "body": "Tiap bobot hanya boleh minus 1, 0, atau plus 1. Biaya simpan sekitar 1,76 bit per bobot, hasilnya file 5,93 GB."
+          },
+          {
+            "head": "2. Basisnya Qwen3.8-27B",
+            "body": "Konteks 262 ribu token, sekitar 75 persen layer linear attention, jadi KV cache konteks panjang tidak langsung meledak."
+          },
+          {
+            "head": "3. Lisensi Apache 2.0",
+            "body": "Aman dipakai buat kerja komersial, kode kamu tidak perlu meninggalkan mesin sendiri."
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "75,6 di SWE-bench, tapi angka vendor",
+        "body": "SWE-bench Verified naik dari 60,8 ke 75,6, AppWorld 51,2 ke 90,5. Kuat buat tugas agent. Tapi belum ada verifikasi independen, dan LiveCodeBench justru turun tipis 83,8 ke 83,0. Anggap klaim yang menunggu reproduksi.",
+        "code": "SWE-bench 75,6 vs 80,6 penuh"
+      },
+      {
+        "type": "points",
+        "title": "Jebakan hari pertama",
+        "items": [
+          {
+            "head": "PTQ1_0 di llama.cpp standar",
+            "body": "Tidak ada error, keluarannya sampah. File terkecil itu butuh fork PrismML. Jalur aman: Q2_0."
+          },
+          {
+            "head": "5,9 GB bukan total RAM",
+            "body": "Itu bobot saja. KV cache bikin total sekitar 8,4 GB di konteks 4 ribu, naik ke 12,8 GB di konteks penuh."
+          },
+          {
+            "head": "Versi llama.cpp lama",
+            "body": "Build di bawah b11556 bisa memuat Q2_0 lalu rusak diam-diam. Cek versi dulu sebelum menyalahkan model."
+          }
+        ]
+      },
+      {
+        "type": "code",
+        "title": "Langkah paling aman: Q2_0",
+        "code": [
+          "llama-cli --version",
+          "# wajib b11556 atau lebih baru",
+          "",
+          "hf download prism-ml/Ternary-Bonsai-2.5-27B-GGUF \\",
+          "  --include \"*Q2_0*.gguf\" --local-dir ./bonsai",
+          "",
+          "llama-server -m ./bonsai/*Q2_0*.gguf \\",
+          "  --ctx-size 16384 --port 8080"
+        ],
+        "note": "Mulai konteks 16 ribu token, lalu uji pakai tugas perbaikan bug kecil di repo yang testnya sudah hijau."
+      },
+      {
+        "type": "closing",
+        "title": "Baca versi lengkapnya",
+        "lines": [
+          "Tabel benchmark lengkap, beda tiga varian file, dan cara uji yang adil buat coding agent lokal, semua ada di blog Peka.",
+          "Follow @peka.ai.id, save dulu biar gampang dicari pas butuh."
+        ],
+        "shortlink": "https://s.peka.ai.id/XyKnE8"
+      }
+    ]
+  }
+}

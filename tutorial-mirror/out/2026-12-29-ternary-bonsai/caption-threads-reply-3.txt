@@ -1,0 +1,1 @@
+Jebakan paling jahat: file PTQ1_0 terkecil dimuat di llama.cpp standar tidak error, keluarannya saja yang sampah. File itu butuh fork PrismML. Jalur aman buat kebanyakan orang itu Q2_0 sekitar 7,6 GB.

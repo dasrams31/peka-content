@@ -1,0 +1,5 @@
+27B cuma 5,9 GB, jalan di laptop biasa? Ternary Bonsai 2.5, klaim SWE-bench 75,6, tapi angka vendor. Ambil varian Q2_0 biar aman.
+
+Link blognya ada di akhir video.
+
+Kamu tim model lokal di laptop, atau tim API cloud? #AI #ModelLokal #CodingAgent #BelajarCoding

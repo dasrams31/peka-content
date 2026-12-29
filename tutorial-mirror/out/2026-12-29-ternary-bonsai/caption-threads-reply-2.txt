@@ -1,0 +1,1 @@
+Angkanya jujur dulu: SWE-bench 75,6 vs 80,6 model penuh, AppWorld 90,5. Kuat buat tugas agent beruntun. Tapi semua angka vendor dan LiveCodeBench turun tipis 83,8 ke 83,0. Kompresi tetap ada harganya.

@@ -1,0 +1,9 @@
+27B cuma 5,9 GB, jalan di laptop biasa?
+
+Ternary Bonsai 2.5 dari PrismML memampatkan Qwen3.8-27B dari 54 GB jadi 5,93 GB, klaim SWE-bench 75,6. Tapi itu angka vendor, belum terverifikasi independen.
+
+Langkah pertama: ambil varian Q2_0, jalankan konteks 16 ribu token, uji pakai tugas bug kecil.
+
+Versi lengkap di blog Peka, linknya ada di slide terakhir.
+
+Kamu tim model lokal di laptop, atau tim API cloud? #AI

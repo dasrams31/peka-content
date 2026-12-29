@@ -1,0 +1,13 @@
+27B cuma 5,9 GB, jalan di laptop biasa?
+
+Ternary Bonsai 2.5 memampatkan model yang biasanya butuh 54 GB jadi 5,93 GB, klaim SWE-bench 75,6. Di video ini ada cara kompresnya, catatan benchmark vendornya, dan langkah aman pakai varian Q2_0.
+
+Link blognya ada di akhir video.
+
+Save dulu, biar gampang dicari pas butuh.
+
+Kamu tim model lokal di laptop, atau tim API cloud?
+
+Music: Vortex by Kevin MacLeod
+
+#AI #ModelLokal #CodingAgent #llama #Developer #Programming #TechTips #BelajarCoding

@@ -1,0 +1,24 @@
+{
+ "date": "29 DESEMBER 2026",
+ "source": "TUTORIAL PEKA",
+ "band": "TERNARY BONSAI 2.5",
+ "headline": [
+  "27B CUMA",
+  "5,9 GB,",
+  "JALAN DI LAPTOP"
+ ],
+ "sub": "Model yang biasanya butuh 54 GB, sekarang muat di laptop biasa.",
+ "points": [
+  "Ternary Bonsai 2.5 dari PrismML memampatkan Qwen3.8-27B jadi 5,93 GB. Tiap bobot cuma boleh minus 1, 0, atau plus 1.",
+  "Klaim SWE-bench-nya 75,6, dekat ke 80,6 model penuh. Tapi ini angka vendor, belum ada verifikasi independen.",
+  "Jebakan terbesar: file PTQ1_0 di llama.cpp standar tidak error, keluarannya saja yang sampah. Pakai Q2_0."
+ ],
+ "steps": [
+  "Cek llama.cpp kamu b11556 atau lebih baru, lalu unduh varian Q2_0 sekitar 7,6 GB dari Hugging Face.",
+  "Jalankan server lokal konteks 16 ribu token dulu. Endpointnya kompatibel format OpenAI.",
+  "Uji pakai tugas repo kecil: cari bug, tulis patch, jalankan test. Jangan nilai dari satu prompt chat."
+ ],
+ "question": "Kamu tim model lokal di laptop, atau tim API cloud?",
+ "hero": "file:///home/hatch/workspace/blog/static/img/covers/ternary-bonsai-2-5-model-27b-di-laptop.jpg",
+ "shortlink": "https://s.peka.ai.id/XyKnE8"
+}

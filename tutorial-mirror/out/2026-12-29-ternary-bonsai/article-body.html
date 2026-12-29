@@ -1,0 +1,40 @@
+<p>Model AI 27 miliar parameter itu biasanya urusan server. Di presisi FP16, bobotnya saja sekitar 54 GB, jadi laptop biasa langsung angkat tangan. Ternary Bonsai 2.5 dari PrismML mengubah hitungan itu. Model 27B yang sama dimampatkan jadi cuma 5,93 GB, dan diklaim masih mencetak 75,6 di SWE-bench Verified, benchmark yang menguji kemampuan model memperbaiki bug di repo sungguhan.</p>
+<p>PrismML merilis Ternary Bonsai 2.5 27B pada 24 November 2026, menurut ulasan Tested Intelligence dan halaman modelnya di Hugging Face. Lisensinya Apache 2.0, jadi aman dipakai buat kerja komersial. Di tutorial ini kita bedah cara kompresnya, seberapa jujur angka benchmarknya, dan langkah konkret menjalankannya di laptop kamu.</p>
+<h2>Kenapa 27B bisa muat di laptop</h2>
+<p>Ukuran model itu perkalian sederhana: jumlah parameter dikali bit per parameter. Model 27B di FP16 memakai 16 bit per bobot, hasilnya sekitar 54 GB hanya untuk bobot, belum termasuk KV cache saat model membaca konteks panjang. Kuantisasi biasa seperti Q4 memangkasnya jadi sekitar 4 bit per bobot dan ukurannya turun ke kisaran 16 GB, tapi kualitasnya ikut turun terasa, apalagi di tugas agent yang butuh ketelitian memanggil tool berkali-kali.</p>
+<p>Pendekatan Bonsai beda. PrismML melatih ulang representasi bobotnya supaya tiap bobot hanya boleh bernilai minus 1, 0, atau plus 1. Tiga nilai itu asal kata ternary. Dengan satu faktor skala FP16 untuk tiap grup 128 bobot, biaya penyimpanannya sekitar 1,76 bit per bobot menurut kartu model di Hugging Face. Hasilnya file 5,93 GB untuk model yang arsitekturnya tetap 27B.</p>
+<p>Basisnya Qwen3.8-27B dari Alibaba, model hybrid attention dengan konteks 262 ribu token. Sekitar 75 persen layernya memakai linear attention, dan itu penting buat pemakaian lokal: KV cache hanya tumbuh penuh di sebagian kecil layer, jadi konteks panjang tidak langsung meledakkan memori seperti model attention penuh.</p>
+<h2>Angka benchmarknya: 75,6, tapi baca catatan kakinya</h2>
+<p>Menurut data yang diterbitkan PrismML dan dirangkum Tested Intelligence pada November 2026, SWE-bench Verified naik dari 60,8 di Bonsai 2 jadi 75,6 di Bonsai 2.5, mendekati 80,6 milik Qwen3.8-27B FP16. Terminal-Bench 2.1 ada di 60,1 dibanding 70,8 versi penuh. AppWorld, yang menguji tugas agent beruntun, naik tajam dari 51,2 ke 90,5, nyaris menyentuh 93,2 model aslinya. DeepSWE v1.1 ada di 27,0 dibanding 30,1.</p>
+<p>Dua hal wajib digarisbawahi. Pertama, rilis 2.5 memang ditargetkan buat kerja agent jangka panjang: memanggil tool, mengedit file, menjalankan test, lalu mengulanginya puluhan giliran tanpa berputar-putar. Kedua, tidak semuanya naik. LiveCodeBench v6 turun tipis dari 83,8 ke 83,0 menurut rangkuman yang sama. Kompresi tetap ada harganya.</p>
+<p>Catatan terpenting: semua angka itu angka vendor. Belum ada verifikasi independen saat artikel ini ditulis. Bukan berarti angkanya bohong, bobot dan whitepapernya terbuka buat dicek siapa pun, tapi perlakukan 75,6 sebagai klaim yang menunggu reproduksi. Selisih 5 poin dari model penuh juga terasa di dunia nyata, kasarnya satu dari dua puluh tugas tambahan akan gagal.</p>
+<p>Soal kecepatan, PrismML melaporkan 204 token per detik di RTX 4090 dan 291 token per detik di H100 dengan multi-token prediction. Buat laptop Apple, panduan komunitas CodeRefer akhir November 2026 menyebut sekitar 26 token per detik di M5 Pro dan 44 token per detik di M5 Max. Cukup cepat buat coding agent lokal, memang tidak secepat API cloud.</p>
+<h2>Langkah konkret: jalankan varian Q2_0</h2>
+<p>Ada tiga varian file dan ini sumber kebingungan paling umum. PTQ1_0 ukurannya 5,93 GB, paling kecil, tapi butuh fork llama.cpp milik PrismML. Q2_0 sekitar 7,6 GB dan jalan di llama.cpp standar mulai rilis b11556. MLX 2-bit 8,60 GB buat Mac, iPhone, dan iPad lewat runtime MLX Apple. Buat kebanyakan orang, jalur paling tidak menyakitkan adalah Q2_0.</p>
+<pre><code># 1. Pastikan llama.cpp cukup baru (b11556 atau lebih baru)
+llama-cli --version
+
+# 2. Unduh varian Q2_0 dari Hugging Face
+hf download prism-ml/Ternary-Bonsai-2.5-27B-GGUF \
+  --include "*Q2_0*.gguf" --local-dir ./bonsai
+
+# 3. Jalankan server lokal, konteks 16 ribu token dulu
+llama-server -m ./bonsai/Ternary-Bonsai-2.5-27B-Q2_0.gguf \
+  --ctx-size 16384 --port 8080</code></pre>
+<p>Nama file persisnya bisa beda antar rilis, jadi cek daftar file di halaman modelnya sebelum mengunduh. Setelah server jalan, endpointnya kompatibel dengan format OpenAI, jadi bisa langsung diarahkan ke tool yang sudah kamu pakai.</p>
+<pre><code>curl http://localhost:8080/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "bonsai-2.5",
+    "messages": [
+      {"role": "user", "content": "Jelaskan beda INNER JOIN dan LEFT JOIN dengan satu contoh SQL."}
+    ]
+  }'</code></pre>
+<p>Kalau mau input gambar, ada file vision projector terpisah sekitar 0,63 GB yang hanya dimuat saat kamu mengirim gambar. Buat coding murni, abaikan saja.</p>
+<h2>Jebakan hari pertama</h2>
+<p>Jebakan paling jahat: memuat file PTQ1_0 di llama.cpp standar. Tidak ada pesan error, modelnya termuat, lalu keluarannya sampah, karena loader standar tidak tahu transformasi aktivasi fork PrismML. Kalau keluaran modelmu ngawur total, ini tersangka pertama. Pakai fork mereka buat PTQ1_0, atau sekalian pakai Q2_0.</p>
+<p>Jebakan kedua: mengira 5,9 GB berarti RAM 8 GB cukup buat semua hal. Angka itu bobot saja. KV cache tumbuh mengikuti konteks. Panduan CodeRefer memperkirakan total pemakaian sekitar 8,4 GB di konteks 4 ribu token dan naik ke sekitar 12,8 GB di konteks penuh 262 ribu, itu pun dengan KV cache 4-bit. Mulai dari konteks 8 ribu sampai 16 ribu token, naikkan pelan-pelan sambil memantau memori. Praktisnya, 8 GB VRAM atau RAM unified cukup buat konteks pendek, 16 GB jauh lebih aman buat kerja repo serius.</p>
+<p>Jebakan ketiga: menilai model dari satu prompt chat. Rilis 2.5 dioptimalkan buat tugas agent beruntun, bukan tanya jawab sekali tembak. Uji yang adil itu memberinya tugas repo kecil: cari penyebab bug, tulis patch, jalankan test. Di situlah keunggulan AppWorld dan SWE-benchnya seharusnya terasa. Dan selalu cek versi llama.cpp dulu, build lama bisa memuat Q2_0 lalu menghasilkan keluaran rusak tanpa peringatan.</p>
+<h2>Layak dicoba sekarang?</h2>
+<p>Kalau kamu punya laptop 16 GB atau GPU 12 GB VRAM dan ingin coding agent yang kodenya tidak pernah meninggalkan mesinmu, entah karena privasi, klien sensitif, atau tidak mau bayar per token, Bonsai 2.5 kandidat terkuat di kelas di bawah 10 GB saat ini. Kalau mesinmu sudah nyaman menjalankan Qwen3.8-27B kuantisasi Q4, tidak ada alasan turun kelas demi hemat disk. Buat produksi yang butuh kepastian, tunggu reproduksi independen atau uji sendiri dulu.</p>
+<p>Langkah praktis hari ini simpel: unduh varian Q2_0, jalankan konteks 16 ribu, lalu beri dia satu tugas perbaikan bug kecil di repo yang testnya sudah hijau. Tiga puluh menit pengujian seperti itu memberi tahu lebih banyak daripada semua tabel benchmark di internet.</p>

@@ -1,0 +1,1 @@
+5,9 GB itu bobot saja, belum KV cache. Total bisa 8,4 GB di konteks 4 ribu dan 12,8 GB di konteks penuh. Laptop 16 GB aman, 8 GB cukup buat konteks pendek. Uji di repo kecil, jangan nilai dari satu prompt.

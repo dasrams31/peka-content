@@ -1,0 +1,1 @@
+Kenapa bisa sekecil itu: tiap bobot cuma boleh minus 1, 0, atau plus 1. Biaya simpan sekitar 1,76 bit per bobot, jadi file 27B turun ke 5,93 GB. Basisnya Qwen3.8-27B, konteks 262 ribu token, lisensi Apache 2.0.
