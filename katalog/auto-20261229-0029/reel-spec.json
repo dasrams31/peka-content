@@ -1,17 +1,11 @@
 {
-  "date": "24 Desember 2026",
+  "date": "29 Desember 2026",
   "products": [
     {
       "sec": "CANVA",
       "name": "Canva Edu",
       "dur": "6 Bulan",
       "price": "11K"
-    },
-    {
-      "sec": "MICROSOFT",
-      "name": "Microsoft 365",
-      "dur": "1 Tahun",
-      "price": "26K"
     },
     {
       "sec": "MICROSOFT",
@@ -89,7 +83,7 @@
       "sec": "CAPCUT",
       "name": "CapCut Pro",
       "dur": "1 Bulan",
-      "price": "24K"
+      "price": "27K"
     },
     {
       "sec": "PRIME VIDEO",

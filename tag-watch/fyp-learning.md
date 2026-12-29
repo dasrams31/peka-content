@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-29
+
+- TOP (n=17): day-counter 0%, question 24%, story 35%, hashtags avg 1.5, words avg 39.
+- REST (n=54): day-counter 6%, question 30%, story 15%, hashtags avg 2.1, words avg 32.
+- Top posts today:
+  - #Belajar @turtle.65907243 (3947 likes): kalian berhasil belajar apa aja secara otodidak?
+  - #Teknologi @arieladhidevara (1064 likes): GTA versi Jakarta? Gue bikin game ini cm 3 jam pakai AI 🤯  Share & follow buat eksperimen AI lainnya!   #tech #teknologi
+  - #BelajarAI @hansukagadget (919 likes): Vespa-nya sama, bedanya cuma 11 prompt 🛵 Stop nulis "bikin realistis", sebut efeknya satu-satu. Simpan dulu biar nggak l
+  - #AI @ahwr.iter112 (828 likes): Make videos 1. Rundiffusion.com – Improve pictures fast 2. Pictory.ai – Make videos 3. Hotpot.ai – Help design stuff 4. 
+  - #Kuliah @nsbyyyy (570 likes): Kalau masih kuliah, coba investasikan waktu kalian untuk mengembangkan tiga hal.  Public speaking, academic writing, dan
+
 ## 2026-12-28
 
 - TOP (n=19): day-counter 0%, question 21%, story 42%, hashtags avg 1.3, words avg 35.
@@ -144,14 +155,3 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
   - #Mahasiswa @lalalalithaa (8417 likes): Sepinter-pinternya AI lu, lebih pinter AI nya dosen ITS REALL
   - #Kuliah @diwnery (4273 likes): semester 7 itu pilihannya cuman satu :  1. pergi ke cafe dan berprogress 2. tidak pergi ke cafe dan tidak berprogress 3.
   - #AI @dimillian (3867 likes): Here is probably the most impressive demo you can experience right in your browser, built with GPT-6.3 Astra. My initial
-
-## 2026-12-15
-
-- TOP (n=24): day-counter 0%, question 42%, story 29%, hashtags avg 1.2, words avg 44.
-- REST (n=73): day-counter 3%, question 21%, story 14%, hashtags avg 1.5, words avg 27.
-- Top posts today:
-  - #Belajar @citraashri (13046 likes): Kenapa belajar secandu itu?
-  - #Mahasiswa @hobbybejalan (11387 likes): GUYS, MASIH HANGAT KAN VIDEO WOWO.  YANG BAHAS UNTUK APA SAUDARA JADI SARJANA‼️   DI KAMPUS UKRI, DAN AKU UDAH NGULIK TE
-  - #Kuliah @diwnery (4273 likes): semester 7 itu pilihannya cuman satu :  1. pergi ke cafe dan berprogress 2. tidak pergi ke cafe dan tidak berprogress 3.
-  - #Belajar @putrizk (3107 likes): guyss help gimana ya cara latihan ngomong lebih terstruktur, pengen belajar ngomong jelas dan runut
-  - #Belajar @adelaaa.rd (2237 likes): 5 cara memperluas wawasan tanpa harus kuliah lagi: 1. Baca buku dari bidang yang berbeda. 2. Tonton dokumenter sejarah d
