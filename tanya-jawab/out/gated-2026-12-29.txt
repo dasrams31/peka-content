@@ -1,0 +1,8 @@
+Tanya Jawab Nyata 2026-12-29 17:00 WIB: TIDAK TAYANG (gated)
+Alasan: tidak ada pertanyaan nyata penonton yang layak dalam 7 hari terakhir.
+Cek yang dilakukan:
+- Threads: komentar postingan tercatat 22-29 Des 2026 (posted.log + blog links) dibaca via threads-cli fetch-post-comments. Balasan penonton yang ada: ailoveauuu 28 Des (pernyataan tim cek sitasi + jualan sharing, bukan pertanyaan), apimurah 23 Des (pertanyaan soal memori agent ditempel promo token, pola spam yang sama di postingan Antigravity hari yang sama, bukan penonton mentok), beritaviralpurwodadi "minat akun kak", kzn.visuals "apa ini met" ke meta.ai.
+- IG: komentar postingan terbaru dibaca via instagram-cli fetch-post-comments. Satu-satunya komentar penonton: "Agent skripsi" 28 Des, bukan pertanyaan.
+- Daily log ~/memory 22-29 Des: tidak ada pertanyaan penonton/grup yang tercatat dan belum dipakai.
+- posted.log tanya-jawab: pertanyaan terakhir #07 granola1041 26 Des, series.txt tetap 8.
+Tidak ada yang dibangun, tidak ada yang diposting, tidak ada broadcast.
