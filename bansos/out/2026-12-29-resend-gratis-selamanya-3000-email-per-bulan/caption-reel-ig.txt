@@ -1,0 +1,5 @@
+Resend gratis selamanya: 3.000 email per bulan, tanpa kartu kredit.
+Ini layanan kirim email buat aplikasi. Email OTP, reset password, undangan, sama notifikasi bisa dikirim dari domain kamu sendiri, bukan numpang alamat Gmail pribadi.
+Cara mulainya: daftar akun Resend dan pilih Free, verifikasi domain pengirim kamu, buat API key di dashboard, lalu kirim email pertama dan pantau kuotanya.
+Jujur: batasnya 100 email per hari, jadi 3.000 per bulan tidak bisa dipakai sekaligus dalam sehari. Dapat 3 domain dan 3 inbox, data cuma disimpan 30 hari. Kalau butuh lebih, Pro mulai $20 per bulan buat 50.000 email tanpa batas harian.
+Save dulu, share ke teman yang aplikasinya belum bisa kirim email. Email aplikasimu masih numpang Gmail atau udah pakai domain sendiri? Linknya ada di akhir video. Music: Darkling by Kevin MacLeod #AI #Resend #Email #Developer #Cloud #Gratis

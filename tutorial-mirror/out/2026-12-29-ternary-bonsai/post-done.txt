@@ -6,3 +6,5 @@ THREADS_REPLY_2_OK https://www.threads.com/@peka.ai.id/post/DhhtTA5jgmW
 THREADS_REPLY_2_ID 18029988503942145
 IG_OK https://www.instagram.com/reel/Dhh1VryPTzs/
 IG_MEDIA 18005267958020424
+FB_HELD gate-pending-live-not-posted-2026-12-29
+THREADS_REPLY_3_PENDING identical-write-pending

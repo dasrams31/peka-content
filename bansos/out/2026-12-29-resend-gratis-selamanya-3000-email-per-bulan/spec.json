@@ -1,0 +1,29 @@
+{
+  "band": "RESEND - GRATIS SELAMANYA",
+  "catch": "Jujur: batasnya 100 email per hari, jadi 3.000 email per bulan tidak bisa dipakai sekaligus dalam sehari. Data cuma disimpan 30 hari. Kalau butuh lebih, Pro mulai $20 per bulan buat 50.000 email tanpa batas harian.",
+  "category": "Dev / Email API / Cloud",
+  "fields": {
+    "deadline": "Tidak dicantumkan resmi",
+    "nilai": "3.000 email per bulan",
+    "sumber": "resend.com",
+    "untuk": "Developer dan tim kecil"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-29-resend-gratis-selamanya-3000-email-per-bulan",
+  "program": "Resend Gratis Selamanya",
+  "shortlink": "https://s.peka.ai.id/QyZASb",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Daftar akun Resend, pilih Free",
+    "Verifikasi domain pengirim kamu",
+    "Buat API key di dashboard",
+    "Kirim email pertama, pantau kuota"
+  ],
+  "syarat": [
+    "3.000 email per bulan, maks 100 per hari",
+    "3 domain, 3 inbox, tanpa kartu kredit",
+    "10.000 automation runs per bulan",
+    "Data cuma disimpan 30 hari"
+  ],
+  "theme": "tiket"
+}

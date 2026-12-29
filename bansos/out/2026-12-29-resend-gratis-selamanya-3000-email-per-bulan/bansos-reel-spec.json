@@ -1,0 +1,29 @@
+{
+  "program": "Resend Gratis Selamanya",
+  "headline": [
+    "RESEND",
+    "GRATIS",
+    "SELAMANYA"
+  ],
+  "headline_hl": 1,
+  "nilai": "3.000 email per bulan, tanpa kartu kredit",
+  "syarat": [
+    "3.000 email per bulan, maks 100 per hari",
+    "3 domain, 3 inbox, tanpa kartu kredit",
+    "10.000 automation runs per bulan",
+    "Data cuma disimpan 30 hari"
+  ],
+  "steps": [
+    "Daftar akun Resend, pilih Free",
+    "Verifikasi domain pengirim kamu",
+    "Buat API key di dashboard",
+    "Kirim email pertama, pantau kuota"
+  ],
+  "closing": [
+    "Batasnya 100 email per hari.",
+    "Data cuma disimpan 30 hari."
+  ],
+  "closing_q": "Email aplikasimu masih numpang Gmail atau udah pakai domain sendiri?",
+  "shortlink": "https://s.peka.ai.id/QyZASb",
+  "shortlink_label": "LINK KLAIM: "
+}
