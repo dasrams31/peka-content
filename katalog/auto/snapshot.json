@@ -107,6 +107,14 @@
    "bot_id": 115
   },
   {
+   "sec": "CANVA",
+   "name": "Canva Pro Head",
+   "dur": "1 Bulan",
+   "price": "8,5K",
+   "price_num": 8.5,
+   "bot_id": 25
+  },
+  {
    "sec": "CAPCUT",
    "dur": "1 Bulan",
    "name": "CapCut Pro",
@@ -121,6 +129,62 @@
    "price_num": 12,
    "sec": "PRIME VIDEO",
    "bot_id": 49
+  },
+  {
+   "sec": "CLAUDE",
+   "name": "Claude Team Standard",
+   "dur": "1 Bulan",
+   "price": "230K",
+   "price_num": 230,
+   "bot_id": 137
+  },
+  {
+   "sec": "GEMINI",
+   "name": "Gemini Plus AI (Head)",
+   "dur": "12 Bulan",
+   "price": "19K",
+   "price_num": 19,
+   "bot_id": 129
+  },
+  {
+   "sec": "GEMINI",
+   "name": "Gemini Plus AI (Invite)",
+   "dur": "2 Bulan",
+   "price": "9K",
+   "price_num": 9,
+   "bot_id": 124
+  },
+  {
+   "sec": "ADOBE",
+   "name": "Redeem Adobe Express",
+   "dur": "12 Bulan",
+   "price": "16K",
+   "price_num": 16,
+   "bot_id": 135
+  },
+  {
+   "sec": "SPOTIFY",
+   "name": "Spotify Individu",
+   "dur": "2 Bulan",
+   "price": "11K",
+   "price_num": 11,
+   "bot_id": 108
+  },
+  {
+   "sec": "MUSE",
+   "name": "Akun Muse AI 1B",
+   "dur": "Selamanya",
+   "price": "10,5K",
+   "price_num": 10.5,
+   "bot_id": 126
+  },
+  {
+   "sec": "MUSE",
+   "name": "Referral Muse 1 B",
+   "dur": "Selamanya",
+   "price": "1,7K",
+   "price_num": 1.7,
+   "bot_id": 111
   }
  ],
  "updated": "2026-12-29"
