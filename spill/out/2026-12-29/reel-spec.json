@@ -1,47 +1,52 @@
 {
- "agent": "ANTIGRAVITY",
- "episode": 69,
- "next": "CLAUDE",
- "repos": [
-  {
-   "name": "jlcodes99/cockpit-tools",
-   "stars": "23RB",
-   "install": "brew install --cask cockpit-tools",
-   "penjelasan": "cockpit-tools kelola akun Antigravity dan AI IDE lain dari satu tempat. Kuota tiap akun kelihatan sebelum kamu mulai sesi panjang.",
-   "cocok": "Buat pengguna Antigravity yang punya banyak akun dan capek menebak akun mana yang kuotanya masih tersisa.",
-   "shortlink": "https://s.peka.ai.id/K2YqmG"
-  },
-  {
-   "name": "elvisc06/antigravity-context-viewer",
-   "stars": "4RB",
-   "install": "npx skills add elvisc06/antigravity-context-viewer -g",
-   "penjelasan": "antigravity-context-viewer tampilkan konteks dan kuota 5H/7D secara real-time. Kamu tahu kapan harus compact sebelum kena limit.",
-   "cocok": "Buat pengguna Antigravity yang sering kena konteks penuh dan limit 5 jam di tengah jalan tanpa tahu penyebabnya.",
-   "shortlink": "https://s.peka.ai.id/cLai66"
-  },
-  {
-   "name": "nguyenphutrong/quotio",
-   "stars": "5RB",
-   "install": "brew install --cask nguyenphutrong/tap/quotio",
-   "penjelasan": "Quotio satukan kuota Claude, Gemini, OpenAI, Qwen, dan Antigravity di menu bar Mac. Ada auto-failover saat satu layanan mentok.",
-   "cocok": "Buat pengguna Mac yang langganan banyak layanan AI dan pengin lihat sisa kuota semuanya dari menu bar.",
-   "shortlink": "https://s.peka.ai.id/K47bb7"
-  },
-  {
-   "name": "Lumidarin/agy-capsule",
-   "stars": "597",
-   "install": "npx skills add Lumidarin/agy-capsule -g",
-   "penjelasan": "agy-capsule tampilkan konteks, kuota model, dan rincian token di composer Antigravity. Sisa ruang kelihatan tiap kamu mengetik.",
-   "cocok": "Buat pengguna Antigravity yang pengin angka konteks dan kuota selalu kelihatan tanpa membuka panel tambahan.",
-   "shortlink": "https://s.peka.ai.id/KVYKce"
-  },
-  {
-   "name": "roundpilot/superpowers-antigravity",
-   "stars": "125",
-   "install": "npx skills add roundpilot/superpowers-antigravity -g",
-   "penjelasan": "superpowers-antigravity bawa skill brainstorming, perencanaan, dan TDD ke Antigravity 2.0. Agent menyusun rencana dulu sebelum ngoding.",
-   "cocok": "Buat pengguna Antigravity yang pengin agent-nya merencanakan dan menguji dulu, bukan langsung menulis kode.",
-   "shortlink": "https://s.peka.ai.id/gMh1PS"
-  }
- ]
+  "agent": "ANTIGRAVITY",
+  "episode": 69,
+  "next": "CLAUDE",
+  "repos": [
+    {
+      "name": "jlcodes99/cockpit-tools",
+      "stars": "23RB",
+      "install": "brew install --cask cockpit-tools",
+      "penjelasan": "cockpit-tools kelola akun Antigravity dan AI IDE lain dari satu tempat. Kuota tiap akun kelihatan sebelum kamu mulai sesi panjang.",
+      "cocok": "Buat pengguna Antigravity yang punya banyak akun dan capek menebak akun mana yang kuotanya masih tersisa.",
+      "shortlink": "https://s.peka.ai.id/K2YqmG",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-29/shots/jlcodes99-cockpit-tools.png"
+    },
+    {
+      "name": "elvisc06/antigravity-context-viewer",
+      "stars": "4RB",
+      "install": "npx skills add elvisc06/antigravity-context-viewer -g",
+      "penjelasan": "antigravity-context-viewer tampilkan konteks dan kuota 5H/7D secara real-time. Kamu tahu kapan harus compact sebelum kena limit.",
+      "cocok": "Buat pengguna Antigravity yang sering kena konteks penuh dan limit 5 jam di tengah jalan tanpa tahu penyebabnya.",
+      "shortlink": "https://s.peka.ai.id/cLai66",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-29/shots/elvisc06-antigravity-context-viewer.png"
+    },
+    {
+      "name": "nguyenphutrong/quotio",
+      "stars": "5RB",
+      "install": "brew install --cask nguyenphutrong/tap/quotio",
+      "penjelasan": "Quotio satukan kuota Claude, Gemini, OpenAI, Qwen, dan Antigravity di menu bar Mac. Ada auto-failover saat satu layanan mentok.",
+      "cocok": "Buat pengguna Mac yang langganan banyak layanan AI dan pengin lihat sisa kuota semuanya dari menu bar.",
+      "shortlink": "https://s.peka.ai.id/K47bb7",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-29/shots/nguyenphutrong-quotio.png"
+    },
+    {
+      "name": "Lumidarin/agy-capsule",
+      "stars": "597",
+      "install": "npx skills add Lumidarin/agy-capsule -g",
+      "penjelasan": "agy-capsule tampilkan konteks, kuota model, dan rincian token di composer Antigravity. Sisa ruang kelihatan tiap kamu mengetik.",
+      "cocok": "Buat pengguna Antigravity yang pengin angka konteks dan kuota selalu kelihatan tanpa membuka panel tambahan.",
+      "shortlink": "https://s.peka.ai.id/KVYKce",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-29/shots/Lumidarin-agy-capsule.png"
+    },
+    {
+      "name": "roundpilot/superpowers-antigravity",
+      "stars": "125",
+      "install": "npx skills add roundpilot/superpowers-antigravity -g",
+      "penjelasan": "superpowers-antigravity bawa skill brainstorming, perencanaan, dan TDD ke Antigravity 2.0. Agent menyusun rencana dulu sebelum ngoding.",
+      "cocok": "Buat pengguna Antigravity yang pengin agent-nya merencanakan dan menguji dulu, bukan langsung menulis kode.",
+      "shortlink": "https://s.peka.ai.id/gMh1PS",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-29/shots/roundpilot-superpowers-antigravity.png"
+    }
+  ]
 }

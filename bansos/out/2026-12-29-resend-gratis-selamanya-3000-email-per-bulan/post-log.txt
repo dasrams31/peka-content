@@ -1,0 +1,8 @@
+threads: https://www.threads.com/@peka.ai.id/post/DhiRtNGj0o0 (timeout gate 900s dari worker, terverifikasi tayang via profile-threads)
+instagram: PENDING approval_expired, tidak tayang (perlu approval user, jangan retry tanpa perintah)
+facebook: PENDING timeout 320s, cek live Page belum tayang (jangan retry sebelum cek live)
+shortlink: https://s.peka.ai.id/QyZASb
+blog: https://blog.peka.ai.id/p/resend-gratis-selamanya-3000-email-per-bulan
+arsip: https://bansos.peka.ai.id/bansos/resend-gratis-selamanya-3000-email-per-bulan
+story: SKIP IG/FB belum tayang
+broadcast: https://t.me/peka_aichannel/511
