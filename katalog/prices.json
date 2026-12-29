@@ -1,127 +1,191 @@
 {
-  "date_label": "29 Desember 2026",
-  "last_posted": "2026-12-25",
-  "products": [
-    {
-      "dur": "6 Bulan",
-      "name": "Canva Edu",
-      "price": "11K",
-      "price_num": 11,
-      "sec": "CANVA",
-      "bot_id": 26
-    },
-    {
-      "sec": "MICROSOFT",
-      "name": "Outlook.com",
-      "dur": "Lifetime",
-      "price": "1K",
-      "price_num": 1,
-      "bot_id": 121
-    },
-    {
-      "dur": "7 Hari",
-      "name": "Wink",
-      "price": "9,2K",
-      "price_num": 9.2,
-      "sec": "WINK",
-      "bot_id": 68
-    },
-    {
-      "dur": "1 Tahun",
-      "name": "Alight Motion",
-      "price": "2K",
-      "price_num": 2,
-      "sec": "ALIGHT MOTION",
-      "bot_id": 71
-    },
-    {
-      "dur": "1 Tahun",
-      "name": "Viu",
-      "price": "5K",
-      "price_num": 5,
-      "sec": "VIU",
-      "bot_id": 72
-    },
-    {
-      "dur": "Lifetime",
-      "name": "Viu",
-      "price": "8K",
-      "price_num": 8,
-      "sec": "VIU",
-      "bot_id": 73
-    },
-    {
-      "dur": "1 Bulan",
-      "name": "Scribd",
-      "price": "7K",
-      "price_num": 7,
-      "sec": "SCRIBD",
-      "bot_id": 44
-    },
-    {
-      "dur": "1 Bulan",
-      "name": "Canva Pro",
-      "price": "2K",
-      "price_num": 2,
-      "sec": "CANVA",
-      "bot_id": 78
-    },
-    {
-      "dur": "Lifetime",
-      "name": "Canva Edu",
-      "price": "14K",
-      "price_num": 14,
-      "sec": "CANVA",
-      "bot_id": 76
-    },
-    {
-      "dur": "Selamanya",
-      "name": "Prompt Automation",
-      "price": "75K",
-      "price_num": 75,
-      "sec": "PROMPT",
-      "bot_id": 77
-    },
-    {
-      "sec": "DUOLINGO",
-      "dur": "1 Bulan",
-      "name": "Duolingo",
-      "price": "6,5K",
-      "price_num": 6.5,
-      "bot_id": 94
-    },
-    {
-      "sec": "DUOLINGO",
-      "dur": "1 Bulan · Privat",
-      "name": "Duolingo Super Family Plan",
-      "price": "5K",
-      "price_num": 5,
-      "bot_id": 109
-    },
-    {
-      "sec": "CANVA",
-      "dur": "3 Bulan",
-      "name": "Canva Pro Bisnis",
-      "price": "4K",
-      "price_num": 4,
-      "bot_id": 115
-    },
-    {
-      "sec": "CAPCUT",
-      "dur": "1 Bulan",
-      "name": "CapCut Pro",
-      "price": "27K",
-      "price_num": 27,
-      "bot_id": 38
-    },
-    {
-      "dur": "1 Bulan",
-      "name": "Amazon Prime Video",
-      "price": "12K",
-      "price_num": 12,
-      "sec": "PRIME VIDEO",
-      "bot_id": 49
-    }
-  ],
-  "updated": "2026-12-29"
+ "date_label": "29 Desember 2026",
+ "last_posted": "2026-12-25",
+ "products": [
+  {
+   "dur": "6 Bulan",
+   "name": "Canva Edu",
+   "price": "11K",
+   "price_num": 11,
+   "sec": "CANVA",
+   "bot_id": 26
+  },
+  {
+   "sec": "MICROSOFT",
+   "name": "Outlook.com",
+   "dur": "Lifetime",
+   "price": "1K",
+   "price_num": 1,
+   "bot_id": 121
+  },
+  {
+   "dur": "7 Hari",
+   "name": "Wink",
+   "price": "9,2K",
+   "price_num": 9.2,
+   "sec": "WINK",
+   "bot_id": 68
+  },
+  {
+   "dur": "1 Tahun",
+   "name": "Alight Motion",
+   "price": "2K",
+   "price_num": 2,
+   "sec": "ALIGHT MOTION",
+   "bot_id": 71
+  },
+  {
+   "dur": "1 Tahun",
+   "name": "Viu",
+   "price": "5K",
+   "price_num": 5,
+   "sec": "VIU",
+   "bot_id": 72
+  },
+  {
+   "dur": "Lifetime",
+   "name": "Viu",
+   "price": "8K",
+   "price_num": 8,
+   "sec": "VIU",
+   "bot_id": 73
+  },
+  {
+   "dur": "1 Bulan",
+   "name": "Scribd",
+   "price": "7K",
+   "price_num": 7,
+   "sec": "SCRIBD",
+   "bot_id": 44
+  },
+  {
+   "dur": "1 Bulan",
+   "name": "Canva Pro",
+   "price": "2K",
+   "price_num": 2,
+   "sec": "CANVA",
+   "bot_id": 78
+  },
+  {
+   "dur": "Lifetime",
+   "name": "Canva Edu",
+   "price": "14K",
+   "price_num": 14,
+   "sec": "CANVA",
+   "bot_id": 76
+  },
+  {
+   "dur": "Selamanya",
+   "name": "Prompt Automation",
+   "price": "75K",
+   "price_num": 75,
+   "sec": "PROMPT",
+   "bot_id": 77
+  },
+  {
+   "sec": "DUOLINGO",
+   "dur": "1 Bulan",
+   "name": "Duolingo",
+   "price": "6,5K",
+   "price_num": 6.5,
+   "bot_id": 94
+  },
+  {
+   "sec": "DUOLINGO",
+   "dur": "1 Bulan · Privat",
+   "name": "Duolingo Super Family Plan",
+   "price": "5K",
+   "price_num": 5,
+   "bot_id": 109
+  },
+  {
+   "sec": "CANVA",
+   "dur": "3 Bulan",
+   "name": "Canva Pro Bisnis",
+   "price": "4K",
+   "price_num": 4,
+   "bot_id": 115
+  },
+  {
+   "sec": "CANVA",
+   "name": "Canva Pro Head",
+   "dur": "1 Bulan",
+   "price": "8,5K",
+   "price_num": 8.5,
+   "bot_id": 25
+  },
+  {
+   "sec": "CAPCUT",
+   "dur": "1 Bulan",
+   "name": "CapCut Pro",
+   "price": "27K",
+   "price_num": 27,
+   "bot_id": 38
+  },
+  {
+   "dur": "1 Bulan",
+   "name": "Amazon Prime Video",
+   "price": "12K",
+   "price_num": 12,
+   "sec": "PRIME VIDEO",
+   "bot_id": 49
+  },
+  {
+   "sec": "CLAUDE",
+   "name": "Claude Team Standard",
+   "dur": "1 Bulan",
+   "price": "230K",
+   "price_num": 230,
+   "bot_id": 137
+  },
+  {
+   "sec": "GEMINI",
+   "name": "Gemini Plus AI (Head)",
+   "dur": "12 Bulan",
+   "price": "19K",
+   "price_num": 19,
+   "bot_id": 129
+  },
+  {
+   "sec": "GEMINI",
+   "name": "Gemini Plus AI (Invite)",
+   "dur": "2 Bulan",
+   "price": "9K",
+   "price_num": 9,
+   "bot_id": 124
+  },
+  {
+   "sec": "ADOBE",
+   "name": "Redeem Adobe Express",
+   "dur": "12 Bulan",
+   "price": "16K",
+   "price_num": 16,
+   "bot_id": 135
+  },
+  {
+   "sec": "SPOTIFY",
+   "name": "Spotify Individu",
+   "dur": "2 Bulan",
+   "price": "11K",
+   "price_num": 11,
+   "bot_id": 108
+  },
+  {
+   "sec": "MUSE",
+   "name": "Akun Muse AI 1B",
+   "dur": "Selamanya",
+   "price": "10,5K",
+   "price_num": 10.5,
+   "bot_id": 126
+  },
+  {
+   "sec": "MUSE",
+   "name": "Referral Muse 1 B",
+   "dur": "Selamanya",
+   "price": "1,7K",
+   "price_num": 1.7,
+   "bot_id": 111
+  }
+ ],
+ "updated": "2026-12-29"
 }
