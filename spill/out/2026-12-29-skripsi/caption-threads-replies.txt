@@ -1,0 +1,5 @@
+Empat lainnya: astronot 13 skill buat cari paper sampai latian sidang jadi dosen penguji, writie cek DOI dan retraction asli, research-agent-skills buat literature review dengan log pencarian, dan agent-research-skills buat olah data statistik Bab IV.
+
+Catatan jujur: tiga repo Indonesia di edisi ini masih kecil star-nya, 31, 1, dan 8. Isinya lokal dan nyambung, tapi tetap baca skill-nya dulu sebelum percaya penuh. Yang 515 star lisensinya tidak jelas, cek dulu sebelum pakai komersial.
+
+Urutan coba yang masuk akal: kunci outline, bangun Bab II dari paper yang benar benar dibuka, cek sitasi, olah data, baru latian sidang. Skill-nya bantu proses, penilaian tetap di tanganmu dan dosen pembimbing.

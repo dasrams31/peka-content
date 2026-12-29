@@ -1,0 +1,18 @@
+[scene 0 - hook]
+Harga token Gemini Helium sama persis dengan Hydrogen. Satu koma lima dan tujuh koma lima dolar. Tapi skornya naik, waktunya turun. Ini tabelnya, biar kuotamu nggak kebuang.
+
+[scene 1 - beat]
+Indeks Artificial Analysis versi terbaru, Helium 55, Hydrogen 51. Empat poin naik di kelas harga yang sama persis.
+
+[scene 2 - beat]
+Per tugas indeks, Helium 12,8 menit. Hydrogen 15,9. Kecepatan outputnya 216 lawan 180 token per detik. Nunggu agent selesai jadi lebih singkat.
+
+[scene 3 - beat]
+Jujurnya, ada yang mundur. Tingkat halusinasi Helium 18 persen, Hydrogen cuma 8 persen. Buat fakta sensitif, jawaban Helium tetap wajib dicek ulang.
+
+[scene 4 - beat]
+Di setting default, kata Google, Helium pakai token output lebih dari 40 persen lebih sedikit buat skor setara puncak Hydrogen. Pilih Helium buat kerja harian, Hydrogen kalau halusinasi rendah yang utama.
+
+[scene 5 - close]
+Kamu tim Helium atau tim Hydrogen? Follow Peka AI kalau kontennya kepakai.
+

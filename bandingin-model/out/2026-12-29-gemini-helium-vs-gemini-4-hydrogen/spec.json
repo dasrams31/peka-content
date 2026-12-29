@@ -1,0 +1,151 @@
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "GEMINI HELIUM VS GEMINI 4 HYDROGEN",
+ "rate": "+25%",
+ "theme": "navy-tech",
+ "title": "Bandingin Model: Gemini Helium vs Gemini 4 Hydrogen",
+ "sources": [
+  "Google, pengumuman resmi Introducing Gemini Helium, 19 Des 2026, dibaca 29 Des 2026: harga $1,50/$7,50 per 1 jt token, konteks 1 jt token, di setting default menyamai skor puncak Hydrogen dengan token output lebih dari 40% lebih sedikit, Agents Last Exam 74,3% vs 67,3%, GraphWalks 86,8% vs 58,5%, HLE-Diamond 64,7% vs 58,8%, SWE-sweep 9,1% vs 5,3%, edit dibatalkan atau di-revert developer 40% lebih jarang di tes coding internal Google",
+  "Artificial Analysis, halaman model Gemini Helium dan Gemini 4 Hydrogen (Intelligence Index v5.1.1), dibaca 29 Des 2026: Helium xhigh 55, $3,80 per tugas, 12,8 menit per tugas, 216 token per detik; Hydrogen xhigh 51, $3,74 per tugas, 15,9 menit per tugas, 180 token per detik; harga token keduanya $1,50/$7,50",
+  "Artificial Analysis, artikel Gemini Helium 18 Des 2026 (Index v5.1 saat rilis): Helium 55 vs Hydrogen 50, default high Helium 50 dengan biaya per tugas $2,28 vs $3,61, halusinasi AA-Omniscience Helium 18% vs Hydrogen 8% dengan akurasi 56% vs 50%. Catatan jujur: angka indeks berubah antar versi, edisi ini memakai v5.1.1 live untuk skor utama dan menyebut versi rilis untuk halusinasi."
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "badge": "HARGA TOKEN SAMA",
+   "headline": [
+    "GEMINI HELIUM",
+    "VS HYDROGEN"
+   ],
+   "sub": "Skor naik. Tagihannya?",
+   "pose": "wave",
+   "mascot": {
+    "side": "right",
+    "bottom": 470,
+    "width": 260
+   },
+   "narration": "Harga token Gemini Helium sama persis dengan Hydrogen. Satu koma lima dan tujuh koma lima dolar. Tapi skornya naik, waktunya turun. Ini tabelnya, biar kuotamu nggak kebuang."
+  },
+  {
+   "kind": "beat",
+   "stat": "55",
+   "stat_label": "AA Intelligence Index v5.1.1, Helium",
+   "bars": [
+    {
+     "label": "Gemini Helium",
+     "value": 55,
+     "accent": true,
+     "tag": "MENANG",
+     "display": "55"
+    },
+    {
+     "label": "Gemini 4 Hydrogen",
+     "value": 51,
+     "display": "51"
+    }
+   ],
+   "pose": "present",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Indeks Artificial Analysis versi terbaru, Helium 55, Hydrogen 51. Empat poin naik di kelas harga yang sama persis."
+  },
+  {
+   "kind": "beat",
+   "stat": "12,8",
+   "stat_label": "Menit per tugas indeks, Helium",
+   "lines": [
+    "Hydrogen <b>15,9 menit</b> per tugas",
+    "Output <b>216</b> lawan <b>180</b> token/detik"
+   ],
+   "pose": "base",
+   "mascot": {
+    "side": "left",
+    "bottom": 480,
+    "width": 160,
+    "flip": true
+   },
+   "narration": "Per tugas indeks, Helium 12,8 menit. Hydrogen 15,9. Kecepatan outputnya 216 lawan 180 token per detik. Nunggu agent selesai jadi lebih singkat."
+  },
+  {
+   "kind": "beat",
+   "stat": "18%",
+   "stat_label": "Halusinasi Helium, sisi mundurnya",
+   "bars": [
+    {
+     "label": "Gemini 4 Hydrogen",
+     "value": 8,
+     "accent": true,
+     "tag": "LEBIH RENDAH",
+     "display": "8%"
+    },
+    {
+     "label": "Gemini Helium",
+     "value": 18,
+     "display": "18%"
+    }
+   ],
+   "pose": "present",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Jujurnya, ada yang mundur. Tingkat halusinasi Helium 18 persen, Hydrogen cuma 8 persen. Buat fakta sensitif, jawaban Helium tetap wajib dicek ulang."
+  },
+  {
+   "kind": "beat",
+   "stat": "40%",
+   "stat_label": "Token output lebih sedikit di default",
+   "lines": [
+    "Token sama <b>$1,50/$7,50</b> per 1 jt",
+    "Pilih <b>Helium</b> harian, <b>Hydrogen</b> fakta"
+   ],
+   "pose": "base",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Di setting default, kata Google, Helium pakai token output lebih dari 40 persen lebih sedikit buat skor setara puncak Hydrogen. Pilih Helium buat kerja harian, Hydrogen kalau halusinasi rendah yang utama."
+  },
+  {
+   "kind": "close",
+   "headline": [
+    "Kamu tim",
+    "Helium atau",
+    "tim Hydrogen?"
+   ],
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "shortlink": "s.peka.ai.id/nJFBjH",
+   "pose": "wave",
+   "mascot": {
+    "side": "right",
+    "bottom": 620,
+    "width": 180
+   },
+   "narration": "Kamu tim Helium atau tim Hydrogen? Follow Peka AI kalau kontennya kepakai."
+  }
+ ]
+}

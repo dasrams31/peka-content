@@ -1,0 +1,52 @@
+{
+  "agent": "SKRIPSI",
+  "episode": null,
+  "next": "ANTIGRAVITY",
+  "repos": [
+    {
+      "name": "Nbill27/academic-writing-skills",
+      "stars": "31",
+      "install": "npx skills add Nbill27/academic-writing-skills -g",
+      "penjelasan": "5 skill bahasa Indonesia buat outline, draft Bab I sampai V, edit EYD, dan audit pedoman kampus. Sitasinya dicek ke Garuda dan SINTA, bukan dikarang.",
+      "cocok": "Buat mahasiswa yang naskahnya jalan tapi butuh kerangka, bahasa, dan sitasi yang rapi sampai siap kumpul.",
+      "shortlink": "https://s.peka.ai.id/MMWZoA",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-29-skripsi/shots/Nbill27-academic-writing-skills.png"
+    },
+    {
+      "name": "Afiq222/astronot",
+      "stars": "1",
+      "install": "npx skills add Afiq222/astronot -g",
+      "penjelasan": "13 skill bahasa Indonesia buat cari paper, cek kutipan, pangkas halaman, dan latian sidang. Agent-nya jadi dosen penguji yang mengejar jawabanmu.",
+      "cocok": "Buat yang naskahnya hampir jadi dan butuh simulasi sidang plus cek kutipan sebelum hari H.",
+      "shortlink": "https://s.peka.ai.id/oGLRlu",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-29-skripsi/shots/Afiq222-astronot.png"
+    },
+    {
+      "name": "qiuuuz/writie",
+      "stars": "8",
+      "install": "npx skills add qiuuuz/writie --all --global --copy",
+      "penjelasan": "14 skill riset dengan cek DOI dan retraction asli, audit statistik, dan output Word sampai Typst. Ada skill khusus skripsi dan presentasi sidang.",
+      "cocok": "Buat yang daftar pustakanya panjang dan butuh cek DOI, retraction, dan format akhir dalam satu paket.",
+      "shortlink": "https://s.peka.ai.id/SNOmMm",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-29-skripsi/shots/qiuuuz-writie.png"
+    },
+    {
+      "name": "KalarisLabs/research-agent-skills",
+      "stars": "344",
+      "install": "npx skills add KalarisLabs/research-agent-skills --skill literature-review",
+      "penjelasan": "Klaimnya 250 skill riset, yang paling kepakai literature-review dengan log pencarian dan sitasi terverifikasi. Sumber karangan dilarang di workflow-nya.",
+      "cocok": "Buat yang kajian pustakanya butuh log pencarian rapi dan sitasi yang bisa ditelusur balik.",
+      "shortlink": "https://s.peka.ai.id/9prwVH",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-29-skripsi/shots/KalarisLabs-research-agent-skills.png"
+    },
+    {
+      "name": "lingzhi227/agent-research-skills",
+      "stars": "515",
+      "install": "npx skills add lingzhi227/agent-research-skills --skill data-analysis",
+      "penjelasan": "Kuat di olah data statistik: pilih uji, p-value, effect size, dan confidence interval. Lisensinya tidak jelas, cek dulu sebelum pakai komersial.",
+      "cocok": "Buat yang datanya sudah terkumpul dan butuh analisis statistik yang bisa dipertanggungjawabkan di sidang.",
+      "shortlink": "https://s.peka.ai.id/PP62LE",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-29-skripsi/shots/lingzhi227-agent-research-skills.png"
+    }
+  ]
+}

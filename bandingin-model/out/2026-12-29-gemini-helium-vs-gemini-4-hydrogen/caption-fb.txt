@@ -1,0 +1,9 @@
+Harga token Gemini Helium sama persis dengan Hydrogen. Skornya naik, nunggu agent-nya lebih singkat. Itu taruhannya kalau kuota API kamu yang bayar.
+Indeks AA: Helium 55, Hydrogen 51. Waktu per tugas: 12,8 lawan 15,9 menit. Output: 216 lawan 180 token per detik.
+Jujurnya, halusinasi Helium 18%, Hydrogen cuma 8%. Fakta sensitif tetap cek ulang.
+Harga token keduanya $1,50/$7,50 per 1 jt token. Di xhigh, biaya per tugas Helium $3,80, Hydrogen $3,74.
+Verdict: pilih Helium kalau kerja harian dan kuota mau hemat. Pilih Hydrogen kalau halusinasi rendah yang utama.
+Save dulu, tabelnya kepakai pas milih model Gemini.
+Linknya ada di akhir video.
+Kamu tim Helium atau tim Hydrogen?
+Music: Crypto by Kevin MacLeod

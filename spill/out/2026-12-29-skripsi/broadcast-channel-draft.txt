@@ -1,0 +1,12 @@
+DRAFT broadcast channel, kirim sekali lewat telegram_channel.py sesudah link platform ada. Ganti placeholder di bawah dengan link asli, jangan kirim placeholder.
+
+Bab I sampai V skripsi, 5 repo skill gratis, sitasinya dicek bukan dikarang.
+
+SPILL KHUSUS SKRIPSI hari ini: academic-writing-skills buat outline, draft per bab, edit EYD, dan audit pedoman kampus. Ada juga astronot buat latian sidang jadi dosen penguji, writie buat cek DOI dan retraction asli, research-agent-skills buat literature review terverifikasi, dan agent-research-skills buat olah data statistik Bab IV.
+
+Threads: {threads}
+Instagram: {instagram}
+Facebook: {facebook}
+Blog: {blog}
+
+Kamu tim nulis dulu atau cek sitasi dulu?

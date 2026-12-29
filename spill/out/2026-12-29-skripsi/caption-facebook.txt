@@ -1,0 +1,7 @@
+Bab I sampai V skripsi, 5 repo skill gratis, sitasinya dicek bukan dikarang.
+
+SPILL KHUSUS SKRIPSI. Yang paling kepakai hari ini academic-writing-skills, 5 skill bahasa Indonesia buat outline, draft Bab I sampai V, edit EYD V dan KBBI, sampai audit lawan pedoman kampus. Referensinya diverifikasi lewat Garuda, SINTA, OpenAlex, dan Crossref. Langkah pertamanya gampang: kunci outline dan bahan buktimu dulu, baru mulai draft per bab.
+
+Empat repo lainnya ada buat latian sidang jadi dosen penguji, cek DOI dan retraction asli, literature review dengan log pencarian, dan olah data statistik Bab IV lengkap dengan p-value dan effect size.
+
+Kamu tim nulis dulu atau cek sitasi dulu? Link tiap repo ada di slide-nya masing-masing. Share ke teman yang lagi skripsian.

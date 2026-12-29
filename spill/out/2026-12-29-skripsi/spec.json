@@ -1,0 +1,48 @@
+{
+ "agent": "SKRIPSI",
+ "next": "ANTIGRAVITY",
+ "episode": null,
+ "repos": [
+  {
+   "name": "Nbill27/academic-writing-skills",
+   "stars": "31",
+   "desc": "Bab I sampai V skripsi masih kamu kerjakan manual, sitasinya rawan dikarang AI? academic-writing-skills berisi 5 skill bahasa Indonesia buat outline, draft per bab, edit EYD V dan KBBI, sampai audit lawan pedoman kampus. Referensinya diverifikasi lewat Garuda, SINTA, OpenAlex, dan Crossref. Jalan di Claude Code, OpenCode, dan Codex. Disukai 31 orang, lisensi MIT.",
+   "cocok": "Buat mahasiswa yang naskahnya jalan tapi butuh kerangka, bahasa, dan sitasi yang rapi sampai siap kumpul.",
+   "shortlink": "https://s.peka.ai.id/MMWZoA",
+   "install": "npx skills add Nbill27/academic-writing-skills -g"
+  },
+  {
+   "name": "Afiq222/astronot",
+   "stars": "1",
+   "desc": "Sudah nulis panjang, tapi belum pernah latihan ditanya dosen penguji? astronot berisi 13 skill bahasa Indonesia buat skripsi, TA, dan tesis: cari paper, nulis, telaah, cek kutipan, pangkas halaman, sampai latian sidang. Di mode latian, agent berperan jadi penguji dan mengejar jawabanmu dari isi naskahmu sendiri. Baru update 24 Desember 2026, lisensi MIT.",
+   "cocok": "Buat yang naskahnya hampir jadi dan butuh simulasi sidang plus cek kutipan sebelum hari H.",
+   "shortlink": "https://s.peka.ai.id/oGLRlu",
+   "install": "npx skills add Afiq222/astronot -g"
+  },
+  {
+   "name": "qiuuuz/writie",
+   "stars": "8",
+   "desc": "Sitasi di daftar pustakamu beneran ada, atau cuma kelihatan meyakinkan? writie berisi 14 skill riset, termasuk skripsi-tesis-disertasi dan presentasi-sidang-poster. Dia mengecek DOI dan retraction asli lewat OpenAlex dan Crossref, mengaudit konsistensi statistik, lalu menerbitkan ke Word, Quarto, LaTeX, dan Typst. Update 21 Desember 2026, disukai 8 orang, lisensi MIT.",
+   "cocok": "Buat yang daftar pustakanya panjang dan butuh cek DOI, retraction, dan format akhir dalam satu paket.",
+   "shortlink": "https://s.peka.ai.id/SNOmMm",
+   "install": "npx skills add qiuuuz/writie --all --global --copy"
+  },
+  {
+   "name": "KalarisLabs/research-agent-skills",
+   "stars": "344",
+   "desc": "Bab II kamu isinya ringkasan paper satu satu, belum jadi sintesis? research-agent-skills mengklaim 250 skill riset buat agent, dan yang paling kepakai buat skripsi adalah literature-review. Pencariannya dicatat dalam log, sitasinya diverifikasi, dan sumber karangan dilarang. Update 28 Desember 2026, disukai 344 orang, lisensi MIT.",
+   "cocok": "Buat yang kajian pustakanya butuh log pencarian rapi dan sitasi yang bisa ditelusur balik.",
+   "shortlink": "https://s.peka.ai.id/9prwVH",
+   "install": "npx skills add KalarisLabs/research-agent-skills --skill literature-review"
+  },
+  {
+   "name": "lingzhi227/agent-research-skills",
+   "stars": "515",
+   "desc": "Data Bab IV sudah ada, tapi bingung pilih uji statistik yang benar? agent-research-skills kuat di olah data: memilih uji, melaporkan p-value, effect size, dan confidence interval, dengan review kode 4 putaran. Disukai 515 orang, yang terbesar di edisi ini. Catatan jujur: lisensinya tidak jelas dan terakhir update Februari 2026, jadi cek dulu sebelum pakai komersial.",
+   "cocok": "Buat yang datanya sudah terkumpul dan butuh analisis statistik yang bisa dipertanggungjawabkan di sidang.",
+   "shortlink": "https://s.peka.ai.id/PP62LE",
+   "install": "npx skills add lingzhi227/agent-research-skills --skill data-analysis"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-29-skripsi/carousel"
+}

@@ -1,0 +1,23 @@
+{
+  "edition": "SPILL KHUSUS SKRIPSI",
+  "date": "2026-12-29",
+  "owner": "builder subagent sesi f3dc9048-94de-48e9-9bdf-26423824c910",
+  "stage": "build-complete, staged for main agent posting",
+  "series_number": null,
+  "note": "Edisi khusus tanpa nomor seri. series.txt tetap 69 untuk slot 21:30 ANTIGRAVITY. Posting dilakukan agen utama dari chat setelah handoff.",
+  "destinations_planned": [
+    "Threads carousel",
+    "IG reel + Story",
+    "FB carousel + Story",
+    "blog",
+    "channel broadcast sekali",
+    "paket TikTok manual"
+  ],
+  "repos": [
+    "Nbill27/academic-writing-skills",
+    "Afiq222/astronot",
+    "qiuuuz/writie",
+    "KalarisLabs/research-agent-skills",
+    "lingzhi227/agent-research-skills"
+  ]
+}

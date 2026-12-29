@@ -1,0 +1,1127 @@
+{
+  "character": {
+    "aspect_ratio": 1.6729,
+    "poses": {
+      "base": {
+        "closed": "assets/character/piko-anime-base-closed.png",
+        "open": "assets/character/piko-anime-base-open.png"
+      },
+      "present": {
+        "closed": "assets/character/piko-anime-present-closed.png",
+        "open": "assets/character/piko-anime-present-open.png"
+      },
+      "wave": {
+        "closed": "assets/character/piko-anime-wave-closed.png",
+        "open": "assets/character/piko-anime-wave-open.png"
+      }
+    }
+  },
+  "kicker": "GEMINI HELIUM VS GEMINI 4 HYDROGEN",
+  "rate": "+25%",
+  "theme": {
+    "accent": "#FF4D4D",
+    "accent2": "#FF8A5C",
+    "bar_other": "#6E6E7E",
+    "bar_track": "#23232F",
+    "bg": "#0A0A10",
+    "bg2": "#101019",
+    "card": "#14141D",
+    "card_border": "#2C2C3A",
+    "chip_bg": "#FF4D4D",
+    "chip_text": "#FFFFFF",
+    "description": "Closest to the reference reels: black textured grid, strong red accent, GitHub-style mockups.",
+    "dim": "#9C9CA8",
+    "glow": "rgba(229,72,77,0.30)",
+    "glow2": "rgba(255,138,92,0.14)",
+    "grid": "rgba(255,255,255,0.055)",
+    "label": "Dark Grid",
+    "mascot": "bottom-right",
+    "mono": "#FF8A5C",
+    "progress": "#FF4D4D",
+    "text": "#F5F5F0"
+  },
+  "title": "Bandingin Model: Gemini Helium vs Gemini 4 Hydrogen",
+  "sources": [
+    "Google, pengumuman resmi Introducing Gemini Helium, 19 Des 2026, dibaca 29 Des 2026: harga $1,50/$7,50 per 1 jt token, konteks 1 jt token, di setting default menyamai skor puncak Hydrogen dengan token output lebih dari 40% lebih sedikit, Agents Last Exam 74,3% vs 67,3%, GraphWalks 86,8% vs 58,5%, HLE-Diamond 64,7% vs 58,8%, SWE-sweep 9,1% vs 5,3%, edit dibatalkan atau di-revert developer 40% lebih jarang di tes coding internal Google",
+    "Artificial Analysis, halaman model Gemini Helium dan Gemini 4 Hydrogen (Intelligence Index v5.1.1), dibaca 29 Des 2026: Helium xhigh 55, $3,80 per tugas, 12,8 menit per tugas, 216 token per detik; Hydrogen xhigh 51, $3,74 per tugas, 15,9 menit per tugas, 180 token per detik; harga token keduanya $1,50/$7,50",
+    "Artificial Analysis, artikel Gemini Helium 18 Des 2026 (Index v5.1 saat rilis): Helium 55 vs Hydrogen 50, default high Helium 50 dengan biaya per tugas $2,28 vs $3,61, halusinasi AA-Omniscience Helium 18% vs Hydrogen 8% dengan akurasi 56% vs 50%. Catatan jujur: angka indeks berubah antar versi, edisi ini memakai v5.1.1 live untuk skor utama dan menyebut versi rilis untuk halusinasi."
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "badge": "HARGA TOKEN SAMA",
+      "headline": [
+        "GEMINI HELIUM",
+        "VS HYDROGEN"
+      ],
+      "sub": "Skor naik. Tagihannya?",
+      "pose": "wave",
+      "mascot": {
+        "side": "right",
+        "bottom": 470,
+        "width": 260
+      },
+      "narration": "Harga token Gemini Helium sama persis dengan Hydrogen. Satu koma lima dan tujuh koma lima dolar. Tapi skornya naik, waktunya turun. Ini tabelnya, biar kuotamu nggak kebuang."
+    },
+    {
+      "kind": "beat",
+      "stat": "55",
+      "stat_label": "AA Intelligence Index v5.1.1, Helium",
+      "bars": [
+        {
+          "label": "Gemini Helium",
+          "value": 55,
+          "accent": true,
+          "tag": "MENANG",
+          "display": "55"
+        },
+        {
+          "label": "Gemini 4 Hydrogen",
+          "value": 51,
+          "display": "51"
+        }
+      ],
+      "pose": "present",
+      "mascot": {
+        "side": "left",
+        "bottom": 470,
+        "width": 170,
+        "flip": true
+      },
+      "narration": "Indeks Artificial Analysis versi terbaru, Helium 55, Hydrogen 51. Empat poin naik di kelas harga yang sama persis."
+    },
+    {
+      "kind": "beat",
+      "stat": "12,8",
+      "stat_label": "Menit per tugas indeks, Helium",
+      "lines": [
+        "Hydrogen <b>15,9 menit</b> per tugas",
+        "Output <b>216</b> lawan <b>180</b> token/detik"
+      ],
+      "pose": "base",
+      "mascot": {
+        "side": "left",
+        "bottom": 480,
+        "width": 160,
+        "flip": true
+      },
+      "narration": "Per tugas indeks, Helium 12,8 menit. Hydrogen 15,9. Kecepatan outputnya 216 lawan 180 token per detik. Nunggu agent selesai jadi lebih singkat."
+    },
+    {
+      "kind": "beat",
+      "stat": "18%",
+      "stat_label": "Halusinasi Helium, sisi mundurnya",
+      "bars": [
+        {
+          "label": "Gemini 4 Hydrogen",
+          "value": 8,
+          "accent": true,
+          "tag": "LEBIH RENDAH",
+          "display": "8%"
+        },
+        {
+          "label": "Gemini Helium",
+          "value": 18,
+          "display": "18%"
+        }
+      ],
+      "pose": "present",
+      "mascot": {
+        "side": "left",
+        "bottom": 470,
+        "width": 170,
+        "flip": true
+      },
+      "narration": "Jujurnya, ada yang mundur. Tingkat halusinasi Helium 18 persen, Hydrogen cuma 8 persen. Buat fakta sensitif, jawaban Helium tetap wajib dicek ulang."
+    },
+    {
+      "kind": "beat",
+      "stat": "40%",
+      "stat_label": "Token output lebih sedikit di default",
+      "lines": [
+        "Token sama <b>$1,50/$7,50</b> per 1 jt",
+        "Pilih <b>Helium</b> harian, <b>Hydrogen</b> fakta"
+      ],
+      "pose": "base",
+      "mascot": {
+        "side": "left",
+        "bottom": 470,
+        "width": 170,
+        "flip": true
+      },
+      "narration": "Di setting default, kata Google, Helium pakai token output lebih dari 40 persen lebih sedikit buat skor setara puncak Hydrogen. Pilih Helium buat kerja harian, Hydrogen kalau halusinasi rendah yang utama."
+    },
+    {
+      "kind": "close",
+      "headline": [
+        "Kamu tim",
+        "Helium atau",
+        "tim Hydrogen?"
+      ],
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "shortlink": "s.peka.ai.id/nJFBjH",
+      "pose": "wave",
+      "mascot": {
+        "side": "right",
+        "bottom": 620,
+        "width": 180
+      },
+      "narration": "Kamu tim Helium atau tim Hydrogen? Follow Peka AI kalau kontennya kepakai."
+    }
+  ],
+  "music_lane": "cyberpunk",
+  "theme_name": "dark-grid",
+  "words": [
+    {
+      "text": "Harga",
+      "start": 0.0975,
+      "end": 0.3875,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "token",
+      "start": 0.3875,
+      "end": 0.6275,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Gemini",
+      "start": 0.6275,
+      "end": 0.8675,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Helium",
+      "start": 0.8675,
+      "end": 1.1775,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "sama",
+      "start": 1.1775,
+      "end": 1.3575,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "persis",
+      "start": 1.3575,
+      "end": 1.6675,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "dengan",
+      "start": 1.6675,
+      "end": 1.8475,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Hydrogen.",
+      "start": 1.8475,
+      "end": 2.4375,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Satu",
+      "start": 3.095,
+      "end": 3.365,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "koma",
+      "start": 3.365,
+      "end": 3.515,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "lima",
+      "start": 3.515,
+      "end": 3.755,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "dan",
+      "start": 3.755,
+      "end": 3.905,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "tujuh",
+      "start": 3.905,
+      "end": 4.185,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "koma",
+      "start": 4.185,
+      "end": 4.355,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "lima",
+      "start": 4.355,
+      "end": 4.515,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "dolar.",
+      "start": 4.515,
+      "end": 4.915,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "Tapi",
+      "start": 5.585,
+      "end": 5.805,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "skornya",
+      "start": 5.805,
+      "end": 6.085,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "naik,",
+      "start": 6.085,
+      "end": 6.445,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "waktunya",
+      "start": 6.635,
+      "end": 6.985,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "turun.",
+      "start": 6.985,
+      "end": 7.395,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Ini",
+      "start": 8.065,
+      "end": 8.225,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "tabelnya,",
+      "start": 8.225,
+      "end": 8.765,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "biar",
+      "start": 8.985,
+      "end": 9.195,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "kuotamu",
+      "start": 9.195,
+      "end": 9.505,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "nggak",
+      "start": 9.505,
+      "end": 9.635,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "kebuang.",
+      "start": 9.635,
+      "end": 10.085,
+      "scene": 0,
+      "line": 3
+    },
+    {
+      "text": "Indeks",
+      "start": 11.176,
+      "end": 11.446,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Artificial",
+      "start": 11.446,
+      "end": 11.856,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Analysis",
+      "start": 11.856,
+      "end": 12.236,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "versi",
+      "start": 12.236,
+      "end": 12.436,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "terbaru,",
+      "start": 12.436,
+      "end": 12.936,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Helium",
+      "start": 13.146,
+      "end": 13.436,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "55,",
+      "start": 13.436,
+      "end": 14.116,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Hydrogen",
+      "start": 14.306000000000001,
+      "end": 14.726,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "51.",
+      "start": 14.726,
+      "end": 15.436,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "Empat",
+      "start": 16.101,
+      "end": 16.371000000000002,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "poin",
+      "start": 16.371000000000002,
+      "end": 16.541,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "naik",
+      "start": 16.541,
+      "end": 16.751,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "di",
+      "start": 16.751,
+      "end": 16.821,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "kelas",
+      "start": 16.821,
+      "end": 17.001,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "harga",
+      "start": 17.001,
+      "end": 17.251,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "yang",
+      "start": 17.251,
+      "end": 17.391000000000002,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "sama",
+      "start": 17.391000000000002,
+      "end": 17.571,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "persis.",
+      "start": 17.571,
+      "end": 18.051000000000002,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "Per",
+      "start": 19.132,
+      "end": 19.242,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "tugas",
+      "start": 19.242,
+      "end": 19.482,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "indeks,",
+      "start": 19.482,
+      "end": 19.942,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "Helium",
+      "start": 20.122,
+      "end": 20.402,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "12,8",
+      "start": 20.402,
+      "end": 21.162,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "menit.",
+      "start": 21.162,
+      "end": 21.492,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "Hydrogen",
+      "start": 22.1595,
+      "end": 22.6195,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "15,9.",
+      "start": 22.6195,
+      "end": 23.6995,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "Kecepatan",
+      "start": 24.367,
+      "end": 24.756999999999998,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "outputnya",
+      "start": 24.756999999999998,
+      "end": 25.167,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "216",
+      "start": 25.167,
+      "end": 25.797,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "lawan",
+      "start": 25.797,
+      "end": 26.076999999999998,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "180",
+      "start": 26.076999999999998,
+      "end": 26.777,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "token",
+      "start": 26.777,
+      "end": 26.997,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "per",
+      "start": 26.997,
+      "end": 27.087,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "detik.",
+      "start": 27.087,
+      "end": 27.417,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "Nunggu",
+      "start": 28.0895,
+      "end": 28.3595,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "agent",
+      "start": 28.3595,
+      "end": 28.6795,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "selesai",
+      "start": 28.6795,
+      "end": 29.0195,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "jadi",
+      "start": 29.0195,
+      "end": 29.2295,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "lebih",
+      "start": 29.2295,
+      "end": 29.389499999999998,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "singkat.",
+      "start": 29.389499999999998,
+      "end": 29.8495,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "Jujurnya,",
+      "start": 30.9255,
+      "end": 31.595499999999998,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "ada",
+      "start": 31.7955,
+      "end": 32.0055,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "yang",
+      "start": 32.0055,
+      "end": 32.1255,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "mundur.",
+      "start": 32.1255,
+      "end": 32.5455,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "Tingkat",
+      "start": 33.208,
+      "end": 33.458,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "halusinasi",
+      "start": 33.458,
+      "end": 33.897999999999996,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "Helium",
+      "start": 33.897999999999996,
+      "end": 34.158,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "18",
+      "start": 34.158,
+      "end": 34.538,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "persen,",
+      "start": 34.538,
+      "end": 34.948,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "Hydrogen",
+      "start": 35.158,
+      "end": 35.568,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "cuma",
+      "start": 35.568,
+      "end": 35.738,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "8",
+      "start": 35.738,
+      "end": 35.998,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "persen.",
+      "start": 35.998,
+      "end": 36.448,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Buat",
+      "start": 37.128,
+      "end": 37.298,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "fakta",
+      "start": 37.298,
+      "end": 37.507999999999996,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "sensitif,",
+      "start": 37.507999999999996,
+      "end": 38.078,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "jawaban",
+      "start": 38.318,
+      "end": 38.688,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "Helium",
+      "start": 38.688,
+      "end": 38.968,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "tetap",
+      "start": 38.968,
+      "end": 39.168,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "wajib",
+      "start": 39.168,
+      "end": 39.438,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "dicek",
+      "start": 39.438,
+      "end": 39.658,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "ulang.",
+      "start": 39.658,
+      "end": 40.028,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "Di",
+      "start": 41.116,
+      "end": 41.216,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "setting",
+      "start": 41.216,
+      "end": 41.466,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "default,",
+      "start": 41.466,
+      "end": 41.906,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "kata",
+      "start": 42.065999999999995,
+      "end": 42.245999999999995,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "Google,",
+      "start": 42.245999999999995,
+      "end": 42.675999999999995,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "Helium",
+      "start": 42.885999999999996,
+      "end": 43.146,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "pakai",
+      "start": 43.146,
+      "end": 43.315999999999995,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "token",
+      "start": 43.315999999999995,
+      "end": 43.506,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "output",
+      "start": 43.506,
+      "end": 43.815999999999995,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "lebih",
+      "start": 43.815999999999995,
+      "end": 43.995999999999995,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "dari",
+      "start": 43.995999999999995,
+      "end": 44.126,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "40",
+      "start": 44.126,
+      "end": 44.416,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "persen",
+      "start": 44.416,
+      "end": 44.666,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "lebih",
+      "start": 44.666,
+      "end": 44.815999999999995,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "sedikit",
+      "start": 44.815999999999995,
+      "end": 45.076,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "buat",
+      "start": 45.076,
+      "end": 45.236,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "skor",
+      "start": 45.236,
+      "end": 45.455999999999996,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "setara",
+      "start": 45.455999999999996,
+      "end": 45.686,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "puncak",
+      "start": 45.686,
+      "end": 45.936,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "Hydrogen.",
+      "start": 45.936,
+      "end": 46.516,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "Pilih",
+      "start": 47.186,
+      "end": 47.406,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "Helium",
+      "start": 47.406,
+      "end": 47.646,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "buat",
+      "start": 47.646,
+      "end": 47.775999999999996,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "kerja",
+      "start": 47.775999999999996,
+      "end": 47.986,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "harian,",
+      "start": 47.986,
+      "end": 48.416,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "Hydrogen",
+      "start": 48.626,
+      "end": 49.066,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "kalau",
+      "start": 49.066,
+      "end": 49.226,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "halusinasi",
+      "start": 49.226,
+      "end": 49.656,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "rendah",
+      "start": 49.656,
+      "end": 49.896,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "yang",
+      "start": 49.896,
+      "end": 49.995999999999995,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "utama.",
+      "start": 49.995999999999995,
+      "end": 50.455999999999996,
+      "scene": 4,
+      "line": 19
+    },
+    {
+      "text": "Kamu",
+      "start": 51.538999999999994,
+      "end": 51.769,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "tim",
+      "start": 51.769,
+      "end": 51.898999999999994,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "Helium",
+      "start": 51.898999999999994,
+      "end": 52.18899999999999,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "atau",
+      "start": 52.18899999999999,
+      "end": 52.358999999999995,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "tim",
+      "start": 52.358999999999995,
+      "end": 52.47899999999999,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "Hydrogen?",
+      "start": 52.47899999999999,
+      "end": 53.00899999999999,
+      "scene": 5,
+      "line": 20
+    },
+    {
+      "text": "Follow",
+      "start": 53.671499999999995,
+      "end": 53.9815,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "Peka",
+      "start": 53.9815,
+      "end": 54.201499999999996,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "AI",
+      "start": 54.201499999999996,
+      "end": 54.43149999999999,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "kalau",
+      "start": 54.43149999999999,
+      "end": 54.601499999999994,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "kontennya",
+      "start": 54.601499999999994,
+      "end": 54.921499999999995,
+      "scene": 5,
+      "line": 21
+    },
+    {
+      "text": "kepakai.",
+      "start": 54.921499999999995,
+      "end": 55.4115,
+      "scene": 5,
+      "line": 21
+    }
+  ],
+  "scene_spans": [
+    {
+      "start": 0.0,
+      "end": 10.776
+    },
+    {
+      "start": 10.776,
+      "end": 18.732
+    },
+    {
+      "start": 18.732,
+      "end": 30.528
+    },
+    {
+      "start": 30.526,
+      "end": 40.716
+    },
+    {
+      "start": 40.716,
+      "end": 51.144
+    },
+    {
+      "start": 51.139,
+      "end": 56.1
+    }
+  ],
+  "total": 56.9
+}
