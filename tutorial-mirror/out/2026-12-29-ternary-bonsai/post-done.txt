@@ -1,2 +1,6 @@
 THREADS_ROOT_OK https://www.threads.com/@peka.ai.id/post/DhhsASbDgKi
 THREADS_ROOT_ID 18126586561945934
+THREADS_REPLY_1_OK https://www.threads.com/@peka.ai.id/post/Dhhs_S-jlvi
+THREADS_REPLY_1_ID 18085000256762529
+THREADS_REPLY_2_OK https://www.threads.com/@peka.ai.id/post/DhhtTA5jgmW
+THREADS_REPLY_2_ID 18029988503942145
