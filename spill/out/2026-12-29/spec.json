@@ -1,0 +1,43 @@
+{
+ "agent": "ANTIGRAVITY",
+ "next": "CLAUDE",
+ "episode": 69,
+ "repos": [
+  {
+   "name": "jlcodes99/cockpit-tools",
+   "stars": "23RB",
+   "desc": "Akun Antigravity kamu banyak, tapi kuotanya habis satu satu tanpa kelihatan sisa mana yang masih aman? cockpit-tools pengelola akun AI IDE buat Antigravity, Codex, GitHub Copilot, Windsurf, Kiro, Cursor, Gemini CLI, dan CodeBuddy. Di dalamnya ada ganti akun, pantau kuota, bangun otomatis, dan kelola banyak instance sekaligus. Jadi sebelum sesi panjang, kamu bisa cek akun mana yang kuotanya paling lega. Repo terbesar edisi ini, disukai 22.975 orang, dibangun pakai Rust.",
+   "cocok": "Buat pengguna Antigravity yang punya banyak akun dan capek menebak akun mana yang kuotanya masih tersisa.",
+   "shortlink": "https://s.peka.ai.id/K2YqmG"
+  },
+  {
+   "name": "elvisc06/antigravity-context-viewer",
+   "stars": "4RB",
+   "desc": "Konteks Antigravity kamu penuh di tengah tugas, terus kuota 5 jam dan 7 hari ikut habis tanpa peringatan? antigravity-context-viewer menampilkan isi context window secara real-time buat Antigravity Desktop dan CLI. Dia juga melacak kuota model 5H dan 7D, bisa ganti akun otomatis, dan mencatat kecepatan generate plus analitik token 52 minggu. Antarmukanya mendukung 21 bahasa. Disukai 4.306 orang, lisensi MIT.",
+   "cocok": "Buat pengguna Antigravity yang sering kena konteks penuh dan limit 5 jam di tengah jalan tanpa tahu penyebabnya.",
+   "shortlink": "https://s.peka.ai.id/cLai66"
+  },
+  {
+   "name": "nguyenphutrong/quotio",
+   "stars": "5RB",
+   "desc": "Langganan AI kamu berserakan di Claude, Gemini, OpenAI, Qwen, dan Antigravity, sisanya nggak pernah kelihatan dalam satu layar? Quotio aplikasi menu bar macOS native yang menyatukan semua langganan itu. Kuotanya dilacak real-time, dan ada auto-failover pintar buat coding tool seperti Claude Code, OpenCode, dan Droid. Jadi satu layanan mentok limit, yang lain bisa mengambil alih. Disukai 4.941 orang, lisensi MIT.",
+   "cocok": "Buat pengguna Mac yang langganan banyak layanan AI dan pengin lihat sisa kuota semuanya dari menu bar.",
+   "shortlink": "https://s.peka.ai.id/K47bb7"
+  },
+  {
+   "name": "Lumidarin/agy-capsule",
+   "stars": "597",
+   "desc": "Kamu baru tahu konteks Antigravity penuh setelah agent mulai lupa, karena angkanya nggak tampil di tempat kamu mengetik? agy-capsule menampilkan pemakaian konteks, kuota model, rincian token, dan metrik generate langsung di composer Antigravity. Angkanya nempel di tempat kamu menulis prompt, jadi tiap kirim kamu sadar sisa ruangnya. Tidak perlu buka panel lain atau pindah jendela. Disukai 597 orang, lisensi MIT.",
+   "cocok": "Buat pengguna Antigravity yang pengin angka konteks dan kuota selalu kelihatan tanpa membuka panel tambahan.",
+   "shortlink": "https://s.peka.ai.id/KVYKce"
+  },
+  {
+   "name": "roundpilot/superpowers-antigravity",
+   "stars": "125",
+   "desc": "Antigravity kamu langsung ngoding tanpa rencana, hasilnya muter muter dan susah diuji? superpowers-antigravity plugin native buat aplikasi Antigravity 2.0, IDE, dan agy CLI. Isinya skill brainstorming, perencanaan, TDD, dan pengembangan yang digerakkan subagent. Jadi agent diajak mikir dan menyusun rencana dulu sebelum menulis kode. Disukai 125 orang, lisensi MIT.",
+   "cocok": "Buat pengguna Antigravity yang pengin agent-nya merencanakan dan menguji dulu, bukan langsung menulis kode.",
+   "shortlink": "https://s.peka.ai.id/gMh1PS"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-29/carousel"
+}

@@ -1,0 +1,7 @@
+Kuota Antigravity kamu habis di tengah sesi, sisa akun mana yang masih aman nggak kelihatan?
+
+SPILL REPO #69: SKILL ANTIGRAVITY. Yang paling kepakai malam ini cockpit-tools, disukai 22.975 orang. Dia pengelola akun buat Antigravity, Codex, Copilot, Windsurf, Kiro, Cursor, dan Gemini CLI, lengkap dengan ganti akun dan pantau kuota. Langkah pertamanya gampang: buka panel kuotanya, pilih akun yang sisa kuotanya paling lega, baru mulai sesi panjang.
+
+Empat repo lainnya ada buat lihat konteks dan kuota 5H/7D real-time, satukan kuota banyak langganan di menu bar Mac, tampilkan angka konteks di composer, dan skill perencanaan plus TDD buat Antigravity 2.0.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. Share ke teman yang lagi butuh skill AI.
