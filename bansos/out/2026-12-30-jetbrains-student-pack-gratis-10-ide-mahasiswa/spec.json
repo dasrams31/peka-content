@@ -1,0 +1,29 @@
+{
+  "band": "JETBRAINS - STUDENT PACK",
+  "catch": "Jujur: lisensinya cuma buat belajar dan riset akademik, tidak boleh buat kerja komersial atau freelance. Bootcamp dan kursus singkat juga tidak lolos. Aksesnya berlaku 1 tahun dan wajib diperpanjang tiap tahun selama masih mahasiswa.",
+  "category": "Dev / IDE / Mahasiswa",
+  "fields": {
+    "deadline": "Tidak dicantumkan resmi",
+    "nilai": "10 IDE versi penuh gratis",
+    "sumber": "jetbrains.com",
+    "untuk": "Mahasiswa full-time"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-30-jetbrains-student-pack-gratis-10-ide-mahasiswa",
+  "program": "JetBrains Student Pack Gratis",
+  "shortlink": "https://s.peka.ai.id/wqCom5",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Buka halaman Student Pack JetBrains",
+    "Isi formulir pakai email kampus kamu",
+    "Verifikasi status mahasiswa kamu",
+    "Unduh IDE yang kamu butuhkan"
+  ],
+  "syarat": [
+    "10 IDE versi penuh, tanpa kartu",
+    "Mahasiswa full-time program min. 1 tahun",
+    "Verifikasi email kampus, ISIC, atau GitHub Student",
+    "Cuma buat belajar, perpanjang tiap tahun"
+  ],
+  "theme": "tiket"
+}

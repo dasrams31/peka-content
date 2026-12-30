@@ -1,0 +1,4 @@
+JetBrains Student Pack gratis: 10 IDE versi penuh buat mahasiswa, tanpa kartu.
+IntelliJ IDEA, PyCharm, GoLand, PhpStorm, dan lainnya bisa kamu pakai selama kuliah. Verifikasinya pakai email kampus, kartu ISIC, atau GitHub Student Developer Pack. Lisensinya cuma buat belajar, bukan buat kerja komersial, dan wajib diperpanjang tiap tahun.
+Linknya ada di slide terakhir.
+Kamu tim IntelliJ IDEA atau PyCharm? #AI

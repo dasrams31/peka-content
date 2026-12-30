@@ -1,0 +1,8 @@
+threads: PENDING timeout gate 900s dari worker (2 percobaan, verifikasi profile-threads belum tayang) - posting dari chat utama
+instagram: PENDING gate menggantung, verifikasi posts IG belum tayang
+facebook: PENDING belum dicoba (script terputus di IG)
+shortlink: https://s.peka.ai.id/wqCom5
+blog: https://blog.peka.ai.id/p/jetbrains-student-pack-gratis-10-ide-mahasiswa
+arsip: https://bansos.peka.ai.id/bansos/jetbrains-student-pack-gratis-10-ide-mahasiswa
+story: SKIP IG/FB belum tayang
+broadcast: DITAHAN sampai link Threads ada (aturan 30 Nov)
