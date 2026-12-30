@@ -1,0 +1,15 @@
+GPT-OSS 120B gratis 200 ribu token per hari
+
+Groq kasih API gratis tanpa kartu kredit buat GPT-OSS 120B, GPT-OSS 20B, dan Qwen 3.8 27B. Tiap model 100 request dan 200 ribu token per hari, batasnya 10 request dan 8 ribu token per menit.
+
+Langkah pertama: daftar akun gratis di GroqCloud, masuk menu API Keys, buat API key baru, pilih model GPT-OSS 120B.
+
+Yang sering mentok: panduan lama masih nulis 1.000 request per hari, halaman resmi sekarang 100. Kuotanya per organisasi, bukan per API key, jadi key baru nggak nambah kuota. Cek halaman Limits di konsol buat angka pastinya.
+
+Save dulu biar nggak hilang. Share ke teman yang lagi butuh API AI gratis.
+
+Link klaimnya ada di akhir video.
+
+Kamu udah kena 429 atau masih aman di bawah 100 request?
+
+Music: Digital Lemonade by Kevin MacLeod
