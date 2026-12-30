@@ -1,0 +1,10 @@
+PROMPT HARIAN #46: salin prompt ini buat 200 email belum dibaca jadi daftar balas 15 menit.
+Inbox berantakan jadi 4 kelompok jelas: balas sekarang, balas hari ini, perlu tindakan, arsip, lengkap dengan draf balasan buat yang paling mendesak.
+
+Prompt-nya, tinggal salin:
+Kamu asisten produktivitasku. Ini daftar emailku (pengirim + judul): [TEMPEL DAFTAR EMAIL]. Pilah jadi 4 kelompok: balas sekarang, balas hari ini, perlu tindakan, arsip. Urutkan dari deadline terdekat, lalu buat draf balasan maks 3 kalimat untuk kelompok pertama. Tampilkan tabel ringkas.
+
+Inbox kamu paling numpuk email kerja atau email kuliah? Save dulu biar nggak nyari lagi pas butuh.
+Prompt baru Senin, Rabu, Jumat jam 12:30. Follow @peka.ai.id biar nggak ketinggalan.
+#PromptAI #Produktivitas #ChatGPT #Gemini #TipsKerja #Email #AIIndonesia #PekaAI
+Music: Cheery Monday by Kevin MacLeod

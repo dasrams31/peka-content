@@ -1,0 +1,6 @@
+Trial 2026-12-30: 18 sample emails classified with the edition prompt.
+Balas sekarang (3): revisi laporan atasan, klien tanya status, dosen minta file.
+Balas hari ini (2): konfirmasi rapat besok, HR jadwal interview.
+Perlu tindakan (2): invoice jatuh tempo besok, tagihan internet.
+Arsip (11): promo x2, newsletter, notifikasi bank, reset password, update aplikasi, webinar, spam hadiah, foto teman, backup selesai, penawaran supplier.
+Result: 5 replies + 2 actions + 11 archive, sorted in about 3 minutes.

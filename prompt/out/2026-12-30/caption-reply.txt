@@ -1,0 +1,1 @@
+Prompt-nya, tinggal salin: Kamu asisten produktivitasku. Ini daftar emailku (pengirim + judul): [TEMPEL DAFTAR EMAIL]. Pilah jadi 4 kelompok: balas sekarang, balas hari ini, perlu tindakan, arsip. Urutkan dari deadline terdekat, lalu buat draf balasan maks 3 kalimat untuk kelompok pertama. Tampilkan tabel ringkas.
