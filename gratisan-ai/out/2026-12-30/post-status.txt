@@ -1,0 +1,9 @@
+Edition: Groq API Gratis GPT-OSS 120B (2026-12-30)
+IG: TAYANG https://www.instagram.com/reel/DhkRVQbOoMi/ (media 17923439820555627), STORY_IG_OK
+Threads: PENDING, 2x publish-post terputus service restart, cek live profile-threads tidak ada postingan Groq, tidak retry buta
+FB: PENDING, 1x pages posts create terputus service restart, cek live posts list tidak ada Groq, tidak retry buta
+Blog: JSON siap slug groq-api-gratis-gpt-oss-120b-200-ribu-token, blog.peka.ai.id 502 site-wide saat cek
+Broadcast channel: DITAHAN sampai Threads/FB tayang (isi hanya link yang tayang)
+TikTok: caption-tiktok.txt + ga-reel.mp4 siap manual
+Music: Digital Lemonade by Kevin MacLeod
+Shortlink: https://s.peka.ai.id/W61b99
