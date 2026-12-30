@@ -1,5 +1,5 @@
 {
- "date_label": "29 Desember 2026",
+ "date_label": "30 Desember 2026",
  "last_posted": "2026-12-29",
  "products": [
   {
@@ -17,14 +17,6 @@
    "price": "1K",
    "price_num": 1,
    "bot_id": 121
-  },
-  {
-   "dur": "7 Hari",
-   "name": "Wink",
-   "price": "9,2K",
-   "price_num": 9.2,
-   "sec": "WINK",
-   "bot_id": 68
   },
   {
    "dur": "1 Tahun",
@@ -177,7 +169,15 @@
    "price": "1,7K",
    "price_num": 1.7,
    "bot_id": 111
+  },
+  {
+   "dur": "7 Hari",
+   "name": "Wink",
+   "price": "9,2K",
+   "price_num": 9.2,
+   "sec": "WINK",
+   "bot_id": 68
   }
  ],
- "updated": "2026-12-29"
+ "updated": "2026-12-30"
 }

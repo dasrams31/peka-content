@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-30
+
+- TOP (n=18): day-counter 0%, question 17%, story 28%, hashtags avg 2.3, words avg 46.
+- REST (n=54): day-counter 4%, question 24%, story 17%, hashtags avg 2.3, words avg 28.
+- Top posts today:
+  - #Teknologi @arieladhidevara (1064 likes): GTA versi Jakarta? Gue bikin game ini cm 3 jam pakai AI 🤯  Share & follow buat eksperimen AI lainnya!   #tech #teknologi
+  - #BelajarAI @hansukagadget (919 likes): Vespa-nya sama, bedanya cuma 11 prompt 🛵 Stop nulis "bikin realistis", sebut efeknya satu-satu. Simpan dulu biar nggak l
+  - #AI @ahwr.iter112 (828 likes): Make videos 1. Rundiffusion.com – Improve pictures fast 2. Pictory.ai – Make videos 3. Hotpot.ai – Help design stuff 4. 
+  - #Kuliah @nsbyyyy (570 likes): Kalau masih kuliah, coba investasikan waktu kalian untuk mengembangkan tiga hal.  Public speaking, academic writing, dan
+  - #Kuliah @yazidahziya (457 likes): Reading comprehension orang Indonesia separah itukah? 🥲  Definisi “masuk” kuliah itu adalah sampai dapat LoA, bukan pros
+
 ## 2026-12-29
 
 - TOP (n=17): day-counter 0%, question 24%, story 35%, hashtags avg 1.5, words avg 39.
@@ -144,14 +155,3 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
   - #Mahasiswa @lalalalithaa (8417 likes): Sepinter-pinternya AI lu, lebih pinter AI nya dosen ITS REALL
   - #AI @dimillian (3867 likes): Here is probably the most impressive demo you can experience right in your browser, built with GPT-6.3 Astra. My initial
   - #Belajar @putrizk (3107 likes): guyss help gimana ya cara latihan ngomong lebih terstruktur, pengen belajar ngomong jelas dan runut
-
-## 2026-12-16
-
-- TOP (n=23): day-counter 0%, question 35%, story 30%, hashtags avg 1.2, words avg 43.
-- REST (n=69): day-counter 4%, question 23%, story 13%, hashtags avg 1.4, words avg 25.
-- Top posts today:
-  - #Belajar @citraashri (13046 likes): Kenapa belajar secandu itu?
-  - #Mahasiswa @hobbybejalan (11387 likes): GUYS, MASIH HANGAT KAN VIDEO WOWO.  YANG BAHAS UNTUK APA SAUDARA JADI SARJANA‼️   DI KAMPUS UKRI, DAN AKU UDAH NGULIK TE
-  - #Mahasiswa @lalalalithaa (8417 likes): Sepinter-pinternya AI lu, lebih pinter AI nya dosen ITS REALL
-  - #Kuliah @diwnery (4273 likes): semester 7 itu pilihannya cuman satu :  1. pergi ke cafe dan berprogress 2. tidak pergi ke cafe dan tidak berprogress 3.
-  - #AI @dimillian (3867 likes): Here is probably the most impressive demo you can experience right in your browser, built with GPT-6.3 Astra. My initial
