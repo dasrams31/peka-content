@@ -1,0 +1,7 @@
+Kuota Claude Code kamu habis di tengah sesi, tokennya lari ke mana nggak kelihatan?
+
+SPILL REPO #70: SKILL CLAUDE. codeburn, disukai 12.222 orang, lacak token dan biaya 37 tool AI coding per model, proyek, dan tugas. Mulai dari buka rinciannya, lihat sesi mana yang paling boros, baru putuskan tugas mana yang cukup model kecil. Save dulu, biar gampang dicari lagi pas kuotamu mentok.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di videonya masing-masing.
+Music: Brittle Rille by Kevin MacLeod
+#ClaudeCode #AI #Coding #Developer #GitHub #AIAgent #Programmer
