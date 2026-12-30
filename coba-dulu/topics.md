@@ -21,3 +21,4 @@ DeepL Translator — terjemah abstrak skripsi Indonesia ke Inggris per paragraf 
 Consensus — tanya pertanyaan penelitian dijawab dari paper (wajib daftar akun gratis sebelum jawaban keluar, uji tamu 25 Des 2026 gagal)
 QuillBot Paraphraser — parafrase kalimat skripsi (judul halaman bilang tanpa daftar, praktiknya modal daftar saat klik Paraphrase, uji tamu 25 Des 2026 gagal)
 Gemini impor memori — pindah memori dari ChatGPT/Claude ke Gemini (akun Google pribadi 18+, ZIP maks 5 GB 5 file/hari, hanya teks) — BELUM DICOBA, browser tidak login Google 25 Des 2026, eksperimen trending VOID
+WolframAlpha — uji t berpasangan pretest-posttest skripsi dari dua baris data, p-value keluar tanpa daftar tanpa kartu (gratis tamu; bahasa biasa ditolak, wajib format fungsi PairedTTest; hasil cuma p-value tanpa tabel, step-by-step terkunci Pro) — SUDAH DICOBA 30 Des 2026, 10 data, rata-rata 69 ke 77,2, p=0,000175062

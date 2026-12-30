@@ -1,0 +1,112 @@
+{
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "kicker": "WOLFRAMALPHA",
+ "music_lane": "light",
+ "rate": "+25%",
+ "theme": "peka-yellow",
+ "title": "Coba Dulu #15: WolframAlpha uji t pretest posttest skripsi",
+ "scenes": [
+  {
+   "badge": "COBA DULU #15",
+   "headline": [
+    "10 DATA SKRIPSI",
+    "P-VALUE 0,000175"
+   ],
+   "kind": "hook",
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 260
+   },
+   "pose": "wave",
+   "sub": "Uji t pretest-posttest, gratis tanpa daftar.",
+   "narration": "Data pretest posttest sepuluh orang, p-value-nya keluar nol koma nol nol nol satu tujuh lima. Aku coba WolframAlpha buat uji t skripsi, gratis, tanpa daftar."
+  },
+  {
+   "kind": "beat",
+   "stat": "2 BARIS DATA",
+   "stat_label": "pretest di atas, posttest di bawah",
+   "lines": [
+    "Bahasa biasa: ditolak",
+    "Pakai format fungsi PairedTTest",
+    "Dua baris data, tekan enter"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "pose": "present",
+   "narration": "Caranya, jangan ketik bahasa biasa, itu ditolak. Tulis nama fungsinya, masukkan dua baris data di dalam kurung kurawal, tekan enter. Hasilnya langsung keluar."
+  },
+  {
+   "kind": "beat",
+   "stat": "69 KE 77,2",
+   "stat_label": "rata-rata pretest ke posttest",
+   "lines": [
+    "9 orang naik, 1 orang turun",
+    "P-value 0,000175",
+    "Jauh di bawah 0,05"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "side": "right",
+    "width": 170
+   },
+   "pose": "base",
+   "narration": "Rata-rata pretest enam puluh sembilan, posttest tujuh puluh tujuh koma dua. Sembilan orang naik, satu turun. P-value-nya jauh di bawah nol koma nol lima, jadi bedanya signifikan."
+  },
+  {
+   "badge": "JUJUR AJA",
+   "kind": "beat",
+   "lines": [
+    "Hasilnya cuma satu angka",
+    "Tanpa tabel, tanpa t hitung",
+    "Langkah hitung terkunci Pro",
+    "Buat cek cepat, bukan laporan"
+   ],
+   "mascot": {
+    "bottom": 470,
+    "flip": true,
+    "side": "left",
+    "width": 170
+   },
+   "pose": "base",
+   "narration": "Jujur aja, hasilnya cuma satu angka, tanpa tabel dan tanpa t hitung. Langkah hitungnya terkunci versi Pro. Buat cek cepat oke, buat laporan skripsi tetap butuh tabel lengkap."
+  },
+  {
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "headline": [
+    "Kamu tim SPSS,",
+    "atau tim cek",
+    "cepat gratis?"
+   ],
+   "kind": "close",
+   "mascot": {
+    "bottom": 620,
+    "side": "right",
+    "width": 180
+   },
+   "pose": "wave",
+   "shortlink": "s.peka.ai.id/cTzRhi",
+   "narration": "Masukkan dua baris data pretest posttest kamu sekarang, lalu bandingkan p-value-nya sama nol koma nol lima. Kamu tim SPSS, atau tim cek cepat gratis?"
+  }
+ ]
+}

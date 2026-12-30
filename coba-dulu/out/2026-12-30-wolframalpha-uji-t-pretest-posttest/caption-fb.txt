@@ -1,0 +1,7 @@
+10 data pretest-posttest, p-value keluar 0,000175, gratis tanpa daftar.
+
+Aku coba WolframAlpha buat uji t skripsi. Rata-rata pretest 69, posttest 77,2. Sembilan orang naik, satu turun, dan p-value-nya jauh di bawah 0,05.
+
+Langkah pertama: jangan ketik bahasa biasa, itu ditolak. Tulis nama fungsinya, masukkan dua baris data pretest dan posttest, lalu tekan enter. Hasilnya memang cuma satu angka, tanpa tabel, jadi ini buat cek cepat sebelum olah data beneran.
+
+Linknya ada di akhir video. Share ke teman yang lagi olah data skripsi. Kamu tim SPSS atau tim cek cepat gratis?
