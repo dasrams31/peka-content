@@ -1,0 +1,7 @@
+Kuota Claude Code kamu habis di tengah sesi, tokennya lari ke mana nggak kelihatan?
+
+SPILL REPO #70: SKILL CLAUDE. Yang paling kepakai malam ini codeburn, disukai 12.222 orang. Dia melacak token dan biaya Claude Code plus 36 tool AI coding lain, rinciannya per model, per proyek, dan per tugas, semuanya lokal. Langkah pertamanya gampang: buka rinciannya, lihat sesi mana yang paling boros, baru putuskan tugas mana yang cukup model kecil.
+
+Empat repo lainnya ada buat peringatan sebelum limit Claude Code habis, rotasi akun otomatis saat rate limit, satu layar token dan limit 59 tool lebih, dan pasang Claude Code satu klik sekalian kelola kuota. Catatan jujur: edisi ini bukan lima koleksi skill murni, ini repo Claude Code paling relevan buat pain kuota dan install.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. Share ke teman yang lagi butuh skill AI.

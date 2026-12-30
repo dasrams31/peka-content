@@ -1,0 +1,47 @@
+{
+ "agent": "CLAUDE",
+ "episode": 70,
+ "next": "HERMES",
+ "repos": [
+  {
+   "name": "getagentseal/codeburn",
+   "stars": "12RB",
+   "install": "npx codeburn",
+   "penjelasan": "codeburn lacak token dan biaya Claude Code plus 36 tool lain, per model, proyek, dan tugas. Semua lokal, gratis.",
+   "cocok": "Buat pengguna Claude Code yang pengin tahu token dan biayanya habis di model, proyek, atau tugas yang mana.",
+   "shortlink": "https://s.peka.ai.id/HFWYKW"
+  },
+  {
+   "name": "Maciek-roboblog/Claude-Code-Usage-Monitor",
+   "stars": "9RB",
+   "install": "uv tool install claude-monitor",
+   "penjelasan": "Claude-Code-Usage-Monitor pantau pemakaian Claude Code real-time, ada prediksi dan peringatan sebelum limit habis.",
+   "cocok": "Buat pengguna Claude Code yang sering kena limit mendadak dan pengin peringatan sebelum kuotanya benar benar habis.",
+   "shortlink": "https://s.peka.ai.id/m1HdZr"
+  },
+  {
+   "name": "realiti4/claude-swap",
+   "stars": "6RB",
+   "install": "uv tool install claude-swap",
+   "penjelasan": "claude-swap pindah antar akun Claude Code otomatis saat rate limit, ada dashboard pemakaian dan sesi paralel.",
+   "cocok": "Buat pengguna Claude Code berakun banyak yang capek ganti login manual tiap satu akun kena rate limit.",
+   "shortlink": "https://s.peka.ai.id/37sQl6"
+  },
+  {
+   "name": "Javis603/token-monitor",
+   "stars": "5RB",
+   "install": "brew install --cask token-monitor",
+   "penjelasan": "token-monitor lacak token, biaya, limit, dan sesi 59 tool AI coding lebih dalam satu aplikasi desktop lokal.",
+   "cocok": "Buat yang memakai banyak tool AI coding sekaligus dan pengin satu layar buat token, biaya, dan limit semuanya.",
+   "shortlink": "https://s.peka.ai.id/fTpphr"
+  },
+  {
+   "name": "edison7009/EchoBird",
+   "stars": "4RB",
+   "install": "Download EchoBird dari halaman Releases",
+   "penjelasan": "EchoBird pasang Claude Code satu klik, kelola akun dan kuota, routing model auto-failover, di Windows, Mac, Linux.",
+   "cocok": "Buat yang pengin pasang Claude Code dan tool AI lain satu klik, sekalian kelola akun dan kuotanya dari satu aplikasi.",
+   "shortlink": "https://s.peka.ai.id/VRrLPS"
+  }
+ ]
+}

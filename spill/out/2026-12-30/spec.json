@@ -1,0 +1,43 @@
+{
+ "agent": "CLAUDE",
+ "next": "HERMES",
+ "episode": 70,
+ "repos": [
+  {
+   "name": "getagentseal/codeburn",
+   "stars": "12RB",
+   "desc": "Kuota Claude Code kamu habis di tengah sesi, tapi tokennya lari ke mana nggak pernah kelihatan? codeburn alat lokal gratis buat melacak pemakaian token dan biaya AI coding di 37 tool dan agent, termasuk Claude Code, Cursor, Codex, dan Gemini. Rinciannya bisa dilihat per model, per proyek, dan per tugas, jadi kamu tahu sesi mana yang paling boros. Datanya diproses lokal di komputermu. Repo terbesar edisi ini, disukai 12.222 orang, lisensi MIT.",
+   "cocok": "Buat pengguna Claude Code yang pengin tahu token dan biayanya habis di model, proyek, atau tugas yang mana.",
+   "shortlink": "https://s.peka.ai.id/HFWYKW"
+  },
+  {
+   "name": "Maciek-roboblog/Claude-Code-Usage-Monitor",
+   "stars": "9RB",
+   "desc": "Kamu baru tahu limit Claude Code habis setelah agent berhenti di tengah tugas? Claude-Code-Usage-Monitor memantau pemakaian Claude Code secara real-time, lengkap dengan prediksi dan peringatan sebelum limit tercapai. Jadi kamu bisa memperlambat, memecah tugas, atau menunggu reset dengan sadar, bukan kaget. Alat ini dibangun pakai Python dan dipasang sebagai tool terminal. Disukai 8.838 orang, lisensi MIT.",
+   "cocok": "Buat pengguna Claude Code yang sering kena limit mendadak dan pengin peringatan sebelum kuotanya benar benar habis.",
+   "shortlink": "https://s.peka.ai.id/m1HdZr"
+  },
+  {
+   "name": "realiti4/claude-swap",
+   "stars": "6RB",
+   "desc": "Akun Claude Code kamu lebih dari satu, tapi ganti akunnya masih logout login manual tiap kena rate limit? claude-swap alat buat berpindah antar banyak akun Claude Code, dengan rotasi otomatis saat rate limit, dashboard pemakaian, dan sesi paralel. Jadi satu akun mentok, akun lain bisa mengambil alih tanpa kamu bongkar login dari awal. Dashboardnya membantu melihat akun mana yang masih lega. Disukai 5.552 orang, lisensi MIT.",
+   "cocok": "Buat pengguna Claude Code berakun banyak yang capek ganti login manual tiap satu akun kena rate limit.",
+   "shortlink": "https://s.peka.ai.id/37sQl6"
+  },
+  {
+   "name": "Javis603/token-monitor",
+   "stars": "5RB",
+   "desc": "Tool AI coding kamu banyak, Claude Code, Codex, Cursor, OpenCode, Antigravity, sisanya nggak pernah kelihatan dalam satu layar? token-monitor aplikasi desktop local-first yang melacak token, biaya, limit, dan sesi di 59 tool AI coding lebih. Ada sinkronisasi antar perangkat, jadi pemakaian di laptop dan komputer lain bisa kelihatan bareng. Datanya mulai dari perangkatmu sendiri, tanpa hub tambahan. Disukai 5.172 orang, lisensi MIT.",
+   "cocok": "Buat yang memakai banyak tool AI coding sekaligus dan pengin satu layar buat token, biaya, dan limit semuanya.",
+   "shortlink": "https://s.peka.ai.id/fTpphr"
+  },
+  {
+   "name": "edison7009/EchoBird",
+   "stars": "4RB",
+   "desc": "Pasang Claude Code di komputer baru masih ribet, terus kuota tiap akun juga nggak kelihatan? EchoBird aplikasi desktop serba bisa buat pasang Claude Code, Codex CLI, DeepSeek, dan tool lain dalam satu klik. Di dalamnya ada kelola akun dan kuota AI, routing model pintar dengan auto-failover, input suara, dan jalanin LLM lokal. Tersedia buat Windows, macOS, dan Linux. Disukai 3.653 orang, lisensi MIT.",
+   "cocok": "Buat yang pengin pasang Claude Code dan tool AI lain satu klik, sekalian kelola akun dan kuotanya dari satu aplikasi.",
+   "shortlink": "https://s.peka.ai.id/VRrLPS"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-30/carousel"
+}
