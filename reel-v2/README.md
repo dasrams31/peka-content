@@ -26,13 +26,15 @@ other running pillars keep the v1 format.
   rounded cards, halftone dots, sparkles, real Peka logo lockup
   (`assets/peka-logo.png`, copied from `brand/peka-avatar-1080.png`).
   Its hook (opening/cover) and close scenes use the 2027 reference-card
-  layout (`panel: "1"` in the theme): the large anime character
-  (`assets/peka-anime-character-panel.png`, keyed from
-  `brand/peka-anime-character.png` by
-  `assets/character/process_anime_panel.py`) fills the right third
-  over a cream curved shape, headline/sub/follow/shortlink narrow to
-  the left column, and the karaoke band sits below the panel bottom
-  so captions never clash with the character. The panel springs in
+  layout (`panel: "1"` in the theme): the full-body anime character
+  in the cream skirt hugging the P mascot
+  (`assets/peka-anime-character-fullbody.png`, cropped from the
+  transparent `brand/peka-anime-character-fullbody.png`) fills the
+  right third over a cream curved shape, head to shoes with the
+  shoes anchored at the canvas bottom edge, headline/sub/follow/
+  shortlink narrow to the left column, and the karaoke band narrows
+  to the left column so captions never clash with the character.
+  The panel springs in
   from the right, breathes on a sine, and exits faster than it
   entered; the Piko mascot steps aside on those two scenes and keeps
   presenting the middle scenes. Sample stills:

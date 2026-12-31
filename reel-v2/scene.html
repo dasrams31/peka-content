@@ -89,41 +89,45 @@
     border: 2px solid var(--card_border); padding: 26px 34px; border-radius: 18px; }
   .shortlink b { color: var(--mono); font-weight: normal; }
   /* Reference-card character panel (31 Dec 2026): on the anime-yellow
-     theme, hook and close scenes carry the large anime character in
-     the right third over a cream curved shape, text narrowed to the
-     left. Full bleed (user order 31 Dec 2026): the figure and the
-     cream shape run past the canvas bottom edge, never cut by the
-     karaoke band or footer, which narrow to the clean left column on
-     panel scenes. Motion is deterministic from renderAt(t): spring
-     entrance from the right, then a gentle breathing bob that only
-     moves up into the bleed margin, scaling from the bottom origin so
-     the bottom edge stays covered while moving. */
+     theme, hook and close scenes carry the full-body anime character
+     (cream skirt, hugging the P mascot, head to shoes) in the right
+     third over a cream curved shape, text narrowed to the left.
+     Full bleed (user order 31 Dec 2026): the panel and the cream
+     shape run full to the canvas bottom edge, shoes anchored at the
+     edge, never cut by the karaoke band or footer, which narrow to
+     the clean left column on panel scenes. Motion is deterministic
+     from renderAt(t): spring entrance from the right, then a gentle
+     breathing bob that only moves up into the bleed margin, scaling
+     from the bottom origin so the bottom edge stays covered. */
   #anime-panel { position: absolute; right: 0; top: 0; width: 520px;
     height: 1920px; z-index: 8; opacity: 0; pointer-events: none;
     transform-origin: 85% 100%; }
-  .panel-cream { position: absolute; right: -160px; top: 980px;
-    width: 560px; height: 700px; border-radius: 50%;
+  .panel-cream { position: absolute; right: -140px; top: 520px;
+    width: 640px; height: 980px; border-radius: 50%;
     background: var(--paper, #FFF6DC); transform: rotate(-7deg); }
-  .panel-cream.b { right: -140px; top: 1350px; width: 540px;
-    height: 700px; border-radius: 50%;
+  .panel-cream.b { right: -120px; top: 1220px; width: 620px;
+    height: 860px; border-radius: 50%;
     background: var(--paper, #FFF6DC); transform: rotate(6deg); }
-  /* 880px figure, bottom at 1980px: the asset alpha fade at its bottom
-     sits below the canvas, torso solid to the bottom edge. */
-  #anime-panel img { position: absolute; right: -260px; top: 1100px;
-    width: 880px; height: 880px; }
-  .panel-scene .scene { padding-right: 500px; padding-top: 300px; }
-  .panel-scene #karaoke { left: 84px; right: 590px; bottom: 190px;
+  /* Full-body figure (assets/peka-anime-character-fullbody.png,
+     cropped from brand/peka-anime-character-fullbody.png): 1340px
+     tall, head at ~604px, shoes at ~1930px so the bob never opens
+     a gap at the bottom edge; figure left edge ~525px, clear of the
+     505px text column; the mascot bowl bleeds off the right edge. */
+  #anime-panel img { position: absolute; right: -52px; top: 597px;
+    width: 614px; height: 1340px; }
+  .panel-scene .scene { padding-right: 575px; padding-top: 300px; }
+  .panel-scene #karaoke { left: 84px; right: 610px; bottom: 190px;
     min-height: 220px; }
   .panel-scene .kline { font-size: 40px; line-height: 1.35; }
   .panel-scene .foot { left: 84px; right: 600px; bottom: 36px;
     text-align: left; font-size: 22px; line-height: 1.45; }
-  .panel-scene h1 { font-size: 82px; }
-  .panel-scene .q { font-size: 66px; line-height: 1.16; }
-  .panel-scene .sub { font-size: 40px; }
-  .panel-scene .follow { font-size: 38px; }
-  .panel-scene .chip { font-size: 26px; letter-spacing: 2px; }
-  .panel-scene .shortlink { font-size: 31px; padding: 22px 26px;
-    max-width: 496px; overflow-wrap: anywhere; }
+  .panel-scene h1 { font-size: 74px; }
+  .panel-scene .q { font-size: 62px; line-height: 1.16; }
+  .panel-scene .sub { font-size: 38px; }
+  .panel-scene .follow { font-size: 36px; }
+  .panel-scene .chip { font-size: 25px; letter-spacing: 2px; }
+  .panel-scene .shortlink { font-size: 28px; padding: 20px 24px;
+    max-width: 421px; overflow-wrap: anywhere; }
   #mascot { position: absolute; z-index: 4; aspect-ratio: 804 / 1365; transform-origin: 50% 100%; }
   #mascot img { position: absolute; inset: 0; width: 100%; height: 100%; display: none; }
   #mascot img.on { display: block; }
@@ -178,7 +182,7 @@
   <div id="anime-panel">
     <div class="panel-cream"></div>
     <div class="panel-cream b"></div>
-    <img src="assets/peka-anime-character-panel.png" alt="">
+    <img src="assets/peka-anime-character-fullbody.png" alt="">
   </div>
   <div id="scenes"></div>
   <div id="mascot"></div>

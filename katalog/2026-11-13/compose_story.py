@@ -1,8 +1,9 @@
 """Compose the 9:16 Instagram Story image for the katalog edition.
 
 Reference card layout 2027, locked 31 December 2026
-(ANIME-DESIGN-SYSTEM.md): large anime character panel on a cream curved
-shape in the right third, all text narrowed to the left two thirds,
+(ANIME-DESIGN-SYSTEM.md): full-body anime character panel (cream
+skirt, hugging the P mascot, head to shoes) on a cream curved shape
+in the right third, all text narrowed to the left column,
 giant orange price, small real logo tile bottom left. This replaces the
 old circle character sticker plus full-width cover slide. Story
 branding stays small per the locked story sizes: logo tile 95px,
@@ -22,14 +23,15 @@ ORANGE = (255, 107, 0)
 ORANGE_DARK = (232, 93, 0)
 CREAM = (255, 246, 224)
 LEFT_X = 70
-LEFT_W = 520  # left two thirds; text never runs under the character
+LEFT_W = 505  # left column; text never runs under the character
 
 FONTS = "/home/hatch/workspace/sertiku-poster/fonts"
 FB = f"{FONTS}/Poppins-Bold.ttf"
 FX = f"{FONTS}/Poppins-ExtraBold.ttf"
 FS = f"{FONTS}/Poppins-SemiBold.ttf"
 LOGO = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
-CHARACTER = "/home/hatch/workspace/peka-content/brand/peka-anime-character.png"
+CHARACTER = ("/home/hatch/workspace/peka-content/brand/"
+             "peka-anime-character-fullbody.png")
 
 
 def sparkle(d, sx, sy, r, fill=ORANGE_DARK):
@@ -61,32 +63,16 @@ def wrap(d, text, font, max_w):
     return lines
 
 
-def character_panel(width=500, height=1590):
-    """Large right-third panel: vertical slice of the character asset,
-    rounded on the left edge. Full bleed (user order 31 Dec 2026): the
-    panel runs to the canvas bottom edge with no bottom fade or footer
-    band cutting the figure; only the top fades into the cream shape."""
-    src = Image.open(CHARACTER).convert("RGB")
-    # Slice around the face (asset is 1600x1600, face centre near x=700).
-    slice_w = int(src.height * width / height)
-    x0 = max(0, min(src.width - slice_w, 700 - slice_w // 2))
-    panel = src.crop((x0, 0, x0 + slice_w, src.height)).resize(
-        (width, height), Image.LANCZOS).convert("RGBA")
-    mask = Image.new("L", (width, height), 0)
-    md = ImageDraw.Draw(mask)
-    # Elliptical left edge, like the cream curved shape on the card.
-    md.ellipse([0, 0, 2 * width - 1, height - 1], fill=255)
-    fade = Image.new("L", (1, height), 0)
-    for y in range(height):
-        p = y / height
-        a = 255
-        if p < 0.04:
-            a = int(255 * p / 0.04)
-        fade.putpixel((0, y), a)
-    fade = fade.resize((width, height))
-    mask = Image.composite(mask, Image.new("L", (width, height), 0), fade)
-    panel.putalpha(mask)
-    return panel
+def character_panel(height=1220):
+    """Full-body character figure, already transparent, resized to
+    the panel height. Full bleed (user order 31 Dec 2026): the
+    caller anchors the shoes at the canvas bottom edge with no fade
+    or footer band cutting the figure; the mascot bowl bleeds off
+    the right edge."""
+    fig = Image.open(CHARACTER).convert("RGBA")
+    fig = fig.crop(fig.getchannel("A").getbbox())
+    width = int(fig.width * height / fig.height)
+    return fig.resize((width, height), Image.LANCZOS)
 
 
 with open(os.path.join(HERE, "..", "prices.json"), encoding="utf-8") as f:
@@ -110,9 +96,10 @@ sparkle(d, 120, 1620, 20)
 d.ellipse([540, 380, 1400, 2140], fill=CREAM)  # cream shape past the bottom edge
 d.ellipse([-260, H - 260, 260, H + 260], fill=CREAM)
 
-# large character panel, right third, bottom anchored to the canvas edge
+# full-body character panel, right third, shoes at the canvas edge;
+# figure left edge x=600, clear of the 575px text column
 panel = character_panel()
-img.paste(panel, (W - panel.width + 40, H - panel.height), panel)
+img.paste(panel, (600, H + 6 - panel.height), panel)
 d = ImageDraw.Draw(img)
 
 # ---- left two thirds: kicker, headline, giant orange price, body ----

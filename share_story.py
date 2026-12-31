@@ -6,10 +6,11 @@ Instagram also gets an Instagram Story, and every edition that airs on the
 Facebook Page also gets a Facebook Page Story, right after posting.
 
 The story image is rendered locally (1080x1920) in the reference card
-layout (31 Dec 2026, see ANIME-DESIGN-SYSTEM.md): yellow canvas, large
-anime character panel on the right over a cream curved shape, pill,
-title, edition cover, and footer narrowed to the left column, small
-real logo tile bottom left. Text is baked into the image so the direct
+layout (31 Dec 2026, see ANIME-DESIGN-SYSTEM.md): yellow canvas,
+full-body anime character panel (cream skirt, hugging the P mascot,
+head to shoes) on the right over a cream curved shape, pill, title,
+edition cover, and footer narrowed to the left column, small real
+logo tile bottom left. Text is baked into the image so the direct
 post-story path works without the story editor.
 
 Usage:
@@ -29,7 +30,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 IG_ACCOUNT_ID = "17841426380826261"
 FB_PAGE_ID = "1399217353266190"
@@ -41,7 +42,8 @@ GREY = (60, 45, 0)
 ORANGE = (255, 107, 0)
 BLACK = (17, 17, 17)
 CREAM = (255, 246, 220)
-CHARACTER_PANEL = "/home/hatch/workspace/peka-content/brand/peka-anime-character.png"
+CHARACTER_PANEL = ("/home/hatch/workspace/peka-content/brand/"
+                   "peka-anime-character-fullbody.png")
 LOGO_TILE = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
 
 
@@ -59,56 +61,23 @@ def rounded(img, radius):
     return out
 
 
-_keyed_cache = {}
-
-
-def _keyed_character(path, flip=False):
-    """Character figure cut out of its yellow background by flood-fill
-    keying from the borders, so the asset yellow blends into the canvas
-    and enclosed yellow (the P mascot body) survives."""
-    key = (path, flip)
-    if key in _keyed_cache:
-        return _keyed_cache[key]
-    im = Image.open(path).convert("RGB")
-    r, g, b = im.split()
-    mask = r.point(lambda v: 255 if v > 225 else 0)
-    mask = ImageChops.darker(mask, g.point(lambda v: 255 if v > 185 else 0))
-    mask = ImageChops.darker(mask, b.point(lambda v: 255 if v < 125 else 0))
-    mask = ImageChops.darker(
-        mask, ImageChops.subtract(r, b).point(lambda v: 255 if v > 125 else 0))
-    w, h = im.size
-    for xy in [(0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1),
-               (w // 2, 0), (0, h // 2), (w - 1, h // 2), (w // 2, h - 1)]:
-        if mask.getpixel(xy) == 255:
-            ImageDraw.floodfill(mask, xy, 128)
-    alpha = mask.point(lambda v: 0 if v == 128 else 255)
-    alpha = alpha.filter(ImageFilter.MinFilter(7)).filter(
-        ImageFilter.GaussianBlur(1.0))
-    out = im.convert("RGBA")
-    out.putalpha(alpha)
-    out = out.crop(out.getchannel("A").getbbox())
-    if flip:
-        out = ImageOps.mirror(out)
-    _keyed_cache[key] = out
-    return out
-
-
-def character_panel(img, height, overflow=275):
-    """Large character panel on the right over a cream curved shape,
-    like the Selamat Menyambut 2027 reference card. Flipped so she
-    waves on the right and points at the cover on the left. Full bleed
-    (user order 31 Dec 2026): the figure bottom is anchored to the
-    canvas bottom edge, never cut by the footer; footer and cover stay
-    in the left column."""
-    top = H - height
-    fig = _keyed_character(CHARACTER_PANEL, flip=True)
+def character_panel(img, height, left):
+    """Full-body character panel on the right over a cream curved
+    shape, like the Selamat Menyambut 2027 reference card. The asset
+    is already transparent (cream skirt, hugging the P mascot, head
+    to shoes). Full bleed (user order 31 Dec 2026): the shoes are
+    anchored at the canvas bottom edge, never cut by the footer;
+    title, cover, and footer stay in the left column, clear of the
+    figure; the mascot bowl bleeds off the right edge."""
+    fig = Image.open(CHARACTER_PANEL).convert("RGBA")
+    fig = fig.crop(fig.getchannel("A").getbbox())
     fw = int(fig.width * height / fig.height)
     fig = fig.resize((fw, height), Image.LANCZOS)
-    x = W - fw + overflow
+    top = H + 6 - height
     d = ImageDraw.Draw(img)
-    d.ellipse([x + fw * 0.28, top + height * 0.38,
-               W + fw * 0.50, top + height * 1.24], fill=CREAM)
-    img.paste(fig, (x, top), fig)
+    d.ellipse([left + 40, top + height * 0.30, W + 320, H + 300],
+              fill=CREAM)
+    img.paste(fig, (left, top), fig)
     return ImageDraw.Draw(img)
 
 
@@ -141,8 +110,8 @@ def render_story(cover_path: Path, title: str, out_path: Path) -> Path:
                    (sx - r // 4, sy - r // 4)], fill=ORANGE)
     d.ellipse([-300, 1680, 260, 2200], fill=CREAM)
 
-    # large character panel, right side, behind the cover card
-    d = character_panel(img, 1240, overflow=340)
+    # full-body character panel, right side, clear of the cover card
+    d = character_panel(img, 1260, left=600)
 
     # pill, top left, small branding
     pill_font = font("DejaVuSans-Bold", 26)
