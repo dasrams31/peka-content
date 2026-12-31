@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Orchestrator for one reel-v2 edition: TTS -> render -> encode -> verify.
 
-Usage: python3 build_reel.py <spec.json> <out_dir> [--theme <name>] [--no-render] [--music-lane <cyberpunk|light>] [--no-music]
+Usage: python3 build_reel.py <spec.json> <out_dir> [--theme <name>] [--no-render] [--music-lane <anime-cartoon>] [--no-music]
 
 - Resolves the theme name from themes.json and embeds the theme object.
 - Synthesizes the voiceover (Piko venv python + tts.py).
 - Picks one background music track (pick_reel_track.sh, lane from
-  --music-lane or spec "music_lane", default cyberpunk) and mixes it
+  --music-lane or spec "music_lane", default anime-cartoon) and mixes it
   under the voiceover at low volume via encode.py. The picked track
   is recorded in <out_dir>/track.txt (full path + display title) for
   the caption music credit. --no-music builds without a bed track.
@@ -31,7 +31,7 @@ MEGUMI_PY = "/home/hatch/workspace/megumi/venv/bin/python"
 MUSIC_PICKER = "/home/hatch/workspace/peka-content/brand/music/pick_reel_track.sh"
 FPS = 24
 SCALE = 2.0
-MUSIC_LANES = ("cyberpunk", "light")
+MUSIC_LANES = ("anime-cartoon", "cyberpunk", "light")
 
 
 def track_title(path):
@@ -92,7 +92,7 @@ def main():
     with open(spec_path, encoding="utf-8") as fh:
         spec = json.load(fh)
     if music_lane is None:
-        music_lane = spec.get("music_lane", "cyberpunk")
+        music_lane = spec.get("music_lane", "anime-cartoon")
     assert music_lane in MUSIC_LANES, f"unknown music lane {music_lane}"
     spec["music_lane"] = music_lane
     if theme_name is None:
@@ -105,7 +105,34 @@ def main():
         themes = json.load(fh)
     assert theme_name in themes, f"unknown theme {theme_name}"
     spec["theme_name"] = theme_name
-    spec["theme"] = themes[theme_name]
+    spec["theme"] = dict(themes[theme_name])
+    # Anti-monoton variant (31 Dec 2026): position, expression,
+    # text/decor style and content signature, one per edition,
+    # pinned in spec["variant"] so re-renders never drift.
+    sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_variants import pick_variant, expression_asset
+    from peka_themes import THEMES as _TH
+    variant = pick_variant(spec.get("content_type", "reel"),
+                           spec.get("edition_key") or spec.get("title"),
+                           pinned=spec.get("variant"))
+    spec["variant"] = variant
+    rel, is_expr = expression_asset(theme_name, variant["expression"],
+                                    _TH[theme_name]["character"])
+    if is_expr:
+        dst = os.path.join(BASE, "assets", "expressions",
+                           os.path.basename(rel))
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        shutil.copyfile(os.path.join(
+            "/home/hatch/workspace/peka-content/brand", rel), dst)
+        spec["theme"]["character_asset"] = \
+            "assets/expressions/" + os.path.basename(rel)
+    if variant["position"] in ("left-panel", "peek-left",
+                               "bottom-corner-left"):
+        spec["theme"]["panel_side"] = "left"
+    elif variant["position"] in ("right-panel", "peek-right",
+                                 "bottom-corner-right",
+                                 "float-near-number", "diagonal-panel"):
+        spec["theme"]["panel_side"] = "right"
 
     # 1. Voiceover + word timings.
     run([PIKO_PY, os.path.join(BASE, "tts.py"), spec_path, out_dir], log)

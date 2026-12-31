@@ -1,0 +1,14 @@
+{
+  "last_by_type": {
+    "bandingin": "peek-right|wink|shelf|hero|top-left|left|bottom-center|center|big-number-first|dots",
+    "story": "bottom-corner-right|wink|arch|compact|top-left|left|bottom-center|right|split-lines|diagonal-stripes",
+    "bansos": "bottom-center|surprised|diagonal|compact|top-left|right-of-kicker|bottom-left|center|condensed-stack|diagonal-stripes",
+    "spill": "left-panel|wink|circle-ring|hero|above-number|right-of-kicker|bottom-right|staggered|outline-shadow|speedlines",
+    "prompt": "bottom-corner-right|thinking|none-float|standard|rotated-edge|left|bottom-right|staggered|sticker-pop|grid",
+    "hm": "bottom-corner-left|excited|circle-ring|hero|top-center|bottom-band|bottom-right|center|split-lines|halftone",
+    "katalog": "diagonal-panel|proud|arch|hero|top-center|right-of-kicker|bottom-right|left|condensed-stack|diagonal-stripes",
+    "komik": "bottom-center|confused|shelf|standard|rotated-edge|bottom-band|bottom-center|center|condensed-stack|grid"
+  },
+  "last_global": "diagonal-panel|proud|arch|hero|top-center|right-of-kicker|bottom-right|left|condensed-stack|diagonal-stripes",
+  "last_at": 1798729642.4053922
+}

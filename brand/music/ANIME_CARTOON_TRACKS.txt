@@ -1,0 +1,28 @@
+# Reel music lane: ANIME-CARTOON (locked 31 Dec 2026, user order:
+# music ala anime/kartun for ALL Peka content - reel, komik,
+# katalog, tutorial, spotlight, TikTok package, every pillar).
+# Instrumental cartoon/anime-style beds only. NO famous licensed
+# anime songs. All tracks CC-BY Kevin MacLeod (incompetech.com),
+# royalty-free with credit "Music: <Title> by Kevin MacLeod" in
+# every caption. Rotation via pick_reel_track.sh, one pick per
+# edition, never the same track twice in a row, volume 0.12 under
+# the voiceover. Legacy lane names cyberpunk/light map here.
+monkeys-spinning-monkeys-kevin-macleod.mp3
+fluffing-a-duck-kevin-macleod.mp3
+sneaky-snitch-kevin-macleod.mp3
+quirky-dog-kevin-macleod.mp3
+happy-bee-kevin-macleod.mp3
+carefree-kevin-macleod.mp3
+cheery-monday-kevin-macleod.mp3
+local-forecast-kevin-macleod.mp3
+pixelland-kevin-macleod.mp3
+electrodoodle-kevin-macleod.mp3
+funk-game-loop-kevin-macleod.mp3
+happy-boy-end-theme-kevin-macleod.mp3
+sneaky-adventure-kevin-macleod.mp3
+marty-gots-a-plan-kevin-macleod.mp3
+investigations-kevin-macleod.mp3
+bossa-antigua-kevin-macleod.mp3
+dreamy-flashback-kevin-macleod.mp3
+digital-lemonade-kevin-macleod.mp3
+shaving-mirror-kevin-macleod.mp3

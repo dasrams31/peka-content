@@ -1,0 +1,39 @@
+{
+  "spec": "/home/hatch/workspace/peka-content/variant-sample/spec-bandingin.json",
+  "theme": "anime-yellow",
+  "variant": {
+    "content_type": "bandingin",
+    "signature": "versus split screen",
+    "motif": "versus-split",
+    "role": "referee between two sides",
+    "position": "peek-right",
+    "expression": "wink",
+    "gaze": "side",
+    "panel_shape": "shelf",
+    "scale": "hero",
+    "kicker_pos": "top-left",
+    "number_pos": "left",
+    "card_style": "split",
+    "footer_pos": "bottom-center",
+    "flip": true,
+    "text_align": "center",
+    "hook_style": "big-number-first",
+    "type_scale": "standard",
+    "kicker_style": "burst",
+    "number_style": "shadow-pop",
+    "highlight": "box",
+    "outline_shadow": "soft-shadow",
+    "bubble_style": "burst",
+    "border_style": "thick-ink",
+    "bg_pattern": "dots",
+    "decor": "arrows",
+    "edition_key": "sample-bandingin-2027-01-01"
+  },
+  "title": "BANDINGIN MODEL: Gemini vs Claude",
+  "link": "S.PEKA.AI.ID/XXXXXX",
+  "slides": [
+    "threads-carousel-01.png",
+    "threads-carousel-02.png",
+    "threads-carousel-03.png"
+  ]
+}

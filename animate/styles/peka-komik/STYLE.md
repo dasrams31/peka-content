@@ -289,3 +289,23 @@ character outfit and pose come from the edition theme in
 `brand/peka_themes.py`; character assets are halo-cleaned, no yellow
 fringe around the hair. The yellow-ground description above is the
 anime-yellow theme instance of this rule.
+
+## Anti-monoton variant + anime/cartoon music, locked 31 December 2026
+
+Every Komik episode picks ONE variant combination via
+`brand/peka_variants.py` `pick_variant("komik", edition_key)` and
+pins it in the episode spec/brief: character position (right/left
+panel, bottom center/corner, float near number, peek from edge,
+diagonal), expression/pose (smile, surprised, thinking, excited,
+proud, focused, confused, wink; real expression assets for
+anime-yellow in `brand/expressions/`, safe fallback to the theme
+character for other themes), gaze, panel shape, scale, text
+alignment/hook style/type scale, kicker style, number style,
+highlight, outline/shadow, bubble style, border, background
+pattern, and decor. Signature stays comic dialog panels with
+starburst. Next episode must differ; never repeat the previous
+combination. Same rule applies to ALL Peka content without
+exception. Music is anime/cartoon-style instrumental only from
+`brand/music/ANIME_CARTOON_TRACKS.txt` via `pick_reel_track.sh`
+(CC-BY Kevin MacLeod, credit in caption, volume 0.12 under the
+voiceover); never a famous licensed anime song.

@@ -86,6 +86,28 @@ def parse_rgba(s):
 import sys as _sys
 _sys.path.insert(0, BRAND)
 from peka_themes import THEMES, pick_theme  # noqa: E402
+from peka_variants import (pick_variant, paste_character, draw_background,
+                           draw_motif, draw_kicker)  # noqa: E402
+
+# Anti-monoton variant (31 Dec 2026): one combination per edition,
+# pinned in spec["variant"]; content type from spec["content_type"]
+# (bandingin/coba-dulu/tanya-jawab/weekly-ai/carousel...).
+_VARIANT = None
+_CONTENT_TYPE = "carousel"
+
+
+def edition_variant(spec=None):
+    global _VARIANT, _CONTENT_TYPE
+    if spec is not None:
+        _CONTENT_TYPE = spec.get("content_type", "carousel")
+        _VARIANT = pick_variant(
+            _CONTENT_TYPE,
+            spec.get("edition_key") or spec.get("title"),
+            pinned=spec.get("variant"))
+        spec["variant"] = _VARIANT
+    if _VARIANT is None:
+        _VARIANT = pick_variant(_CONTENT_TYPE)
+    return _VARIANT
 
 
 def load_theme(name=None):
@@ -256,21 +278,34 @@ class Slide:
         self.idx = idx
         self.total = total
         self.img = Image.new("RGB", (SIZE, SIZE), theme["bg"])
+        self.variant = edition_variant()
+        raw = dict(THEMES[theme["name"]], name=theme["name"])
+        draw_background(self.img, self.variant, raw)
         self.d = ImageDraw.Draw(self.img)
-        self._grid()
-        # 2027 reference-card panel behind all text; every renderer
-        # narrows its text to self.text_w in the left column.
-        boundary = paste_character_panel(
-            self.img, hug=hug, width=panel_width, top=panel_top,
-            theme=theme)
-        if theme.get("side") == "left":
+        self._raw_theme = raw
+        # Variant character position/expression/panel shape; text
+        # column follows the returned anti-clash boundary.
+        kind, boundary = paste_character(self.img, raw, self.variant)
+        if kind == "left":
             self.x0 = boundary
+            self.text_right = SIZE - MARGIN
+        elif kind == "top":
+            self.x0 = MARGIN
             self.text_right = SIZE - MARGIN
         else:
             self.x0 = MARGIN
             self.text_right = boundary
         self.text_w = self.text_right - self.x0
         self.d = ImageDraw.Draw(self.img)
+        # Signature motif of this content type on cover/closing,
+        # inside the text column clear of hook and footer.
+        if idx == 1 or idx == total:
+            mw = min(760, self.text_w - 200)
+            mx = self.text_right - mw - 40
+            draw_motif(self.d, self.variant, self._raw_theme,
+                       (mx, 2320, mx + mw, 2320 + int(mw * 0.62)),
+                       scale=1.5)
+            self.d = ImageDraw.Draw(self.img)
 
     def _grid(self):
         """Halftone dot texture + orange sparkles in the free edge
@@ -303,6 +338,10 @@ class Slide:
         f = F_B(size)
         tw = text_w(size)
         h = size + 2 * pad_y
+        if getattr(self, "variant", {}).get("kicker_style") not in (None, "pill"):
+            raw = dict(THEMES[self.t["name"]], name=self.t["name"])
+            w2, h2 = draw_kicker(self.d, self.variant, raw, (x, y), text, f)
+            return x + w2
         self.d.rounded_rectangle([x, y, x + tw + 2 * pad_x, y + h],
                                  radius=h // 2, fill=bg,
                                  outline=self.t["border"], width=6)
@@ -314,7 +353,10 @@ class Slide:
         return x + tw + 2 * pad_x
 
     def header(self, kicker):
-        self.chip(self.x0, 280, kicker, max_w=self.text_w)
+        kx = self.x0
+        if getattr(self, "variant", {}).get("kicker_pos") == "top-center":
+            kx = self.x0 + max(0, (self.text_w - 900) // 2)
+        self.chip(kx, 280, kicker, max_w=self.text_w)
         # small real logo tile in the top-right corner, page left of it
         logo_size = 140
         logo_x = SIZE - MARGIN - logo_size
@@ -567,6 +609,7 @@ def build(spec_path, out_dir, theme_name=None, link=None):
     with open(spec_path) as fh:
         spec = json.load(fh)
     theme = load_theme(theme_name or spec.get("theme_name") or spec.get("theme"))
+    variant = edition_variant(spec)
     scenes = spec["scenes"]
     total = len(scenes)
     os.makedirs(out_dir, exist_ok=True)
@@ -595,6 +638,7 @@ def build(spec_path, out_dir, theme_name=None, link=None):
         print(f"slide {i}/{total}: {path}")
     manifest = {"spec": os.path.abspath(spec_path),
                 "theme": theme["name"],
+                "variant": variant,
                 "title": spec.get("title", ""),
                 "link": link,
                 "slides": [os.path.basename(p) for p in files]}

@@ -1,6 +1,10 @@
 #!/usr/bin/env bash
 # pick_reel_track.sh - Print the full path of the next reel track.
-# Usage: pick_reel_track.sh [cyberpunk|light]   (default: cyberpunk)
+# Usage: pick_reel_track.sh [anime-cartoon]   (default: anime-cartoon)
+# Locked 31 Dec 2026: ALL Peka content uses anime/cartoon-style
+# instrumental music. Legacy lane names cyberpunk/light are accepted
+# for old cron instructions but map to the same anime-cartoon pool
+# and counter, so no edition repeats the previous track.
 # Each call advances a persistent counter (flock-guarded), so
 # consecutive reel renders always get a DIFFERENT track until the
 # lane cycles. Each lane has its own counter, so the two lanes never
@@ -10,18 +14,14 @@
 # spaces, title case, e.g. "Crypto by Kevin MacLeod".
 set -euo pipefail
 DIR="$(cd "$(dirname "$0")" && pwd)"
-LANE="${1:-cyberpunk}"
+LANE="${1:-anime-cartoon}"
 case "$LANE" in
-  cyberpunk)
-    LIST="$DIR/CYBERPUNK_TRACKS.txt"
-    STATE="$DIR/reel_track_state.txt"
-    ;;
-  light)
-    LIST="$DIR/LIGHT_TRACKS.txt"
-    STATE="$DIR/reel_track_state_light.txt"
+  anime-cartoon|cyberpunk|light)
+    LIST="$DIR/ANIME_CARTOON_TRACKS.txt"
+    STATE="$DIR/reel_track_state_anime_cartoon.txt"
     ;;
   *)
-    echo "unknown music lane: $LANE (use cyberpunk or light)" >&2
+    echo "unknown music lane: $LANE (use anime-cartoon)" >&2
     exit 1
     ;;
 esac

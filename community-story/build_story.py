@@ -14,12 +14,12 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
 def _theme_character_name():
-    """5-theme rotation character (31 Dec 2026): same theme as the
+    """5-theme + anti-monoton variant expression character (31 Dec 2026): same theme as the
     edition reel/carousel, halo-cleaned asset."""
     import sys as _sys
     _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
-    from peka_themes import character_name
-    return character_name()
+    from peka_variants import variant_character_name
+    return variant_character_name("community-story")
 
 
 

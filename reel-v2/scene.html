@@ -136,6 +136,36 @@
   .panel-left.panel-scene .scene { padding-right: 84px; padding-left: 575px; }
   .panel-left.panel-scene #karaoke { left: 610px; right: 84px; }
   .panel-left.panel-scene .foot { left: 600px; right: 84px; text-align: right; }
+  /* Anti-monoton variant positions/text (31 Dec 2026) */
+  .pos-bottom-center #anime-panel { right: auto; left: 50%;
+    margin-left: -260px; transform-origin: 50% 100%; }
+  .pos-bottom-center.panel-scene .scene { padding-right: 84px;
+    padding-left: 84px; }
+  .pos-bottom-center.panel-scene #karaoke { left: 84px; right: 84px; }
+  .pos-bottom-corner-right #anime-panel, .pos-bottom-corner-left #anime-panel {
+    width: 380px; }
+  .pos-bottom-corner-right #anime-panel img,
+  .pos-bottom-corner-left #anime-panel img { max-width: 400px;
+    max-height: 1050px; }
+  .pos-peek-right #anime-panel { right: -190px; }
+  .pos-peek-left #anime-panel { left: -190px; }
+  .pos-float-near-number #anime-panel { top: 260px; height: 1300px; }
+  .pos-float-near-number #anime-panel img { bottom: 120px;
+    max-height: 1150px; }
+  .pos-diagonal-panel .panel-cream { transform: rotate(-16deg); }
+  .pos-diagonal-panel .panel-cream.b { transform: rotate(12deg); }
+  .align-center .scene { text-align: center; }
+  .align-right .scene { text-align: right; }
+  .align-staggered h1 { transform: rotate(-1.2deg); }
+  .kicker-ribbon .chip, .kicker-tag .chip { border-radius: 6px; }
+  .kicker-stamp .chip { background: transparent !important;
+    border: 3px solid var(--accent); color: var(--accent) !important;
+    transform: rotate(-3deg); }
+  .kicker-underline .chip { background: transparent !important;
+    border-bottom: 6px solid var(--accent); border-radius: 0; }
+  .hook-outline-shadow h1 { text-shadow: 6px 6px 0 var(--accent); }
+  .hook-highlight-band h1 { background: var(--accent);
+    display: inline-block; padding: 6px 18px; }
   .panel-scene .shortlink { font-size: 28px; padding: 20px 24px;
     max-width: 421px; overflow-wrap: anywhere; }
   #mascot { position: absolute; z-index: 4; aspect-ratio: 804 / 1365; transform-origin: 50% 100%; }
@@ -246,6 +276,15 @@
       document.getElementById('panel-char').src = spec.theme.character_asset;
     document.getElementById('stage').classList.toggle('panel-left',
       !!(spec.theme && spec.theme.panel_side === 'left'));
+    // Anti-monoton variant classes (31 Dec 2026)
+    const v = spec.variant || {};
+    const stageEl = document.getElementById('stage');
+    ['pos-' + (v.position || 'right-panel'),
+     'align-' + (v.text_align || 'left'),
+     'kicker-' + (v.kicker_style || 'pill'),
+     'hook-' + (v.hook_style || 'condensed-stack'),
+     'pattern-' + (v.bg_pattern || 'halftone')].forEach(c =>
+       stageEl.classList.add(c));
     PANEL_ON = null;
     const th = spec.theme, root = document.getElementById('stage');
     for (const k of Object.keys(th)) root.style.setProperty('--' + k, th[k]);

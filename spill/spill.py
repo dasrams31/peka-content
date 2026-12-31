@@ -25,12 +25,12 @@ import os
 from PIL import Image, ImageDraw, ImageFont
 
 def _theme_character_name():
-    """5-theme rotation character (31 Dec 2026): same theme as the
+    """5-theme + anti-monoton variant expression character (31 Dec 2026): same theme as the
     edition reel/carousel, halo-cleaned asset."""
     import sys as _sys
     _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
-    from peka_themes import character_name
-    return character_name()
+    from peka_variants import variant_character_name
+    return variant_character_name("spill")
 
 
 
@@ -127,6 +127,7 @@ def keyed_character():
     return _char_cache
 
 
+
 def character_panel(img, mode="full"):
     """Tall adult full-body character panel in the right third
     (reference card
@@ -162,7 +163,10 @@ def character_panel(img, mode="full"):
     char = char.resize((width, height), Image.LANCZOS)
     img.paste(char, (W - X(15) - width, H + X(6) - height), char)
     return ImageDraw.Draw(img)
-
+    # Anti-monoton signature motif (31 Dec 2026)
+    import sys as _s2; _s2.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_variants import apply_signature as _sig
+    _sig(img, "spill")
 
 def logo_tile(img, x, y, size_px):
     """Real Peka logo tile pasted deterministically, rounded corners."""

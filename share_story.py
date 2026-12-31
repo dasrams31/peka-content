@@ -34,12 +34,12 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 def _theme_character_name():
-    """5-theme rotation character (31 Dec 2026): same theme as the
+    """5-theme + anti-monoton variant expression character (31 Dec 2026): same theme as the
     edition reel/carousel, halo-cleaned asset."""
     import sys as _sys
     _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
-    from peka_themes import character_name
-    return character_name()
+    from peka_variants import variant_character_name
+    return variant_character_name("story")
 
 
 
@@ -125,6 +125,16 @@ def _wrap_px(d, text, fnt, max_w):
 
 def render_story(cover_path: Path, title: str, out_path: Path) -> Path:
     img = Image.new("RGB", (W, H), BASE)
+    # Anti-monoton variant (31 Dec 2026): background pattern, decor,
+    # border, character position/expression, signature motif.
+    import sys as _s3
+    _s3.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_variants import (process_variant, draw_background,
+                               paste_character, draw_motif)
+    from peka_themes import theme as _th
+    _variant = process_variant("story")
+    _raw = _th()
+    draw_background(img, _variant, _raw)
     d = ImageDraw.Draw(img)
     # halftone dots and sparkles on the text side
     for gx in range(30, W, 64):
@@ -138,33 +148,37 @@ def render_story(cover_path: Path, title: str, out_path: Path) -> Path:
                    (sx - r // 4, sy - r // 4)], fill=ORANGE)
     d.ellipse([-300, 1680, 260, 2200], fill=CREAM)
 
-    # tall adult full-body character panel, right side, clear of the cover card
-    d = character_panel(img, 1320, left=592)
+    # Variant character position/expression, clear of the cover card
+    _kind, _boundary = paste_character(img, _raw, _variant, width_factor=1.7)
+    draw_motif(ImageDraw.Draw(img, "RGBA"), _variant, _raw,
+               (70, 1560, 430, 1780), scale=0.55)
+    d = ImageDraw.Draw(img)
+    _tx = 400 if _kind == "left" else 70
 
     # pill, top left, small branding
     pill_font = font("DejaVuSans-Bold", 26)
     pill_text = "POSTINGAN BARU"
     tw = d.textbbox((0, 0), pill_text, font=pill_font)[2]
-    d.rounded_rectangle([70, 140, 70 + tw + 56, 200], radius=30, fill=BLACK)
-    d.text((98, 154), pill_text, font=pill_font, fill=YELLOW)
+    d.rounded_rectangle([_tx, 140, _tx + tw + 56, 200], radius=30, fill=BLACK)
+    d.text((_tx + 28, 154), pill_text, font=pill_font, fill=YELLOW)
 
     # title, left column, clear of the character head
     for title_sz in (54, 48, 42):
         title_font = font("DejaVuSans-Bold", title_sz)
-        lines = _wrap_px(d, title.strip(), title_font, 620)
+        lines = _wrap_px(d, title.strip(), title_font, 560)
         if len(lines) <= 3:
             break
     y = 250
     for line in lines[:3]:
-        d.text((70, y), line, font=title_font, fill=BLACK)
+        d.text((_tx, y), line, font=title_font, fill=BLACK)
         y += int(title_sz * 1.25)
-    d.rounded_rectangle([70, y + 14, 300, y + 30], radius=8, fill=ORANGE)
+    d.rounded_rectangle([_tx, y + 14, _tx + 230, y + 30], radius=8, fill=ORANGE)
 
     # edition cover card, left column, over the panel edge
     cover = Image.open(cover_path).convert("RGB")
     cover.thumbnail((520, 520), Image.LANCZOS)  # clear of the character hair
     cover_r = rounded(cover, 36)
-    cx, cy = 70, 700
+    cx, cy = _tx, 700
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     sd = ImageDraw.Draw(shadow)
     sd.rounded_rectangle(
@@ -182,13 +196,13 @@ def render_story(cover_path: Path, title: str, out_path: Path) -> Path:
     logo_mask = Image.new("L", (56, 56), 0)
     ImageDraw.Draw(logo_mask).rounded_rectangle(
         [0, 0, 55, 55], radius=18, fill=255)
-    img.paste(logo, (70, 1340), logo_mask)
+    img.paste(logo, (_tx, 1340), logo_mask)
     d = ImageDraw.Draw(img)
-    d.text((142, 1352), "@peka.ai.id", font=font("DejaVuSans-Bold", 29),
+    d.text((_tx + 72, 1352), "@peka.ai.id", font=font("DejaVuSans-Bold", 29),
            fill=BLACK)
     sub_font = font("DejaVuSans", 25)
-    d.text((70, 1436), "Gabung komunitas:", font=sub_font, fill=GREY)
-    d.text((70, 1474), "s.peka.ai.id/gabung", font=sub_font, fill=GREY)
+    d.text((_tx, 1436), "Gabung komunitas:", font=sub_font, fill=GREY)
+    d.text((_tx, 1474), "s.peka.ai.id/gabung", font=sub_font, fill=GREY)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.save(out_path, "PNG")

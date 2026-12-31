@@ -23,12 +23,12 @@ from collections import OrderedDict
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 def _theme_character_name():
-    """5-theme rotation character (31 Dec 2026): same theme as the
+    """5-theme + anti-monoton variant expression character (31 Dec 2026): same theme as the
     edition reel/carousel, halo-cleaned asset."""
     import sys as _sys
     _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
-    from peka_themes import character_name
-    return character_name()
+    from peka_variants import variant_character_name
+    return variant_character_name("katalog")
 
 
 
@@ -193,6 +193,10 @@ def character_panel(img, path, height, overflow=200, flip=False):
     d.ellipse([x + fw * 0.28, top + height * 0.38,
                W + fw * 0.50, top + height * 1.24], fill=(255, 246, 220))
     img.paste(fig, (x, top), fig)
+    # Anti-monoton signature motif (31 Dec 2026): store shelf
+    import sys as _s2; _s2.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_variants import apply_signature as _sig
+    _sig(img, "katalog")
     return ImageDraw.Draw(img, "RGBA")
 
 
