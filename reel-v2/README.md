@@ -373,3 +373,5 @@ video build or render. `scene.html` now applies their core rules:
 
 Locked Peka rules above still win on conflict (no link in captions,
 2160x3840 yuv420p, community footer, music lanes and credit).
+
+Music lock 31 Dec 2026: anime/cartoon instrumental only via `brand/music/pick_reel_track.sh` (pool `brand/music/ANIME_CARTOON_TRACKS.txt`, CC-BY Kevin MacLeod, credit in caption, volume 0.12 under voiceover, one pick per edition, never repeat previous track). Anti-monoton variant via `brand/peka_variants.py` `pick_variant` pinned in spec; see ANIME-DESIGN-SYSTEM.md.

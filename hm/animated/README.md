@@ -56,3 +56,5 @@ Music credit: `Music: <Judul> by Kevin MacLeod` (title = file name without
 The slideshow script `~/workspace/peka-content/tools/make_reel.sh` is only
 a fallback. Animated is the default for HM reels; a slideshow render must
 be disclosed in the report.
+
+Music lock 31 Dec 2026: anime/cartoon instrumental only via `brand/music/pick_reel_track.sh` (pool `brand/music/ANIME_CARTOON_TRACKS.txt`, CC-BY Kevin MacLeod, credit in caption, volume 0.12 under voiceover, one pick per edition, never repeat previous track). Anti-monoton variant via `brand/peka_variants.py` `pick_variant` pinned in spec; see ANIME-DESIGN-SYSTEM.md.

@@ -326,3 +326,177 @@ Carousel slides are 4096x4096. Reels are 2160x3840, H.264 yuv420p
 (reel-v2 renders at scale 2.0). Verify dimensions and pix_fmt with
 ffprobe or image size before posting; a smaller render is a failed
 edition, rebuild it at 4K instead of posting it.
+
+## Anti-monoton variation, locked 31 December 2026 (all content, no exception)
+
+User orders 31 Dec 2026 21:54 WIB and reinforcements: character
+position and expression change across editions, design position and
+template signature differ per content type, text and every other
+design element vary too, music is anime/cartoon style, everything
+neat, precise, and clash-free. Applies to ALL Peka content without
+exception: every pillar, carousel, reel, story, katalog, komik,
+blog cover, spotlight, TikTok package, and every active or inactive
+builder that can still be used.
+
+Registry: `brand/peka_variants.py`.
+
+- `pick_variant(content_type, edition_key, pinned)` returns one
+  combination per edition: character position (right-panel,
+  left-panel, bottom-center, bottom-corner-right/left,
+  float-near-number, peek-right/left, diagonal-panel), expression
+  (smile, surprised, thinking, excited, proud, focused, confused,
+  wink), gaze (hook/viewer/number/side), panel shape (arch, blob,
+  diagonal, burst, ticket, circle-ring, shelf, none-float), scale
+  (compact/standard/hero), kicker position and style (pill, ribbon,
+  stamp, tag, underline, burst), number position and style
+  (accent-solid, outline, highlight-marker, circle-badge,
+  shadow-pop), card style, footer position, flip, text alignment
+  (left/center/right/staggered), hook style (condensed-stack,
+  big-number-first, highlight-band, outline-shadow, sticker-pop,
+  split-lines), type scale, highlight (stabilo/underline-brush/box),
+  outline/shadow, bubble style, border style, background pattern
+  (halftone, speedlines, sparkles, grid, diagonal-stripes, dots,
+  plain), and decor. One edition keeps one combination across
+  every destination; the spec pins it as `variant` so re-renders
+  never drift. `edition_key` picks are deterministic; unkeyed picks
+  rotate via `brand/variant-rotation.json` and never repeat the
+  previous combination for that type or globally back to back.
+- Signature template per content type (`CONTENT_TEMPLATES`, 28
+  types): SPILL terminal repo card, Bansos ticket with stamp,
+  Prompt notebook paper, HM breaking news bar, Bandingin versus
+  split, Coba Dulu lab checklist, Gratisan AI zero price tag,
+  Gratisan Mahasiswa campus notebook, Komik dialog panels,
+  Katalog store shelf, Tutorial/Tutorial Mirror/Agent Tutorial
+  step stairs, Tanya Jawab chat bubbles, Blueprint technical grid,
+  AI Pekan Ini magazine calendar, model-watch radar launch,
+  story poster sticker, blog-cover magazine poster, spotlight
+  store beam, TikTok same edition poster, plus carousel, reel,
+  giveaway, jualan-prompt, info-card, community-story, special.
+  `draw_motif()` renders the signature deterministically;
+  `draw_background()`, `draw_kicker()`, `draw_highlight()`, and
+  `paste_character()` are the shared PIL helpers.
+- Expressions: real assets for anime-yellow in `brand/expressions/`
+  (surprised, thinking, excited, wink; proud/focused/confused map
+  to the nearest real pose), halo-cleaned by
+  `brand/expressions/make_expressions.py`, verified on dark in
+  `expressions-on-dark.jpg` and hair zoom in `hair-zoom-dark.jpg`.
+  Other themes fall back honestly to their own theme character
+  (sakura points up, astronaut floats thumbs-up) via
+  `expression_asset()`; never claim an expression asset that does
+  not exist.
+- Builders connected: threads-carousel (full variant: position,
+  expression, background, motif, kicker, text column follows the
+  anti-clash boundary), reel-v2 (variant in spec, expression asset
+  copied to assets, scene CSS position/align/kicker/hook classes),
+  share_story (background, variant character, motif), katalog
+  slides (shelf signature + variant expression), bansos, spill,
+  prompt, blueprint, tutorial-mirror, agent-tutorial (signature
+  motif + variant expression), hm, gratisan (via bansos), giveaway,
+  jualan-prompt, info-card, community-story, spotlight, komik
+  sample panel (variant expression), blog cover
+  (`brand/make_blog_cover.py`, full variant). Fixed-geometry
+  builders keep their locked text column and vary expression,
+  motif, and decor; flexible builders vary position too.
+- QA lock: every sample/variant is visually checked before it is
+  claimed done: grid alignment, safe margins, text never clipped
+  or covered, character never covers hook, number, shortlink,
+  footer, logo, or page number, decor never collides, spacing
+  consistent, contrast readable in 2 seconds. Zoom-check risky
+  areas (hair halo on dark, kicker centering, footer/logo row).
+  A covered word or colliding element is a failed design; fix and
+  re-render, never post it. QA samples: `variant-sample/`
+  (qa-sheet.jpg six content types, bandingin carousel, bansos
+  builder slide, story, blog covers).
+
+## Anime/cartoon music, locked 31 December 2026 (all content)
+
+All Peka music is anime/cartoon-style instrumental, every content
+type: reel, komik, katalog, tutorial, spotlight, TikTok package,
+every pillar. Pool: `brand/music/ANIME_CARTOON_TRACKS.txt`
+(19 tracks: Monkeys Spinning Monkeys, Fluffing a Duck, Sneaky
+Snitch, Quirky Dog, Happy Bee, Carefree, Cheery Monday, Local
+Forecast, Pixelland, Electrodoodle, Funk Game Loop, Happy Boy End
+Theme, Sneaky Adventure, Marty Gots a Plan, Investigations, Bossa
+Antigua, Dreamy Flashback, Digital Lemonade, Shaving Mirror).
+All CC-BY Kevin MacLeod (incompetech.com), royalty-free with clear
+credit `Music: <Title> by Kevin MacLeod` in every caption. Never a
+famous licensed anime song without rights. Picker:
+`brand/music/pick_reel_track.sh` (default anime-cartoon; legacy
+lane names cyberpunk/light map to the same pool and counter),
+one pick per edition, rotation never repeats the previous track,
+volume 0.12 under the voiceover with fade in/out. Reel-v2 default
+music lane is anime-cartoon.
+
+## Zigzag theme rotation, locked 31 December 2026
+
+User: IG grid must not be all yellow; themes zigzag. Order
+(`brand/peka_themes.py` ORDER): yellow, cyberpunk, kampus, sakura,
+astronaut, sakura, kampus, cyberpunk, then repeat. Yellow is 1 of
+8 editions, never back to back including across the wrap, never
+dominating the grid. Audit of the all-yellow grid: old 45-minute
+reuse window shared one theme across different pillars, legacy
+aliases (dark-grid/peka-yellow/anime) pinned yellow, unlocked state
+writes raced between workers. Fixes: `pick_theme(pinned,
+edition_key)` with file lock and edition_key -> theme record (same
+edition reuses across builders/destinations, next edition any
+pillar/worker advances), legacy aliases rotate instead of pinning
+yellow, no-key legacy window cut to 10 minutes, repeat guard even
+after state edits. Specs pin theme_name only for rerender of that
+same edition; new editions pass edition_key (or PEKA_EDITION_KEY)
+and never pin a default yellow. Simulated 10 editions across
+pillars: yellow, cyberpunk, kampus, sakura, astronaut, sakura,
+kampus, cyberpunk, yellow, cyberpunk; no back-to-back repeat.
+Grid sample: `variant-sample/grid-zigzag.jpg`.
+
+## Theme signature matrix, locked 31 December 2026
+
+User: positions across content looked the same; each theme must
+have its own signature layout, instantly different at thumbnail
+size, no similarity, theme x content-type never the same template
+recolored. `THEME_SIGNATURES` in `brand/peka_themes.py`, applied by
+`apply_theme_signature(variant, theme, content_type)` in
+`brand/peka_variants.py` (blog cover and threads-carousel wired;
+other builders follow via variant + motif):
+- anime-yellow: right panel, arch shape, halftone, sparkles, left
+  text, pill kicker, condensed hook, thick border; alt
+  bottom-corner-right.
+- anime-cyberpunk: diagonal panel, diagonal shape, grid,
+  speedlines, right text, tag kicker, outline-shadow hook, corner
+  marks; alt peek-right.
+- anime-kampus: bottom-corner-right, ticket shape, dots, arrows,
+  center text, ribbon kicker, highlight-band hook, dashed border;
+  alt bottom-center.
+- anime-sakura: left panel, blob shape, sparkles, rings, right
+  text, underline kicker, split-lines hook, double border; alt
+  peek-left.
+- anime-astronaut: float near number, circle ring, plain/stars,
+  center text, burst kicker, big-number-first hook, no border; alt
+  bottom-corner-left.
+Content type keeps its own signature motif and shifts half the
+types to the theme alt position, so consecutive editions never
+share a position. Grid sample 9 thumbnails (zigzag themes x 9
+content types): `variant-sample/grid-zigzag.jpg`, visually checked:
+no two consecutive thumbnails share position, panel, pattern, or
+text alignment; yellow appears at positions 1 and 9 only.
+
+## Living character, locked 31 December 2026
+
+User pointing at SPILL #71: expression and position of every
+character must differ like she is alive, all content. Never one
+frozen asset in the same spot on every slide/scene.
+`living_variant(base, idx, total, role)` / `living_sequence()` in
+`brand/peka_variants.py`: expression follows scene/slide role
+(hook surprised/excited, problem thinking/confused, steps
+focused/thinking, result proud/smile, closing wink/excited), gaze
+follows the text (viewer/side/hook/number), position advances two
+steps through the position cycle per slide/scene so consecutive
+slides/scenes never share position or expression, theme signature
+pattern/decor/alignment stay. Carousel: every Slide uses its
+living variant, footer on a solid chip drawn last so no position
+can cover gabung/page number. Reel: panel present every scene,
+per-scene expression asset swap by role, side alternates with
+position, spring entrance, breathing bob, gentle sway rotate, and
+a brief wink-asset blink every ~3.4s where the wink asset exists
+(anime-yellow; other themes keep their pose character with motion).
+Sample: `variant-sample/living-carousel.jpg` (surprised right,
+thinking bottom-left, wink left, footer readable on all slides).

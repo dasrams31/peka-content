@@ -57,3 +57,5 @@ per new reel. Verify with ffprobe: h264, 2160x3840, yuv420p, 15.000 s.
 Check frames at t=2/4.5/8.5/12/14 s before posting (t=4.5: repo-page
 scene with shortlink in the titlebar; t=8.5: repo scene with shortlink
 in the titlebar). No slideshow fallback.
+
+Music lock 31 Dec 2026: anime/cartoon instrumental only via `brand/music/pick_reel_track.sh` (pool `brand/music/ANIME_CARTOON_TRACKS.txt`, CC-BY Kevin MacLeod, credit in caption, volume 0.12 under voiceover, one pick per edition, never repeat previous track). Anti-monoton variant via `brand/peka_variants.py` `pick_variant` pinned in spec; see ANIME-DESIGN-SYSTEM.md.

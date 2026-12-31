@@ -19,7 +19,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from PIL import Image, ImageDraw, ImageFont  # noqa: E402
 from peka_themes import THEMES, pick_theme  # noqa: E402
-from peka_variants import (pick_variant, paste_character,  # noqa: E402
+from peka_variants import (apply_theme_signature, pick_variant, paste_character,  # noqa: E402
                            draw_background, draw_motif, draw_kicker,
                            draw_highlight)
 
@@ -54,8 +54,9 @@ def build(title, number, kicker, content_type, edition_key, out,
           theme_name=None, pinned_variant=None):
     name = pick_theme(theme_name)
     theme = dict(THEMES[name], name=name)
-    variant = pick_variant(content_type, edition_key,
-                           pinned=pinned_variant)
+    variant = apply_theme_signature(
+        pick_variant(content_type, edition_key, pinned=pinned_variant),
+        name, content_type)
     img = Image.new("RGB", (W, H), hexcol(theme["bg"]))
     draw_background(img, variant, theme)
     kind, boundary = paste_character(img, theme, variant)
@@ -68,7 +69,7 @@ def build(title, number, kicker, content_type, edition_key, out,
         x0, x1 = 90, boundary
     text_w = x1 - x0
     if kind == "top":  # bottom-center character: keep hook clear
-        text_w = min(text_w, int(W * 0.56))
+        text_w = min(text_w, int(W * 0.44))
         x1 = x0 + text_w
     # signature motif, decor zone under the text block
     draw_motif(d, variant, theme,

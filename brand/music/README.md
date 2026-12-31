@@ -5,7 +5,18 @@ Credit the track title in every reel caption:
 `Music: <Title> by Kevin MacLeod` (title = filename without
 `-kevin-macleod.mp3`, dashes to spaces, title case).
 
-## Lanes (since 2026-11-22)
+## Anime/cartoon lane (locked 31 Dec 2026, ALL content)
+
+User order: music ala anime/kartun for every Peka content type.
+`ANIME_CARTOON_TRACKS.txt` (19 CC-BY Kevin MacLeod instrumental
+cartoon tracks) is the only pool the picker serves now;
+`pick_reel_track.sh` defaults to it and legacy lane names
+cyberpunk/light map to the same pool/counter so old cron
+instructions still rotate without repeating the previous track.
+Credit `Music: <Title> by Kevin MacLeod` in every caption, volume
+0.12 under the voiceover. Never a famous licensed anime song.
+
+## Legacy lanes (since 2026-11-22, superseded above)
 
 Music must differ per content, not one lane for everything.
 

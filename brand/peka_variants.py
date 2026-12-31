@@ -565,7 +565,8 @@ def paste_character(img, theme, variant, box=None, width_factor=1.0):
         return ("left", int(x + width + W * 0.03))
     if pos == "bottom-center":
         width = W * 0.26 * factor
-        x = (W - width) / 2
+        # landscape: center-bottom sits right of the hook column
+        x = (W * 0.68 - width / 2) if W > H else (W - width) / 2
         panel_shape(x - W * 0.05, H * 0.52, x + width + W * 0.05, H)
         height = place(width, x)
         return ("top", int(H - height - H * 0.02))
@@ -588,10 +589,10 @@ def paste_character(img, theme, variant, box=None, width_factor=1.0):
         width = W * 0.30 * factor
         # peek: only part of her enters the frame from the edge,
         # head and torso visible, hook column stays clear
-        x = W - width * 0.62 if pos == "peek-right" else -width * 0.38
+        x = W - width * 0.82 if pos == "peek-right" else -width * 0.18
         place(width, x)
-        return ("right", int(W - width * 0.62)) if pos == "peek-right" \
-            else ("left", int(width * 0.62))
+        return ("right", int(W - width * 0.82)) if pos == "peek-right" \
+            else ("left", int(width * 0.82))
     width = W * 0.31 * factor
     x = W - width
     place(width, x)
@@ -720,6 +721,7 @@ def draw_kicker(draw, variant, theme, xy, text, font):
         chip_text = ink
     elif style == "burst":
         import math
+        w, h = int(w * 1.06), int(h * 1.55)
         cx, cy = x + w // 2, y + h // 2
         pts = []
         for i in range(20):
@@ -769,7 +771,7 @@ def variant_character_name(content_type, edition_key=None,
             key, edition_key or os.environ.get("PEKA_EDITION_KEY"),
             pinned=pinned_variant)
     variant = _PROCESS_VARIANT[key]
-    theme_name = pick_theme(pinned_theme)
+    theme_name = pick_theme(pinned_theme, edition_key=edition_key)
     rel, _ = expression_asset(theme_name, variant["expression"],
                              THEMES[theme_name]["character"])
     return rel
@@ -796,7 +798,80 @@ def apply_signature(img, content_type, theme_name=None, box=None):
     theme = dict(THEMES[name], name=name)
     W, H = img.size
     if box is None:
-        box = (int(W * 0.70), int(H * 0.03), int(W * 0.97), int(H * 0.16))
+        box = (int(W * 0.72), int(H * 0.025), int(W * 0.96), int(H * 0.115))
     draw_motif(ImageDraw.Draw(img, "RGBA"), variant, theme, box,
                scale=max(0.6, W / 2600))
     return variant
+
+
+def apply_theme_signature(variant, theme_name, content_type=None):
+    """Theme x content signature matrix (31 Dec 2026): theme fixes
+    position/panel/pattern/decor/align/kicker/hook/border so themes
+    differ at thumbnail size; content type keeps its own motif and
+    shifts half the types to the theme alt position so consecutive
+    editions never share a position."""
+    from peka_themes import THEME_SIGNATURES
+    sig = THEME_SIGNATURES.get(theme_name)
+    if not sig:
+        return variant
+    v = dict(variant)
+    for k in ("position", "panel_shape", "bg_pattern", "decor",
+              "text_align", "kicker_style", "hook_style",
+              "border_style"):
+        v[k] = sig[k]
+    if content_type and sum(content_type.encode()) % 2:
+        v["position"] = sig["alt_position"]
+    v["theme_signature"] = theme_name
+    return v
+
+# Living character (locked 31 Dec 2026, user pointing at SPILL #71:
+# expression and position must differ like she is alive, all content).
+# Expression follows scene/slide role, position moves between
+# slides/scenes inside one edition, never one frozen asset in the
+# same spot on every slide/scene.
+ROLE_EXPRESSIONS = {
+    "hook": ["surprised", "excited"],
+    "problem": ["thinking", "confused"],
+    "steps": ["focused", "thinking"],
+    "result": ["proud", "smile"],
+    "closing": ["wink", "excited"],
+    "body": ["smile", "focused", "thinking", "excited"],
+}
+ROLE_GAZES = {"hook": "viewer", "problem": "side", "steps": "hook",
+              "result": "number", "closing": "viewer", "body": "hook"}
+POSITION_CYCLE = ["right-panel", "bottom-corner-right", "peek-right",
+                  "float-near-number", "bottom-center",
+                  "bottom-corner-left", "peek-left", "left-panel",
+                  "diagonal-panel"]
+
+
+def living_variant(base, idx, total, role=None):
+    """Per-slide/scene variant: expression by role (hook surprised,
+    problem thinking, steps focused, result proud, closing wink),
+    position advances through the cycle offset from the edition
+    base so consecutive slides/scenes never share position or
+    expression. Theme signature pattern/decor/align stay."""
+    if role is None:
+        role = ("hook" if idx == 1 else
+                "closing" if idx == total else
+                "problem" if idx == 2 else
+                "result" if idx == total - 1 and total > 3 else
+                "steps")
+    v = dict(base)
+    exprs = ROLE_EXPRESSIONS.get(role, ROLE_EXPRESSIONS["body"])
+    v["expression"] = exprs[(idx - 1) % len(exprs)]
+    v["gaze"] = ROLE_GAZES.get(role, "hook")
+    start = POSITION_CYCLE.index(base["position"]) \
+        if base.get("position") in POSITION_CYCLE else 0
+    # step 2 through the cycle: adjacent slides land far apart
+    v["position"] = POSITION_CYCLE[(start + (idx - 1) * 2)
+                                   % len(POSITION_CYCLE)]
+    v["role"] = role
+    v["slide"] = idx
+    return v
+
+
+def living_sequence(base, total, roles=None):
+    return [living_variant(base, i + 1, total,
+                           roles[i] if roles and i < len(roles) else None)
+            for i in range(total)]

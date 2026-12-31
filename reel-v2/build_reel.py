@@ -110,12 +110,33 @@ def main():
     # text/decor style and content signature, one per edition,
     # pinned in spec["variant"] so re-renders never drift.
     sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
-    from peka_variants import pick_variant, expression_asset
+    from peka_variants import pick_variant, expression_asset, living_sequence
     from peka_themes import THEMES as _TH
     variant = pick_variant(spec.get("content_type", "reel"),
                            spec.get("edition_key") or spec.get("title"),
                            pinned=spec.get("variant"))
     spec["variant"] = variant
+    # Living character: per-scene expression/position sequence
+    scenes = spec.get("scenes") or []
+    roles = [("hook" if sc.get("kind") == "hook" else
+              "closing" if sc.get("kind") == "close" else
+              sc.get("role")) for sc in scenes]
+    spec["living"] = living_sequence(variant, max(len(scenes), 1),
+                                     roles) if scenes else []
+    expr_assets = {}
+    for expr in ("surprised", "thinking", "excited", "wink",
+                 "proud", "focused", "confused", "smile"):
+        rel_e, is_e = expression_asset(theme_name, expr,
+                                       _TH[theme_name]["character"])
+        if is_e:
+            dst_e = os.path.join(BASE, "assets", "expressions",
+                                 os.path.basename(rel_e))
+            os.makedirs(os.path.dirname(dst_e), exist_ok=True)
+            shutil.copyfile(os.path.join(
+                "/home/hatch/workspace/peka-content/brand", rel_e), dst_e)
+            expr_assets[expr] = "assets/expressions/" + \
+                os.path.basename(rel_e)
+    spec["character_expressions"] = expr_assets
     rel, is_expr = expression_asset(theme_name, variant["expression"],
                                     _TH[theme_name]["character"])
     if is_expr:

@@ -86,7 +86,7 @@ def parse_rgba(s):
 import sys as _sys
 _sys.path.insert(0, BRAND)
 from peka_themes import THEMES, pick_theme  # noqa: E402
-from peka_variants import (pick_variant, paste_character, draw_background,
+from peka_variants import (apply_theme_signature, living_variant, pick_variant, paste_character, draw_background,
                            draw_motif, draw_kicker)  # noqa: E402
 
 # Anti-monoton variant (31 Dec 2026): one combination per edition,
@@ -117,6 +117,9 @@ def load_theme(name=None):
     background, and accent differ; layout, tall adult character, and
     real logo stay. Unpinned editions rotate via pick_theme()."""
     name = pick_theme(name)
+    global _VARIANT
+    if _VARIANT is not None and not _VARIANT.get("theme_signature"):
+        _VARIANT = apply_theme_signature(_VARIANT, name, _CONTENT_TYPE)
     t = {k: (hexcol(v) if isinstance(v, str) and v.startswith("#") else v)
          for k, v in THEMES[name].items()}
     t["name"] = name
@@ -278,7 +281,8 @@ class Slide:
         self.idx = idx
         self.total = total
         self.img = Image.new("RGB", (SIZE, SIZE), theme["bg"])
-        self.variant = edition_variant()
+        # Living character: expression/position change per slide
+        self.variant = living_variant(edition_variant(), idx, total)
         raw = dict(THEMES[theme["name"]], name=theme["name"])
         draw_background(self.img, self.variant, raw)
         self.d = ImageDraw.Draw(self.img)
@@ -291,7 +295,7 @@ class Slide:
             self.text_right = SIZE - MARGIN
         elif kind == "top":
             self.x0 = MARGIN
-            self.text_right = SIZE - MARGIN
+            self.text_right = int(SIZE * 0.66)
         else:
             self.x0 = MARGIN
             self.text_right = boundary
@@ -303,7 +307,7 @@ class Slide:
             mw = min(760, self.text_w - 200)
             mx = self.text_right - mw - 40
             draw_motif(self.d, self.variant, self._raw_theme,
-                       (mx, 2320, mx + mw, 2320 + int(mw * 0.62)),
+                       (mx, 2050, mx + mw, 2050 + int(mw * 0.62)),
                        scale=1.5)
             self.d = ImageDraw.Draw(self.img)
 
@@ -333,12 +337,12 @@ class Slide:
                 tracking * max(0, len(text) - 1)
 
         if max_w:
-            while size > 56 and text_w(size) + 2 * pad_x > max_w:
+            while size > 40 and text_w(size) + 3 * pad_x > max_w:
                 size -= 6
         f = F_B(size)
         tw = text_w(size)
         h = size + 2 * pad_y
-        if getattr(self, "variant", {}).get("kicker_style") not in (None, "pill"):
+        if len(text) <= 18 and getattr(self, "variant", {}).get("kicker_style") not in (None, "pill"):
             raw = dict(THEMES[self.t["name"]], name=self.t["name"])
             w2, h2 = draw_kicker(self.d, self.variant, raw, (x, y), text, f)
             return x + w2
@@ -375,20 +379,28 @@ class Slide:
                     fill=self.t["accent"], width=12)
 
     def footer(self):
-        # Small logo bottom left; footer stays in the left column so
-        # nothing runs under the character panel.
+        # Footer on a solid chip inside the text column, drawn last:
+        # living character positions can never cover gabung/page.
         y = 3790
-        self.d.line([(self.x0, y), (self.text_right, y)],
-                    fill=self.t["border"], width=4)
-        paste_logo(self.img, self.x0, y + 30, 230)
+        x0 = max(self.x0, MARGIN)
+        x1 = min(self.text_right, SIZE - MARGIN)
+        if x1 - x0 < 1500:  # narrow column: full-width chip
+            x0, x1 = MARGIN, SIZE - MARGIN
+        self.d.rounded_rectangle([x0, y, x1, y + 260], radius=40,
+                                 fill=self.t["card"],
+                                 outline=self.t["border"], width=5)
+        paste_logo(self.img, x0 + 24, y + 24, 212)
         self.d = ImageDraw.Draw(self.img)
-        f = F_MONO(88)
-        self.d.text((self.x0 + 280, y + 95), "GABUNG: S.PEKA.AI.ID/GABUNG",
-                    font=f, fill=self.t["text"])
         label = f"{self.idx:02d} / {self.total:02d}"
-        label_end = self.text_right if self.t.get("side") == "left" \
-            else min(self.text_right, SIZE - 1650)
-        self.d.text((label_end - f.getlength(label), y + 95),
+        text = "GABUNG: S.PEKA.AI.ID/GABUNG"
+        size = 88
+        while size > 44 and F_MONO(size).getlength(text) + \
+                F_MONO(size).getlength(label) + 420 > x1 - x0:
+            size -= 4
+        f = F_MONO(size)
+        self.d.text((x0 + 270, y + 130 - size // 2), text,
+                    font=f, fill=self.t["text"])
+        self.d.text((x1 - 40 - f.getlength(label), y + 130 - size // 2),
                     label, font=f, fill=self.t["accent"])
 
     def ghost(self, text, x=None, y=560):
@@ -581,7 +593,7 @@ def render_close(spec, scene, theme, idx, total, link=None):
             draw_rich(s.d, s.x0, y + 60, ln, F_B(120), F_SB(120),
                       theme["dim"])
             y += 170
-    s.chip(s.x0, 2650, "GABUNG KOMUNITAS: S.PEKA.AI.ID/GABUNG",
+    s.chip(s.x0, 3250, "GABUNG KOMUNITAS: S.PEKA.AI.ID/GABUNG",
            size=96, bg=None, fg=None, max_w=s.text_w)
     if link:
         txt = f"BACA SELENGKAPNYA: {link}"
@@ -592,7 +604,7 @@ def render_close(spec, scene, theme, idx, total, link=None):
         tw = lf.getlength(txt)
         pad_x, pad_y = 44, 26
         h = lsize + 2 * pad_y
-        x0, y0 = s.x0, 2900
+        x0, y0 = s.x0, 3500
         s.d.rounded_rectangle([x0, y0, x0 + tw + 2 * pad_x, y0 + h],
                               radius=h // 2, fill=theme["card"],
                               outline=theme["border"], width=6)

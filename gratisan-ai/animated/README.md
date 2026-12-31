@@ -48,3 +48,5 @@ rm -rf <out_dir>/frames
 Music credit: `Music: <Judul> by Kevin MacLeod` (title = file name without
 `-kevin-macleod.mp3`, dashes to spaces, title case).
 Threads keeps the 3-slide carousel; the animated reel goes to IG + FB.
+
+Music lock 31 Dec 2026: anime/cartoon instrumental only via `brand/music/pick_reel_track.sh` (pool `brand/music/ANIME_CARTOON_TRACKS.txt`, CC-BY Kevin MacLeod, credit in caption, volume 0.12 under voiceover, one pick per edition, never repeat previous track). Anti-monoton variant via `brand/peka_variants.py` `pick_variant` pinned in spec; see ANIME-DESIGN-SYSTEM.md.

@@ -242,7 +242,7 @@
   let SPEC = null, WORDS = [], SCENE_SPANS = [], TOTAL = 0;
   let CHAR_ASPECT = 1365 / 804; // height / width of the character art
   let MASCOT_SCENE = -1, MASCOT_TALKING = null, MASCOT_POSE = null; // last applied state
-  let PANEL_THEME = false, PANEL_ON = null; // reference-card panel (anime-yellow hook/close)
+  let PANEL_THEME = false, PANEL_ON = null, PANEL_SCENE = -1; // reference-card panel (anime-yellow hook/close)
   const MASCOT_DEFAULT = { side: 'right', bottom: 470, width: 210 };
 
   function isSpeaking(t) {
@@ -494,8 +494,10 @@
     // figure stays full to the bottom edge while moving. It exits
     // faster than it entered on the hook. Karaoke and footer narrow
     // to the left column, so captions never run under the character.
-    const panelOn = PANEL_THEME &&
-      (SPEC.scenes[si].kind === 'hook' || SPEC.scenes[si].kind === 'close');
+    // Living character: panel present every scene, expression and
+    // side change per scene role (hook surprised, problem thinking,
+    // steps focused, result proud, closing wink).
+    const panelOn = PANEL_THEME;
     if (panelOn !== PANEL_ON) {
       PANEL_ON = panelOn;
       document.getElementById('stage').classList.toggle('panel-scene', panelOn);
@@ -504,6 +506,26 @@
     }
     if (panelOn) {
       const panel = document.getElementById('anime-panel');
+      const living = (SPEC.living || [])[si];
+      if (living && PANEL_SCENE !== si) {
+        PANEL_SCENE = si;
+        const exprs = SPEC.character_expressions || {};
+        const src = exprs[living.expression];
+        const img = document.getElementById('panel-char');
+        if (src && img.getAttribute('src') !== src) img.src = src;
+        const leftSide = ['left-panel','peek-left','bottom-corner-left']
+          .includes(living.position);
+        document.getElementById('stage').classList
+          .toggle('panel-left', leftSide);
+      }
+      // blink: brief wink-asset swap every ~3.4s when available
+      const exprs2 = SPEC.character_expressions || {};
+      if (exprs2.wink && living && living.expression !== 'wink') {
+        const blink = (t % 3.4) < 0.12;
+        const img2 = document.getElementById('panel-char');
+        const want = blink ? exprs2.wink : exprs2[living.expression];
+        if (want && img2.getAttribute('src') !== want) img2.src = want;
+      }
       const pp = easeSpring(clamp01(lt / 0.5));
       const bob = (Math.sin(t * 1.9) - 1) * 5; // -10..0, into the bleed margin
       const breathe = 0.97 + 0.03 * pp + 0.008 * Math.sin(t * 1.9 + 0.6);
