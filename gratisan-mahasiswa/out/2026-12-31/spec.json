@@ -1,0 +1,29 @@
+{
+  "band": "UNITY PRO GRATIS 1 TAHUN BUAT MAHASISWA",
+  "category": "SOFTWARE GAME",
+  "ctas": ["Tag teman yang lagi bikin game", "Save dulu, siapin bukti kuliahmu", "Follow @peka.ai.id tiap Kamis", "Gabung: s.peka.ai.id/gabung"],
+  "fields": {
+    "deadline": "1 tahun, perpanjang selama kuliah",
+    "nilai": "Unity Pro Editor + asset Synty gratis",
+    "sumber": "unity.com",
+    "untuk": "Mahasiswa 16+ kampus terakreditasi"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/gratisan-mahasiswa/out/2026-12-31",
+  "program": "Unity Pro Gratis 1 Tahun buat Mahasiswa",
+  "shortlink": "https://s.peka.ai.id/EkG2ak",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Buka halaman Unity Student Plan",
+    "Pilih Post-Secondary, login Unity ID",
+    "Isi verifikasi SheerID sampai lolos",
+    "Aktivasi license key dari email di Unity Hub"
+  ],
+  "subtitle": "editor game profesional, gratis buat mahasiswa",
+  "syarat": [
+    "Mahasiswa aktif di kampus terakreditasi, usia 16+",
+    "Verifikasi SheerID, email pribadi boleh dipakai",
+    "1 Unity ID per mahasiswa, lisensi 1 tahun",
+    "Tanpa watermark, proyek boleh dikomersialkan"
+  ]
+}
