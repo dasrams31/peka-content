@@ -86,24 +86,27 @@ SLIDE_TABS = ["KENAPA", "ALAT", "LANGKAH", "LANGKAH", "JALANKAN", "JALANKAN"]
 STEP_ACCENTS = {1: "KOMPONEN", 2: "CUACA", 3: "LOOP", 4: "LOG"}
 
 # --- 2027 reference-card character panel + real logo tile ---
-# Cutouts are prebuilt by brand/make_character_cutouts.py from
-# peka-anime-character.png / peka-anime-character-hug-logo.png.
+# Main character locked 31 December 2026: tall adult full body,
+# long cream skirt, hugging the P mascot, head to shoes, already
+# transparent. ``hug`` is kept for call compatibility.
 _CUTOUTS = {}
-PANEL_WIDTH = 1550
+PANEL_WIDTH = 1275
 PANEL_TEXT_RIGHT = W - 24 - PANEL_WIDTH - 90
 PANEL_TEXT_W = PANEL_TEXT_RIGHT - MARGIN
 
 
 def _cutout(hug=False):
-    if hug not in _CUTOUTS:
-        name = ("peka-anime-character-hug-logo-cutout.png" if hug
-                else "peka-anime-character-cutout.png")
-        _CUTOUTS[hug] = Image.open(os.path.join(BRAND, name)).convert("RGBA")
-    return _CUTOUTS[hug]
+    if "tall" not in _CUTOUTS:
+        im = Image.open(os.path.join(
+            BRAND, "peka-anime-character-fullbody-adult-tall.png")
+        ).convert("RGBA")
+        _CUTOUTS["tall"] = im.crop(im.getchannel("A").getbbox())
+    return _CUTOUTS["tall"]
 
 
 def paste_character_panel(img, hug=False, width=PANEL_WIDTH, top=860):
-    """Large character panel in the right third, full bleed to the
+    """Tall adult full-body character panel in the right third,
+    full bleed to the
     bottom edge of the canvas (locked 31 Dec 2026).
 
     The cream curved shape and the character both run to the bottom

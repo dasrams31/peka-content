@@ -42,7 +42,8 @@ FS = f"{FONTS}/Poppins-SemiBold.ttf"
 FM = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 
 LOGO = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
-CHARACTER = "/home/hatch/workspace/peka-content/brand/peka-anime-character-hug-logo.png"
+CHARACTER = ("/home/hatch/workspace/peka-content/brand/"
+             "peka-anime-character-fullbody-adult-tall.png")
 OUT = _HERE
 
 M = 420  # content margin inside the card
@@ -98,8 +99,14 @@ def logo_tile(size):
 
 
 def character_sticker(size, border=14):
-    """Original anime character as a round sticker, black border."""
-    char = Image.open(CHARACTER).convert("RGB").resize((size, size), Image.LANCZOS)
+    """Tall adult full-body character whole in a round sticker."""
+    _src = Image.open(CHARACTER).convert("RGBA")
+    _fig = _src.crop(_src.getchannel("A").getbbox())
+    char = Image.new("RGB", (size, size), (255, 208, 48))
+    fh = int(size * 0.94)
+    fw = int(_fig.width * fh / _fig.height)
+    _r = _fig.resize((fw, fh), Image.LANCZOS)
+    char.paste(_r, ((size - fw) // 2, size - fh), _r)
     mask = Image.new("L", (size, size), 0)
     ImageDraw.Draw(mask).ellipse([0, 0, size - 1, size - 1], fill=255)
     out = Image.new("RGBA", (size, size), (0, 0, 0, 0))

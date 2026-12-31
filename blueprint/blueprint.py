@@ -6,7 +6,7 @@ comes from the spec JSON, never hardcoded here.
 Design tokens (2027 reference-card layout, user order 31 Dec 2026):
 bright Peka yellow #FFD030 canvas, halftone dots, orange #E85D00
 sparkles and giant number accents, big black type narrowed to the
-left two thirds, large anime character panel on a cream curved shape
+left two thirds, tall adult full-body character panel on a cream curved shape
 in the right third (cover and closing slides; dense repo/how/steps
 slides stay full width), small real Peka logo tile bottom left on
 panel slides. The character panel and its cream shape run full
@@ -81,17 +81,19 @@ def mono(sz, is_bold=False):
 
 
 # --- 2027 reference-card character panel + real logo tile ---
-# Cutouts are prebuilt by brand/make_character_cutouts.py from
-# peka-anime-character.png / peka-anime-character-hug-logo.png.
+# Main character locked 31 December 2026: tall adult full body,
+# long cream skirt, hugging the P mascot, head to shoes, already
+# transparent. ``hug`` is kept for call compatibility.
 _CUTOUTS = {}
 
 
 def _cutout(hug=False):
-    if hug not in _CUTOUTS:
-        name = ("peka-anime-character-hug-logo-cutout.png" if hug
-                else "peka-anime-character-cutout.png")
-        _CUTOUTS[hug] = Image.open(os.path.join(BRAND, name)).convert("RGBA")
-    return _CUTOUTS[hug]
+    if "tall" not in _CUTOUTS:
+        im = Image.open(os.path.join(
+            BRAND, "peka-anime-character-fullbody-adult-tall.png")
+        ).convert("RGBA")
+        _CUTOUTS["tall"] = im.crop(im.getchannel("A").getbbox())
+    return _CUTOUTS["tall"]
 
 
 def paste_character_panel(img, hug=False, width=1600, top=700):
@@ -100,9 +102,9 @@ def paste_character_panel(img, hug=False, width=1600, top=700):
     Full bleed to the bottom edge (locked 31 Dec 2026): the cream
     shape behind her and the character herself both run to the
     bottom edge of the canvas, never cut by the footer line, a
-    bottom band, or a fade. The cutout is centre-cropped and
-    scaled tall, bottom-anchored with a small overshoot, so her
-    torso exits at the canvas edge itself while her left edge
+    bottom band, or a fade. The tall adult full-body figure is
+    scaled tall, bottom-anchored with a small overshoot, shoes at
+    the canvas edge itself while her left edge
     stays clear of the text column (right edge X(620)); the join
     footer and page number stay in the clean bottom-left column.
     Text stays left of the returned x (px).
@@ -114,9 +116,6 @@ def paste_character_panel(img, hug=False, width=1600, top=700):
     sparkle(d, W - 250, 210, 52)
     sparkle(d, 2540, 540, 46)
     char = _cutout(hug)
-    cl, cr = (0.08, 0.96) if hug else (0.10, 0.96)
-    char = char.crop((int(char.width * cl), 0,
-                      int(char.width * cr), char.height))
     height = 3400
     width = int(char.width * height / char.height)
     char = char.resize((width, height), Image.LANCZOS)

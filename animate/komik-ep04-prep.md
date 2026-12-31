@@ -71,7 +71,7 @@
 Episode berikutnya dibangun ala anime sesuai ANIME-DESIGN-SYSTEM.md dan
 bagian Anime redesign di styles/peka-komik/STYLE.md: latar kuning Peka,
 karakter anime original pemandu dengan referensi
-brand/peka-anime-character-hug-logo.png, Piko jadi pendamping yang dipeluk,
+brand/peka-anime-character-fullbody-adult-tall.png (karakter dewasa tinggi, rok panjang krem, full body kepala sampai sepatu), Piko jadi pendamping yang dipeluk,
 tile logo asli tetap ditempel deterministik, bubble dialog tetap, suara
 id-ID-GadisNeural pitch +25Hz rate +15% tanpa rubberband. Contoh panel:
 styles/peka-komik/anime-sample-panel.png. Beats di atas tetap dipakai,

@@ -2,9 +2,11 @@
 """Render the Komik Peka anime sample panel, reference card layout 2027.
 
 Locked 31 December 2026 (ANIME-DESIGN-SYSTEM.md, Reference card layout):
-large anime character panel on a cream curved shape in the right third,
-full bleed to the bottom edge of the canvas: character and cream shape
-both reach the bottom edge, never cut by the comic frame or a footer
+tall adult full-body anime character panel (long cream skirt, hugging
+the P mascot, head to shoes) on a cream curved shape in the right
+third, full bleed to the bottom edge of the canvas: character and
+cream shape both reach the bottom edge, never cut by the comic frame
+or a footer
 band (locked 31 Dec 2026). Headline, orange keyword, and speech bubble
 narrowed to the left two thirds, small real logo tile bottom left.
 Output: anime-sample-panel.png next to this script.
@@ -29,7 +31,7 @@ FX = f"{FONTS}/Poppins-ExtraBold.ttf"
 FS = f"{FONTS}/Poppins-SemiBold.ttf"
 BRAND = "/home/hatch/workspace/peka-content/brand"
 LOGO = f"{BRAND}/peka-avatar-1080.png"
-CHARACTER = f"{BRAND}/peka-anime-character-cutout.png"
+CHARACTER = f"{BRAND}/peka-anime-character-fullbody-adult-tall.png"
 
 
 def sparkle(d, sx, sy, r, fill=ORANGE_DARK):
@@ -39,12 +41,13 @@ def sparkle(d, sx, sy, r, fill=ORANGE_DARK):
                (sx - r, sy), (sx - r * 0.22, sy - r * 0.22)], fill=fill)
 
 
-def character_panel(width=540):
-    """Right-third character cutout, bottom-anchored by the caller so
-    the torso ends at the canvas edge itself, never at a fade line
-    or the comic frame."""
+def character_panel(height=1300):
+    """Right-third tall adult full-body figure, already transparent,
+    bottom-anchored by the caller so the shoes end at the canvas
+    edge itself, never at a fade line or the comic frame."""
     src = Image.open(CHARACTER).convert("RGBA")
-    height = round(width * src.height / src.width)
+    src = src.crop(src.getchannel("A").getbbox())
+    width = round(height * src.width / src.height)
     return src.resize((width, height), Image.LANCZOS)
 
 
@@ -61,11 +64,12 @@ sparkle(d, 120, 1560, 22)
 d.rounded_rectangle([36, 36, W - 37, H - 37], radius=44,
                     outline=BLACK, width=10)
 
-# cream curved shape + large character panel, right third, both
-# full bleed to the bottom edge of the canvas
+# cream curved shape + tall adult full-body character panel, right
+# third, both full bleed to the bottom edge of the canvas; figure
+# left edge x=610, clear of the 590px text column
 d.ellipse([540, 650, 1520, H + 430], fill=CREAM)
 panel = character_panel()
-img.paste(panel, (W - panel.width + 20, H + 12 - panel.height), panel)
+img.paste(panel, (610, H + 6 - panel.height), panel)
 d = ImageDraw.Draw(img)
 
 # ---- left two thirds: pill, headline, orange keyword, bubble ----
@@ -83,7 +87,7 @@ y += 170
 
 # speech bubble, left column only, tail toward the character
 bubble = [LEFT_X, y, LEFT_X + LEFT_W, y + 230]
-d.polygon([(LEFT_X + LEFT_W - 90, y + 10), (LEFT_X + LEFT_W + 70, y - 70),
+d.polygon([(LEFT_X + LEFT_W - 90, y + 10), (LEFT_X + LEFT_W + 10, y - 46),
            (LEFT_X + LEFT_W - 30, y + 60)], fill=(255, 255, 255),
           outline=BLACK, width=6)
 d.rounded_rectangle(bubble, radius=44, fill=(255, 255, 255),

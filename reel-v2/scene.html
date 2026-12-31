@@ -89,8 +89,8 @@
     border: 2px solid var(--card_border); padding: 26px 34px; border-radius: 18px; }
   .shortlink b { color: var(--mono); font-weight: normal; }
   /* Reference-card character panel (31 Dec 2026): on the anime-yellow
-     theme, hook and close scenes carry the full-body anime character
-     (cream skirt, hugging the P mascot, head to shoes) in the right
+     theme, hook and close scenes carry the tall adult full-body anime character
+     (long cream skirt, hugging the P mascot, head to shoes) in the right
      third over a cream curved shape, text narrowed to the left.
      Full bleed (user order 31 Dec 2026): the panel and the cream
      shape run full to the canvas bottom edge, shoes anchored at the
@@ -102,19 +102,20 @@
   #anime-panel { position: absolute; right: 0; top: 0; width: 520px;
     height: 1920px; z-index: 8; opacity: 0; pointer-events: none;
     transform-origin: 85% 100%; }
-  .panel-cream { position: absolute; right: -140px; top: 520px;
-    width: 640px; height: 980px; border-radius: 50%;
+  .panel-cream { position: absolute; right: -140px; top: 420px;
+    width: 640px; height: 1050px; border-radius: 50%;
     background: var(--paper, #FFF6DC); transform: rotate(-7deg); }
-  .panel-cream.b { right: -120px; top: 1220px; width: 620px;
-    height: 860px; border-radius: 50%;
+  .panel-cream.b { right: -120px; top: 1240px; width: 620px;
+    height: 840px; border-radius: 50%;
     background: var(--paper, #FFF6DC); transform: rotate(6deg); }
-  /* Full-body figure (assets/peka-anime-character-fullbody.png,
-     cropped from brand/peka-anime-character-fullbody.png): 1340px
-     tall, head at ~604px, shoes at ~1930px so the bob never opens
-     a gap at the bottom edge; figure left edge ~525px, clear of the
-     505px text column; the mascot bowl bleeds off the right edge. */
-  #anime-panel img { position: absolute; right: -52px; top: 597px;
-    width: 614px; height: 1340px; }
+  /* Tall adult full-body figure
+     (assets/peka-anime-character-fullbody-adult-tall.png, cropped
+     from brand/peka-anime-character-fullbody-adult-tall.png):
+     1462px tall, head at ~484px, shoes at ~1930px so the bob never
+     opens a gap at the bottom edge; figure left edge ~541px, clear
+     of the 505px text column, mascot bowl inside the right edge. */
+  #anime-panel img { position: absolute; right: -11px; top: 476px;
+    width: 558px; height: 1462px; }
   .panel-scene .scene { padding-right: 575px; padding-top: 300px; }
   .panel-scene #karaoke { left: 84px; right: 610px; bottom: 190px;
     min-height: 220px; }
@@ -182,7 +183,7 @@
   <div id="anime-panel">
     <div class="panel-cream"></div>
     <div class="panel-cream b"></div>
-    <img src="assets/peka-anime-character-fullbody.png" alt="">
+    <img src="assets/peka-anime-character-fullbody-adult-tall.png" alt="">
   </div>
   <div id="scenes"></div>
   <div id="mascot"></div>

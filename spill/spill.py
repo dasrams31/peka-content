@@ -5,8 +5,10 @@ Reference-card layout, locked 2026-12-31 per ANIME-DESIGN-SYSTEM.md
 ("Reference card layout", brand/peka-anime-reference-card-2027.jpg):
 bright yellow canvas #FFD030, halftone dots, orange sparkles, big
 black type narrowed to the left two thirds, a giant orange keyword,
-and the large anime character (brand/peka-anime-character.png, yellow
-background keyed out) as a panel in the right third over a cream
+and the tall adult full-body anime character
+(brand/peka-anime-character-fullbody-adult-tall.png, long cream
+skirt, hugging the P mascot, head to shoes, already transparent)
+as a panel in the right third over a cream
 curved shape. No small circle sticker. The real logo tile
 (brand/peka-avatar-1080.png) is pasted separately, small, in the
 bottom-left lockup on panel slides. The character panel and its
@@ -41,8 +43,9 @@ FR = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 FM = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 
 BRAND = "/home/hatch/workspace/peka-content/brand"
-CHARACTER = os.path.join(BRAND, "peka-anime-character.png")
-CUTOUT = os.path.join(BRAND, "peka-anime-character-cutout.png")
+CHARACTER = os.path.join(
+    BRAND, "peka-anime-character-fullbody-adult-tall.png")
+CUTOUT = CHARACTER
 LOGO_TILE = os.path.join(BRAND, "peka-avatar-1080.png")
 
 # Reference-card geometry (1080-space): all text lives left of
@@ -105,27 +108,18 @@ _logo_cache = None
 
 
 def keyed_character():
-    """brand/peka-anime-character.png with its flat yellow background
-    keyed to transparency, so the character can sit on the cream
-    curved shape like the 2027 reference card. The background is a
-    saturated yellow (R-B and G-B both > 160); skin, cream cardigan,
-    white shirt, and brown hair all sit far below that, so a soft
-    ramp on min(R-B, G-B) keys cleanly with an anti-aliased edge."""
+    """Tall adult full-body character, already transparent, cropped
+    to its alpha bbox (locked 31 December 2026)."""
     global _char_cache
     if _char_cache is None:
-        import numpy as np
-        src = Image.open(CHARACTER).convert("RGB")
-        a = np.asarray(src).astype(np.int16)
-        yellowness = np.minimum(a[:, :, 0] - a[:, :, 2],
-                                a[:, :, 1] - a[:, :, 2])
-        alpha = np.clip((165 - yellowness.astype(np.int32)) * 255 // 55, 0, 255)
-        out = np.dstack([np.asarray(src), alpha.astype(np.uint8)])
-        _char_cache = Image.fromarray(out, "RGBA")
+        src = Image.open(CHARACTER).convert("RGBA")
+        _char_cache = src.crop(src.getchannel("A").getbbox())
     return _char_cache
 
 
 def character_panel(img, mode="full"):
-    """Large anime character panel in the right third (reference card
+    """Tall adult full-body character panel in the right third
+    (reference card
     2027), full bleed to the bottom edge of the canvas: the cream
     curved shape and the character both reach the bottom edge, with
     no footer line, bottom band, or fade cutting her in half
@@ -149,13 +143,14 @@ def character_panel(img, mode="full"):
     d.ellipse([X(700), X(820), X(1380), X(1260)], fill=CREAM)
     sparkle(d, X(1018), X(300), X(20))
     sparkle(d, X(742), X(420), X(13))
-    # Bottom-anchored cutout, small overshoot past the edge so the
-    # torso ends at the canvas edge itself, never at a fade line.
-    char = Image.open(CUTOUT).convert("RGBA")
-    width = X(370)
-    height = round(width * char.height / char.width)
+    # Bottom-anchored tall figure, small overshoot past the edge so
+    # the shoes end at the canvas edge itself, never at a fade line.
+    # 960px tall in 1080-space, left edge ~705, clear of TEXT_RIGHT.
+    char = keyed_character()
+    height = X(960)
+    width = int(char.width * height / char.height)
     char = char.resize((width, height), Image.LANCZOS)
-    img.paste(char, (W - 24 - width, H + 24 - height), char)
+    img.paste(char, (W - X(15) - width, H + X(6) - height), char)
     return ImageDraw.Draw(img)
 
 

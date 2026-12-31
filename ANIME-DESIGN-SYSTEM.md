@@ -12,16 +12,23 @@ real Peka logo bottom left). That look is the new house style.
 
 ## Character
 
-- One original anime character per edition acts as the visual guide: pointing
-  at the hook number, holding a phone or laptop, reacting to the pain point,
-  celebrating the free quota. The character carries the emotion, the type
-  carries the facts.
-- Original characters only. Do not draw licensed characters from existing
-  series. Vary the character across editions: different hair, outfit, and
-  expression, one consistent clean anime illustration style, soft cel shading,
+- The main character everywhere, locked 31 December 2026, is the tall
+  adult full-body character in
+  `brand/peka-anime-character-fullbody-adult-tall.png`: adult, tall
+  proportions so she never looks short, long cream skirt, cream
+  cardigan, hugging the yellow P mascot, full head to shoes, already
+  transparent with a clean cut. She is the visual guide in every
+  builder and web surface: carousel square, reel, story, katalog,
+  komik, and the url, bansos, tools, and blog webs. The earlier
+  square panel asset, hug-logo asset, and shorter full-body variants
+  are retired as the main character; do not use them for new work.
+- Original character only. Do not draw licensed characters from existing
+  series. One consistent clean anime illustration style, soft cel shading,
   friendly and wholesome, never sexualized.
 - The character occupies roughly the right third or a corner. Never cover the
   hook text, the shortlink, or the closing Follow block.
+- Social profile logos do not change with the character: avatar and
+  logo tiles stay as they are.
 
 ## Canvas
 
@@ -41,13 +48,15 @@ real Peka logo bottom left). That look is the new house style.
 
 ## Per format
 
-- Carousel slides 4096x4096: slide 1 is the anime poster hook, middle slides
+- Carousel slides 4096x4096: slide 1 is the anime poster hook with the
+  tall adult full-body character panel on the right, middle slides
   keep the character small in a corner as a guide with speech bubbles for the
   key point, last slide closes with Follow @peka.ai.id plus the WhatsApp
   group shortlink printed in the visual.
-- Reel cover and first 2 seconds: anime poster frame with the big number,
-  character reacting. Reel body keeps the locked motion standard.
-- Story share image follows the same poster look.
+- Reel cover, opening, and closing: anime poster frame with the big
+  number and the tall adult full-body character panel on the right,
+  shoes at the bottom edge. Reel body keeps the locked motion standard.
+- Story share image follows the same poster look, full-body panel.
 - Blog cover, locked 31 December 2026: anime poster, 16:9 (2048x1152),
   composed in the reference card layout 2027 below, explicitly: large anime
   character panel occupying the right third of the canvas, upper body,
@@ -57,9 +66,8 @@ real Peka logo bottom left). That look is the new house style.
   black condensed headline above it; bright Peka yellow background with
   sparkles and halftone accents; small real logo tile plus Peka AI and
   @peka.ai.id at the bottom left, pasted deterministically after generation
-  from `brand/peka-avatar-1080.png`, never drawn by the image model. Assets
-  `brand/peka-anime-character.png` for the large panel,
-  `brand/peka-anime-character-hug-logo.png` where hugging the mascot fits.
+  from `brand/peka-avatar-1080.png`, never drawn by the image model. Asset
+  `brand/peka-anime-character-fullbody-adult-tall.png` for the panel.
   No small circle character sticker as the main character treatment. The
   blog cover is not a screenshot, not a dark template, and not the square
   carousel slide cropped; it is composed as its own 16:9 poster in the
@@ -71,7 +79,8 @@ real Peka logo bottom left). That look is the new house style.
   in the right third on a cream curved shape, headline and giant orange
   number or keyword in the left two thirds with no text under the
   character, yellow background, small real logo tile bottom left. Never a
-  separate old-style cover and never a small circle character sticker. The TikTok caption uses the same FYP formula as every other
+  separate old-style cover and never a small circle character sticker.
+  The panel character is the tall adult full-body asset. The TikTok caption uses the same FYP formula as every other
   platform: first line hook with a big name plus quota, money, or free
   value, short relatable story, one forced-choice question, #fyp plus niche
   hashtags and music credit where the edition has music. No link in the
@@ -112,11 +121,14 @@ new editions: reels, comics, tutorials, and TikTok packages.
 
 ## Mascot character, locked 31 December 2026
 
-The approved character asset is `brand/peka-anime-character-hug-logo.png`:
-the original anime girl hugging the big yellow P mascot. Use it as the
-character sticker on katalog slides and the community story, and as the
-reference look for per-edition characters. The real logo tile is still
-pasted separately; the P in the illustration is a mascot prop, not the logo.
+The approved character asset is
+`brand/peka-anime-character-fullbody-adult-tall.png`: the tall adult
+anime girl in the long cream skirt hugging the big yellow P mascot,
+full head to shoes, transparent. Use it as the main character in all
+content and web surfaces, including katalog, community story, and
+komik. The real logo tile is still pasted separately; the P in the
+illustration is a mascot prop, not the logo. Social profile logos
+stay unchanged.
 
 ## Closing logo size, locked 31 December 2026
 
@@ -165,10 +177,10 @@ Menyambut 2027 card. This layout replaces the small circle character
 sticker as the main character treatment in all Peka content, explicitly
 including reel opening and closing scenes and story images:
 
-- Large anime character panel occupying the right third of the canvas,
-  upper body, waving or reacting, on a cream curved shape behind her that
-  separates character from text. Her yellow background blends into the
-  yellow canvas.
+- Tall adult full-body character panel occupying the right third of
+  the canvas, head to shoes with the shoes at the bottom edge, on a
+  cream curved shape behind her that separates character from text.
+  The asset is transparent, so she sits cleanly on yellow or cream.
 - All headline, number, and body text narrowed to the left two thirds.
   Text never runs under or over the character. A covered word is a failed
   design.
@@ -176,8 +188,8 @@ including reel opening and closing scenes and story images:
   small body text below, sparkles and halftone accents.
 - Small real logo tile plus Peka AI and @peka.ai.id at the bottom left,
   following the closing logo size rule.
-- Assets: `brand/peka-anime-character.png` for the large panel,
-  `brand/peka-anime-character-hug-logo.png` where hugging the mascot fits.
+- Asset: `brand/peka-anime-character-fullbody-adult-tall.png` for
+  every panel, vertical and square alike.
 - Dense data slides, for example katalog middle price slides, stay clean
   without the large panel when it would crowd prices; their cover and
   closing slides use the panel.
@@ -200,3 +212,29 @@ entrance from the right, gentle breathing or bobbing, moving sparkles.
 Motion never collides with karaoke or text, and the panel keeps covering
 the bottom edge while moving, no gap opens at the bottom. Carousel and
 story stay static full panel.
+
+## Tall adult full-body character, locked 31 December 2026
+
+User order, final character: more adult and taller, never looking
+short. Asset `brand/peka-anime-character-fullbody-adult-tall.png`
+(transparent, long cream skirt, tall proportions, hugging the P
+mascot, head to shoes) is the main character for everything:
+
+- Vertical formats (reel opening and closing, katalog reel, share
+  story, katalog story, community story, komik panel): full-body
+  panel on the right, full to the bottom edge with the shoes at the
+  edge, text narrowed to the left column and never clashing with
+  her. Reel motion stays: spring entrance from the right, gentle
+  bobbing into the bleed margin, bottom edge always covered.
+- Square carousel (SPILL cover and closing, HM, Prompt, Bansos,
+  Blueprint, Threads carousel, Tutorial, katalog cover and closing):
+  the same tall full-body panel on the right, shoes at the bottom
+  edge, text in the left column. Dense middle slides may keep her
+  small in a corner or omit the panel when data would crowd, per
+  the dense-slide rule; the SPILL cover always uses the full body.
+- Webs (url.peka.ai.id, bansos.peka.ai.id, tools.peka.ai.id,
+  blog.peka.ai.id): hero character is the same tall asset, standing
+  at the hero bottom edge, text clear on the left.
+- Sticker treatments (giveaway, jualan, info card) show the whole
+  tall figure inside the circle on yellow, never a cropped torso.
+- Social profile logos and logo tiles do not change.

@@ -226,11 +226,12 @@ episodes; old rendered episodes stay as they are.
 - Ground: bright Peka yellow poster canvas with halftone dots, orange
   sparkles, white rounded shapes, speed lines. Night confusion beats use
   a dark navy panel inset on the yellow canvas, not a full dark ground.
-- Hero: one original anime character as visual guide, reference look
-  `brand/peka-anime-character-hug-logo.png` (brown bob, cream cardigan),
-  reacting to the pain point, pointing at the hook number, celebrating
-  the payoff. Piko the logo mark stays as her companion prop, hugged or
-  beside her, never replaced by a font letter.
+- Hero: the tall adult full-body character as visual guide, asset
+  `brand/peka-anime-character-fullbody-adult-tall.png` (adult, tall
+  proportions, brown bob, cream cardigan, long cream skirt, head to
+  shoes, transparent), reacting to the pain point and celebrating
+  the payoff. Piko the logo mark stays as her companion prop, hugged
+  in the asset, never replaced by a font letter.
 - Real logo tile (`brand/peka-avatar-1080.png`, yellow P on black rounded
   tile) is pasted deterministically in a corner of cover and closing
   frames, retained as before. Never ask the image model to draw it.
@@ -252,14 +253,12 @@ of `~/workspace/peka-content/ANIME-DESIGN-SYSTEM.md` (reference
 placement above for new episodes; the small circle character sticker and
 the centred character box are retired as the main character treatment.
 
-- Cover, hook, and closing panels: large anime character panel occupying
-  the right third of the 1080x1920 canvas, upper body, waving or
-  reacting, on a cream curved shape behind her that separates character
-  from text. Asset `brand/peka-anime-character.png` for the panel,
-  `brand/peka-anime-character-hug-logo.png` where hugging the Piko
-  mascot fits. Her yellow background blends into the yellow canvas; the
-  panel's left edge is elliptical, fading top and bottom into the cream
-  shape, never a straight cut through her hair or face.
+- Cover, hook, and closing panels: tall adult full-body character
+  panel occupying the right third of the 1080x1920 canvas, head to
+  shoes with the shoes at the bottom edge, on a cream curved shape
+  behind her that separates character from text. Asset
+  `brand/peka-anime-character-fullbody-adult-tall.png`, already
+  transparent, never a straight cut through her hair or face.
 - All headline, number, speech bubble, and body text narrowed to the
   left two thirds (about 520px on a 1080 canvas). Text and bubbles never
   run under or over the character; the bubble tail may cross the cream

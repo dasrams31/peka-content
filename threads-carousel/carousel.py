@@ -108,8 +108,9 @@ def load_theme(name=None):
 
 
 # --- 2027 reference-card character panel + real logo tile ---
-# Cutouts are prebuilt by brand/make_character_cutouts.py from
-# peka-anime-character.png / peka-anime-character-hug-logo.png.
+# Main character locked 31 December 2026: tall adult full body,
+# long cream skirt, hugging the P mascot, head to shoes, already
+# transparent. ``hug`` is kept for call compatibility.
 _CUTOUTS = {}
 
 
@@ -118,15 +119,17 @@ def panel_text_right(width):
 
 
 def _cutout(hug=False):
-    if hug not in _CUTOUTS:
-        name = ("peka-anime-character-hug-logo-cutout.png" if hug
-                else "peka-anime-character-cutout.png")
-        _CUTOUTS[hug] = Image.open(os.path.join(BRAND, name)).convert("RGBA")
-    return _CUTOUTS[hug]
+    if "tall" not in _CUTOUTS:
+        im = Image.open(os.path.join(
+            BRAND, "peka-anime-character-fullbody-adult-tall.png")
+        ).convert("RGBA")
+        _CUTOUTS["tall"] = im.crop(im.getchannel("A").getbbox())
+    return _CUTOUTS["tall"]
 
 
-def paste_character_panel(img, hug=False, width=1600, top=760):
-    """Large character panel in the right third, full bleed to the
+def paste_character_panel(img, hug=False, width=1275, top=760):
+    """Tall adult full-body character panel in the right third,
+    full bleed to the
     bottom edge of the canvas (locked 31 Dec 2026).
 
     The cream curved shape and the character both run to the bottom
@@ -236,7 +239,7 @@ def line_width(line, font_b, font_r):
 
 
 class Slide:
-    def __init__(self, theme, idx, total, hug=False, panel_width=1500,
+    def __init__(self, theme, idx, total, hug=False, panel_width=1275,
                  panel_top=1250):
         self.t = theme
         self.idx = idx
@@ -329,7 +332,7 @@ class Slide:
 
 
 def render_cover(spec, theme, idx, total):
-    s = Slide(theme, idx, total, panel_width=1600, panel_top=760)
+    s = Slide(theme, idx, total, panel_width=1275, panel_top=760)
     title = spec.get("title", "")
     series = title.split(":")[0].upper() if ":" in title else title.upper()
     s.header(series)
@@ -483,7 +486,7 @@ def render_lines(spec, scene, theme, idx, total, num):
 
 
 def render_close(spec, scene, theme, idx, total, link=None):
-    s = Slide(theme, idx, total, hug=True, panel_width=1600,
+    s = Slide(theme, idx, total, hug=True, panel_width=1275,
               panel_top=760)
     title = spec.get("title", "")
     series = title.split(":")[0].upper() if ":" in title else title.upper()

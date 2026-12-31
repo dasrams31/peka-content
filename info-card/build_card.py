@@ -55,10 +55,17 @@ d.text((70, 60), "KONTEN PEKA", font=font(FB, 72), fill=INK)
 d.text((70, 150), "8 November 2026 - 20:00", font=font(FR, 36), fill=GREY)
 d.line([(70, 215), (740, 215)], fill=ORANGE, width=4)
 
-# circular character sticker, top-right corner clear of the title
-_char = Image.open(BRAND + "/peka-anime-character-hug-logo.png").convert("RGB")
+# circular character sticker, top-right corner clear of the title:
+# tall adult full-body figure whole inside the circle on yellow
+_src = Image.open(
+    BRAND + "/peka-anime-character-fullbody-adult-tall.png").convert("RGBA")
+_char = _src.crop(_src.getchannel("A").getbbox())
 _d = 240
-_big = _char.resize((_d * 4, _d * 4), Image.LANCZOS)
+_big = Image.new("RGB", (_d * 4, _d * 4), (255, 208, 48))
+_fh = int(_d * 4 * 0.94)
+_fw = int(_char.width * _fh / _char.height)
+_fig = _char.resize((_fw, _fh), Image.LANCZOS)
+_big.paste(_fig, ((_d * 4 - _fw) // 2, _d * 4 - _fh), _fig)
 _mask = Image.new("L", (_d * 4, _d * 4), 0)
 ImageDraw.Draw(_mask).ellipse([0, 0, _d * 4 - 1, _d * 4 - 1], fill=255)
 _sticker = Image.new("RGBA", (_d * 4, _d * 4), (0, 0, 0, 0))

@@ -26,10 +26,11 @@ other running pillars keep the v1 format.
   rounded cards, halftone dots, sparkles, real Peka logo lockup
   (`assets/peka-logo.png`, copied from `brand/peka-avatar-1080.png`).
   Its hook (opening/cover) and close scenes use the 2027 reference-card
-  layout (`panel: "1"` in the theme): the full-body anime character
-  in the cream skirt hugging the P mascot
-  (`assets/peka-anime-character-fullbody.png`, cropped from the
-  transparent `brand/peka-anime-character-fullbody.png`) fills the
+  layout (`panel: "1"` in the theme): the tall adult full-body
+  anime character in the long cream skirt hugging the P mascot
+  (`assets/peka-anime-character-fullbody-adult-tall.png`, cropped
+  from the transparent
+  `brand/peka-anime-character-fullbody-adult-tall.png`) fills the
   right third over a cream curved shape, head to shoes with the
   shoes anchored at the canvas bottom edge, headline/sub/follow/
   shortlink narrow to the left column, and the karaoke band narrows

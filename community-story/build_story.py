@@ -2,21 +2,23 @@
 """Build IG/FB story 1080x1920: ajakan gabung Komunitas Peka AI.
 
 Reference card layout (31 Dec 2026, see ../ANIME-DESIGN-SYSTEM.md):
-bright Peka yellow canvas, large anime character panel on the right
-over a cream curved shape, headline and subtitle narrowed to the left
-column, group cards above the panel, small real logo tile plus
-peka.ai.id bottom left. Full bleed (user order 31 Dec 2026): the
-figure bottom is anchored to the canvas bottom edge, never cut by a
-card or footer band. Same invitation copy as before.
+bright Peka yellow canvas, tall adult full-body anime character
+panel (long cream skirt, hugging the P mascot, head to shoes) on
+the right over a cream curved shape, headline and subtitle narrowed
+to the left column, group cards above the panel, small real logo
+tile plus peka.ai.id bottom left. Full bleed (user order 31 Dec
+2026): the shoes are anchored at the canvas bottom edge, never cut
+by a card or footer band. Same invitation copy as before.
 """
 from pathlib import Path
-from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1080, 1920
 OUT = Path("/home/hatch/workspace/peka-content/community-story/anime-sample-story.png")
 OUT.parent.mkdir(parents=True, exist_ok=True)
 LOGO = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
-CHARACTER = "/home/hatch/workspace/peka-content/brand/peka-anime-character-hug-logo.png"
+CHARACTER = ("/home/hatch/workspace/peka-content/brand/"
+             "peka-anime-character-fullbody-adult-tall.png")
 
 BASE = (255, 208, 48)
 WHITE = (255, 255, 255)
@@ -52,42 +54,20 @@ def text_center(y, text, f, fill):
     d.text(((W - w) / 2, y), text, font=f, fill=fill)
     return y + h
 
-def keyed_character(path):
-    """Character figure cut out of its yellow background by flood-fill
-    keying from the borders, so the asset yellow blends into the canvas
-    and the enclosed yellow P mascot body survives."""
-    im = Image.open(path).convert("RGB")
-    r, g, b = im.split()
-    mask = r.point(lambda v: 255 if v > 225 else 0)
-    mask = ImageChops.darker(mask, g.point(lambda v: 255 if v > 185 else 0))
-    mask = ImageChops.darker(mask, b.point(lambda v: 255 if v < 125 else 0))
-    mask = ImageChops.darker(
-        mask, ImageChops.subtract(r, b).point(lambda v: 255 if v > 125 else 0))
-    w, h = im.size
-    for xy in [(0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1),
-               (w // 2, 0), (0, h // 2), (w - 1, h // 2), (w // 2, h - 1)]:
-        if mask.getpixel(xy) == 255:
-            ImageDraw.floodfill(mask, xy, 128)
-    alpha = mask.point(lambda v: 0 if v == 128 else 255)
-    alpha = alpha.filter(ImageFilter.MinFilter(7)).filter(
-        ImageFilter.GaussianBlur(1.0))
-    out = im.convert("RGBA")
-    out.putalpha(alpha)
-    return out.crop(out.getchannel("A").getbbox())
-
-def character_panel(img, height, overflow=30):
-    """Large character panel on the right over a cream curved shape,
-    like the Selamat Menyambut 2027 reference card. The figure bottom
-    is anchored to the canvas bottom edge (full bleed)."""
-    top = H - height
-    fig = keyed_character(CHARACTER)
+def character_panel(img, height, left):
+    """Tall adult full-body character panel on the right over a cream
+    curved shape, like the Selamat Menyambut 2027 reference card.
+    The asset is already transparent; the shoes are anchored at the
+    canvas bottom edge (full bleed), head clear below the cards."""
+    fig = Image.open(CHARACTER).convert("RGBA")
+    fig = fig.crop(fig.getchannel("A").getbbox())
     fw = int(fig.width * height / fig.height)
     fig = fig.resize((fw, height), Image.LANCZOS)
-    x = W - fw + overflow
+    top = H + 6 - height
     d = ImageDraw.Draw(img)
-    d.ellipse([x + fw * 0.28, top + height * 0.38,
-               W + fw * 0.50, top + height * 1.24], fill=CREAM)
-    img.paste(fig, (x, top), fig)
+    d.ellipse([left - 60, top + height * 0.32, W + 320, H + 300],
+              fill=CREAM)
+    img.paste(fig, (left, top), fig)
     return ImageDraw.Draw(img)
 
 # halftone dots and sparkles on the text side
@@ -102,28 +82,29 @@ for sx, sy, r in [(90, 90, 22), (640, 110, 18), (80, 900, 18),
                (sx - r // 4, sy - r // 4)], fill=ORANGE)
 d.ellipse([-300, 1680, 260, 2200], fill=CREAM)
 
-# large character panel, right side, full bleed to the bottom edge
-d = character_panel(img, 980, overflow=150)
+# tall adult full-body character panel, right side, shoes at the
+# bottom edge, head clear below the group cards
+d = character_panel(img, 990, left=685)
 
 # top pill: KOMUNITAS PEKA AI, small branding, top left
 pill_text = "KOMUNITAS PEKA AI"
 pw, ph = text_size(pill_text, F_PILL)
-px0, py0 = 70, 120
+px0, py0 = 70, 110
 d.rounded_rectangle([px0, py0, px0 + pw + 44, py0 + ph + 20],
                     radius=(ph + 20) // 2, fill=BLACK)
 d.text((px0 + 22, py0 + 9), pill_text, font=F_PILL, fill=YELLOW)
 
 # headline, left column, clear of the character
-d.text((70, 200), "GABUNG", font=F_BIG, fill=BLACK)
-d.text((70, 315), "Komunitas", font=F_SUB, fill=BLACK)
-d.text((70, 390), "Peka AI", font=F_SUB, fill=ORANGE)
+d.text((70, 185), "GABUNG", font=F_BIG, fill=BLACK)
+d.text((70, 295), "Komunitas", font=F_SUB, fill=BLACK)
+d.text((70, 368), "Peka AI", font=F_SUB, fill=ORANGE)
 
 # subtitle, left column
-d.text((70, 500), "Info AI terbaru,", font=F_BODY, fill=GREY)
-d.text((70, 546), "bansos dan diskusi.", font=F_BODY, fill=GREY)
+d.text((70, 472), "Info AI terbaru,", font=F_BODY, fill=GREY)
+d.text((70, 516), "bansos dan diskusi.", font=F_BODY, fill=GREY)
 
 # divider
-d.rectangle([70, 612, 160, 618], fill=ORANGE)
+d.rectangle([70, 578, 160, 584], fill=ORANGE)
 
 # group cards (slim, uniform), full width above the panel head
 def wa_icon(cx, cy, r, color):
@@ -150,8 +131,8 @@ def card(y0, h, bg, title, link, icon_fn, icon_color):
     d.text((tx, y0 + 24), title, font=F_CARD_T, fill=WHITE)
     d.text((tx, y0 + 82), link, font=F_CARD_L, fill=WHITE)
 
-card(640, 140, GREEN, "Gabung Grup WhatsApp", "s.peka.ai.id/k4iKBr", wa_icon, GREEN)
-card(805, 140, BLUE, "Gabung Grup Telegram", "s.peka.ai.id/pP4SHD", tg_icon, BLUE)
+card(608, 140, GREEN, "Gabung Grup WhatsApp", "s.peka.ai.id/k4iKBr", wa_icon, GREEN)
+card(768, 140, BLUE, "Gabung Grup Telegram", "s.peka.ai.id/pP4SHD", tg_icon, BLUE)
 
 # footer in the clean bottom-left column, clear of the figure torso:
 # note, then small logo tile plus peka.ai.id

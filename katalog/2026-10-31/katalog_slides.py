@@ -45,8 +45,9 @@ FS = f"{FONTS}/Poppins-SemiBold.ttf"
 FM = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 
 LOGO = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
-CHARACTER = "/home/hatch/workspace/peka-content/brand/peka-anime-character-hug-logo.png"
-CHARACTER_PANEL = "/home/hatch/workspace/peka-content/brand/peka-anime-character.png"
+CHARACTER = ("/home/hatch/workspace/peka-content/brand/"
+             "peka-anime-character-fullbody-adult-tall.png")
+CHARACTER_PANEL = CHARACTER
 OUT = _HERE
 
 M = 420  # content margin inside the card
@@ -114,7 +115,16 @@ def _keyed_character(path, flip=False):
     key = (path, flip)
     if key in _keyed_cache:
         return _keyed_cache[key]
-    im = Image.open(path).convert("RGB")
+    src = Image.open(path)
+    if src.mode == "RGBA" and src.getchannel("A").getextrema()[0] < 255:
+        # Already-transparent tall adult full-body asset: crop to bbox.
+        out = src.convert("RGBA")
+        out = out.crop(out.getchannel("A").getbbox())
+        if flip:
+            out = ImageOps.mirror(out)
+        _keyed_cache[key] = out
+        return out
+    im = src.convert("RGB")
     r, g, b = im.split()
     mask = r.point(lambda v: 255 if v > 225 else 0)
     mask = ImageChops.darker(mask, g.point(lambda v: 255 if v > 185 else 0))
@@ -139,7 +149,9 @@ def _keyed_character(path, flip=False):
 
 
 def character_panel(img, path, height, overflow=200, flip=False):
-    """Large character panel on the right third over a cream curve,
+    """Tall adult full-body character panel (long cream skirt,
+    hugging the P mascot, head to shoes) on the right third over
+    a cream curve,
     like the Selamat Menyambut 2027 reference card. Full bleed (user
     order 31 Dec 2026): the figure bottom is anchored to the canvas
     bottom edge, never cut by the footer band, and the cream shape
@@ -327,7 +339,7 @@ ROW_RANGES = [
 
 # ---------------- cover ----------------
 img, d = base(border=False)
-d = character_panel(img, CHARACTER_PANEL, 3346, overflow=860, flip=True)
+d = character_panel(img, CHARACTER_PANEL, 3346, overflow=-191)
 header_row(d, "KATALOG HARI INI")
 
 f_h = ImageFont.truetype(FX, 320)
@@ -375,7 +387,7 @@ for pi, page in enumerate(PAGES):
 
 # ---------------- closing ----------------
 img, d = base(border=False)
-d = character_panel(img, CHARACTER, 3396, overflow=785)
+d = character_panel(img, CHARACTER, 3396, overflow=-173)
 header_row(d, "KATALOG HARI INI")
 
 f_follow = ImageFont.truetype(FX, 340)

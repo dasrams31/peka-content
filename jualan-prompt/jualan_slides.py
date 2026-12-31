@@ -108,10 +108,17 @@ def anime_canvas():
 def character_sticker(img, x, y, d_px):
     global _char_cache
     if _char_cache is None:
-        _char_cache = Image.open(
-            BRAND + "/peka-anime-character-hug-logo.png").convert("RGB")
+        _src = Image.open(
+            BRAND + "/peka-anime-character-fullbody-adult-tall.png"
+        ).convert("RGBA")
+        _char_cache = _src.crop(_src.getchannel("A").getbbox())
     ss = 4
-    big = _char_cache.resize((d_px * ss, d_px * ss), Image.LANCZOS)
+    # Tall adult full-body figure whole inside the sticker circle.
+    big = Image.new("RGB", (d_px * ss, d_px * ss), (255, 208, 48))
+    fh = int(d_px * ss * 0.94)
+    fw = int(_char_cache.width * fh / _char_cache.height)
+    _fig = _char_cache.resize((fw, fh), Image.LANCZOS)
+    big.paste(_fig, ((d_px * ss - fw) // 2, d_px * ss - fh), _fig)
     mask = Image.new("L", (d_px * ss, d_px * ss), 0)
     ImageDraw.Draw(mask).ellipse([0, 0, d_px * ss - 1, d_px * ss - 1], fill=255)
     sticker = Image.new("RGBA", (d_px * ss, d_px * ss), (0, 0, 0, 0))

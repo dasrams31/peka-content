@@ -7,7 +7,8 @@ Facebook Page also gets a Facebook Page Story, right after posting.
 
 The story image is rendered locally (1080x1920) in the reference card
 layout (31 Dec 2026, see ANIME-DESIGN-SYSTEM.md): yellow canvas,
-full-body anime character panel (cream skirt, hugging the P mascot,
+tall adult full-body anime character panel (long cream skirt,
+hugging the P mascot,
 head to shoes) on the right over a cream curved shape, pill, title,
 edition cover, and footer narrowed to the left column, small real
 logo tile bottom left. Text is baked into the image so the direct
@@ -43,7 +44,7 @@ ORANGE = (255, 107, 0)
 BLACK = (17, 17, 17)
 CREAM = (255, 246, 220)
 CHARACTER_PANEL = ("/home/hatch/workspace/peka-content/brand/"
-                   "peka-anime-character-fullbody.png")
+                   "peka-anime-character-fullbody-adult-tall.png")
 LOGO_TILE = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
 
 
@@ -62,9 +63,9 @@ def rounded(img, radius):
 
 
 def character_panel(img, height, left):
-    """Full-body character panel on the right over a cream curved
+    """Tall adult full-body character panel on the right over a cream curved
     shape, like the Selamat Menyambut 2027 reference card. The asset
-    is already transparent (cream skirt, hugging the P mascot, head
+    is already transparent (long cream skirt, hugging the P mascot, head
     to shoes). Full bleed (user order 31 Dec 2026): the shoes are
     anchored at the canvas bottom edge, never cut by the footer;
     title, cover, and footer stay in the left column, clear of the
@@ -110,8 +111,8 @@ def render_story(cover_path: Path, title: str, out_path: Path) -> Path:
                    (sx - r // 4, sy - r // 4)], fill=ORANGE)
     d.ellipse([-300, 1680, 260, 2200], fill=CREAM)
 
-    # full-body character panel, right side, clear of the cover card
-    d = character_panel(img, 1260, left=600)
+    # tall adult full-body character panel, right side, clear of the cover card
+    d = character_panel(img, 1320, left=592)
 
     # pill, top left, small branding
     pill_font = font("DejaVuSans-Bold", 26)

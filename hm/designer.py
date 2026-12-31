@@ -789,14 +789,15 @@ def cta_premium(args, n):
 
 # ---- anime theme (default since 31 December 2026, user order) ----
 # Reference card layout (31 December 2026, see ../ANIME-DESIGN-SYSTEM.md):
-# large anime character panel on the right third over a cream curved shape,
+# tall adult full-body character panel (long cream skirt, hugging the
+# P mascot, head to shoes) on the right third over a cream curved shape,
 # headline and body text narrowed to the left two thirds, giant orange
 # number or keyword, small real logo tile bottom left. No circle sticker.
 ANIME_YEL = "#FFD030"
 ANIME_ORANGE = "#E85D00"
 ANIME_CREAM = "#FFF6E0"
-CHARACTER = "/home/hatch/workspace/peka-content/brand/peka-anime-character-hug-logo.png"
-CHARACTER_PANEL = "/home/hatch/workspace/peka-content/brand/peka-anime-character.png"
+CHARACTER = "/home/hatch/workspace/peka-content/brand/peka-anime-character-fullbody-adult-tall.png"
+CHARACTER_PANEL = CHARACTER
 LOGO_TILE = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
 
 def _sparkle(d, cx, cy, r, fill=ANIME_ORANGE):
@@ -847,7 +848,16 @@ def _keyed_character(path, flip=False):
     key=(path,flip)
     if key in _keyed_cache:
         return _keyed_cache[key]
-    im=Image.open(path).convert("RGB")
+    src=Image.open(path)
+    if src.mode=="RGBA" and src.getchannel("A").getextrema()[0]<255:
+        # Already-transparent tall adult full-body asset: crop to bbox.
+        out=src.convert("RGBA")
+        out=out.crop(out.getchannel("A").getbbox())
+        if flip:
+            out=ImageOps.mirror(out)
+        _keyed_cache[key]=out
+        return out
+    im=src.convert("RGB")
     r,g,b=im.split()
     mask=r.point(lambda v: 255 if v>225 else 0)
     mask=ImageChops.darker(mask,g.point(lambda v: 255 if v>185 else 0))
@@ -872,8 +882,8 @@ def character_panel(img,path,height,overflow=70,flip=False):
     height/overflow are 1080-space. Full bleed (user order 31 Dec 2026):
     the figure bottom is anchored to the canvas bottom edge, never cut
     by a footer band, and the cream shape sweeps past the bottom right
-    corner. The figure is anchored to the right edge (overflow crops a
-    sliver of the raised hand). Text and footer stay in the left column.
+    corner. The tall figure is anchored to the right edge, shoes at
+    the bottom edge. Text and footer stay in the left column.
     """
     top=1080-height
     fig=_keyed_character(path,flip=flip)
@@ -906,9 +916,9 @@ def cover_anime(args,n):
     if vis:
         # Denser cover: panel a little shorter so the pointing hand stays
         # clear of the headline column.
-        d=character_panel(img,CHARACTER_PANEL,795,overflow=151,flip=True)
+        d=character_panel(img,CHARACTER_PANEL,860,overflow=12)
     else:
-        d=character_panel(img,CHARACTER_PANEL,935,overflow=161,flip=True)
+        d=character_panel(img,CHARACTER_PANEL,960,overflow=12)
     d=anime_header(img,d,args.badge)
     d.text((X(70),X(180)),f"SUMBER: {args.source.upper()}",font=mono(26),fill=BLK)
     if vis:
@@ -938,7 +948,7 @@ def cover_anime(args,n):
 
 def detail_anime(args,points,idx,n):
     img,d=anime_canvas()
-    d=character_panel(img,CHARACTER_PANEL,695,overflow=141,flip=True)
+    d=character_panel(img,CHARACTER_PANEL,820,overflow=12)
     d=anime_header(img,d,args.badge)
     d.text((X(70),X(180)),"DETAIL BERITA",font=f(44),fill=BLK)
     # Cards narrowed to the left column, clear of the character panel.
@@ -964,7 +974,7 @@ def detail_anime(args,points,idx,n):
 
 def cta_anime(args,n):
     img,d=anime_canvas()
-    d=character_panel(img,CHARACTER,895,overflow=153)
+    d=character_panel(img,CHARACTER,920,overflow=12)
     d=anime_header(img,d,args.badge)
     y=X(250)
     for ln in ["Jangan","ketinggalan","kabar AI","terbaru."]:

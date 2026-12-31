@@ -1,8 +1,8 @@
 """Compose the 9:16 Instagram Story image for the katalog edition.
 
 Reference card layout 2027, locked 31 December 2026
-(ANIME-DESIGN-SYSTEM.md): full-body anime character panel (cream
-skirt, hugging the P mascot, head to shoes) on a cream curved shape
+(ANIME-DESIGN-SYSTEM.md): tall adult full-body anime character panel (long
+cream skirt, hugging the P mascot, head to shoes) on a cream curved shape
 in the right third, all text narrowed to the left column,
 giant orange price, small real logo tile bottom left. This replaces the
 old circle character sticker plus full-width cover slide. Story
@@ -31,7 +31,7 @@ FX = f"{FONTS}/Poppins-ExtraBold.ttf"
 FS = f"{FONTS}/Poppins-SemiBold.ttf"
 LOGO = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
 CHARACTER = ("/home/hatch/workspace/peka-content/brand/"
-             "peka-anime-character-fullbody.png")
+             "peka-anime-character-fullbody-adult-tall.png")
 
 
 def sparkle(d, sx, sy, r, fill=ORANGE_DARK):
@@ -63,8 +63,8 @@ def wrap(d, text, font, max_w):
     return lines
 
 
-def character_panel(height=1220):
-    """Full-body character figure, already transparent, resized to
+def character_panel(height=1300):
+    """Tall adult full-body character figure, already transparent, resized to
     the panel height. Full bleed (user order 31 Dec 2026): the
     caller anchors the shoes at the canvas bottom edge with no fade
     or footer band cutting the figure; the mascot bowl bleeds off
@@ -96,10 +96,10 @@ sparkle(d, 120, 1620, 20)
 d.ellipse([540, 380, 1400, 2140], fill=CREAM)  # cream shape past the bottom edge
 d.ellipse([-260, H - 260, 260, H + 260], fill=CREAM)
 
-# full-body character panel, right third, shoes at the canvas edge;
-# figure left edge x=600, clear of the 575px text column
+# tall adult full-body character panel, right third, shoes at the
+# canvas edge; figure left edge x=592, clear of the 575px text column
 panel = character_panel()
-img.paste(panel, (600, H + 6 - panel.height), panel)
+img.paste(panel, (592, H + 6 - panel.height), panel)
 d = ImageDraw.Draw(img)
 
 # ---- left two thirds: kicker, headline, giant orange price, body ----

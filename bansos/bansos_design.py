@@ -94,48 +94,22 @@ _logo_tile = Image.open(f"{_BRAND}/peka-avatar-1080.png").convert("RGB")
 _cutout_cache = {}
 
 
-def _cutout(name):
-    """Character art with its yellow background keyed out.
+def _cutout(name=None):
+    """Tall adult full-body character art, already transparent.
 
-    The source PNGs are RGB on a flat yellow backdrop. Yellow pixels
-    connected to the top/left/right borders (plus the bottom
-    corners, so the mascot stem touching the bottom edge survives)
-    are background; small enclosed yellow pockets inside hair loops
-    are background too, while the large yellow mascot components of
-    the hug-logo art are kept. Alpha is eroded and feathered to
-    kill the yellow fringe.
+    Locked 31 December 2026: the main character everywhere is
+    brand/peka-anime-character-fullbody-adult-tall.png (tall adult
+    proportions, long cream skirt, hugging the P mascot, head to
+    shoes). The old square panel/hug assets are retired; ``name``
+    and ``hug`` arguments are kept for call compatibility and both
+    resolve to the same tall figure, cropped to its alpha bbox.
     """
-    if name in _cutout_cache:
-        return _cutout_cache[name]
-    import numpy as np
-    from scipy import ndimage
-
-    im = Image.open(f"{_BRAND}/{name}").convert("RGB")
-    a = np.asarray(im).astype(np.int16)
-    r, g, b = a[:, :, 0], a[:, :, 1], a[:, :, 2]
-    yellow = (r > 200) & (g > 170) & (b < 140) & ((r - b) > 110) & ((g - b) > 80)
-    lab, _ = ndimage.label(yellow)
-    sizes = np.bincount(lab.ravel())
-    h, w = yellow.shape
-    border = set(np.unique(lab[0, :])) | set(np.unique(lab[:, 0])) \
-        | set(np.unique(lab[:, w - 1])) \
-        | set(np.unique(lab[h - 1, :500])) \
-        | set(np.unique(lab[h - 1, w - 400:]))
-    border.discard(0)
-    keep = set()
-    for i, sl in enumerate(ndimage.find_objects(lab), start=1):
-        if sl is None or sizes[i] < 5000:
-            continue
-        area = (sl[0].stop - sl[0].start) * (sl[1].stop - sl[1].start)
-        if sizes[i] >= 25000 or sizes[i] / area > 0.7:
-            keep.add(i)
-    bg = np.isin(lab, list(border)) | (yellow & ~np.isin(lab, list(keep)))
-    alpha = np.where(bg, 0, 255).astype(np.uint8)
-    alpha = ndimage.binary_erosion(alpha > 0, iterations=2).astype(np.uint8) * 255
-    alpha = np.asarray(Image.fromarray(alpha).filter(ImageFilter.GaussianBlur(1.5)))
-    out = Image.fromarray(np.dstack([np.asarray(im), alpha]), "RGBA")
-    _cutout_cache[name] = out
-    return out
+    if "tall" not in _cutout_cache:
+        im = Image.open(
+            f"{_BRAND}/peka-anime-character-fullbody-adult-tall.png"
+        ).convert("RGBA")
+        _cutout_cache["tall"] = im.crop(im.getchannel("A").getbbox())
+    return _cutout_cache["tall"]
 
 
 def lockup(img, cy, mh, color, chip=None):
@@ -207,29 +181,24 @@ def sparkle(d, cx, cy, r, fill=ORANGE):
 
 
 def character_panel(img, hug=False, top=200):
-    """Large anime character panel on the right third, over a cream
+    """Tall adult full-body character panel on the right third, over a cream
     curved shape, per the reference card. Draw this first, then the
     left-column text (which never crosses TEXT_RIGHT).
 
     Full bleed to the bottom edge (locked 31 Dec 2026): the cream
     shape behind her and the character herself both run to the
     bottom edge of the canvas, never cut by a footer line, bottom
-    band, or cream wave in front of her waist. The square source
-    art is centre-cropped and scaled tall, bottom-anchored with a
-    small overshoot, so her torso exits at the canvas edge itself
-    while her left edge stays clear of the text column; the join
-    footer and logo live in the clean bottom-left column."""
+    band, or cream wave in front of her waist. The tall adult
+    full-body figure (long cream skirt) is scaled tall and
+    bottom-anchored with a small overshoot, shoes at the canvas
+    edge, left edge clear of the text column; the join footer and
+    logo live in the clean bottom-left column."""
     d = ImageDraw.Draw(img)
     # Cream curved shape sweeping in from the right edge and past
     # the bottom edge, with a thin orange arc on its leading edge.
     d.ellipse([2450, 850, 5500, 4900], fill=CREAM)
     d.arc([2382, 782, 5432, 4832], start=90, end=270, fill=ORANGE, width=10)
-    art = _cutout("peka-anime-character-hug-logo.png" if hug
-                  else "peka-anime-character.png")
-    # Centre crop drops the far hand/mascot edge so the panel can
-    # scale tall without running under the text column.
-    cl, cr = (0.15, 0.88) if hug else (0.17, 0.88)
-    art = art.crop((int(art.width * cl), 0, int(art.width * cr), art.height))
+    art = _cutout()
     height = 3400
     width = int(art.width * height / art.height)
     art = art.resize((width, height), Image.LANCZOS)
