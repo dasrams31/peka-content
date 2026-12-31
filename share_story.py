@@ -93,10 +93,14 @@ def _keyed_character(path, flip=False):
     return out
 
 
-def character_panel(img, height, top, overflow=275):
+def character_panel(img, height, overflow=275):
     """Large character panel on the right over a cream curved shape,
     like the Selamat Menyambut 2027 reference card. Flipped so she
-    waves on the right and points at the cover on the left."""
+    waves on the right and points at the cover on the left. Full bleed
+    (user order 31 Dec 2026): the figure bottom is anchored to the
+    canvas bottom edge, never cut by the footer; footer and cover stay
+    in the left column."""
+    top = H - height
     fig = _keyed_character(CHARACTER_PANEL, flip=True)
     fw = int(fig.width * height / fig.height)
     fig = fig.resize((fw, height), Image.LANCZOS)
@@ -138,7 +142,7 @@ def render_story(cover_path: Path, title: str, out_path: Path) -> Path:
     d.ellipse([-300, 1680, 260, 2200], fill=CREAM)
 
     # large character panel, right side, behind the cover card
-    d = character_panel(img, 1240, 680, overflow=340)
+    d = character_panel(img, 1240, overflow=340)
 
     # pill, top left, small branding
     pill_font = font("DejaVuSans-Bold", 26)
@@ -161,7 +165,7 @@ def render_story(cover_path: Path, title: str, out_path: Path) -> Path:
 
     # edition cover card, left column, over the panel edge
     cover = Image.open(cover_path).convert("RGB")
-    cover.thumbnail((560, 560), Image.LANCZOS)
+    cover.thumbnail((520, 520), Image.LANCZOS)  # clear of the character hair
     cover_r = rounded(cover, 36)
     cx, cy = 70, 700
     shadow = Image.new("RGBA", (W, H), (0, 0, 0, 0))

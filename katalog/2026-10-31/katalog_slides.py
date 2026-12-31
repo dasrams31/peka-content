@@ -138,10 +138,14 @@ def _keyed_character(path, flip=False):
     return out
 
 
-def character_panel(img, path, height, top, overflow=200, flip=False):
+def character_panel(img, path, height, overflow=200, flip=False):
     """Large character panel on the right third over a cream curve,
-    like the Selamat Menyambut 2027 reference card. Text stays in the
-    left two thirds, clear of the figure."""
+    like the Selamat Menyambut 2027 reference card. Full bleed (user
+    order 31 Dec 2026): the figure bottom is anchored to the canvas
+    bottom edge, never cut by the footer band, and the cream shape
+    sweeps past the bottom right corner. Text and footer stay in the
+    left column, clear of the figure."""
+    top = H - height
     fig = _keyed_character(path, flip=flip)
     fw = int(fig.width * height / fig.height)
     fig = fig.resize((fw, height), Image.LANCZOS)
@@ -169,18 +173,33 @@ def base(border=True):
     return img, d
 
 
-def footer(img, d, page, total):
+def footer(img, d, page, total, panel=False):
     # Small real logo tile bottom left (reference card layout), then the
-    # gabung line; page number bottom right on the cream sweep.
-    tile = logo_tile(150)
+    # gabung line. On panel slides the character bleeds to the bottom
+    # edge on the right, so the gabung line wraps into the clean
+    # bottom-left column and the page number sits under it, never
+    # across or cutting the figure. Price slides keep the wide footer.
+    # Gabung footer exception (user order 31 Dec 2026): community text
+    # and logo must read clearly, larger than the small-logo cap.
+    tile = logo_tile(280)
+    d = ImageDraw.Draw(img, "RGBA")
+    f_foot = ImageFont.truetype(FB, 80)
+    f_pg = ImageFont.truetype(FB, 80)
+    pg = f"{page:02d} / {total:02d}"
+    if panel:
+        img.paste(tile, (M, 3760), tile)
+        d = ImageDraw.Draw(img, "RGBA")
+        tracked(d, "GABUNG KE KOMUNITAS KAMI:", f_foot, BLACK,
+                M + 330, 3780, 3)
+        tracked(d, "S.PEKA.AI.ID/GABUNG", f_foot, BLACK, M + 330, 3900, 3)
+        d.text((M, 3660), pg, font=f_pg, fill=ORANGE)
+        return d
     img.paste(tile, (M, 3510), tile)
     d = ImageDraw.Draw(img, "RGBA")
-    fy = 3560
-    f_foot = ImageFont.truetype(FS, 44)
-    tracked(d, "GABUNG KE KOMUNITAS KAMI: S.PEKA.AI.ID/GABUNG", f_foot,
-            MUTED, M + 200, fy, 5)
-    f_pg = ImageFont.truetype(FB, 44)
-    pg = f"{page:02d} / {total:02d}"
+    fy = 3610
+    f_wide = ImageFont.truetype(FB, 72)
+    tracked(d, "GABUNG KE KOMUNITAS KAMI: S.PEKA.AI.ID/GABUNG", f_wide,
+            BLACK, M + 330, fy, 3)
     pw = d.textlength(pg, font=f_pg)
     d.text((3936 - M + 80 - pw, fy), pg, font=f_pg, fill=ORANGE)
     return d
@@ -308,7 +327,7 @@ ROW_RANGES = [
 
 # ---------------- cover ----------------
 img, d = base(border=False)
-d = character_panel(img, CHARACTER_PANEL, 2650, 750, overflow=260, flip=True)
+d = character_panel(img, CHARACTER_PANEL, 3346, overflow=860, flip=True)
 header_row(d, "KATALOG HARI INI")
 
 f_h = ImageFont.truetype(FX, 320)
@@ -328,7 +347,7 @@ d.text((M, 2600), f"{DATE_LABEL}.", font=f_sub, fill=MUTED)
 f_geser = ImageFont.truetype(FM, 62)
 tracked(d, "GESER BUAT LIHAT HARGANYA  >>", f_geser, BLACK, M, 3040, 4)
 
-footer(img, d, 1, TOTAL)
+footer(img, d, 1, TOTAL, panel=True)
 img.save(f"{OUT}/peka-katalog-01.png")
 print("saved slide 1")
 
@@ -356,7 +375,7 @@ for pi, page in enumerate(PAGES):
 
 # ---------------- closing ----------------
 img, d = base(border=False)
-d = character_panel(img, CHARACTER, 2700, 700, overflow=180)
+d = character_panel(img, CHARACTER, 3396, overflow=785)
 header_row(d, "KATALOG HARI INI")
 
 f_follow = ImageFont.truetype(FX, 340)
@@ -375,6 +394,6 @@ link = "s.peka.ai.id/gabung"
 lw = d.textlength(link, font=f_link)
 d.text((M + (1500 - lw) / 2, 2242), link, font=f_link, fill=YELLOW)
 
-footer(img, d, TOTAL, TOTAL)
+footer(img, d, TOTAL, TOTAL, panel=True)
 img.save(f"{OUT}/peka-katalog-{TOTAL:02d}.png")
 print(f"saved closing slide {TOTAL}")

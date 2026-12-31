@@ -7,8 +7,10 @@ Reference card layout (locked 31 Dec 2026, see
 third on a cream curved shape, all text narrowed to the left two
 thirds (never under the character), giant black/orange type,
 halftone dots and sparkles, and the small real Peka logo tile
-bottom left. No small circular character sticker. Slide 1 is the
-poster cover (giant type + chat-bubble teaser in the left
+bottom left. The character panel and its cream shape run full
+bleed to the bottom edge, never cut by a footer or bottom band
+(locked 31 Dec 2026). No small circular character sticker.
+Slide 1 is the poster cover (giant type + chat-bubble teaser in the left
 column), slide 2 is the dense full-prompt slide (clean, no large
 panel, per the dense-slide rule).
 
@@ -179,32 +181,35 @@ def sparkle(d, cx, cy, r, fill=ORANGE):
 def character_panel(img, hug=False, top=200):
     """Large anime character panel on the right third, over a cream
     curved shape, per the reference card. Draw this first, then the
-    left-column text (which never crosses TEXT_RIGHT)."""
+    left-column text (which never crosses TEXT_RIGHT).
+
+    Full bleed to the bottom edge (locked 31 Dec 2026): the cream
+    shape behind her and the character herself both run to the
+    bottom edge of the canvas, never cut by a footer line, bottom
+    band, or cream wave in front of her waist. The square source
+    art is centre-cropped and scaled tall, bottom-anchored with a
+    small overshoot, so her torso exits at the canvas edge itself
+    while her left edge stays clear of the text column; the join
+    footer and logo live in the clean bottom-left column."""
     d = ImageDraw.Draw(img)
-    d.ellipse([2520, 1050, 5300, 4700], fill=CREAM)
-    d.arc([2452, 982, 5232, 4632], start=90, end=270, fill=ORANGE, width=10)
+    # Cream curved shape sweeping in from the right edge and past
+    # the bottom edge, with a thin orange arc on its leading edge.
+    d.ellipse([2450, 850, 5500, 4900], fill=CREAM)
+    d.arc([2382, 782, 5432, 4832], start=90, end=270, fill=ORANGE, width=10)
     art = _cutout("peka-anime-character-hug-logo.png" if hug
                   else "peka-anime-character.png")
-    art = art.resize((PANEL_W, PANEL_W), Image.LANCZOS)
-    img.paste(art, (PANEL_X, top), art)
-    # Cream wave in front of the character so the cropped waist
-    # disappears behind the curve, like the reference card.
-    d = ImageDraw.Draw(img)
-    wave = []
-    for t in [i / 24 for i in range(25)]:
-        x = (1 - t) ** 2 * 2390 + 2 * (1 - t) * t * 3300 + t ** 2 * S
-        y = (1 - t) ** 2 * (top + 1820) + 2 * (1 - t) * t * (top + 1620) \
-            + t ** 2 * (top + 1860)
-        wave.append((x, y))
-    d.polygon(wave + [(S, S), (2880, S), (2620, 3300), (2520, 2600)],
-              fill=CREAM)
-    d.line(wave, fill=ORANGE, width=10)
-    halftone(img, 3380, 3060, cols=5, rows=5)
+    # Centre crop drops the far hand/mascot edge so the panel can
+    # scale tall without running under the text column.
+    cl, cr = (0.15, 0.88) if hug else (0.17, 0.88)
+    art = art.crop((int(art.width * cl), 0, int(art.width * cr), art.height))
+    height = 3400
+    width = int(art.width * height / art.height)
+    art = art.resize((width, height), Image.LANCZOS)
+    img.paste(art, (2400, S + 24 - height), art)
+    halftone(img, 3360, 90, cols=5, rows=2)
     d = ImageDraw.Draw(img)
     sparkle(d, 3880, 210, 52)
-    sparkle(d, 3160, 2620, 58)
-    sparkle(d, 3720, 3560, 66)
-    sparkle(d, 2960, 3820, 44, fill=INK)
+    sparkle(d, 2540, 540, 46)
 
 
 _KEYWORDS = {"GRATIS", "GRATISAN", "SELAMANYA"}
@@ -333,7 +338,7 @@ def slide1(spec):
     d.text((TEXT_X, y), "Gabung: s.peka.ai.id/gabung",
            font=mono(76, bold=True), fill=ORANGE)
     logo_small(img)
-    sparkle(d, 2320, 3720, 44)
+    sparkle(d, 2240, 3720, 44)
     return img
 
 

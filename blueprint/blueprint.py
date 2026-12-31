@@ -9,7 +9,9 @@ sparkles and giant number accents, big black type narrowed to the
 left two thirds, large anime character panel on a cream curved shape
 in the right third (cover and closing slides; dense repo/how/steps
 slides stay full width), small real Peka logo tile bottom left on
-panel slides. No circular character sticker. Spec data unchanged.
+panel slides. The character panel and its cream shape run full
+bleed to the bottom edge, never cut by the footer line or a
+bottom band (locked 31 Dec 2026). No circular character sticker. Spec data unchanged.
 Poppins headlines, DejaVu Sans Mono for annotations.
 
 Usage: python3 blueprint.py <spec.json>
@@ -95,31 +97,31 @@ def _cutout(hug=False):
 def paste_character_panel(img, hug=False, width=1600, top=700):
     """Large character in the right third over a cream curved shape.
 
-    Text stays left of the returned x (px). The character bottom fades
-    into the cream shape instead of ending in a hard crop line.
+    Full bleed to the bottom edge (locked 31 Dec 2026): the cream
+    shape behind her and the character herself both run to the
+    bottom edge of the canvas, never cut by the footer line, a
+    bottom band, or a fade. The cutout is centre-cropped and
+    scaled tall, bottom-anchored with a small overshoot, so her
+    torso exits at the canvas edge itself while her left edge
+    stays clear of the text column (right edge X(620)); the join
+    footer and page number stay in the clean bottom-left column.
+    Text stays left of the returned x (px).
     """
     d = ImageDraw.Draw(img)
-    d.ellipse([W - 1900, top + 620, W + 1600, H + 1000],
-              fill="#FFF6E3", outline=BORDER, width=5)
-    for gx in range(W - 820, W - 80, 190):
-        for gy in range(H - 760, H - 90, 190):
-            d.ellipse([gx - 17, gy - 17, gx + 17, gy + 17], fill="#F6C453")
-    sparkle(d, W - 250, top + 150, 52)
-    sparkle(d, W - 130, top + 470, 38)
+    # Cream curved shape past the bottom edge, orange arc leading.
+    d.ellipse([2450, 850, 5500, 4900], fill="#FFF6E3")
+    d.arc([2382, 782, 5432, 4832], start=90, end=270, fill=ORANGE, width=10)
+    sparkle(d, W - 250, 210, 52)
+    sparkle(d, 2540, 540, 46)
     char = _cutout(hug)
-    height = round(width * char.height / char.width)
+    cl, cr = (0.08, 0.96) if hug else (0.10, 0.96)
+    char = char.crop((int(char.width * cl), 0,
+                      int(char.width * cr), char.height))
+    height = 3400
+    width = int(char.width * height / char.height)
     char = char.resize((width, height), Image.LANCZOS)
-    alpha = char.getchannel("A")
-    fade = Image.new("L", (1, height), 255)
-    fade_h = int(height * 0.16)
-    for i in range(fade_h):
-        fade.putpixel((0, height - fade_h + i),
-                      round(255 * (1 - i / fade_h)))
-    char.putalpha(Image.composite(
-        alpha, Image.new("L", (width, height), 0),
-        fade.resize((width, height))))
-    x = W - 24 - width
-    img.paste(char, (x, top), char)
+    x = 2400
+    img.paste(char, (x, H + 24 - height), char)
     return x - 90
 
 
@@ -327,24 +329,30 @@ def cover(spec, out_dir, page, total):
     d.text((X(72), X(ly) + X(22)), spec["name"],
            font=fit_text(d, spec["name"], mono, 34, X(548)), fill=DIM)
     ty = ly + 88
+    # Tagline stays within two lines (font shrinks if a line wraps)
+    # so the star/chip/box stack below never hits the footer.
+    tsize = 42
+    while tsize > 34 and sum(len(wrap(d, line, body(tsize), X(548)))
+                             for line in spec["tagline"]) > 2:
+        tsize -= 4
     for line in spec["tagline"]:
-        for wln in wrap(d, line, body(42), X(548)):
-            d.text((X(72), X(ty)), wln, font=body(42), fill=INK)
+        for wln in wrap(d, line, body(tsize), X(548)):
+            d.text((X(72), X(ty)), wln, font=body(tsize), fill=INK)
             ty += 52
     # Giant orange number, reference-card style.
     stars = spec["stars"] + " STAR"
     sf = fit_font(d, [stars], 92, xb, X(548))
     d.text((X(72), X(ty + 14)), stars, font=sf, fill=ORANGE)
-    cy = ty + 128
+    cy = ty + 118
     cx = X(72)
     for text in [spec["language"].upper(), spec["license"].upper()]:
         cx = chip(d, cx, X(cy), text) + X(24)
     labels = ["INPUT", "TOOL", "OUTPUT"]
     boxes = [("LAPTOP", 148), (spec["agent"], 176), ("HP", 148)]
-    by = X(cy + 118)
+    by = X(cy + 108)
     x = X(72)
     for i, ((text, w), lab) in enumerate(zip(boxes, labels)):
-        d.text((x + (X(w) - d.textlength(lab, font=mono(24))) / 2, X(cy + 86)), lab, font=mono(24), fill=DIM)
+        d.text((x + (X(w) - d.textlength(lab, font=mono(24))) / 2, X(cy + 76)), lab, font=mono(24), fill=DIM)
         tf = fit_text(d, text, bold, 30, X(w - 16))
         if text == spec["agent"]:
             d.rounded_rectangle([x, by, x + X(w), by + X(52)], radius=X(16),

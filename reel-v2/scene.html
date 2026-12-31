@@ -91,19 +91,32 @@
   /* Reference-card character panel (31 Dec 2026): on the anime-yellow
      theme, hook and close scenes carry the large anime character in
      the right third over a cream curved shape, text narrowed to the
-     left. Panel bottom (1340px) stays clear of the karaoke band
-     (top ~1502px), so captions never clash with the character. */
-  #anime-panel { position: absolute; right: 0; top: 210px; width: 520px;
-    height: 1130px; z-index: 2; opacity: 0; pointer-events: none;
-    transform-origin: 70% 40%; }
-  .panel-cream { position: absolute; right: -210px; top: 190px;
-    width: 620px; height: 940px; border-radius: 50%;
+     left. Full bleed (user order 31 Dec 2026): the figure and the
+     cream shape run past the canvas bottom edge, never cut by the
+     karaoke band or footer, which narrow to the clean left column on
+     panel scenes. Motion is deterministic from renderAt(t): spring
+     entrance from the right, then a gentle breathing bob that only
+     moves up into the bleed margin, scaling from the bottom origin so
+     the bottom edge stays covered while moving. */
+  #anime-panel { position: absolute; right: 0; top: 0; width: 520px;
+    height: 1920px; z-index: 8; opacity: 0; pointer-events: none;
+    transform-origin: 85% 100%; }
+  .panel-cream { position: absolute; right: -160px; top: 980px;
+    width: 560px; height: 700px; border-radius: 50%;
     background: var(--paper, #FFF6DC); transform: rotate(-7deg); }
-  .panel-cream.b { right: -150px; top: 800px; width: 540px;
-    height: 470px; transform: rotate(6deg); }
-  #anime-panel img { position: absolute; right: -150px; top: 0;
-    width: 700px; height: 700px; }
-  .panel-scene .scene { padding-right: 500px; }
+  .panel-cream.b { right: -140px; top: 1350px; width: 540px;
+    height: 700px; border-radius: 50%;
+    background: var(--paper, #FFF6DC); transform: rotate(6deg); }
+  /* 880px figure, bottom at 1980px: the asset alpha fade at its bottom
+     sits below the canvas, torso solid to the bottom edge. */
+  #anime-panel img { position: absolute; right: -260px; top: 1100px;
+    width: 880px; height: 880px; }
+  .panel-scene .scene { padding-right: 500px; padding-top: 300px; }
+  .panel-scene #karaoke { left: 84px; right: 590px; bottom: 190px;
+    min-height: 220px; }
+  .panel-scene .kline { font-size: 40px; line-height: 1.35; }
+  .panel-scene .foot { left: 84px; right: 600px; bottom: 36px;
+    text-align: left; font-size: 22px; line-height: 1.45; }
   .panel-scene h1 { font-size: 82px; }
   .panel-scene .q { font-size: 66px; line-height: 1.16; }
   .panel-scene .sub { font-size: 40px; }
@@ -418,10 +431,12 @@
     // Reference-card panel: hook and close scenes on anime-yellow
     // get the large character right, text left (CSS .panel-scene),
     // and the Piko mascot steps aside so the two never stack. The
-    // panel springs in from the right (opacity + translate + scale,
-    // staggered after the badge), breathes on a slow sine, and exits
-    // faster than it entered on the hook. Karaoke sits below the
-    // panel bottom, so captions never run under the character.
+    // panel springs in from the right (opacity + translate + scale
+    // from the bottom origin), then breathes: a slow bob that only
+    // moves up into the bleed margin plus a subtle scale, so the
+    // figure stays full to the bottom edge while moving. It exits
+    // faster than it entered on the hook. Karaoke and footer narrow
+    // to the left column, so captions never run under the character.
     const panelOn = PANEL_THEME &&
       (SPEC.scenes[si].kind === 'hook' || SPEC.scenes[si].kind === 'close');
     if (panelOn !== PANEL_ON) {
@@ -433,12 +448,14 @@
     if (panelOn) {
       const panel = document.getElementById('anime-panel');
       const pp = easeSpring(clamp01(lt / 0.5));
+      const bob = (Math.sin(t * 1.9) - 1) * 5; // -10..0, into the bleed margin
+      const breathe = 0.97 + 0.03 * pp + 0.008 * Math.sin(t * 1.9 + 0.6);
       panel.style.opacity = (clamp01(lt / 0.35) * (1 - exitP)).toFixed(3);
       panel.style.transform = 'translate(' +
         ((1 - pp) * 110 + exitP * 90).toFixed(1) + 'px,' +
-        (Math.sin(t * 1.6) * 6).toFixed(1) + 'px) rotate(' +
-        (Math.sin(t * 1.1) * 0.5).toFixed(2) + 'deg) scale(' +
-        (0.96 + 0.04 * pp).toFixed(3) + ')';
+        bob.toFixed(1) + 'px) rotate(' +
+        (Math.sin(t * 1.1) * 0.4).toFixed(2) + 'deg) scale(' +
+        breathe.toFixed(4) + ')';
     }
     // Mascot: per-scene position/size/flip + pose + talking state.
     // spec.scenes[i].mascot = {side: 'right'|'left', bottom: px,

@@ -822,14 +822,16 @@ def anime_header(img,d,badge_label):
     return d
 
 def anime_footer(img,d,i,n):
-    logo=Image.open(LOGO_TILE).convert("RGB").resize((X(44),X(44)),Image.LANCZOS)
+    # Footer lives in the clean bottom-left column only (31 Dec 2026):
+    # the character panel bleeds to the bottom edge on the right, so the
+    # gabung line and page number never run across or cut the figure.
+    logo=Image.open(LOGO_TILE).convert("RGB").resize((X(74),X(74)),Image.LANCZOS)
     mask=Image.new("L",logo.size,0)
     ImageDraw.Draw(mask).rounded_rectangle([0,0,logo.width-1,logo.height-1],radius=X(14),fill=255)
-    img.paste(logo,(X(70),X(1000)),mask)
+    img.paste(logo,(X(70),X(988)),mask)
     d=ImageDraw.Draw(img)
-    d.text((X(130),X(1012)),"GABUNG KE KOMUNITAS KAMI: S.PEKA.AI.ID/GABUNG",font=f(22,False),fill=BLK)
-    pg=f"{i}/{n}"
-    d.text((X(1010)-d.textlength(pg,font=f(22,False)),X(1012)),pg,font=f(22,False),fill=BLK)
+    d.text((X(162),X(986)),"GABUNG KE KOMUNITAS KAMI:",font=f(30),fill=BLK)
+    d.text((X(162),X(1026)),f"S.PEKA.AI.ID/GABUNG  \u00b7  {i}/{n}",font=f(30),fill=BLK)
     return d
 
 _keyed_cache = {}
@@ -864,14 +866,16 @@ def _keyed_character(path, flip=False):
     _keyed_cache[key]=out
     return out
 
-def character_panel(img,path,height,top,overflow=70,flip=False):
+def character_panel(img,path,height,overflow=70,flip=False):
     """Large character panel on the right third over a cream curve.
 
-    height/top/overflow are 1080-space. The figure is anchored to the
-    right edge (overflow crops a sliver of the raised hand) and sits on a
-    cream curved shape that sweeps to the bottom right corner, like the
-    Selamat Menyambut 2027 reference card. Text stays in the left column.
+    height/overflow are 1080-space. Full bleed (user order 31 Dec 2026):
+    the figure bottom is anchored to the canvas bottom edge, never cut
+    by a footer band, and the cream shape sweeps past the bottom right
+    corner. The figure is anchored to the right edge (overflow crops a
+    sliver of the raised hand). Text and footer stay in the left column.
     """
+    top=1080-height
     fig=_keyed_character(path,flip=flip)
     fh=X(height); fw=int(fig.width*fh/fig.height)
     fig=fig.resize((fw,fh),Image.LANCZOS)
@@ -902,9 +906,9 @@ def cover_anime(args,n):
     if vis:
         # Denser cover: panel a little shorter so the pointing hand stays
         # clear of the headline column.
-        d=character_panel(img,CHARACTER_PANEL,700,285,overflow=70,flip=True)
+        d=character_panel(img,CHARACTER_PANEL,795,overflow=151,flip=True)
     else:
-        d=character_panel(img,CHARACTER_PANEL,840,145,overflow=80,flip=True)
+        d=character_panel(img,CHARACTER_PANEL,935,overflow=161,flip=True)
     d=anime_header(img,d,args.badge)
     d.text((X(70),X(180)),f"SUMBER: {args.source.upper()}",font=mono(26),fill=BLK)
     if vis:
@@ -934,7 +938,7 @@ def cover_anime(args,n):
 
 def detail_anime(args,points,idx,n):
     img,d=anime_canvas()
-    d=character_panel(img,CHARACTER_PANEL,600,385,overflow=60,flip=True)
+    d=character_panel(img,CHARACTER_PANEL,695,overflow=141,flip=True)
     d=anime_header(img,d,args.badge)
     d.text((X(70),X(180)),"DETAIL BERITA",font=f(44),fill=BLK)
     # Cards narrowed to the left column, clear of the character panel.
@@ -960,15 +964,15 @@ def detail_anime(args,points,idx,n):
 
 def cta_anime(args,n):
     img,d=anime_canvas()
-    d=character_panel(img,CHARACTER,800,185,overflow=70)
+    d=character_panel(img,CHARACTER,895,overflow=153)
     d=anime_header(img,d,args.badge)
     y=X(250)
     for ln in ["Jangan","ketinggalan","kabar AI","terbaru."]:
         d.text((X(70),y),ln,font=f(58),fill=BLK); y+=X(74)
     y+=X(26)
-    d.rounded_rectangle([X(70),y,X(490),y+X(92)],radius=X(24),fill=BLK)
+    d.rounded_rectangle([X(70),y,X(470),y+X(92)],radius=X(24),fill=BLK)
     lab="Follow @peka.ai.id"; tw=d.textlength(lab,font=f(36))
-    d.text((X(70)+(X(420)-tw)//2,y+X(24)),lab,font=f(36),fill=ANIME_YEL)
+    d.text((X(70)+(X(400)-tw)//2,y+X(24)),lab,font=f(36),fill=ANIME_YEL)
     y+=X(128)
     if getattr(args,"bloglink",""):
         shown=args.bloglink.replace("https://","").replace("http://","")

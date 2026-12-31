@@ -5,7 +5,8 @@
 yellow #FFD030 canvas, halftone dots, orange #E85D00 sparkles and
 keyword/number accents, big black type narrowed to the left two
 thirds, large anime character panel on a cream curved shape in the
-right third (cover and closing; dense points/text/code slides stay
+right third full bleed to the bottom edge of the canvas, never cut
+by a footer band (cover and closing; dense points/text/code slides stay
 full width), small real Peka logo tile bottom left on panel slides.
 No circular character sticker. Spec data unchanged. Square
 4096x4096 PIL slides,
@@ -81,33 +82,33 @@ def _cutout(hug=False):
 
 
 def paste_character_panel(img, hug=False, width=1600, top=620):
-    """Large character in the right third over a cream curved shape.
+    """Large character panel in the right third, full bleed to the
+    bottom edge of the canvas (locked 31 Dec 2026).
 
-    Text stays left of the returned x. The character bottom fades
-    into the cream shape instead of ending in a hard crop line.
+    The cream curved shape and the character both run to the bottom
+    edge: no footer line, bottom band, or fade cuts her in half.
+    ``top`` only anchors the cream shape and sparkles in the upper
+    right; the character herself is bottom-anchored. Text stays left
+    of the returned x, and the footer / page number live in the clean
+    bottom-left column.
     """
     d = ImageDraw.Draw(img)
-    d.ellipse([W - 1900, top + 620, W + 1600, H + 1000],
+    # Cream shape: tall ellipse down the right side, past the bottom
+    # edge so the shape itself is full bleed too.
+    d.ellipse([W - 1550, top + 250, W + 1950, H + 1100],
               fill="#FFF6E3", outline=INK, width=5)
     for gx in range(W - 820, W - 80, 190):
-        for gy in range(H - 760, H - 90, 190):
+        for gy in range(top + 720, H - 90, 190):
             d.ellipse([gx - 17, gy - 17, gx + 17, gy + 17], fill="#F6C453")
     sparkle(d, W - 250, top + 150, 52)
     sparkle(d, W - 130, top + 470, 38)
     char = _cutout(hug)
     height = round(width * char.height / char.width)
     char = char.resize((width, height), Image.LANCZOS)
-    alpha = char.getchannel("A")
-    fade = Image.new("L", (1, height), 255)
-    fade_h = int(height * 0.16)
-    for i in range(fade_h):
-        fade.putpixel((0, height - fade_h + i),
-                      round(255 * (1 - i / fade_h)))
-    char.putalpha(Image.composite(
-        alpha, Image.new("L", (width, height), 0),
-        fade.resize((width, height))))
     x = W - 24 - width
-    img.paste(char, (x, top), char)
+    # Bottom-anchored with a small overshoot past the edge, so the
+    # torso ends at the canvas edge itself, never at a fade line.
+    img.paste(char, (x, H + 24 - height), char)
     return x - 90
 
 

@@ -9,9 +9,11 @@ and the large anime character (brand/peka-anime-character.png, yellow
 background keyed out) as a panel in the right third over a cream
 curved shape. No small circle sticker. The real logo tile
 (brand/peka-avatar-1080.png) is pasted separately, small, in the
-bottom-left lockup on panel slides. Dense middle slides keep their
-full-width tables below a compact header panel so data never runs
-under the character.
+bottom-left lockup on panel slides. The character panel and its
+cream shape run full bleed to the bottom edge of the canvas, never
+cut by a footer line or bottom band (locked 31 Dec 2026). Dense
+middle slides stay clean without the character, full-width tables,
+so data never runs under her and she is never cut in half.
 
 Usage: python3 spill.py --out <dir>
 """
@@ -40,6 +42,7 @@ FM = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 
 BRAND = "/home/hatch/workspace/peka-content/brand"
 CHARACTER = os.path.join(BRAND, "peka-anime-character.png")
+CUTOUT = os.path.join(BRAND, "peka-anime-character-cutout.png")
 LOGO_TILE = os.path.join(BRAND, "peka-avatar-1080.png")
 
 # Reference-card geometry (1080-space): all text lives left of
@@ -123,51 +126,36 @@ def keyed_character():
 
 def character_panel(img, mode="full"):
     """Large anime character panel in the right third (reference card
-    2027): cream curved shape behind her, upper body, waving and
-    pointing. mode="full" is the cover/closing treatment (character
-    ~44% of canvas width, cream wave to the bottom-right corner, text
-    column ends at TEXT_RIGHT). mode="header" is the compact band for
-    dense slides: same panel language in the header zone only, so the
-    full-width table or browser window below stays clean. Raw-pixel
-    geometry derives from the 1080-space constants via X()."""
+    2027), full bleed to the bottom edge of the canvas: the cream
+    curved shape and the character both reach the bottom edge, with
+    no footer line, bottom band, or fade cutting her in half
+    (locked 31 Dec 2026). Text column ends at TEXT_RIGHT; the footer
+    and page number stay in the clean bottom-left column.
+
+    mode="header" is the dense-slide treatment: no character at all,
+    so full-width tables stay clean and she is never truncated by a
+    table or window band. Raw-pixel geometry derives from the
+    1080-space constants via X()."""
     d = ImageDraw.Draw(img)
-
-    def faded(size):
-        # The source art ends at the waist; fade the bottom edge so
-        # the torso dissolves into the cream shape instead of ending
-        # in a straight crop line.
-        import numpy as np
-        char = keyed_character().resize((size, size), Image.LANCZOS)
-        a = np.asarray(char).astype(np.float32)
-        ramp = np.ones(size, dtype=np.float32)
-        fade = int(size * 0.16)
-        ramp[-fade:] = np.linspace(1.0, 0.0, fade)
-        a[:, :, 3] *= ramp[:, None]
-        return Image.fromarray(a.astype(np.uint8), "RGBA")
-
-    if mode == "full":
-        # Cream curved shape: big ellipse down the right side plus the
-        # bottom wave from the reference card. Leftmost edge stays
-        # right of the text column.
-        d.ellipse([X(712), X(300), X(1330), X(1180)], fill=CREAM)
-        d.ellipse([X(700), X(820), X(1380), X(1260)], fill=CREAM)
-        sparkle(d, X(1018), X(742), X(20))
-        sparkle(d, X(742), X(700), X(13))
-        char = faded(X(478))
-        img.paste(char, (X(PANEL_X), X(104)), char)
-    elif mode == "header":
-        d.ellipse([X(726), X(132), X(1240), X(560)], fill=CREAM)
-        char = faded(X(318))
-        img.paste(char, (X(748), X(104)), char)
-    elif mode == "repo-header":
-        # Repo slide header band (raw px, canvas 4096): the browser
-        # window starts at y=840, so the panel lives above it, right
-        # side, clear of the stamp, lockup, and counter on the left.
-        d.ellipse([3050, 70, 4350, 900], fill=CREAM)
-        char = faded(820)
-        img.paste(char, (3260, -10), char)
-    else:
+    if mode == "header":
+        return d
+    if mode != "full":
         raise ValueError(f"unknown character panel mode: {mode!r}")
+    # Cream curved shape: tall ellipse down the right side plus the
+    # bottom wave from the reference card, both past the bottom edge
+    # so the shape is full bleed. Leftmost edge stays right of the
+    # text column at footer height.
+    d.ellipse([X(712), X(260), X(1380), X(1260)], fill=CREAM)
+    d.ellipse([X(700), X(820), X(1380), X(1260)], fill=CREAM)
+    sparkle(d, X(1018), X(300), X(20))
+    sparkle(d, X(742), X(420), X(13))
+    # Bottom-anchored cutout, small overshoot past the edge so the
+    # torso ends at the canvas edge itself, never at a fade line.
+    char = Image.open(CUTOUT).convert("RGBA")
+    width = X(370)
+    height = round(width * char.height / char.width)
+    char = char.resize((width, height), Image.LANCZOS)
+    img.paste(char, (W - 24 - width, H + 24 - height), char)
     return ImageDraw.Draw(img)
 
 
@@ -281,8 +269,7 @@ def header(img, d, page, total=5, panel="full"):
     stamp(img, 56, 44)
     d = ImageDraw.Draw(img)
     if panel == "header":
-        # Dense slide: lockup stays top-right, above the compact
-        # character panel's head.
+        # Dense slide (no character panel): lockup stays top-right.
         lockup(img, d)
     elif panel == "full":
         # Reference card: small logo lockup bottom left; the right
@@ -294,19 +281,21 @@ def header(img, d, page, total=5, panel="full"):
 def footer(d, page, total=5, right=TEXT_RIGHT):
     """Community line + page number inside the text column, so the
     footer never runs under the character panel."""
-    y = X(1022)
-    d.text((X(TEXT_LEFT), y), "GABUNG KE KOMUNITAS KAMI: S.PEKA.AI.ID/GABUNG",
-           font=mono(19), fill=INK)
+    y = X(1002)
+    d.text((X(TEXT_LEFT), y), "GABUNG KE KOMUNITAS KAMI:",
+           font=mono(27), fill=INK)
     pg = f"{page:02d} / {total:02d}"
-    d.text((X(right) - d.textlength(pg, font=mono(19)), y), pg,
-           font=mono(19), fill=INK)
+    d.text((X(TEXT_LEFT), X(1036)), "S.PEKA.AI.ID/GABUNG",
+           font=mono(27), fill=INK)
+    d.text((X(right) - d.textlength(pg, font=mono(27)), X(1036)), pg,
+           font=mono(27), fill=INK)
 
 
 def base(page, panel="full"):
     """Yellow poster canvas with the character panel. panel="full"
     for cover/closing slides (text column TEXT_LEFT..TEXT_RIGHT),
-    panel="header" for dense slides whose table runs full width
-    below the header band."""
+    panel="header" for dense slides: no character, table runs full
+    width, clean (she is never cut by a band)."""
     img = Image.new("RGB", (W, H), CANVAS)
     d = ImageDraw.Draw(img)
     halftone(d)

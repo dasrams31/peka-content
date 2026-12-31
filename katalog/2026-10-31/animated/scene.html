@@ -19,7 +19,10 @@
   .blob-b { width: 520px; height: 520px; left: -280px; bottom: -260px; }
   .spark { position: absolute; color: #E85D00; font-family: DejaVu; }
   .card { position: absolute; left: 40px; right: 40px; top: 40px; bottom: 40px;
-          border: 4px dashed rgba(17,17,17,0.45); border-radius: 44px; overflow: hidden; }
+          border: 4px dashed rgba(17,17,17,0.45); border-radius: 44px;
+          /* visible so the character panel bleeds past the card frame to
+             the canvas bottom edge (user order 31 Dec 2026) */
+          overflow: visible; }
   .scene { position: absolute; inset: 0; padding: 80px 70px 0 70px; }
   .top { display: flex; justify-content: space-between; align-items: flex-start; }
   .stamp { background: #111111; border-radius: 999px; padding: 10px 34px; transform: rotate(-3deg); }
@@ -34,17 +37,25 @@
      bottom left. Replaces the old circle character sticker. */
   .left-col { position: relative; z-index: 2; width: 545px; }
   .left-col h1 { font-size: 104px; }
-  .cream-shape { position: absolute; right: -260px; top: 380px; width: 660px; height: 1180px;
+  /* Full bleed: cream shape and panel run past the canvas bottom edge
+     (scene sits inside the card at top:40px, so panel bottom 1920px in
+     scene space lands at 1960px on canvas and is clipped by the stage).
+     No bottom fade and no footer band cuts the figure. Motion is
+     deterministic from renderAt(t): spring entrance from the right,
+     then a gentle breathing bob that only moves up into the bleed
+     margin, scaling from the bottom so the bottom edge stays covered. */
+  .cream-shape { position: absolute; right: -260px; top: 380px; width: 660px; height: 1620px;
           background: #FFF6E0; border-radius: 50%; z-index: 0; }
-  .char-panel { position: absolute; right: -40px; top: 330px; width: 430px; height: 1080px;
-          z-index: 1; overflow: hidden; border-radius: 430px 0 0 430px / 540px 0 0 540px;
-          -webkit-mask-image: linear-gradient(to bottom, transparent 0, black 7%, black 88%, transparent 100%);
-          mask-image: linear-gradient(to bottom, transparent 0, black 7%, black 88%, transparent 100%); }
-  .char-panel img { width: 100%; height: 100%; object-fit: cover; object-position: 55% 18%; display: block; }
+  .char-panel { position: absolute; right: -40px; top: 330px; width: 430px; height: 1590px;
+          z-index: 1; overflow: hidden; border-radius: 430px 0 0 430px / 795px 0 0 795px;
+          transform-origin: 85% 100%;
+          -webkit-mask-image: linear-gradient(to bottom, transparent 0, black 4%, black 100%);
+          mask-image: linear-gradient(to bottom, transparent 0, black 4%, black 100%); }
+  .char-panel img { width: 100%; height: 100%; object-fit: cover; object-position: 38% 18%; display: block; }
   .char-panel.hug img { object-position: 38% 18%; }
   .giant { font-family: PoppinsXB; font-size: 230px; line-height: 1.02; color: #FF6B00;
           margin-top: 10px; text-shadow: 8px 8px 0 #111111; }
-  .logo-bl { position: absolute; left: 70px; bottom: 118px; z-index: 2;
+  .logo-bl { position: absolute; left: 70px; bottom: 132px; z-index: 2;
           display: flex; align-items: center; gap: 12px; }
   .logo-bl img { height: 64px; border-radius: 16px; }
   .logo-bl span { font-family: PoppinsB; font-size: 30px; color: #111111; }
@@ -66,8 +77,9 @@
   .q { font-family: PoppinsXB; font-size: 58px; line-height: 1.3; color: #111111; margin-top: 300px; }
   .next { font-family: DejaVu; font-size: 40px; line-height: 1.5; color: rgba(17,17,17,0.8); margin-top: 40px; }
   .next b { color: #111111; font-family: PoppinsSB; }
-  .foot { position: absolute; left: 70px; right: 70px; bottom: 52px; font-family: DejaVu;
-          font-size: 26px; color: rgba(17,17,17,0.75); letter-spacing: 1px; }
+  /* Footer wraps in the clean bottom-left column, clear of the panel. */
+  .foot { position: absolute; left: 70px; width: 470px; bottom: 40px; font-family: DejaVu;
+          font-size: 24px; line-height: 1.4; color: rgba(17,17,17,0.75); letter-spacing: 1px; }
   #progress { position: absolute; left: 0; bottom: 0; height: 10px; background: #E85D00; width: 0; }
 </style>
 </head>
@@ -81,6 +93,8 @@
   let DURATIONS = [3, 5, 4, 3];
   let TOTAL = DURATIONS.reduce((a, b) => a + b, 0);
   const easeOut = p => 1 - Math.pow(1 - p, 3);
+  const easeSpring = p => { const c = 1.70158, c3 = c + 1;
+    return 1 + c3 * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
   function clamp01(x) { return Math.max(0, Math.min(1, x)); }
   function header() {
     return '<div class="top">' +
@@ -167,9 +181,26 @@
     const scene = scenes[si];
     if (scene) scene.querySelectorAll('[data-in]').forEach(el => {
       const [d, dur, dx, dy] = el.dataset.in.split(',').map(Number);
+      if (el.classList.contains('char-panel')) {
+        // Spring in from the right, then breathe: bob up into the bleed
+        // margin only (never down past rest, never opening a gap at the
+        // bottom edge) with a subtle scale from the bottom origin.
+        const p = easeSpring(clamp01((lt - d) / dur));
+        const bt = Math.max(0, lt - d - dur);
+        const bob = (Math.sin(bt * 2.2) - 1) * 5;
+        const breathe = 1 + 0.008 * Math.sin(bt * 2.2 + 0.6);
+        el.style.opacity = clamp01((lt - d) / (dur * 0.7));
+        el.style.transform = `translate(${dx * (1 - p)}px, ${bob.toFixed(2)}px) scale(${breathe.toFixed(4)})`;
+        return;
+      }
       const p = easeOut(clamp01((lt - d) / dur));
       el.style.opacity = p;
       el.style.transform = `translate(${dx * (1 - p)}px, ${dy * (1 - p)}px)`;
+    });
+    // Sparkles twinkle deterministically with t.
+    document.querySelectorAll('.spark').forEach((sp, i) => {
+      const sc = 1 + 0.18 * Math.sin(t * 2.6 + i * 1.9);
+      sp.style.transform = `rotate(${(Math.sin(t * 1.9 + i) * 16).toFixed(1)}deg) scale(${sc.toFixed(3)})`;
     });
     document.getElementById('progress').style.width = (t / TOTAL * 1080) + 'px';
   };

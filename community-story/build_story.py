@@ -4,8 +4,10 @@
 Reference card layout (31 Dec 2026, see ../ANIME-DESIGN-SYSTEM.md):
 bright Peka yellow canvas, large anime character panel on the right
 over a cream curved shape, headline and subtitle narrowed to the left
-column, group cards full width below the panel, small real logo tile
-plus peka.ai.id at the bottom. Same invitation copy as before.
+column, group cards above the panel, small real logo tile plus
+peka.ai.id bottom left. Full bleed (user order 31 Dec 2026): the
+figure bottom is anchored to the canvas bottom edge, never cut by a
+card or footer band. Same invitation copy as before.
 """
 from pathlib import Path
 from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter
@@ -73,9 +75,11 @@ def keyed_character(path):
     out.putalpha(alpha)
     return out.crop(out.getchannel("A").getbbox())
 
-def character_panel(img, height, top, overflow=30):
+def character_panel(img, height, overflow=30):
     """Large character panel on the right over a cream curved shape,
-    like the Selamat Menyambut 2027 reference card."""
+    like the Selamat Menyambut 2027 reference card. The figure bottom
+    is anchored to the canvas bottom edge (full bleed)."""
+    top = H - height
     fig = keyed_character(CHARACTER)
     fw = int(fig.width * height / fig.height)
     fig = fig.resize((fw, height), Image.LANCZOS)
@@ -98,8 +102,8 @@ for sx, sy, r in [(90, 90, 22), (640, 110, 18), (80, 900, 18),
                (sx - r // 4, sy - r // 4)], fill=ORANGE)
 d.ellipse([-300, 1680, 260, 2200], fill=CREAM)
 
-# large character panel, right side
-d = character_panel(img, 840, 360)
+# large character panel, right side, full bleed to the bottom edge
+d = character_panel(img, 980, overflow=150)
 
 # top pill: KOMUNITAS PEKA AI, small branding, top left
 pill_text = "KOMUNITAS PEKA AI"
@@ -119,9 +123,9 @@ d.text((70, 500), "Info AI terbaru,", font=F_BODY, fill=GREY)
 d.text((70, 546), "bansos dan diskusi.", font=F_BODY, fill=GREY)
 
 # divider
-d.rectangle([70, 640, 160, 646], fill=ORANGE)
+d.rectangle([70, 612, 160, 618], fill=ORANGE)
 
-# group cards (slim, uniform), full width below the panel
+# group cards (slim, uniform), full width above the panel head
 def wa_icon(cx, cy, r, color):
     import math
     d.arc([cx - r, cy - r, cx + r, cy + r], start=195, end=345, fill=color, width=12)
@@ -143,22 +147,21 @@ def card(y0, h, bg, title, link, icon_fn, icon_color):
     d.ellipse([icx - ir, icy - ir, icx + ir, icy + ir], fill=WHITE)
     icon_fn(icx, icy, 30, icon_color)
     tx = x0 + 195
-    d.text((tx, y0 + 36), title, font=F_CARD_T, fill=WHITE)
-    d.text((tx, y0 + 96), link, font=F_CARD_L, fill=WHITE)
+    d.text((tx, y0 + 24), title, font=F_CARD_T, fill=WHITE)
+    d.text((tx, y0 + 82), link, font=F_CARD_L, fill=WHITE)
 
-card(1180, 165, GREEN, "Gabung Grup WhatsApp", "s.peka.ai.id/k4iKBr", wa_icon, GREEN)
-card(1375, 165, BLUE, "Gabung Grup Telegram", "s.peka.ai.id/pP4SHD", tg_icon, BLUE)
+card(640, 140, GREEN, "Gabung Grup WhatsApp", "s.peka.ai.id/k4iKBr", wa_icon, GREEN)
+card(805, 140, BLUE, "Gabung Grup Telegram", "s.peka.ai.id/pP4SHD", tg_icon, BLUE)
 
-# footer: note, then small logo tile plus peka.ai.id
-text_center(1600, "Gratis, tanpa daftar.", F_NOTE, GREY)
+# footer in the clean bottom-left column, clear of the figure torso:
+# note, then small logo tile plus peka.ai.id
+d.text((70, 1680), "Gratis, tanpa daftar.", font=font("DejaVuSans", 32), fill=GREY)
 logo = Image.open(LOGO).convert("RGB").resize((52, 52), Image.LANCZOS)
 logo_mask = Image.new("L", (52, 52), 0)
 ImageDraw.Draw(logo_mask).rounded_rectangle([0, 0, 51, 51], radius=16, fill=255)
-fw, _ = text_size("peka.ai.id", F_FOOT)
-lx = (W - (52 + 16 + fw)) // 2
-img.paste(logo, (lx, 1692), logo_mask)
+img.paste(logo, (70, 1760), logo_mask)
 d = ImageDraw.Draw(img)
-d.text((lx + 68, 1702), "peka.ai.id", font=F_FOOT, fill=BLACK)
+d.text((138, 1770), "peka.ai.id", font=F_FOOT, fill=BLACK)
 
 img.save(OUT, "PNG")
 print(f"saved {OUT} {img.size}")

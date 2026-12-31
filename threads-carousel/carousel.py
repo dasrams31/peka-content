@@ -6,7 +6,9 @@ Turns a reel-v2 spec.json (hook + beat scenes + close) into a square
 (user order 31 Dec 2026): bright Peka yellow #FFD030 canvas,
 halftone dots, orange #E85D00 sparkles and giant number accents,
 big black type narrowed to the left two thirds, large anime
-character panel on a cream curved shape in the right third on every
+character panel on a cream curved shape in the right third, full
+bleed to the bottom edge of the canvas and never cut by the footer
+line, on every
 slide (hug-logo character on the closing slide), small real Peka
 logo tile in the header and bottom left. No circular character
 sticker. The old per-spec reel themes (dark-grid / navy-tech /
@@ -124,33 +126,33 @@ def _cutout(hug=False):
 
 
 def paste_character_panel(img, hug=False, width=1600, top=760):
-    """Large character in the right third over a cream curved shape.
+    """Large character panel in the right third, full bleed to the
+    bottom edge of the canvas (locked 31 Dec 2026).
 
-    Text stays left of the returned x. The character bottom fades
-    into the cream shape instead of ending in a hard crop line.
+    The cream curved shape and the character both run to the bottom
+    edge: no footer line, bottom band, or fade cuts her in half.
+    ``top`` only anchors the cream shape and sparkles in the upper
+    right; the character herself is bottom-anchored. Text stays left
+    of the returned x, and the footer / page number live in the clean
+    bottom-left column.
     """
     d = ImageDraw.Draw(img)
-    d.ellipse([SIZE - 1900, top + 620, SIZE + 1600, SIZE + 1000],
+    # Cream shape: tall ellipse down the right side, past the bottom
+    # edge so the shape itself is full bleed too.
+    d.ellipse([SIZE - 1550, top + 250, SIZE + 1950, SIZE + 1100],
               fill="#FFF6E3", outline=INK, width=5)
     for gx in range(SIZE - 820, SIZE - 80, 190):
-        for gy in range(SIZE - 760, SIZE - 90, 190):
+        for gy in range(top + 720, SIZE - 90, 190):
             d.ellipse([gx - 17, gy - 17, gx + 17, gy + 17], fill="#F6C453")
     sparkle(d, SIZE - 250, top + 150, 52)
     sparkle(d, SIZE - 130, top + 470, 38)
     char = _cutout(hug)
     height = round(width * char.height / char.width)
     char = char.resize((width, height), Image.LANCZOS)
-    alpha = char.getchannel("A")
-    fade = Image.new("L", (1, height), 255)
-    fade_h = int(height * 0.16)
-    for i in range(fade_h):
-        fade.putpixel((0, height - fade_h + i),
-                      round(255 * (1 - i / fade_h)))
-    char.putalpha(Image.composite(
-        alpha, Image.new("L", (width, height), 0),
-        fade.resize((width, height))))
     x = SIZE - 24 - width
-    img.paste(char, (x, top), char)
+    # Bottom-anchored with a small overshoot past the edge, so the
+    # torso ends at the canvas edge itself, never at a fade line.
+    img.paste(char, (x, SIZE + 24 - height), char)
     return x - 90
 
 
@@ -234,7 +236,7 @@ def line_width(line, font_b, font_r):
 
 
 class Slide:
-    def __init__(self, theme, idx, total, hug=False, panel_width=1400,
+    def __init__(self, theme, idx, total, hug=False, panel_width=1500,
                  panel_top=1250):
         self.t = theme
         self.idx = idx
@@ -300,16 +302,16 @@ class Slide:
     def footer(self):
         # Small logo bottom left; footer stays in the left column so
         # nothing runs under the character panel.
-        y = 3850
+        y = 3790
         self.d.line([(MARGIN, y), (self.text_right, y)],
                     fill=self.t["border"], width=4)
-        paste_logo(self.img, MARGIN, y + 36, 130)
+        paste_logo(self.img, MARGIN, y + 30, 230)
         self.d = ImageDraw.Draw(self.img)
-        f = F_MONO(62)
-        self.d.text((MARGIN + 170, y + 62), "GABUNG: S.PEKA.AI.ID/GABUNG",
+        f = F_MONO(88)
+        self.d.text((MARGIN + 280, y + 95), "GABUNG: S.PEKA.AI.ID/GABUNG",
                     font=f, fill=self.t["text"])
         label = f"{self.idx:02d} / {self.total:02d}"
-        self.d.text((self.text_right - 620 - f.getlength(label), y + 62),
+        self.d.text((self.text_right - 620 - f.getlength(label), y + 95),
                     label, font=f, fill=self.t["accent"])
 
     def ghost(self, text, x=None, y=560):

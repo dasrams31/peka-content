@@ -61,14 +61,15 @@ def wrap(d, text, font, max_w):
     return lines
 
 
-def character_panel(width=430, height=1080):
+def character_panel(width=500, height=1590):
     """Large right-third panel: vertical slice of the character asset,
-    rounded on the left edge, fading into the cream shape top and bottom
-    so no straight cut line shows."""
+    rounded on the left edge. Full bleed (user order 31 Dec 2026): the
+    panel runs to the canvas bottom edge with no bottom fade or footer
+    band cutting the figure; only the top fades into the cream shape."""
     src = Image.open(CHARACTER).convert("RGB")
-    # Slice around the face (asset is 1600x1600, face centre near x=800).
+    # Slice around the face (asset is 1600x1600, face centre near x=700).
     slice_w = int(src.height * width / height)
-    x0 = max(0, min(src.width - slice_w, 800 - slice_w // 2))
+    x0 = max(0, min(src.width - slice_w, 700 - slice_w // 2))
     panel = src.crop((x0, 0, x0 + slice_w, src.height)).resize(
         (width, height), Image.LANCZOS).convert("RGBA")
     mask = Image.new("L", (width, height), 0)
@@ -79,10 +80,8 @@ def character_panel(width=430, height=1080):
     for y in range(height):
         p = y / height
         a = 255
-        if p < 0.07:
-            a = int(255 * p / 0.07)
-        elif p > 0.88:
-            a = int(255 * (1 - p) / 0.12)
+        if p < 0.04:
+            a = int(255 * p / 0.04)
         fade.putpixel((0, y), a)
     fade = fade.resize((width, height))
     mask = Image.composite(mask, Image.new("L", (width, height), 0), fade)
@@ -108,12 +107,12 @@ sparkle(d, 560, 1560, 24)
 sparkle(d, 120, 1620, 20)
 
 # cream curved shape behind the character, right third
-d.ellipse([580, 380, 1400, 1560], fill=CREAM)
+d.ellipse([540, 380, 1400, 2140], fill=CREAM)  # cream shape past the bottom edge
 d.ellipse([-260, H - 260, 260, H + 260], fill=CREAM)
 
-# large character panel, right third
+# large character panel, right third, bottom anchored to the canvas edge
 panel = character_panel()
-img.paste(panel, (W - panel.width + 40, 330), panel)
+img.paste(panel, (W - panel.width + 40, H - panel.height), panel)
 d = ImageDraw.Draw(img)
 
 # ---- left two thirds: kicker, headline, giant orange price, body ----

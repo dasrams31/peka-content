@@ -120,6 +120,12 @@ pasted separately; the P in the illustration is a mascot prop, not the logo.
 
 ## Closing logo size, locked 31 December 2026
 
+Exception, user order 31 December 2026: the gabung komunitas footer text
+and its logo tile must read clearly and are larger than the small-logo
+cap below (katalog footer tile 280px with 80px bold text on the 4096
+canvas, HM footer tile 74px with 30px text on the 1080 logical canvas).
+The header and Follow lockup logo stays small.
+
 User order: the Peka logo in the Follow @peka.ai.id closing block is small.
 The real logo tile in any closing or header lockup is a small accent, at
 most about 6 percent of canvas width (about 64px on a 1080 canvas, about
@@ -175,3 +181,22 @@ including reel opening and closing scenes and story images:
 - Dense data slides, for example katalog middle price slides, stay clean
   without the large panel when it would crowd prices; their cover and
   closing slides use the panel.
+
+## Character panel full bleed, locked 31 December 2026
+
+The character panel always runs full to the bottom edge of the canvas,
+never cut in half by a footer line, bottom band, or page-number strip.
+The cream shape behind the character also reaches the bottom edge. The
+join footer and page number live in the clean bottom-left area or on the
+cream shape without cutting the character. This applies to every design
+of this kind: carousel cover, detail, and closing slides, reel opening
+and closing scenes, stories, katalog, and komik panels. A character
+whose lower body disappears at a footer line is a failed design.
+
+## Character motion in reels, locked 31 December 2026
+
+In reels the character panel moves smoothly and deterministically: spring
+entrance from the right, gentle breathing or bobbing, moving sparkles.
+Motion never collides with karaoke or text, and the panel keeps covering
+the bottom edge while moving, no gap opens at the bottom. Carousel and
+story stay static full panel.

@@ -7,7 +7,8 @@ reference card layout (locked 31 Dec 2026, see
 #FFD030 canvas, large anime character panel on the right third
 over a cream curved shape, text narrowed to the left two thirds,
 giant orange keyword, small real Peka logo bottom left, no small
-circular character sticker. Pillar kicker "GRATISAN AI" (the
+circular character sticker. The character panel runs full bleed
+to the bottom edge via bansos_design (locked 31 Dec 2026). Pillar kicker "GRATISAN AI" (the
 locked "INFO BANSOS" kicker stays exclusive to real bansos
 editions) and pillar-specific closing copy. Slide 2 is the dense
 stock bansos slide2 (SYARAT & CARA KLAIM, no large panel).

@@ -14,8 +14,10 @@ Slides: 01 cover, 02..N+1 one per repo, last closing.
 
 Repo slide format (locked 2026-10-27, revised same day per user feedback):
 square 4096x4096, yellow canvas, small tilted SPILL stamp + logo-tile
-lockup + repo counter header + character panel in the header band,
-then a browser-window mockup
+lockup + repo counter header, large anime character panel in the
+right third full bleed to the bottom edge (locked 31 Dec 2026, never
+cut by the window, terminal, explanation card, or footer), all repo
+content narrowed to the left column, then a browser-window mockup
 whose body is the repo's real GitHub social card (og:image, fetched
 live), a terminal panel with the install command, then the full
 Indonesian explanation below the terminal, then COCOK BUAT, then the
@@ -352,9 +354,8 @@ def enrich(repo, fetch_og=True):
 # ---------------------------------------------------------------- header
 
 def repo_header(img, d, spec, idx):
-    """Tilted SPILL stamp + lockup + counter left, character panel
-    in the right of the header band (above the browser window)."""
-    character_panel(img, "repo-header")
+    """Tilted SPILL stamp + lockup + counter in the left column.
+    The full-bleed character panel is drawn by repo_slide first."""
     d = ImageDraw.Draw(img)
     spill_f = _font("Poppins-ExtraBold.ttf", 136)
     layer = Image.new("RGBA", (720, 340), (0, 0, 0, 0))
@@ -502,17 +503,22 @@ def repo_slide(spec, idx, repo):
     d = ImageDraw.Draw(img)
     halftone(d, W, H)
     sparkles(d, W, H)
+    # Full-bleed character panel right third, behind everything;
+    # window, terminal, explanation, and footer stay in the left
+    # column (right edge X(TEXT_RIGHT)) so nothing cuts her.
+    character_panel(img, "full")
+    d = ImageDraw.Draw(img)
     repo_header(img, d, spec, idx)
     d = ImageDraw.Draw(img)
 
     # ---- browser-window mockup ----
     # Body is always the GitHub look: the repo's own default card when
     # GitHub serves one, else the drawn card from API data.
-    WX, WY, WW = MX, 840, W - 2 * MX
+    WX, WY, WW = MX, 840, X(TEXT_RIGHT) - MX
     TITLE_H = 184
     body = en["og"] if en["og"] else github_card_image(repo, en)
-    body = body.resize((2400, 1200), Image.LANCZOS)
-    WH = TITLE_H + 1200
+    body = body.resize((WW, WW // 2), Image.LANCZOS)
+    WH = TITLE_H + WW // 2
     win = Image.new("RGB", (WW, WH), (255, 255, 255))
     wd = ImageDraw.Draw(win)
     wd.rectangle([0, 0, WW - 1, TITLE_H - 1], fill=(0, 0, 0))
@@ -536,7 +542,7 @@ def repo_slide(spec, idx, repo):
         wd.text((WW - 48 - _lw, 56), _short, font=_lf, fill="#ffd60a")
     else:
         wd.text((480, 52), repo["name"], font=_mono(84), fill=(170, 170, 170))
-    win.paste(body, ((WW - 2400) // 2, TITLE_H))
+    win.paste(body, ((WW - body.width) // 2, TITLE_H))
     img.paste(win, (WX, WY), _rounded_mask((WW, WH), 80))
     d.rounded_rectangle([WX, WY, WX + WW - 1, WY + WH - 1], radius=80,
                         outline=INK, width=8)
@@ -583,11 +589,11 @@ def repo_slide(spec, idx, repo):
 
     # ---- footer zone: full explanation, then COCOK BUAT ----
     fy = ty + PANEL_H + 72
-    d.rounded_rectangle([MX - 40, fy - 24, W - MX + 40, 3840],
+    d.rounded_rectangle([MX - 40, fy - 24, MX + WW + 40, 3840],
                         radius=64, fill=CARD, outline=INK, width=8)
     fy += 48
     gf = _font("Poppins-ExtraBold.ttf", 480)
-    d.text((W - MX - d.textlength(f"{idx + 1:02d}", font=gf), H - 736),
+    d.text((MX + WW - d.textlength(f"{idx + 1:02d}", font=gf), H - 736),
            f"{idx + 1:02d}", font=gf, fill=GHOST)
     f_pen = _font("Poppins-SemiBold.ttf", 84)
     f_cocok_lbl = _font("Poppins-Bold.ttf", 88)
@@ -596,9 +602,9 @@ def repo_slide(spec, idx, repo):
     # watermark sits at x >= W-MX-~580, y >= H-736, and the text is
     # drawn over it, so a long COCOK BUAT line used to run underneath
     # the digits (e.g. "...mau agent kamu" under "01" in edisi #32).
-    cocok_lines = wrap(d, repo["cocok"], f_cocok, W - 2 * MX - 680)
+    cocok_lines = wrap(d, repo["cocok"], f_cocok, WW - 680)
     cocok_h = 112 + len(cocok_lines) * 112 + 40
-    pen_lines = wrap(d, repo["desc"], f_pen, W - 2 * MX)
+    pen_lines = wrap(d, repo["desc"], f_pen, WW - 680)
     max_pen = max(1, (3800 - fy - cocok_h) // 112)
     if len(pen_lines) > max_pen:
         pen_lines = pen_lines[:max_pen]
@@ -612,7 +618,7 @@ def repo_slide(spec, idx, repo):
     for line in cocok_lines:
         d.text((MX, fy), line, font=f_cocok, fill=(51, 51, 51))
         fy += 112
-    footer(d, page, total, right=1010)
+    footer(d, page, total)
     return img
 
 

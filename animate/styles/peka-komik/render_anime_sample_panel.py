@@ -3,9 +3,11 @@
 
 Locked 31 December 2026 (ANIME-DESIGN-SYSTEM.md, Reference card layout):
 large anime character panel on a cream curved shape in the right third,
-headline, orange keyword, and speech bubble narrowed to the left two
-thirds, small real logo tile bottom left. Replaces the old centred
-character box. Output: anime-sample-panel.png next to this script.
+full bleed to the bottom edge of the canvas: character and cream shape
+both reach the bottom edge, never cut by the comic frame or a footer
+band (locked 31 Dec 2026). Headline, orange keyword, and speech bubble
+narrowed to the left two thirds, small real logo tile bottom left.
+Output: anime-sample-panel.png next to this script.
 """
 import os
 
@@ -27,7 +29,7 @@ FX = f"{FONTS}/Poppins-ExtraBold.ttf"
 FS = f"{FONTS}/Poppins-SemiBold.ttf"
 BRAND = "/home/hatch/workspace/peka-content/brand"
 LOGO = f"{BRAND}/peka-avatar-1080.png"
-CHARACTER = f"{BRAND}/peka-anime-character.png"
+CHARACTER = f"{BRAND}/peka-anime-character-cutout.png"
 
 
 def sparkle(d, sx, sy, r, fill=ORANGE_DARK):
@@ -37,29 +39,13 @@ def sparkle(d, sx, sy, r, fill=ORANGE_DARK):
                (sx - r, sy), (sx - r * 0.22, sy - r * 0.22)], fill=fill)
 
 
-def character_panel(width=430, height=1080):
-    """Right-third panel: elliptical left edge over the cream shape,
-    fading top and bottom so no straight cut line shows."""
-    src = Image.open(CHARACTER).convert("RGB")
-    slice_w = int(src.height * width / height)
-    x0 = max(0, min(src.width - slice_w, 800 - slice_w // 2))
-    panel = src.crop((x0, 0, x0 + slice_w, src.height)).resize(
-        (width, height), Image.LANCZOS).convert("RGBA")
-    mask = Image.new("L", (width, height), 0)
-    ImageDraw.Draw(mask).ellipse([0, 0, 2 * width - 1, height - 1], fill=255)
-    fade = Image.new("L", (1, height), 0)
-    for y in range(height):
-        p = y / height
-        a = 255
-        if p < 0.07:
-            a = int(255 * p / 0.07)
-        elif p > 0.88:
-            a = int(255 * (1 - p) / 0.12)
-        fade.putpixel((0, y), a)
-    fade = fade.resize((width, height))
-    mask = Image.composite(mask, Image.new("L", (width, height), 0), fade)
-    panel.putalpha(mask)
-    return panel
+def character_panel(width=540):
+    """Right-third character cutout, bottom-anchored by the caller so
+    the torso ends at the canvas edge itself, never at a fade line
+    or the comic frame."""
+    src = Image.open(CHARACTER).convert("RGBA")
+    height = round(width * src.height / src.width)
+    return src.resize((width, height), Image.LANCZOS)
 
 
 img = Image.new("RGB", (W, H), YELLOW)
@@ -70,10 +56,16 @@ for gy in range(36, H, 72):
 sparkle(d, 560, 200, 26)
 sparkle(d, 120, 1560, 22)
 
-# cream curved shape + large character panel, right third
-d.ellipse([580, 380, 1400, 1560], fill=CREAM)
+# thick comic panel frame first: the character panel breaks the
+# frame on the right and bottom instead of being cut by it
+d.rounded_rectangle([36, 36, W - 37, H - 37], radius=44,
+                    outline=BLACK, width=10)
+
+# cream curved shape + large character panel, right third, both
+# full bleed to the bottom edge of the canvas
+d.ellipse([540, 650, 1520, H + 430], fill=CREAM)
 panel = character_panel()
-img.paste(panel, (W - panel.width + 40, 330), panel)
+img.paste(panel, (W - panel.width + 20, H + 12 - panel.height), panel)
 d = ImageDraw.Draw(img)
 
 # ---- left two thirds: pill, headline, orange keyword, bubble ----
@@ -117,10 +109,6 @@ img.paste(tile, (LEFT_X, H - 190), tile)
 d = ImageDraw.Draw(img)
 d.text((LEFT_X + 80, H - 178), "Peka AI | @peka.ai.id",
        font=ImageFont.truetype(FB, 30), fill=BLACK)
-
-# thick comic panel frame over everything
-d.rounded_rectangle([36, 36, W - 37, H - 37], radius=44,
-                    outline=BLACK, width=10)
 
 out = os.path.join(HERE, "anime-sample-panel.png")
 img.save(out)
