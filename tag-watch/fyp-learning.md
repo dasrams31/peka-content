@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2026-12-31
+
+- TOP (n=17): day-counter 0%, question 18%, story 24%, hashtags avg 2.4, words avg 41.
+- REST (n=51): day-counter 2%, question 20%, story 14%, hashtags avg 2.4, words avg 28.
+- Top posts today:
+  - #Teknologi @arieladhidevara (1064 likes): GTA versi Jakarta? Gue bikin game ini cm 3 jam pakai AI 🤯  Share & follow buat eksperimen AI lainnya!   #tech #teknologi
+  - #BelajarAI @hansukagadget (919 likes): Vespa-nya sama, bedanya cuma 11 prompt 🛵 Stop nulis "bikin realistis", sebut efeknya satu-satu. Simpan dulu biar nggak l
+  - #Kuliah @nsbyyyy (570 likes): Kalau masih kuliah, coba investasikan waktu kalian untuk mengembangkan tiga hal.  Public speaking, academic writing, dan
+  - #Kuliah @yazidahziya (457 likes): Reading comprehension orang Indonesia separah itukah? 🥲  Definisi “masuk” kuliah itu adalah sampai dapat LoA, bukan pros
+  - #Coding @rammcodes_ (366 likes): Bruh... someone recreated the UI of Claude Code, Codex & Grok as reusable ShadCN components. 🤯  This open-source library
+
 ## 2026-12-30
 
 - TOP (n=18): day-counter 0%, question 17%, story 28%, hashtags avg 2.3, words avg 46.
@@ -141,17 +152,6 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
 - Top posts today:
   - #Belajar @citraashri (13046 likes): Kenapa belajar secandu itu?
   - #AI @firerock31 (11418 likes): This is getting scarier. A video could give away your phone PIN even if the screen is completely hidden.  In a five vide
-  - #Mahasiswa @lalalalithaa (8417 likes): Sepinter-pinternya AI lu, lebih pinter AI nya dosen ITS REALL
-  - #AI @dimillian (3867 likes): Here is probably the most impressive demo you can experience right in your browser, built with GPT-6.3 Astra. My initial
-  - #Belajar @putrizk (3107 likes): guyss help gimana ya cara latihan ngomong lebih terstruktur, pengen belajar ngomong jelas dan runut
-
-## 2026-12-17
-
-- TOP (n=22): day-counter 0%, question 36%, story 23%, hashtags avg 1.1, words avg 41.
-- REST (n=69): day-counter 4%, question 30%, story 13%, hashtags avg 1.7, words avg 26.
-- Top posts today:
-  - #Belajar @citraashri (13046 likes): Kenapa belajar secandu itu?
-  - #Mahasiswa @hobbybejalan (11387 likes): GUYS, MASIH HANGAT KAN VIDEO WOWO.  YANG BAHAS UNTUK APA SAUDARA JADI SARJANA‼️   DI KAMPUS UKRI, DAN AKU UDAH NGULIK TE
   - #Mahasiswa @lalalalithaa (8417 likes): Sepinter-pinternya AI lu, lebih pinter AI nya dosen ITS REALL
   - #AI @dimillian (3867 likes): Here is probably the most impressive demo you can experience right in your browser, built with GPT-6.3 Astra. My initial
   - #Belajar @putrizk (3107 likes): guyss help gimana ya cara latihan ngomong lebih terstruktur, pengen belajar ngomong jelas dan runut
