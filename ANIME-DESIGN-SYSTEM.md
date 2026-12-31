@@ -541,3 +541,24 @@ reusable builder. Locked:
   on excited/wink. Uniform scale, feet origin, whole character,
   never stretched/cropped/clashing with text/footer/shortlink.
 - Carousel/static: pose, position and expression differ per slide.
+
+
+## Banned expression assets, locked 1 January 2027 (all content)
+
+Second user complaint 1 Jan 2027: character broken again in
+living-carousel-pose / frames-hidup. The generated expression
+assets (`brand/expressions/anime-yellow-*.png`) have an elongated
+banana-like mascot P and deformed antenna; they are BANNED forever
+from every builder (carousel, reel, story, katalog, komik, blog
+cover, spotlight, TikTok package, every pillar). Folder renamed
+`brand/expressions-BANNED-do-not-use/` with README-BANNED.md;
+`EXPRESSION_ASSETS = {}` in `brand/peka_variants.py`; reel copies
+under `reel-v2/assets/expressions/` deleted, clean poses copied to
+`reel-v2/assets/poses/` instead; blink asset-swap removed.
+Living motion stays: position changes per slide/scene, jump, sway,
+pointing, using ONLY the five clean approved theme characters
+(sakura pointing up, astronaut thumbs-up, kampus, cyberpunk,
+yellow) whose mascot is proportional as in the user-approved
+grid-zigzag. `expression_asset()` and `living_variant()` map every
+role/expression to those clean poses. New pose art may only be
+activated after zoom-checking mascot, antenna, and hands.

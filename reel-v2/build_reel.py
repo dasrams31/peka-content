@@ -110,7 +110,7 @@ def main():
     # text/decor style and content signature, one per edition,
     # pinned in spec["variant"] so re-renders never drift.
     sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
-    from peka_variants import pick_variant, expression_asset, living_sequence
+    from peka_variants import pick_variant, expression_asset, clean_pose_asset, living_sequence
     from peka_themes import THEMES as _TH
     variant = pick_variant(spec.get("content_type", "reel"),
                            spec.get("edition_key") or spec.get("title"),
@@ -126,34 +126,29 @@ def main():
     expr_assets = {}
     for expr in ("surprised", "thinking", "excited", "wink",
                  "proud", "focused", "confused", "smile"):
-        rel_e, is_e = expression_asset(theme_name, expr,
-                                       _TH[theme_name]["character"])
-        if is_e:
-            dst_e = os.path.join(BASE, "assets", "expressions",
+        rel_e, is_e = clean_pose_asset(expr)
+        if True:
+            dst_e = os.path.join(BASE, "assets", "poses",
                                  os.path.basename(rel_e))
             os.makedirs(os.path.dirname(dst_e), exist_ok=True)
             shutil.copyfile(os.path.join(
                 "/home/hatch/workspace/peka-content/brand", rel_e), dst_e)
-            expr_assets[expr] = "assets/expressions/" + \
+            expr_assets[expr] = "assets/poses/" + \
                 os.path.basename(rel_e)
-    # Expression aliases (1 Jan 2027): roles asking for confused/
-    # focused/proud/smile reuse the nearest real pose asset so the
-    # character visibly changes pose instead of freezing.
-    for alias, real in (("confused", "thinking"), ("focused", "excited"),
-                        ("proud", "excited"), ("smile", "wink")):
-        if alias not in expr_assets and real in expr_assets:
-            expr_assets[alias] = expr_assets[real]
+    # Clean poses only (1 Jan 2027 ban): expression_asset maps every
+    # expression to an approved theme character; banned art never
+    # reaches assets/poses.
     spec["character_expressions"] = expr_assets
     rel, is_expr = expression_asset(theme_name, variant["expression"],
                                     _TH[theme_name]["character"])
     if is_expr:
-        dst = os.path.join(BASE, "assets", "expressions",
+        dst = os.path.join(BASE, "assets", "poses",
                            os.path.basename(rel))
         os.makedirs(os.path.dirname(dst), exist_ok=True)
         shutil.copyfile(os.path.join(
             "/home/hatch/workspace/peka-content/brand", rel), dst)
         spec["theme"]["character_asset"] = \
-            "assets/expressions/" + os.path.basename(rel)
+            "assets/poses/" + os.path.basename(rel)
     if variant["position"] in ("left-panel", "peek-left",
                                "bottom-corner-left"):
         spec["theme"]["panel_side"] = "left"

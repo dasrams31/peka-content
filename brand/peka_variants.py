@@ -77,18 +77,31 @@ BG_PATTERNS = ["halftone", "speedlines", "sparkles", "grid",
 DECORS = ["sparkles", "speedlines", "stars", "hearts-none", "arrows",
           "confetti", "rings"]
 
-# Real expression assets that exist on disk. Only anime-yellow has
-# dedicated expression art so far (surprised/thinking/excited/wink,
-# halo-cleaned 31 Dec 2026); every other theme/expression falls back
-# to that theme's own character (whose pose already differs: sakura
-# points up, astronaut floats thumbs-up) plus flip/gaze/motif cues.
-# Builders must use expression_asset() and never claim an expression
-# asset that is not there.
-# Expression pose assets (cleaned 1 Jan 2027: deformed fork antenna
-# erased and redrawn as the mascot ball, hair zoom-checked).
-EXPRESSION_ASSETS = {
-    ("anime-yellow", e): f"expressions/anime-yellow-{e}.png"
-    for e in ("surprised", "thinking", "excited", "wink")
+# BANNED expression assets (user lock 1 Jan 2027, second complaint:
+# "karakter Peka ancur"): brand/expressions/anime-yellow-*.png have a
+# deformed elongated banana-like mascot P and broken antenna. They
+# must NEVER be used by any builder again. Folder renamed
+# expressions-BANNED-do-not-use/. Only the five clean approved theme
+# characters below may appear, mascot proportional as in the
+# user-approved grid-zigzag. New pose art may only be activated
+# after zoom-checking mascot, antenna, and hands.
+EXPRESSION_ASSETS = {}
+BANNED_EXPRESSION_DIR = "expressions-BANNED-do-not-use"
+CLEAN_POSE_ASSETS = {
+    "anime-yellow": "peka-anime-character-fullbody-adult-tall.png",
+    "anime-cyberpunk": "peka-anime-character-cyberpunk.png",
+    "anime-kampus": "peka-anime-character-kampus.png",
+    "anime-sakura": "peka-anime-character-sakura.png",
+    "anime-astronaut": "peka-anime-character-astronaut.png",
+}
+# Clean pose per expression role: sakura points up, astronaut
+# thumbs-up/floating, kampus/yellow/cyberpunk hug the proportional
+# mascot. Pose change comes from these approved assets only.
+EXPRESSION_POSE_THEME = {
+    "surprised": "anime-astronaut", "excited": "anime-sakura",
+    "focused": "anime-sakura", "proud": "anime-astronaut",
+    "wink": "anime-astronaut", "thinking": "anime-cyberpunk",
+    "confused": "anime-kampus", "smile": "anime-yellow",
 }
 
 # Locked signature per content type. motif = deterministic drawn
@@ -310,21 +323,23 @@ def pick_variant(content_type="carousel", edition_key=None, pinned=None,
 
 
 def expression_asset(theme_name, expression, theme_character):
-    """Real expression asset path relative to brand/, or the theme
-    character as honest fallback. Returns (path, is_expression)."""
-    # Pose aliases (1 Jan 2027): confused/focused/proud/smile reuse
-    # the nearest real pose (thinking finger, pointing-up excited,
-    # wink pointing at viewer) so no slide/scene freezes holding P.
-    expression = {"confused": "thinking", "focused": "excited",
-                  "proud": "excited", "smile": "wink"}.get(expression, expression)
-    rel = EXPRESSION_ASSETS.get((theme_name, expression))
-    if rel and os.path.exists(os.path.join(BRAND, rel)):
-        return rel, True
+    """Theme character only. Banned expression art is never
+    returned; per-slide/scene pose change comes from
+    living_variant pose_theme / clean_pose_asset()."""
     return theme_character, False
+
+
+def clean_pose_asset(expression):
+    """Approved clean pose asset for an expression role."""
+    pose_theme = EXPRESSION_POSE_THEME.get(expression, "anime-yellow")
+    return CLEAN_POSE_ASSETS[pose_theme], True
 
 
 def character_for(theme, variant):
     """(absolute path, is_expression_asset) for theme dict + variant."""
+    if variant.get("pose_theme") in CLEAN_POSE_ASSETS:
+        rel = CLEAN_POSE_ASSETS[variant["pose_theme"]]
+        return os.path.join(BRAND, rel), True
     rel, is_expr = expression_asset(theme.get("name", "anime-yellow"),
                                     variant.get("expression", "smile"),
                                     theme["character"])
@@ -877,6 +892,16 @@ def living_variant(base, idx, total, role=None):
                                    % len(POSITION_CYCLE)]
     v["role"] = role
     v["slide"] = idx
+    # Clean pose cycle (banned expression art never used): sakura
+    # pointing, astronaut thumbs-up, kampus, cyberpunk, yellow.
+    pose_cycle = ["anime-sakura", "anime-astronaut", "anime-kampus",
+                  "anime-cyberpunk", "anime-yellow"]
+    if role in ("steps", "result"):
+        v["pose_theme"] = "anime-sakura" if idx % 2 else "anime-astronaut"
+    elif role == "closing":
+        v["pose_theme"] = "anime-astronaut"
+    else:
+        v["pose_theme"] = pose_cycle[(idx - 1) % len(pose_cycle)]
     return v
 
 

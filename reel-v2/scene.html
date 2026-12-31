@@ -524,14 +524,7 @@
           .forEach(c => stageEl.classList.remove(c));
         stageEl.classList.add('pos-' + living.position);
       }
-      // blink: brief wink-asset swap every ~3.4s when available
-      const exprs2 = SPEC.character_expressions || {};
-      if (exprs2.wink && living && living.expression !== 'wink') {
-        const blink = (t % 3.4) < 0.12;
-        const img2 = document.getElementById('panel-char');
-        const want = blink ? exprs2.wink : exprs2[living.expression];
-        if (want && img2.getAttribute('src') !== want) img2.src = want;
-      }
+      // No blink asset swap: banned expression art, clean poses only.
       const pp = easeSpring(clamp01(lt / 0.5));
       panel.style.opacity = (clamp01(lt / 0.35) * (1 - exitP)).toFixed(3);
       const dir = document.getElementById('stage')
