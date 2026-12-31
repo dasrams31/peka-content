@@ -259,3 +259,44 @@ Agent Tutorial, Hallmark, Jualan Prompt, Log Peka, and Naskah animated
 templates carry the same anime lock overlay and recolor. Voiceover
 everywhere is id-ID-GadisNeural pitch +25Hz rate +15%, no rubberband.
 Already-aired editions are not deleted or reposted for design alone.
+
+## Three rotating outfit themes, locked 31 December 2026
+
+User order: Peka content has several themes with different outfits,
+minimum three themes, including reel and carousel; different theme
+and colour too, still anime; neat, attractive, easy to go viral, big
+hook readable in 2 seconds, high contrast, no clashes, FYP caption
+formula unchanged. The same tall adult full-body character and the
+real Peka logo stay in every theme; outfit, background colour, and
+accent colour differ:
+
+1. `anime-yellow` (main): long cream skirt and cream cardigan,
+   yellow #FFD030 canvas, orange #E85D00 accent.
+   Asset `brand/peka-anime-character-fullbody-adult-tall.png`.
+2. `anime-cyberpunk`: neon techwear jacket and dark pleated skirt,
+   indigo #171233 canvas, cyan #22D3EE accent, magenta sparkles,
+   white hook type. Asset `brand/peka-anime-character-cyberpunk.png`.
+3. `anime-kampus`: orange varsity jacket, campus tote, long cream
+   skirt, sky #8FE3FF canvas, coral #FF6B35 accent, navy hook type.
+   Asset `brand/peka-anime-character-kampus.png`.
+
+Rotation: `brand/peka_themes.py` `pick_theme()` advances
+`brand/theme-rotation.json`, so consecutive editions rotate
+yellow -> cyberpunk -> kampus -> yellow. Reel-v2 (`build_reel.py`,
+themes in `reel-v2/themes.json`, panel character swaps via
+`character_asset` in `scene.html`) and the Threads carousel
+(`threads-carousel/carousel.py --theme`) both use it. One edition
+keeps one theme across reel, carousel, story, and cover: pin the
+same `theme_name` in the edition spec so a re-render never switches
+theme mid-edition. Layout stays the 2027 reference card: character
+panel right third full to the bottom edge, text narrowed left, hook
+big and high contrast, nothing covered, small real logo. Samples:
+`theme-rotation-sample/` (carousel and reel still per theme).
+
+## 4K quality lock, 31 December 2026
+
+User order: every carousel and reel is 4K, locked going forward.
+Carousel slides are 4096x4096. Reels are 2160x3840, H.264 yuv420p
+(reel-v2 renders at scale 2.0). Verify dimensions and pix_fmt with
+ffprobe or image size before posting; a smaller render is a failed
+edition, rebuild it at 4K instead of posting it.

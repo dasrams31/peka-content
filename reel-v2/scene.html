@@ -30,7 +30,7 @@
     background: var(--paper, #FFF6DC); }
   .paper-blob.a { width: 760px; height: 760px; right: -340px; top: -320px; }
   .paper-blob.b { width: 680px; height: 680px; left: -360px; bottom: 180px; }
-  .spark { position: absolute; opacity: var(--decor, 0); background: #FF6B00;
+  .spark { position: absolute; opacity: var(--decor, 0); background: var(--accent, #FF6B00);
     clip-path: polygon(50% 0%, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0% 50%, 38% 38%); }
   .mountains { position: absolute; left: 0; bottom: 0; width: 1080px; height: 480px; z-index: 1; }
   .mountains svg { display: block; width: 1080px; height: 480px; }
@@ -183,7 +183,7 @@
   <div id="anime-panel">
     <div class="panel-cream"></div>
     <div class="panel-cream b"></div>
-    <img src="assets/peka-anime-character-fullbody-adult-tall.png" alt="">
+    <img id="panel-char" src="assets/peka-anime-character-fullbody-adult-tall.png" alt="">
   </div>
   <div id="scenes"></div>
   <div id="mascot"></div>
@@ -233,6 +233,8 @@
     TOTAL = spec.total || 0;
     MASCOT_SCENE = -1; MASCOT_TALKING = null; MASCOT_POSE = null; // reset cached mascot state
     PANEL_THEME = !!(spec.theme && spec.theme.panel === '1');
+    if (spec.theme && spec.theme.character_asset)
+      document.getElementById('panel-char').src = spec.theme.character_asset;
     PANEL_ON = null;
     const th = spec.theme, root = document.getElementById('stage');
     for (const k of Object.keys(th)) root.style.setProperty('--' + k, th[k]);

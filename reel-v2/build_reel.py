@@ -96,7 +96,11 @@ def main():
     assert music_lane in MUSIC_LANES, f"unknown music lane {music_lane}"
     spec["music_lane"] = music_lane
     if theme_name is None:
-        theme_name = spec.get("theme_name", "anime-yellow")
+        # Three rotating outfit themes (31 Dec 2026): unpinned specs
+        # rotate anime-yellow -> anime-cyberpunk -> anime-kampus.
+        sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+        from peka_themes import pick_theme
+        theme_name = pick_theme(spec.get("theme_name"))
     with open(os.path.join(BASE, "themes.json"), encoding="utf-8") as fh:
         themes = json.load(fh)
     assert theme_name in themes, f"unknown theme {theme_name}"

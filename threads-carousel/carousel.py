@@ -83,28 +83,23 @@ def parse_rgba(s):
     return (int(r), int(g), int(b), int(float(a) * 255))
 
 
-def load_theme(name=None):
-    """Anime x AI palette for every edition (31 Dec 2026 redesign).
+import sys as _sys
+_sys.path.insert(0, BRAND)
+from peka_themes import THEMES, pick_theme  # noqa: E402
 
-    The spec's reel theme name is accepted for compatibility but no
-    longer changes the carousel look.
-    """
-    return {
-        "bg": hexcol("#FFD030"),
-        "bg2": hexcol("#FFC400"),
-        "card": hexcol("#FFFFFF"),
-        "border": hexcol("#111111"),
-        "accent": hexcol("#E85D00"),
-        "accent2": hexcol("#111111"),
-        "text": hexcol("#111111"),
-        "dim": hexcol("#5A4300"),
-        "mono": hexcol("#C2410C"),
-        "bar_track": hexcol("#FFF3C4"),
-        "bar_other": hexcol("#111111"),
-        "chip_bg": hexcol("#111111"),
-        "chip_text": hexcol("#FFD030"),
-        "grid": (17, 17, 17, 18),
-    }
+
+def load_theme(name=None):
+    """One of the three rotating anime outfit themes (31 Dec 2026):
+    anime-yellow (cream skirt), anime-cyberpunk (neon techwear,
+    indigo canvas), anime-kampus (varsity, sky canvas). Outfit,
+    background, and accent differ; layout, tall adult character, and
+    real logo stay. Unpinned editions rotate via pick_theme()."""
+    name = pick_theme(name)
+    t = {k: (hexcol(v) if isinstance(v, str) and v.startswith("#") else v)
+         for k, v in THEMES[name].items()}
+    t["name"] = name
+    t["grid"] = (17, 17, 17, 18)
+    return t
 
 
 # --- 2027 reference-card character panel + real logo tile ---
@@ -118,16 +113,14 @@ def panel_text_right(width):
     return SIZE - 24 - width - 90
 
 
-def _cutout(hug=False):
-    if "tall" not in _CUTOUTS:
-        im = Image.open(os.path.join(
-            BRAND, "peka-anime-character-fullbody-adult-tall.png")
-        ).convert("RGBA")
-        _CUTOUTS["tall"] = im.crop(im.getchannel("A").getbbox())
-    return _CUTOUTS["tall"]
+def _cutout(hug=False, character="peka-anime-character-fullbody-adult-tall.png"):
+    if character not in _CUTOUTS:
+        im = Image.open(os.path.join(BRAND, character)).convert("RGBA")
+        _CUTOUTS[character] = im.crop(im.getchannel("A").getbbox())
+    return _CUTOUTS[character]
 
 
-def paste_character_panel(img, hug=False, width=1275, top=760):
+def paste_character_panel(img, hug=False, width=1275, top=760, theme=None):
     """Tall adult full-body character panel in the right third,
     full bleed to the
     bottom edge of the canvas (locked 31 Dec 2026).
@@ -142,14 +135,19 @@ def paste_character_panel(img, hug=False, width=1275, top=760):
     d = ImageDraw.Draw(img)
     # Cream shape: tall ellipse down the right side, past the bottom
     # edge so the shape itself is full bleed too.
+    panel = theme["panel"] if theme else "#FFF6E3"
+    outline = theme["border"] if theme else INK
     d.ellipse([SIZE - 1550, top + 250, SIZE + 1950, SIZE + 1100],
-              fill="#FFF6E3", outline=INK, width=5)
+              fill=panel, outline=outline, width=5)
     for gx in range(SIZE - 820, SIZE - 80, 190):
         for gy in range(top + 720, SIZE - 90, 190):
-            d.ellipse([gx - 17, gy - 17, gx + 17, gy + 17], fill="#F6C453")
-    sparkle(d, SIZE - 250, top + 150, 52)
-    sparkle(d, SIZE - 130, top + 470, 38)
-    char = _cutout(hug)
+            d.ellipse([gx - 17, gy - 17, gx + 17, gy + 17],
+                      fill=theme["dot"] if theme else "#F6C453")
+    acc = theme["accent"] if theme else ORANGE
+    sparkle(d, SIZE - 250, top + 150, 52, acc)
+    sparkle(d, SIZE - 130, top + 470, 38, acc)
+    char = _cutout(hug, theme["character"] if theme else
+                   "peka-anime-character-fullbody-adult-tall.png")
     height = round(width * char.height / char.width)
     char = char.resize((width, height), Image.LANCZOS)
     x = SIZE - 24 - width
@@ -181,7 +179,7 @@ def sparkle(d, cx, cy, r, color=ORANGE):
 
 
 def strip_tags(s):
-    return re.sub(r"</?b>", "", s or "")
+    return re.sub(r"</?(b|span[^>]*)>", "", s or "")
 
 
 def rich_words(text):
@@ -250,7 +248,8 @@ class Slide:
         # 2027 reference-card panel behind all text; every renderer
         # narrows its text to self.text_w in the left column.
         self.text_right = paste_character_panel(
-            self.img, hug=hug, width=panel_width, top=panel_top)
+            self.img, hug=hug, width=panel_width, top=panel_top,
+            theme=theme)
         self.text_w = self.text_right - MARGIN
         self.d = ImageDraw.Draw(self.img)
 
@@ -262,11 +261,10 @@ class Slide:
             for gx in range(180, SIZE, 300):
                 corner = min(gx + gy, 2 * SIZE - gx - gy) / (2 * SIZE)
                 r = int(30 - 18 * corner)
-                d.ellipse([gx - r, gy - r, gx + r, gy + r], fill=HALFTONE)
-        sparkle(d, 140, 1100, 52)
-        sparkle(d, SIZE - 140, 700, 44)
-        sparkle(d, 140, 3200, 44)
-        sparkle(d, SIZE - 140, 3500, 52)
+                d.ellipse([gx - r, gy - r, gx + r, gy + r], fill=self.t["halftone"])
+        for sx, sy, sr in ((140, 1100, 52), (SIZE - 140, 700, 44),
+                           (140, 3200, 44), (SIZE - 140, 3500, 52)):
+            sparkle(d, sx, sy, sr, self.t["accent"])
 
     def chip(self, x, y, text, size=92, bg=None, fg=None, pad_x=44, pad_y=26,
              max_w=None):
@@ -279,7 +277,7 @@ class Slide:
         tw = f.getlength(text)
         h = size + 2 * pad_y
         self.d.rounded_rectangle([x, y, x + tw + 2 * pad_x, y + h],
-                                 radius=h // 2, fill=bg, outline=INK, width=6)
+                                 radius=h // 2, fill=bg, outline=self.t["border"], width=6)
         self.d.text((x + pad_x, y + pad_y - 6), text, font=f, fill=fg)
         return x + tw + 2 * pad_x
 
@@ -322,7 +320,7 @@ class Slide:
         od = ImageDraw.Draw(ov)
         f = F_XB(880)
         xx = MARGIN if x is None else x
-        od.text((xx, y), text, font=f, fill=(232, 93, 0, 42))
+        od.text((xx, y), text, font=f, fill=self.t["accent"] + (42,))
         self.img.paste(Image.alpha_composite(self.img.convert("RGBA"), ov))
         self.d = ImageDraw.Draw(self.img)
 
@@ -337,7 +335,7 @@ def render_cover(spec, theme, idx, total):
     series = title.split(":")[0].upper() if ":" in title else title.upper()
     s.header(series)
     hook = spec["scenes"][0]
-    lines = hook.get("headline", [])
+    lines = [strip_tags(x) for x in hook.get("headline", [])]
     size = 330
     while size > 180 and any(F_XB(size).getlength(ln) > s.text_w
                              for ln in lines):
@@ -449,7 +447,7 @@ def render_bars(spec, scene, theme, idx, total, num):
         fill_w = int(s.text_w * val / maxv)
         s.d.rounded_rectangle([MARGIN, y, s.text_right, y + track_h],
                               radius=track_h // 2, fill=theme["bar_track"],
-                              outline=INK, width=6)
+                              outline=theme["border"], width=6)
         if fill_w > track_h:
             s.d.rounded_rectangle(
                 [MARGIN, y, MARGIN + fill_w, y + track_h],
@@ -471,7 +469,7 @@ def render_lines(spec, scene, theme, idx, total, num):
     for text in scene.get("lines", []):
         # accent square bullet
         s.d.ellipse([MARGIN, y + 42, MARGIN + 56, y + 98],
-                    fill=theme["accent"], outline=INK, width=5)
+                    fill=theme["accent"], outline=theme["border"], width=5)
         yy = y
         for ln in wrap_rich(text, F_B(150), F_SB(150), s.text_w - 140):
             draw_rich(s.d, MARGIN + 140, yy, ln, F_B(150), F_SB(150),
@@ -491,7 +489,7 @@ def render_close(spec, scene, theme, idx, total, link=None):
     title = spec.get("title", "")
     series = title.split(":")[0].upper() if ":" in title else title.upper()
     s.header(series)
-    lines = scene.get("headline", [])
+    lines = [strip_tags(x) for x in scene.get("headline", [])]
     size = 250
     while size > 150 and any(F_XB(size).getlength(ln) > s.text_w
                              for ln in lines):
@@ -521,7 +519,7 @@ def render_close(spec, scene, theme, idx, total, link=None):
         x0, y0 = MARGIN, 2900
         s.d.rounded_rectangle([x0, y0, x0 + tw + 2 * pad_x, y0 + h],
                               radius=h // 2, fill=theme["card"],
-                              outline=INK, width=6)
+                              outline=theme["border"], width=6)
         s.d.text((x0 + pad_x, y0 + pad_y - 6), txt, font=lf,
                  fill=theme["accent"])
     m = scene.get("mascot", {})
@@ -534,7 +532,7 @@ def render_close(spec, scene, theme, idx, total, link=None):
 def build(spec_path, out_dir, theme_name=None, link=None):
     with open(spec_path) as fh:
         spec = json.load(fh)
-    theme = load_theme(theme_name or spec.get("theme", "peka-yellow"))
+    theme = load_theme(theme_name or spec.get("theme_name") or spec.get("theme"))
     scenes = spec["scenes"]
     total = len(scenes)
     os.makedirs(out_dir, exist_ok=True)
@@ -562,7 +560,7 @@ def build(spec_path, out_dir, theme_name=None, link=None):
         files.append(path)
         print(f"slide {i}/{total}: {path}")
     manifest = {"spec": os.path.abspath(spec_path),
-                "theme": "anime-yellow",
+                "theme": theme["name"],
                 "title": spec.get("title", ""),
                 "link": link,
                 "slides": [os.path.basename(p) for p in files]}
