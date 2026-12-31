@@ -6,9 +6,42 @@
   "edition_key": "reel-sample-20270101-cyberpunk",
   "music_lane": "anime-cartoon",
   "scenes": [
-    {"kind":"hook","role":"hook","badge":"DESAIN BARU","headline":["KARAKTERNYA","<span class=\"hl\">HIDUP</span>"],"sub":"Posisi dan ekspresi berubah tiap scene.","narration":"Lihat, karakternya sekarang terasa hidup."},
-    {"kind":"beat","role":"problem","stat":"5","stat_label":"tema zigzag, kuning tidak mendominasi lagi","narration":"Lima tema bergantian zigzag, tidak kuning terus."},
-    {"kind":"beat","role":"steps","stat":"28","stat_label":"signature template beda tiap jenis konten","narration":"Tiap jenis konten punya ciri desainnya sendiri."},
-    {"kind":"close","role":"closing","headline":["Rapi, beda,","<span class=\"hl\">tidak monoton.</span>"],"follow":"Follow <b>@peka.ai.id</b> buat lihat edisi berikutnya.","shortlink":"s.peka.ai.id/gabung","shortlink_label":"GABUNG: ","narration":"Rapi, beda, dan tidak monoton lagi."}
+    {
+      "kind": "hook",
+      "role": "hook",
+      "badge": "DESAIN BARU",
+      "headline": [
+        "KARAKTER",
+        "<span class=\"hl\">HIDUP</span>"
+      ],
+      "sub": "Posisi dan ekspresi berubah tiap scene.",
+      "narration": "Lihat, karakternya sekarang terasa hidup."
+    },
+    {
+      "kind": "beat",
+      "role": "problem",
+      "stat": "5",
+      "stat_label": "tema zigzag, kuning tidak mendominasi lagi",
+      "narration": "Lima tema bergantian zigzag, tidak kuning terus."
+    },
+    {
+      "kind": "beat",
+      "role": "steps",
+      "stat": "28",
+      "stat_label": "signature template beda tiap jenis konten",
+      "narration": "Tiap jenis konten punya ciri desainnya sendiri."
+    },
+    {
+      "kind": "close",
+      "role": "closing",
+      "headline": [
+        "Rapi, beda,",
+        "<span class=\"hl\">tidak monoton.</span>"
+      ],
+      "follow": "Follow <b>@peka.ai.id</b> buat lihat edisi berikutnya.",
+      "shortlink": "s.peka.ai.id/gabung",
+      "shortlink_label": "GABUNG: ",
+      "narration": "Rapi, beda, dan tidak monoton lagi."
+    }
   ]
 }
