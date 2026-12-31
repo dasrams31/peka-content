@@ -18,7 +18,7 @@ import argparse
 import datetime
 import os
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 S = 4096 / 1080
 W = H = 4096
@@ -382,7 +382,7 @@ def cover(args, n):
     if THEME:
         img = {"frame": cover_frame, "koran": cover_koran,
                "majalah": cover_majalah, "terminal": cover_terminal,
-               "layar": cover_layar, "premium": cover_premium}[THEME](args, n)
+               "layar": cover_layar, "premium": cover_premium, "anime": cover_anime}[THEME](args, n)
         print(f"[designer] theme: {THEME}")
         return img
     layout = pick(args.layout, LAYOUTS)
@@ -786,6 +786,197 @@ def cta_premium(args, n):
     return img
 
 
+
+# ---- anime theme (default since 31 December 2026, user order) ----
+# Reference card layout (31 December 2026, see ../ANIME-DESIGN-SYSTEM.md):
+# large anime character panel on the right third over a cream curved shape,
+# headline and body text narrowed to the left two thirds, giant orange
+# number or keyword, small real logo tile bottom left. No circle sticker.
+ANIME_YEL = "#FFD030"
+ANIME_ORANGE = "#E85D00"
+ANIME_CREAM = "#FFF6E0"
+CHARACTER = "/home/hatch/workspace/peka-content/brand/peka-anime-character-hug-logo.png"
+CHARACTER_PANEL = "/home/hatch/workspace/peka-content/brand/peka-anime-character.png"
+LOGO_TILE = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
+
+def _sparkle(d, cx, cy, r, fill=ANIME_ORANGE):
+    pts=[(cx,cy-r),(cx+r//4,cy-r//4),(cx+r,cy),(cx+r//4,cy+r//4),(cx,cy+r),(cx-r//4,cy+r//4),(cx-r,cy),(cx-r//4,cy-r//4)]
+    d.polygon(pts, fill=fill)
+
+def anime_canvas():
+    img=Image.new("RGB",(W,H),ANIME_YEL); d=ImageDraw.Draw(img)
+    for gx in range(X(40),W,X(46)):
+        for gy in range(X(40),H,X(46)):
+            d.ellipse([gx,gy,gx+X(5),gy+X(5)],fill="#F2B705")
+    d.ellipse([X(-300),X(880),X(200),X(1380)],fill=ANIME_CREAM)
+    for cx,cy,r in [(640,140,18),(90,880,18)]:
+        _sparkle(d,X(cx),X(cy),X(r))
+    return img,d
+
+def anime_header(img,d,badge_label):
+    # Badge only: the character panel owns the top right, the small real
+    # logo tile lives bottom left in anime_footer (reference card layout).
+    font=f(34); tw=d.textlength(badge_label,font=font)
+    d.rounded_rectangle([X(70),X(60),X(70)+tw+X(60),X(130)],radius=X(35),fill=BLK)
+    d.text((X(100),X(76)),badge_label,font=font,fill=ANIME_YEL)
+    return d
+
+def anime_footer(img,d,i,n):
+    logo=Image.open(LOGO_TILE).convert("RGB").resize((X(44),X(44)),Image.LANCZOS)
+    mask=Image.new("L",logo.size,0)
+    ImageDraw.Draw(mask).rounded_rectangle([0,0,logo.width-1,logo.height-1],radius=X(14),fill=255)
+    img.paste(logo,(X(70),X(1000)),mask)
+    d=ImageDraw.Draw(img)
+    d.text((X(130),X(1012)),"GABUNG KE KOMUNITAS KAMI: S.PEKA.AI.ID/GABUNG",font=f(22,False),fill=BLK)
+    pg=f"{i}/{n}"
+    d.text((X(1010)-d.textlength(pg,font=f(22,False)),X(1012)),pg,font=f(22,False),fill=BLK)
+    return d
+
+_keyed_cache = {}
+
+def _keyed_character(path, flip=False):
+    """Character figure cut out of its yellow background.
+
+    The asset background is the same yellow family as the canvas, so the
+    figure is flood-fill keyed from the borders: enclosed yellow (the P
+    mascot body in the hug asset) survives, the canvas shows through
+    everywhere else, and the yellow blends into the canvas.
+    """
+    key=(path,flip)
+    if key in _keyed_cache:
+        return _keyed_cache[key]
+    im=Image.open(path).convert("RGB")
+    r,g,b=im.split()
+    mask=r.point(lambda v: 255 if v>225 else 0)
+    mask=ImageChops.darker(mask,g.point(lambda v: 255 if v>185 else 0))
+    mask=ImageChops.darker(mask,b.point(lambda v: 255 if v<125 else 0))
+    mask=ImageChops.darker(mask,ImageChops.subtract(r,b).point(lambda v: 255 if v>125 else 0))
+    w,h=im.size
+    for xy in [(0,0),(w-1,0),(0,h-1),(w-1,h-1),(w//2,0),(0,h//2),(w-1,h//2),(w//2,h-1)]:
+        if mask.getpixel(xy)==255:
+            ImageDraw.floodfill(mask,xy,128)
+    alpha=mask.point(lambda v: 0 if v==128 else 255)
+    alpha=alpha.filter(ImageFilter.MinFilter(7)).filter(ImageFilter.GaussianBlur(1.0))
+    out=im.convert("RGBA"); out.putalpha(alpha)
+    out=out.crop(out.getchannel("A").getbbox())
+    if flip:
+        out=ImageOps.mirror(out)
+    _keyed_cache[key]=out
+    return out
+
+def character_panel(img,path,height,top,overflow=70,flip=False):
+    """Large character panel on the right third over a cream curve.
+
+    height/top/overflow are 1080-space. The figure is anchored to the
+    right edge (overflow crops a sliver of the raised hand) and sits on a
+    cream curved shape that sweeps to the bottom right corner, like the
+    Selamat Menyambut 2027 reference card. Text stays in the left column.
+    """
+    fig=_keyed_character(path,flip=flip)
+    fh=X(height); fw=int(fig.width*fh/fig.height)
+    fig=fig.resize((fw,fh),Image.LANCZOS)
+    x=W-fw+X(overflow); y=X(top)
+    d=ImageDraw.Draw(img)
+    d.ellipse([x+fw*0.28,y+fh*0.38,W+fw*0.50,y+fh*1.24],fill=ANIME_CREAM)
+    img.paste(fig,(x,y),fig)
+    return ImageDraw.Draw(img)
+
+def _headline_orange(d,headline,x,y,max_w,sizes=(76,68,60,52),max_lines=4):
+    # Shrink until the whole headline fits; never truncate a word.
+    for sz in sizes:
+        lines=wrap(d,headline,f(sz),max_w)
+        if len(lines)<=max_lines: break
+    lh=int(sz*1.18)
+    for ln in lines:
+        cx=X(x)
+        for wd in ln.split(" "):
+            col=ANIME_ORANGE if any(c.isdigit() for c in wd) else BLK
+            d.text((cx,y),wd,font=f(sz),fill=col)
+            cx+=d.textlength(wd+" ",font=f(sz))
+        y+=X(lh)
+    return y
+
+def cover_anime(args,n):
+    img,d=anime_canvas()
+    vis=load_visual(args.visual)
+    if vis:
+        # Denser cover: panel a little shorter so the pointing hand stays
+        # clear of the headline column.
+        d=character_panel(img,CHARACTER_PANEL,700,285,overflow=70,flip=True)
+    else:
+        d=character_panel(img,CHARACTER_PANEL,840,145,overflow=80,flip=True)
+    d=anime_header(img,d,args.badge)
+    d.text((X(70),X(180)),f"SUMBER: {args.source.upper()}",font=mono(26),fill=BLK)
+    if vis:
+        rounded_paste(img,vis,(X(70),X(225),X(500),X(465)),X(28))
+        d=ImageDraw.Draw(img)
+        d.rounded_rectangle([X(70),X(225),X(500),X(465)],radius=X(28),outline=BLK,width=X(6))
+        y=_headline_orange(d,args.headline,70,X(500),X(470),sizes=(56,50,46,42,38))
+        sub_y=max(y+X(18),X(730))
+    else:
+        y=_headline_orange(d,args.headline,70,X(260),X(440),sizes=(62,56,50,46,42))
+        # The pointing hand crosses the middle band; the sub starts below it.
+        sub_y=max(y+X(24),X(660))
+    if args.sub:
+        for sub_sz in (30,27,24):
+            sub_lines=wrap(d,args.sub,f(sub_sz),X(436))
+            bh=X(36)+len(sub_lines)*X(int(sub_sz*1.4))
+            if sub_y+bh<=X(905):
+                break
+        if sub_y+bh<=X(905):
+            d.rounded_rectangle([X(70),sub_y,X(570),sub_y+bh],radius=X(24),fill="#FFFFFF",outline=BLK,width=X(5))
+            ty=sub_y+X(18)
+            for ln in sub_lines:
+                d.text((X(102),ty),ln,font=f(sub_sz),fill=BLK); ty+=X(int(sub_sz*1.4))
+    swipe_button_ink(d,918)
+    anime_footer(img,d,1,n)
+    return img
+
+def detail_anime(args,points,idx,n):
+    img,d=anime_canvas()
+    d=character_panel(img,CHARACTER_PANEL,600,385,overflow=60,flip=True)
+    d=anime_header(img,d,args.badge)
+    d.text((X(70),X(180)),"DETAIL BERITA",font=f(44),fill=BLK)
+    # Cards narrowed to the left column, clear of the character panel.
+    card_x1=610; text_w=X(card_x1-150)
+    for sz in (34,32,30,28):
+        wrapped=[wrap(d,p,f(sz,False),text_w) for p in points]
+        lh=int(sz*1.35)
+        total=sum(X(96)+len(lines)*X(lh)+X(28) for lines in wrapped)
+        total+=X(36)*max(0,len(points)-1)
+        if X(270)+total<=X(975):
+            break
+    y=X(270); base_num=(idx-2)*2
+    for j,lines in enumerate(wrapped):
+        card_h=X(96)+len(lines)*X(lh)+X(28)
+        d.rounded_rectangle([X(70),y,X(card_x1),y+card_h],radius=X(28),fill="#FFFFFF",outline=BLK,width=X(5))
+        d.text((X(108),y+X(26)),f"{base_num+j+1:02d}",font=f(44),fill=ANIME_ORANGE)
+        ty=y+X(92)
+        for ln in lines:
+            d.text((X(108),ty),ln,font=f(sz,False),fill=BLK); ty+=X(lh)
+        y+=card_h+X(36)
+    anime_footer(img,d,idx,n)
+    return img
+
+def cta_anime(args,n):
+    img,d=anime_canvas()
+    d=character_panel(img,CHARACTER,800,185,overflow=70)
+    d=anime_header(img,d,args.badge)
+    y=X(250)
+    for ln in ["Jangan","ketinggalan","kabar AI","terbaru."]:
+        d.text((X(70),y),ln,font=f(58),fill=BLK); y+=X(74)
+    y+=X(26)
+    d.rounded_rectangle([X(70),y,X(490),y+X(92)],radius=X(24),fill=BLK)
+    lab="Follow @peka.ai.id"; tw=d.textlength(lab,font=f(36))
+    d.text((X(70)+(X(420)-tw)//2,y+X(24)),lab,font=f(36),fill=ANIME_YEL)
+    y+=X(128)
+    if getattr(args,"bloglink",""):
+        shown=args.bloglink.replace("https://","").replace("http://","")
+        for ln in wrap(d,"Link blog: "+shown,mono(26),X(400))[:2]:
+            d.text((X(70),y),ln,font=mono(26),fill=BLK); y+=X(38)
+    anime_footer(img,d,n,n)
+    return img
+
 # ---- detail styles ----
 
 def detail_dim(args, points, idx, n):
@@ -942,7 +1133,7 @@ def detail(args, points, idx, n):
         else:
             fn = {"koran": detail_koran, "majalah": detail_cards,
                   "terminal": detail_dim, "layar": detail_layar,
-                  "premium": detail_premium}[THEME]
+                  "premium": detail_premium, "anime": detail_anime}[THEME]
             img = fn(args, points, idx, n)
         if idx == 2:
             print(f"[designer] detail via theme: {THEME}")
@@ -959,6 +1150,8 @@ def cta(args, n):
         return cta_koran(args, n)
     if THEME == "premium":
         return cta_premium(args, n)
+    if THEME == "anime":
+        return cta_anime(args, n)
     img, d = base(args.badge)
     y = X(380)
     for ln in ["Jangan ketinggalan", "kabar AI terbaru."]:
@@ -1001,18 +1194,21 @@ def main():
     ap.add_argument("--badge-style", default="pill",
                     help="pill|sharp|brutal|ghost")
     ap.add_argument("--theme", default=None,
-                    help="frame|koran|majalah|terminal|premium|auto (set desain harian; "
+                    help="anime|frame|koran|majalah|terminal|premium|auto (default anime; "
                          "mengabaikan --layout/--detail-style). layar dan premium = "
                          "tema eksplisit, tidak ikut rotasi auto")
     args = ap.parse_args()
     global BADGE_STYLE, THEME
     if args.theme:
-        THEME = args.theme if args.theme in ("layar", "premium") else pick(args.theme, THEMES)
+        THEME = args.theme if args.theme in ("layar", "premium", "anime") else pick(args.theme, THEMES)
         BADGE_STYLE = {"frame": "ghost", "koran": "sharp",
                        "majalah": "ghost", "terminal": "sharp",
-                       "layar": "ghost", "premium": "sharp"}[THEME]
+                       "layar": "ghost", "premium": "sharp",
+                       "anime": "pill"}[THEME]
     else:
-        BADGE_STYLE = args.badge_style
+        # Anime is the default HM carousel theme since 31 December 2026.
+        THEME = "anime"
+        BADGE_STYLE = "pill"
 
     points = [p.strip() for p in args.points.split("|") if p.strip()]
     chunks = [points[i:i + 2] for i in range(0, len(points), 2)] or [[]]

@@ -3,7 +3,8 @@
 A second reel system next to the v1 template reels (15-16s, music-led).
 Reel-v2 is built for the longer voiceover-led explainer format: 45-60s,
 one Indonesian voiceover driving the reel, word-by-word karaoke captions
-synced to real TTS word boundaries, dark textured visuals, plus a low
+synced to real TTS word boundaries, anime poster visuals (bright Peka
+yellow, black type, orange accents; user order 31 Dec 2026), plus a low
 background music bed (one track per edition, picked from the brand
 music lanes in `~/workspace/peka-content/brand/music/`; see "Music"
 below). The bed sits under the voiceover and never competes with it.
@@ -19,15 +20,32 @@ other running pillars keep the v1 format.
 
 ## What is in here
 
-- `themes.json` - the 3 themes. Each theme is a full color config:
-  `dark-grid` (black + grid + red, closest to the reference reels),
-  `peka-yellow` (Peka yellow #FFD60A on black #111111, current brand),
-  `navy-tech` (dark navy + cyan, BLUEPRINT mood).
+- `themes.json` - the themes. Each theme is a full color config.
+  `anime-yellow` is the default for new editions (31 Dec 2026 redesign):
+  bright Peka yellow poster, black type, orange biggest number, white
+  rounded cards, halftone dots, sparkles, real Peka logo lockup
+  (`assets/peka-logo.png`, copied from `brand/peka-avatar-1080.png`).
+  Its hook (opening/cover) and close scenes use the 2027 reference-card
+  layout (`panel: "1"` in the theme): the large anime character
+  (`assets/peka-anime-character-panel.png`, keyed from
+  `brand/peka-anime-character.png` by
+  `assets/character/process_anime_panel.py`) fills the right third
+  over a cream curved shape, headline/sub/follow/shortlink narrow to
+  the left column, and the karaoke band sits below the panel bottom
+  so captions never clash with the character. The panel springs in
+  from the right, breathes on a sine, and exits faster than it
+  entered; the Piko mascot steps aside on those two scenes and keeps
+  presenting the middle scenes. Sample stills:
+  `stills/anime-panel-opening.png`, `stills/anime-panel-closing.png`
+  (spec `stills/anime-panel-sample-spec.json`).
+  Old themes stay renderable: `dark-grid`, `peka-yellow` (yellow on
+  black), `navy-tech`, `rute-green`. `build_reel.py` defaults to
+  `anime-yellow`, or the spec `theme_name` when set; `--theme` wins.
 - `scene.html` - the single 1080x1920 stage template. Theme comes in as
   CSS variables. `buildScene(spec)` builds the scenes, `renderAt(t)`
   draws one deterministic frame: scene stagger, bar growth, mascot bob,
   karaoke line + active-word highlight, progress bar.
-- `tts.py` - Edge TTS voice `id-ID-ArdiNeural` (the voice Piko uses),
+- `tts.py` - Edge TTS anime female voice `id-ID-GadisNeural` pitch +25Hz rate +15% (user order 31 December 2026, replacing the old male ArdiNeural; Indonesian voice, not Japanese),
   `boundary='WordBoundary'` so every word gets a real measured
   start/end. One synthesis per scene, joined with 0.3s silence gaps.
   Writes `narration.mp3`, `words.json`, `narration.txt`.
@@ -53,7 +71,8 @@ other running pillars keep the v1 format.
   (wave / present / base) plus CSS body motion (lean, squash-stretch,
   pose-change pop) so the hands and body move too.
 - `assets/character/` - the talking character (see below).
-- `stills/` - hook-scene stills for the other two themes (v1).
+- `stills/` - hook-scene stills for the other two themes (v1), plus
+  the anime-panel opening/beat/closing samples above.
 
 ## Talking character (v2)
 
@@ -189,13 +208,13 @@ punctuation. v3 fixes both in `tts.py`:
 ## How to render the next edition
 
 1. Copy `demo-hydrogen/spec.json` to a new folder and edit it:
-   - `theme`: one of `dark-grid`, `peka-yellow`, `navy-tech`.
+   - `theme_name`: `anime-yellow` (default), or an old theme name.
    - `kicker`: top-left label (usually the topic, e.g. `GEMINI 4 HYDROGEN`).
    - `rate`: TTS speed. `+15%` matches the fast reference style and
      keeps ~130 words inside 60s. `+0%` is calmer but slower; then
      keep the narration under ~110 words. **v2 uses `+25%` with the
      informal "lo" register (like the aishift.id reference) and
-     ~132 words for ~58s.** At +25% ArdiNeural still speaks
+     ~132 words for ~58s.** At +25% the voice still speaks
      ~0.42s/word, so do not assume a higher rate buys much time:
      the first v2 draft (146 words) ran 61.9s and had to be trimmed
      to 132 words. Keep the narration at or under ~135 words at
@@ -281,7 +300,7 @@ narration length (looped if shorter), volume 0.12, 1s fade in and
 - The ffmpeg concat demuxer with `-c copy` produces non-monotonic DTS
   warnings at the joins. `tts.py` re-encodes the join (libmp3lame)
   instead; do not switch it back to stream copy.
-- At `+0%` rate, ArdiNeural speaks ~0.48s/word: ~130 words run past
+- At `+0%` rate, the voice speaks ~0.48s/word: ~130 words run past
   60s. At `+15%` the same script lands at ~57s. If a script runs long,
   speed up the rate before cutting facts.
 - Render time is the bottleneck: 24fps x ~58s = ~1,400 Playwright

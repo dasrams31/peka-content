@@ -572,3 +572,6 @@ Bukti: 22-28 Des vs 15-21 Des 2026 IG Views turun 16,5% dan Likes turun 20,7%; T
 4. Reel Instagram dibuka angka besar yang jujur di 2 detik pertama, isi dibuat layak disimpan (daftar/langkah/cheat sheet padat), dan ditutup tepat satu pertanyaan pilihan konkret. Carousel Instagram bukan pengganti reel.
 5. Catat di laporan run jumlah edisi yang benar-benar tayang per platform berdasarkan verifikasi live, bukan hanya file penanda selesai. Penilaian 1 Jan 2027 memakai median views, median likes, dan jumlah edisi yang benar-benar tayang.
 Aturan terkunci tetap berlaku penuh: tanpa link di teks postingan platform mana pun, tanpa perintah install/terminal di caption, Threads carousel dengan tepat satu #AI dan root plus maks 4 balasan, story hanya untuk platform yang benar-benar tayang, satu edisi satu kirim per destinasi.
+
+## DESAIN ANIME x AI + CAPTION FYP (perintah user 31 Desember 2026)
+Redesain total semua desain konten Peka: ala kombinasi AI dan anime, karakter anime original sebagai pemandu visual di latar kuning Peka, logo asli ditempel deterministik sesudah generate. Caption lebih menarik dan berpotensi FYP dengan formula hook nama besar plus angka, cerita relatable pendek, pertanyaan pilihan paksa. Detail wajib baca: ~/workspace/peka-content/ANIME-DESIGN-SYSTEM.md. Aturan terkunci lain tetap menang.

@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Voiceover synthesis for reel-v2 (voiceover-led reels, no music).
 
-Uses Edge TTS voice id-ID-ArdiNeural (same voice Piko uses) with
+Uses Edge TTS voice id-ID-GadisNeural (female Indonesian voice,
+user order 31 Dec 2026: anime-girl feel that still pronounces
+Indonesian cleanly) with pitch +25Hz and rate +15% by default, with
 boundary='WordBoundary' so every spoken word gets a real measured
 start/end timestamp. Each scene's narration is synthesized separately,
 then joined with short silence gaps so scene boundaries stay exact.
@@ -25,10 +27,11 @@ import sys
 
 import edge_tts
 
-VOICE = "id-ID-ArdiNeural"
+VOICE = "id-ID-GadisNeural"
+PITCH = "+25Hz"  # natural female voice, user pick 31 Dec 2026, no rubberband
 GAP = 0.30  # seconds of silence between scenes
 TAIL = 0.80  # seconds of silence after the last word
-RATE = "+0%"  # overridden per spec ("rate" field)
+RATE = "+15%"  # default; a spec "rate" field still overrides it
 
 
 def _norm(s):
@@ -164,7 +167,7 @@ async def synth_segment(text, rate):
     last_exc = None
     for attempt in range(8):
         try:
-            comm = edge_tts.Communicate(text, VOICE, rate=rate,
+            comm = edge_tts.Communicate(text, VOICE, rate=rate, pitch=PITCH,
                                         boundary="WordBoundary")
             audio = bytearray()
             words = []
@@ -265,6 +268,7 @@ async def main():
     words_per_line(all_words)
     words_json = {
         "voice": VOICE,
+        "pitch": PITCH,
         "rate": rate,
         "gap": GAP,
         "tail": TAIL,

@@ -8,7 +8,7 @@
 - File ini HANYA prep topik + fakta terverifikasi. Bukan episode jadi.
   Builder cron tetap wajib: baca engagement-playbook + learnings + tag-watch +
   fyp-learning, bangun via skill Animate gaya `peka-komik`, 30 detik,
-  voiceover id-ID-ArdiNeural, render berurutan, verifikasi visual + ffprobe
+  voiceover cewek anime id-ID-GadisNeural pitch +25Hz rate +15%, render berurutan, verifikasi visual + ffprobe
   (1080x1920, yuv420p, 30 detik), lalu posting dari chat interaktif
   (IG reel + Threads carousel 6 still + FB reel, kartu approval).
 
@@ -38,7 +38,7 @@
    saat build, jangan karang).
 4. Penutup: pertanyaan pilihan paksa ("Kamu tetap pakai Carbon, atau pindah?").
 
-## Voiceover draf (ArdiNeural, Bahasa Indonesia natural ala Peka)
+## Voiceover draf (id-ID-GadisNeural pitch +25Hz rate +15%, Bahasa Indonesia natural ala Peka)
 - "Gemini 4 Carbon itu lagi murah, dua dolar per sejuta token. Tapi ingat,
   harga perkenalannya habis tiga puluh November."
 - "Mulai satu Desember, harganya naik dua kali lipat. Jadi cek dulu
@@ -65,3 +65,14 @@
   resmi Google. Builder wajib cek pricing page resmi dulu.
 - Jangan sebut nama tema/desain di karya final; tanpa link dan tanpa
   perintah install di caption (aturan terkunci).
+
+
+## Redesain anime, terkunci 31 Desember 2026
+Episode berikutnya dibangun ala anime sesuai ANIME-DESIGN-SYSTEM.md dan
+bagian Anime redesign di styles/peka-komik/STYLE.md: latar kuning Peka,
+karakter anime original pemandu dengan referensi
+brand/peka-anime-character-hug-logo.png, Piko jadi pendamping yang dipeluk,
+tile logo asli tetap ditempel deterministik, bubble dialog tetap, suara
+id-ID-GadisNeural pitch +25Hz rate +15% tanpa rubberband. Contoh panel:
+styles/peka-komik/anime-sample-panel.png. Beats di atas tetap dipakai,
+tokoh pemandunya karakter anime, bukan Piko sendirian.

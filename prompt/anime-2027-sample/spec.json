@@ -1,0 +1,12 @@
+{
+  "episode": 47,
+  "category": "Produktivitas",
+  "title": "Prompt buat bikin ringkasan rapat jadi daftar tugas yang jelas",
+  "prompt": "Kamu asisten rapat. Dari transkrip berikut, buat ringkasan 5 poin, daftar keputusan, dan tabel tugas berisi penanggung jawab serta deadline. Tandai hal yang belum diputuskan.",
+  "tips": [
+    "Tempel transkrip rapatnya sesudah prompt ini",
+    "Sebut nama tim biar penanggung jawabnya akurat",
+    "Minta format tabel kalau mau langsung disalin ke Notion"
+  ],
+  "out_dir": "/home/hatch/workspace/peka-content/prompt/anime-2027-sample"
+}

@@ -64,12 +64,12 @@ frames in `ref-herlambang/`; full breakdown in
   base/present/wave x closed/open mouth), bottom-right, talking
   mouth + lean/pulse while the narration speaks. No other mascot:
   the reference video's illustrated man is NOT used.
-- Reel format: 45-60s voiceover-led (Edge TTS `id-ID-ArdiNeural`,
+- Reel format: 45-60s voiceover-led (Edge TTS anime female voice `id-ID-GadisNeural` pitch +25Hz rate +15%,
   rate +25%, ~120-135 words), sentence-first karaoke with the
   current word highlighted, progress bar at the bottom. No music.
-  Voice decision 15 Nov 2026: ArdiNeural kept on the user's word
-  (GadisNeural is the only other id-ID Edge voice, equally
-  mainstream; local Meta MMS TTS was sampled but not chosen).
+  Voice decision 31 Dec 2026: user ordered the female voice
+  id-ID-GadisNeural pitch +25Hz rate +15%, replacing ArdiNeural (the 15 Nov 2026 decision
+  to keep ArdiNeural is superseded).
 - Carousel: 6 slides, one card type per slide (cover: chip + big
   title + sub + yellow try-now panel + info line + result panel;
   steps: number rail + title + detail + note + code panel and/or
@@ -158,7 +158,7 @@ Edition out dir: `~/workspace/peka-content/agent-tutorial/out/<date>-<short>/`.
    The edition reel spec (`reel-v2-spec.json`, in the out dir) holds
    the 5 scenes (narration text, headline, sub, cards/steps/terminal,
    Piko pose per scene, shortlink, slug). TTS runs via the reel-v2
-   pipeline (`reel-v2/tts.py`, Edge TTS id-ID-ArdiNeural, rate +25%);
+   pipeline (`reel-v2/tts.py`, Edge TTS id-ID-GadisNeural pitch +25Hz rate +15%);
    `--skip-tts` reuses an existing `narration.mp3` + `words.json`
    in the out dir (e.g. when the voice was decided separately).
    The orchestrator computes scene spans + headline stagger delays

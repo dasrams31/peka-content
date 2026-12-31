@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-"""Single spill-repo card (paper spill format), driven by a JSON spec.
+"""Single spill-repo card (reference-card layout, see spill.py), JSON spec.
+Header band carries the large character panel on the right with the
+title narrowed to the left; the repo table runs full width below it.
 
 Usage:
     python3 spill_repo_card.py <spec.json>
@@ -15,8 +17,9 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from spill import (DESC, GRY, HAIR, INK, YEL, X, base, f, footer, highlight,
-                   mono, wrap)
+from spill import (CARD, DESC, GRY, HAIR, INK, ORANGE, TEXT_LEFT,
+                   TEXT_RIGHT, TEXT_W, X, base, f, fit_font, footer,
+                   highlight, mono, wrap)
 
 DEFAULT_SPEC = {
     "agent": "CLAUDE",
@@ -42,36 +45,40 @@ DEFAULT_SPEC = {
 def render(spec):
     agent = spec["agent"].upper()
     rows = spec["rows"][:5]
-    img, d = base(1)
-    d.text((X(70), X(170)), f"SPILL REPO // HARI INI: {agent}", font=mono(26), fill=GRY)
+    img, d = base(1, panel="header")
+    d.text((X(TEXT_LEFT), X(170)), f"SPILL REPO // HARI INI: {agent}",
+           font=mono(24), fill=GRY)
     title = f"REPO SKILL {agent}"
-    size = 88
-    tf = f(size)
-    while size > 40 and d.textlength(title, font=tf) > X(920):
-        size -= 4
-        tf = f(size)
-    highlight(d, X(70), X(212), title, tf)
-    sy = 330
-    for ln in wrap(d, spec["sub"], f(29, False), X(930)):
-        d.text((X(70), X(sy)), ln, font=f(29, False), fill=DESC)
-        sy += 40
-    name_f, desc_f, idx_f = f(30), f(27, False), mono(24)
-    y = 436
-    for i, row in enumerate(rows):
-        desc_lines = wrap(d, row["desc"], desc_f, X(882))
-        if i > 0:
-            d.line([X(70), X(y), X(1010), X(y)], fill=HAIR, width=X(2))
-        top = y + 8
-        d.text((X(70), X(top + 4)), f"{i + 1:02d}", font=idx_f, fill=GRY)
-        d.text((X(128), X(top)), row["name"], font=name_f, fill=INK)
-        dy = top + 46
-        for ln in desc_lines:
-            d.text((X(128), X(dy)), ln, font=desc_f, fill=DESC)
-            dy += 35
-        y += 8 + 38 + len(desc_lines) * 35 + 8
+    # Title narrowed to the text column, clear of the character panel.
+    tf = fit_font(d, title, 72, X(TEXT_W - 28))
+    highlight(d, X(TEXT_LEFT), X(212), title, tf)
+    sy = 318
+    for ln in wrap(d, spec["sub"], f(28, False), X(TEXT_W)):
+        d.text((X(TEXT_LEFT), X(sy)), ln, font=f(28, False), fill=DESC)
+        sy += 39
+    name_f, desc_f, idx_f = f(30), f(27, False), mono(24, bold=True)
+    prepared = []
+    y = 452
+    for row in rows:
+        desc_lines = wrap(d, row["desc"], desc_f, X(850))
+        prepared.append((row, desc_lines, y))
+        y += 6 + 36 + len(desc_lines) * 33 + 10
     if y > 951:
         raise SystemExit(f"layout overflow: table ends at {y} (>951); shorten descs")
-    d.rectangle([X(70), X(962), X(1010), X(1014)], fill=INK)
+    d.rounded_rectangle([X(54), X(444), X(1026), X(y + 8)],
+                        radius=X(28), fill=CARD, outline=INK, width=X(4))
+    for i, (row, desc_lines, ry) in enumerate(prepared):
+        if i > 0:
+            d.line([X(86), X(ry), X(994), X(ry)], fill=HAIR, width=X(2))
+        top = ry + 8
+        d.text((X(86), X(top + 4)), f"{i + 1:02d}", font=idx_f, fill=ORANGE)
+        d.text((X(144), X(top)), row["name"], font=name_f, fill=INK)
+        dy = top + 44
+        for ln in desc_lines:
+            d.text((X(144), X(dy)), ln, font=desc_f, fill=DESC)
+            dy += 33
+    d.rounded_rectangle([X(70), X(962), X(1010), X(1014)],
+                        radius=X(26), fill=CARD, outline=INK, width=X(4))
     tf2 = f(25)
     t = f"Save dulu, install belakangan. Besok giliran {spec['next']}."
     while d.textlength(t, font=tf2) > X(880):
@@ -79,8 +86,8 @@ def render(spec):
         break
     tw = d.textlength(t, font=tf2)
     asc, des = tf2.getmetrics()
-    d.text((X(540) - tw / 2, X(988) - (asc + des) / 2), t, font=tf2, fill=YEL)
-    footer(d, 1, 1)
+    d.text((X(540) - tw / 2, X(988) - (asc + des) / 2), t, font=tf2, fill=INK)
+    footer(d, 1, 1, right=1010)
     os.makedirs(os.path.dirname(spec["out"]), exist_ok=True)
     img.save(spec["out"])
     print("saved", spec["out"], "| table ends at", y)

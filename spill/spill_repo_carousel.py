@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """Spill-repo carousel: cover + one slide per repo + closing.
 
-Paper spill format (see spill.py). Driven by a JSON spec:
+Reference-card layout (see spill.py / ANIME-DESIGN-SYSTEM.md): yellow
+canvas, halftone, sparkles, white rounded cards, large anime
+character panel in the right third over a cream curved shape, text
+narrowed to the left two thirds, giant orange keyword, small real
+logo tile bottom left. Driven by a JSON spec:
 {"agent": "CLAUDE", "next": "Hermes", "date": "2026-10-20",
  "repos": [{"name": "owner/repo", "stars": "182RB",
             "desc": "...", "cocok": "..."}],
@@ -9,8 +13,9 @@ Paper spill format (see spill.py). Driven by a JSON spec:
 Slides: 01 cover, 02..N+1 one per repo, last closing.
 
 Repo slide format (locked 2026-10-27, revised same day per user feedback):
-square 4096x4096, paper background, small tilted SPILL stamp + dark
-mascot lockup + repo counter header, then a browser-window mockup
+square 4096x4096, yellow canvas, small tilted SPILL stamp + logo-tile
+lockup + repo counter header + character panel in the header band,
+then a browser-window mockup
 whose body is the repo's real GitHub social card (og:image, fetched
 live), a terminal panel with the install command, then the full
 Indonesian explanation below the terminal, then COCOK BUAT, then the
@@ -37,10 +42,12 @@ from urllib.parse import urlparse
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from spill import (DESC, GRY, HAIR, INK, PAPER, X, base, f, footer, highlight,
-                   mono, wrap)
+from spill import (CANVAS, CARD, DESC, GRY, INK, ORANGE, TEXT_LEFT,
+                   TEXT_RIGHT, TEXT_W, X, base, character_panel, f,
+                   fit_font, footer, halftone, logo_tile, mono,
+                   orange_keyword, sparkles, wrap)
 
-GHOST = "#e9dfc6"
+GHOST = "#f7d774"  # pale orange ghost numeral on the white card
 UA = {"User-Agent": "peka-spill-carousel"}
 
 POPPINS = "/home/hatch/workspace/sertiku-poster/fonts"
@@ -344,50 +351,26 @@ def enrich(repo, fetch_og=True):
 
 # ---------------------------------------------------------------- header
 
-def _dark_mascot():
-    """Dark P-mascot (transparent) for light backgrounds, same geometry
-    as peka-logo/mascot.py::mascot_p."""
-    if _dark_mascot.cache is not None:
-        return _dark_mascot.cache
-    S = 1080
-    mask = Image.new("L", (S, S), 0)
-    d = ImageDraw.Draw(mask)
-    d.rounded_rectangle([507, 232, 523, 332], radius=8, fill=255)
-    d.ellipse([487, 177, 543, 233], fill=255)
-    d.rounded_rectangle([450, 330, 580, 822], radius=65, fill=255)
-    d.arc([600 - 140, 455 - 140, 600 + 140, 455 + 140], start=-90, end=90, fill=255, width=100)
-    d.ellipse([465, 400, 555, 490], fill=0)
-    d.arc([470, 515, 550, 595], start=25, end=155, fill=0, width=18)
-    out = Image.new("RGBA", (S, S), (0, 0, 0, 0))
-    out.paste(Image.new("RGBA", (S, S), (17, 17, 17, 255)), mask=mask)
-    _dark_mascot.cache = out
-    return out
-
-
-_dark_mascot.cache = None
-
-
 def repo_header(img, d, spec, idx):
-    """Small tilted SPILL stamp + dark lockup + counter (demo v4)."""
+    """Tilted SPILL stamp + lockup + counter left, character panel
+    in the right of the header band (above the browser window)."""
+    character_panel(img, "repo-header")
+    d = ImageDraw.Draw(img)
     spill_f = _font("Poppins-ExtraBold.ttf", 136)
     layer = Image.new("RGBA", (720, 340), (0, 0, 0, 0))
     ld = ImageDraw.Draw(layer)
-    ld.rectangle([12, 12, 708, 328], outline=INK, width=12)
+    ld.rounded_rectangle([12, 12, 708, 328], radius=56,
+                         fill=(255, 255, 255, 255), outline=INK, width=12)
     ld.text((72, 72), "SPILL", font=spill_f, fill=INK)
     layer = layer.rotate(-3, expand=True, resample=Image.BICUBIC)
     img.paste(layer, (260, 220), layer)
+    d = ImageDraw.Draw(img)
+    # Small real logo lockup between stamp and character panel.
+    logo_tile(img, 1080, 300, 150)
+    d.text((1262, 300 + (150 - 72) // 2), "peka.ai.id",
+           font=_font("Poppins-Bold.ttf", 72), fill=INK)
     d.text((308, 640), f"REPO {idx + 1:02d} DARI {len(spec['repos']):02d} // {spec['agent'].upper()}",
            font=_mono(84), fill=GRY)
-    mas = _dark_mascot()
-    bbox = mas.getchannel("A").getbbox()
-    mas = mas.crop(bbox)
-    mas = mas.resize((144, int(144 * mas.height / mas.width)))
-    lock_f = _font("Poppins-Bold.ttf", 72)
-    label = "peka.ai.id"
-    lw = d.textlength(label, font=lock_f)
-    lx = 4096 - 308 - 144 - 32 - int(lw)
-    img.paste(mas, (lx, 240), mas)
-    d.text((lx + 176, 240 + (mas.height - 72) // 2), label, font=lock_f, fill=INK)
 
 
 # ---------------------------------------------------------------- slides
@@ -458,40 +441,52 @@ def github_card_image(repo, en):
 def cover(spec):
     agent = spec["agent"].upper()
     repos = spec["repos"]
-    img, d = base(1)
+    img, d = base(1, panel="full")
     total = len(repos) + 3
     ep = spec.get("episode")
     kick = f"SPILL REPO // HARI INI: {agent}"
     if ep:
         kick = f"SPILL REPO // EDISI #{int(ep):02d} // {agent}"
-    d.text((X(70), X(170)), kick, font=mono(26), fill=GRY)
-    tf = f(96)
-    d.text((X(70), X(214)), "REPO SKILL", font=tf, fill=INK)
-    highlight(d, X(70), X(330), agent, tf)
+    kick_f = fit_font(d, kick, 24, X(TEXT_W), bold=False)
+    d.text((X(TEXT_LEFT), X(170)), kick, font=kick_f, fill=GRY)
+    # Headline + giant orange agent keyword in the left two thirds,
+    # clear of the character panel in the right third.
+    tf = fit_font(d, "REPO SKILL", 88, X(TEXT_W))
+    d.text((X(TEXT_LEFT), X(212)), "REPO SKILL", font=tf, fill=INK)
+    orange_keyword(d, X(TEXT_LEFT), X(318), agent, size=96)
     sub = f"{len(repos)} repo GitHub berisi skill siap pakai, dibedah satu satu."
-    sy = 478
-    for ln in wrap(d, sub, f(30, False), X(930)):
-        d.text((X(70), X(sy)), ln, font=f(30, False), fill=DESC)
-        sy += 42
-    gf = f(26)
+    sy = 456
+    for ln in wrap(d, sub, f(29, False), X(TEXT_W)):
+        d.text((X(TEXT_LEFT), X(sy)), ln, font=f(29, False), fill=DESC)
+        sy += 41
+    gf = f(25)
     gt = "Geser, dibedah satu satu >>>"
-    d.text((X(1010) - d.textlength(gt, font=gf), X(560)), gt, font=gf, fill=INK)
-    cy = 606
+    d.text((X(TEXT_RIGHT) - d.textlength(gt, font=gf), X(sy + 8)), gt,
+           font=gf, fill=INK)
+    # Repo list stays inside the text column; rows shrink when an
+    # edition carries more than five repos so the list never reaches
+    # the bottom-left logo lockup.
+    cy = sy + 52
+    step = min(68, (924 - cy) // max(1, len(repos)))
+    card_h = step - 12
     for r in repos:
-        d.rectangle([X(70), X(cy), X(1010), X(cy + 62)], fill=INK)
-        sf = f(24)
+        d.rounded_rectangle([X(TEXT_LEFT), X(cy), X(TEXT_RIGHT), X(cy + card_h)],
+                            radius=X(18), fill=CARD, outline=INK, width=X(4))
+        sf = f(22)
         st = f"{r['stars']} STAR"
         st_w = d.textlength(st, font=sf)
         # Long repo names shrink so the name never collides with the
         # star label (fix 2026-11-15: EpicGames/unreal-engine-...-plugin).
-        nsize = 27
+        nsize = 25
         nf = f(nsize)
-        while nsize > 15 and d.textlength(r["name"], font=nf) > X(986) - st_w - 24 - X(94):
+        while nsize > 14 and d.textlength(r["name"], font=nf) > X(TEXT_RIGHT - 24) - st_w - 24 - X(TEXT_LEFT + 24):
             nsize -= 1
             nf = f(nsize)
-        d.text((X(94), X(cy + 15)), r["name"], font=nf, fill="#ffffff")
-        d.text((X(986) - st_w, X(cy + 18)), st, font=sf, fill="#ffd60a")
-        cy += 76
+        ty = cy + (card_h - nsize) // 2 - 2
+        d.text((X(TEXT_LEFT + 24), X(ty)), r["name"], font=nf, fill=INK)
+        d.text((X(TEXT_RIGHT - 24) - st_w, X(cy + (card_h - 22) // 2 - 2)),
+               st, font=sf, fill=ORANGE)
+        cy += step
     footer(d, 1, total)
     return img
 
@@ -503,9 +498,12 @@ def repo_slide(spec, idx, repo):
     en = enrich(repo)
     W = H = 4096
     MX = 308
-    img = Image.new("RGB", (W, H), PAPER)
+    img = Image.new("RGB", (W, H), CANVAS)
     d = ImageDraw.Draw(img)
+    halftone(d, W, H)
+    sparkles(d, W, H)
     repo_header(img, d, spec, idx)
+    d = ImageDraw.Draw(img)
 
     # ---- browser-window mockup ----
     # Body is always the GitHub look: the repo's own default card when
@@ -541,7 +539,7 @@ def repo_slide(spec, idx, repo):
     win.paste(body, ((WW - 2400) // 2, TITLE_H))
     img.paste(win, (WX, WY), _rounded_mask((WW, WH), 80))
     d.rounded_rectangle([WX, WY, WX + WW - 1, WY + WH - 1], radius=80,
-                        outline=(190, 185, 172), width=4)
+                        outline=INK, width=8)
 
     # ---- terminal panel ----
     ty = WY + WH + 72
@@ -581,11 +579,12 @@ def repo_slide(spec, idx, repo):
         pd.rectangle([cx, py + 4, cx + 48, py + 100], fill="#ffd60a")
     img.paste(panel, (WX, ty), _rounded_mask((WW, PANEL_H), 56))
     d.rounded_rectangle([WX, ty, WX + WW - 1, ty + PANEL_H - 1], radius=56,
-                        outline=(70, 70, 80), width=4)
+                        outline=INK, width=8)
 
     # ---- footer zone: full explanation, then COCOK BUAT ----
     fy = ty + PANEL_H + 72
-    d.line([(MX, fy), (W - MX, fy)], fill=HAIR, width=4)
+    d.rounded_rectangle([MX - 40, fy - 24, W - MX + 40, 3840],
+                        radius=64, fill=CARD, outline=INK, width=8)
     fy += 48
     gf = _font("Poppins-ExtraBold.ttf", 480)
     d.text((W - MX - d.textlength(f"{idx + 1:02d}", font=gf), H - 736),
@@ -600,7 +599,7 @@ def repo_slide(spec, idx, repo):
     cocok_lines = wrap(d, repo["cocok"], f_cocok, W - 2 * MX - 680)
     cocok_h = 112 + len(cocok_lines) * 112 + 40
     pen_lines = wrap(d, repo["desc"], f_pen, W - 2 * MX)
-    max_pen = max(1, (3860 - fy - cocok_h) // 112)
+    max_pen = max(1, (3800 - fy - cocok_h) // 112)
     if len(pen_lines) > max_pen:
         pen_lines = pen_lines[:max_pen]
         pen_lines[-1] = pen_lines[-1].rsplit(" ", 1)[0] + "…"
@@ -608,12 +607,12 @@ def repo_slide(spec, idx, repo):
         d.text((MX, fy), line, font=f_pen, fill=(51, 51, 51))
         fy += 112
     fy += 40
-    d.text((MX, fy), "COCOK BUAT:", font=f_cocok_lbl, fill=INK)
+    d.text((MX, fy), "COCOK BUAT:", font=f_cocok_lbl, fill=ORANGE)
     fy += 112
     for line in cocok_lines:
         d.text((MX, fy), line, font=f_cocok, fill=(51, 51, 51))
         fy += 112
-    footer(d, page, total)
+    footer(d, page, total, right=1010)
     return img
 
 
@@ -621,27 +620,28 @@ def closing(spec):
     agent = spec["agent"].upper()
     nxt = spec["next"]
     total = len(spec["repos"]) + 3
-    img, d = base(total - 1)
+    img, d = base(total - 1, panel="full")
     ep = spec.get("episode")
     kick = f"PENUTUP // SPILL REPO {agent}"
     if ep:
         kick = f"PENUTUP // SPILL REPO {agent} // EDISI #{int(ep):02d}"
-    d.text((X(70), X(168)), kick, font=mono(26), fill=GRY)
+    kick_f = fit_font(d, kick, 24, X(TEXT_W), bold=False)
+    d.text((X(TEXT_LEFT), X(168)), kick, font=kick_f, fill=GRY)
     tf = f(80)
-    d.text((X(70), X(210)), "UDAH,", font=tf, fill=INK)
-    highlight(d, X(70), X(302), "ITU DULU.", tf)
+    d.text((X(TEXT_LEFT), X(210)), "UDAH,", font=tf, fill=INK)
+    orange_keyword(d, X(TEXT_LEFT), X(306), "ITU DULU.", size=88)
     lines = [
-        ("Link tiap repo ada di slide-nya masing-masing.", True),
-        (f"Besok giliran repo skill {nxt}.", True),
-        ("Follow @peka.ai.id biar nggak ketinggalan spill berikutnya.", False),
-        ("Save postingan ini buat stok.", False),
+        "Link tiap repo ada di slide-nya masing-masing.",
+        f"Besok giliran repo skill {nxt}.",
+        "Follow @peka.ai.id biar nggak ketinggalan spill berikutnya.",
+        "Save postingan ini buat stok.",
     ]
-    ly = 452
-    for text, _ in lines:
-        for ln in wrap(d, text, f(32, False), X(930)):
-            d.text((X(70), X(ly)), ln, font=f(32, False), fill=DESC)
-            ly += 46
-        ly += 22
+    ly = 464
+    for text in lines:
+        for ln in wrap(d, text, f(30, False), X(TEXT_W)):
+            d.text((X(TEXT_LEFT), X(ly)), ln, font=f(30, False), fill=DESC)
+            ly += 42
+        ly += 20
     footer(d, total - 1, total)
     return img
 
@@ -649,22 +649,22 @@ def closing(spec):
 def follow(spec):
     """Closing CTA slide (standing rule 2026-10-25): follow + community."""
     total = len(spec["repos"]) + 3
-    img, d = base(total)
-    d.text((X(70), X(168)), "IKUTI PEKA AI", font=mono(26), fill=GRY)
+    img, d = base(total, panel="full")
+    d.text((X(TEXT_LEFT), X(168)), "IKUTI PEKA AI", font=mono(24), fill=GRY)
     tf = f(80)
-    d.text((X(70), X(210)), "FOLLOW", font=tf, fill=INK)
-    highlight(d, X(70), X(302), "DAN GABUNG.", tf)
+    d.text((X(TEXT_LEFT), X(210)), "FOLLOW", font=tf, fill=INK)
+    orange_keyword(d, X(TEXT_LEFT), X(306), "DAN GABUNG.", size=84)
     lines = [
         "Follow @peka.ai.id di Instagram, Threads, dan TikTok.",
         "Gabung grup WhatsApp Peka AI lewat s.peka.ai.id/gabung.",
         "Save dan share postingan ini buat stok.",
     ]
-    ly = 452
+    ly = 464
     for text in lines:
-        for ln in wrap(d, text, f(32, False), X(930)):
-            d.text((X(70), X(ly)), ln, font=f(32, False), fill=DESC)
-            ly += 46
-        ly += 22
+        for ln in wrap(d, text, f(30, False), X(TEXT_W)):
+            d.text((X(TEXT_LEFT), X(ly)), ln, font=f(30, False), fill=DESC)
+            ly += 42
+        ly += 20
     footer(d, total, total)
     return img
 

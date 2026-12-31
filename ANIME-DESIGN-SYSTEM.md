@@ -1,0 +1,177 @@
+# Peka Anime x AI Design System
+
+Locked by user order on 31 December 2026: Peka content is now infiltrated with
+anime style, a total redesign of all Peka content designs, more attractive,
+a combination of AI and anime. Captions must be more attractive with FYP
+potential. This file is read before building any Peka visual.
+
+Reference edition: special card 31 December 2026,
+`special/out/2026-12-31-menyambut-2027/peka-menyambut-2027-megumi-logo-asli.png`
+(yellow background, anime character waving, big black and orange type,
+real Peka logo bottom left). That look is the new house style.
+
+## Character
+
+- One original anime character per edition acts as the visual guide: pointing
+  at the hook number, holding a phone or laptop, reacting to the pain point,
+  celebrating the free quota. The character carries the emotion, the type
+  carries the facts.
+- Original characters only. Do not draw licensed characters from existing
+  series. Vary the character across editions: different hair, outfit, and
+  expression, one consistent clean anime illustration style, soft cel shading,
+  friendly and wholesome, never sexualized.
+- The character occupies roughly the right third or a corner. Never cover the
+  hook text, the shortlink, or the closing Follow block.
+
+## Canvas
+
+- Bright Peka yellow background stays the identity color. Accents: black type,
+  orange for the single biggest number or keyword, white rounded shapes and
+  halftone dots, small sparkles, speed lines, and speech-bubble or sticker
+  elements in anime poster style.
+- Big condensed headline, maximum about 60 characters, readable at thumbnail
+  size. One huge number when the edition has one.
+- Real Peka logo only, pasted deterministically after generation from
+  `brand/peka-avatar-1080.png` (yellow P mark on a black rounded tile).
+  Never ask the image model to draw the logo; generated logos are fake.
+  Same for any screenshot, price, or shortlink text that must be exact:
+  composite it, do not generate it.
+- Check every generated visual before posting: spelling, numbers, shortlink,
+  logo, character hands and face. Regenerate or composite-fix defects.
+
+## Per format
+
+- Carousel slides 4096x4096: slide 1 is the anime poster hook, middle slides
+  keep the character small in a corner as a guide with speech bubbles for the
+  key point, last slide closes with Follow @peka.ai.id plus the WhatsApp
+  group shortlink printed in the visual.
+- Reel cover and first 2 seconds: anime poster frame with the big number,
+  character reacting. Reel body keeps the locked motion standard.
+- Story share image follows the same poster look.
+- Blog cover, locked 31 December 2026: anime poster, 16:9 (2048x1152),
+  composed in the reference card layout 2027 below, explicitly: large anime
+  character panel occupying the right third of the canvas, upper body,
+  waving or reacting, on a cream curved shape behind her; all headline,
+  number, and body text narrowed to the left two thirds and never running
+  under or over the character; giant orange number or keyword with big
+  black condensed headline above it; bright Peka yellow background with
+  sparkles and halftone accents; small real logo tile plus Peka AI and
+  @peka.ai.id at the bottom left, pasted deterministically after generation
+  from `brand/peka-avatar-1080.png`, never drawn by the image model. Assets
+  `brand/peka-anime-character.png` for the large panel,
+  `brand/peka-anime-character-hug-logo.png` where hugging the mascot fits.
+  No small circle character sticker as the main character treatment. The
+  blog cover is not a screenshot, not a dark template, and not the square
+  carousel slide cropped; it is composed as its own 16:9 poster in the
+  reference card layout. Check spelling and numbers visually before
+  publishing the article.
+- TikTok manual package, locked 31 December 2026: the package cover is the
+  same anime poster cover as the edition itself, the reel cover frame in
+  the reference card layout 2027, explicitly: large anime character panel
+  in the right third on a cream curved shape, headline and giant orange
+  number or keyword in the left two thirds with no text under the
+  character, yellow background, small real logo tile bottom left. Never a
+  separate old-style cover and never a small circle character sticker. The TikTok caption uses the same FYP formula as every other
+  platform: first line hook with a big name plus quota, money, or free
+  value, short relatable story, one forced-choice question, #fyp plus niche
+  hashtags and music credit where the edition has music. No link in the
+  TikTok caption and no install or terminal commands; the link stays printed
+  in the visual as the admin shortlink with exactly one instruction
+  sentence. Posting to TikTok stays manual by the user.
+
+## Caption formula, FYP oriented
+
+- First line is the hook: big name plus quota, money, free value, or a named
+  pain, in the first 60 characters where possible. No warm-up sentence.
+- Short relatable story next, two to four short lines, casual spoken
+  Indonesian, subjects often dropped, like chatting.
+- One concrete first step in plain language. No install or terminal commands
+  in captions, no links in post text on any platform; the link lives in the
+  visual as an admin shortlink with exactly one instruction sentence.
+- Close with one forced-choice or self-score question that is easy to answer
+  in three words. Threads closes with #AI.
+- Honest numbers only, verified. No fake clickbait, no deadline as the hook,
+  no stiff press-release language, no em dash or en dash.
+- Rotate hook angles so editions do not sound identical: quota shock, money
+  saved, pain confession, versus, confession of a mistake, checklist save
+  bait that is genuinely save-worthy.
+
+## Locked rules that still win
+
+All previously locked Peka rules stay in force: shortlinks admin-owned,
+link only in the visual, Threads always carousel, video on IG and FB,
+story share for aired IG and FB editions, anti-duplicate one send per
+destination, broadcast channel once, honest verified figures, gated pillars
+stay gated. This redesign changes look and caption craft, not the rules.
+
+## Voice
+
+Voiceover is a natural female Indonesian voice, `id-ID-GadisNeural` pitch +25Hz rate +15%, no rubberband
+post-processing, locked by user order on 31 December 2026 (sample voice-samples/suara-cewek-natural.mp3). It replaces the old male ArdiNeural everywhere in
+new editions: reels, comics, tutorials, and TikTok packages.
+
+## Mascot character, locked 31 December 2026
+
+The approved character asset is `brand/peka-anime-character-hug-logo.png`:
+the original anime girl hugging the big yellow P mascot. Use it as the
+character sticker on katalog slides and the community story, and as the
+reference look for per-edition characters. The real logo tile is still
+pasted separately; the P in the illustration is a mascot prop, not the logo.
+
+## Closing logo size, locked 31 December 2026
+
+User order: the Peka logo in the Follow @peka.ai.id closing block is small.
+The real logo tile in any closing or header lockup is a small accent, at
+most about 6 percent of canvas width (about 64px on a 1080 canvas, about
+360px on a 4096 canvas, 44px in the reel lockup), never a big block that
+competes with the Follow text. The closing layout stays tidy: character
+sticker as guide, Follow text as the biggest closing element, shortlink
+below it, footer gabung at the bottom, nothing overlapping. Every builder
+follows this, including builders redesigned later.
+
+## Character anti-clash rule, locked 31 December 2026
+
+The anime character sticker never overlaps text. Place it in a corner or
+the right third with a clear margin from hook text, prices, shortlinks,
+the Follow closing block, footers, and page numbers. When a headline or
+subtitle would run under the sticker, narrow the text wrap width to leave
+a clear character column instead of shrinking the type or covering words.
+QA every sample visually before an edition ships; a covered word is a
+failed design. Verified 31 December 2026 across katalog, HM, reel,
+stories, komik, prompt, bansos, gratisan, blueprint, and tutorial samples.
+
+## Story branding size, locked 31 December 2026
+
+User order: Peka logo and branding text in stories are smaller again, about
+30 to 40 percent below the first anime redesign. On the 1080x1920 story
+canvas the share-story POSTINGAN BARU pill uses 26px type, the footer
+@peka.ai.id uses 29px and its gabung sub-line 25px; the community story
+KOMUNITAS PEKA AI pill uses 21px and the bottom peka.ai.id line 30px, with
+the center character unchanged; the katalog story logo tile is 95px with
+34px peka.ai.id text and a 32px KATALOG HARI INI kicker. Branding stays a
+small accent, clear of the character sticker and the main text, per the
+closing logo and anti-clash rules above.
+
+## Reference card layout, locked 31 December 2026
+
+Reference: `brand/peka-anime-reference-card-2027.jpg`, the Selamat
+Menyambut 2027 card. This layout replaces the small circle character
+sticker as the main character treatment in all Peka content, explicitly
+including reel opening and closing scenes and story images:
+
+- Large anime character panel occupying the right third of the canvas,
+  upper body, waving or reacting, on a cream curved shape behind her that
+  separates character from text. Her yellow background blends into the
+  yellow canvas.
+- All headline, number, and body text narrowed to the left two thirds.
+  Text never runs under or over the character. A covered word is a failed
+  design.
+- Giant orange number or keyword, big black condensed headline above it,
+  small body text below, sparkles and halftone accents.
+- Small real logo tile plus Peka AI and @peka.ai.id at the bottom left,
+  following the closing logo size rule.
+- Assets: `brand/peka-anime-character.png` for the large panel,
+  `brand/peka-anime-character-hug-logo.png` where hugging the mascot fits.
+- Dense data slides, for example katalog middle price slides, stay clean
+  without the large panel when it would crowd prices; their cover and
+  closing slides use the panel.

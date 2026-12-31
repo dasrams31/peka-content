@@ -3,10 +3,14 @@
 
 One GitHub tool per edition, once a week. Spec-driven: all edition copy
 comes from the spec JSON, never hardcoded here.
-Design tokens: deep navy, faint grid, white hairlines, steel annotations,
-Peka yellow for dimensions and the tool node. Poppins headlines,
-DejaVu Sans Mono for annotations. Distinct from SPILL paper and from
-Repo of the Week black/gold serif.
+Design tokens (2027 reference-card layout, user order 31 Dec 2026):
+bright Peka yellow #FFD030 canvas, halftone dots, orange #E85D00
+sparkles and giant number accents, big black type narrowed to the
+left two thirds, large anime character panel on a cream curved shape
+in the right third (cover and closing slides; dense repo/how/steps
+slides stay full width), small real Peka logo tile bottom left on
+panel slides. No circular character sticker. Spec data unchanged.
+Poppins headlines, DejaVu Sans Mono for annotations.
 
 Usage: python3 blueprint.py <spec.json>
 Spec: {"edition": 1, "agent": "CINDY", "name": "owner/repo",
@@ -28,14 +32,16 @@ import sys
 S = 4096 / 1080
 W = H = 4096
 
-NAVY = "#0A1A30"
-PANEL = "#10264A"
-GRID = "#1A2E4E"
-HAIR = "#3D5A80"
-WHITE = "#F2F5F9"
-MUTED = "#8FA6C2"
-YEL = "#FFD60A"
-NAVYTXT = "#0A1A30"
+BG = "#FFD030"
+CARD = "#FFFFFF"
+CREAM = "#FFF3C4"
+HALFTONE = "#F2B705"
+BORDER = "#111111"
+INK = "#111111"
+DIM = "#5A4300"
+ORANGE = "#E85D00"
+ON_ORANGE = "#FFFFFF"
+BRAND = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "brand")
 
 POP_XB = "/home/hatch/workspace/sertiku-poster/fonts/Poppins-ExtraBold.ttf"
 POP_B = "/home/hatch/workspace/sertiku-poster/fonts/Poppins-Bold.ttf"
@@ -72,48 +78,90 @@ def mono(sz, is_bold=False):
     return ImageFont.truetype(DMONO_B if is_bold else DMONO, X(sz))
 
 
-# --- mascot with chroma-key (same source/threshold as spill.py) ---
-_m = Image.open("/home/hatch/workspace/peka-logo/mascot-p.png").convert("RGB")
-_mmask = Image.new("L", _m.size, 0)
-_mp = _m.load()
-_mk = _mmask.load()
-for _yy in range(_m.size[1]):
-    for _xx in range(_m.size[0]):
-        _r, _g, _b = _mp[_xx, _yy]
-        if _r > 30 or _g > 30 or _b > 30:
-            _mk[_xx, _yy] = 255
-_creature = _m.crop(_mmask.getbbox())
-_cmask = _mmask.crop(_mmask.getbbox())
+# --- 2027 reference-card character panel + real logo tile ---
+# Cutouts are prebuilt by brand/make_character_cutouts.py from
+# peka-anime-character.png / peka-anime-character-hug-logo.png.
+_CUTOUTS = {}
+
+
+def _cutout(hug=False):
+    if hug not in _CUTOUTS:
+        name = ("peka-anime-character-hug-logo-cutout.png" if hug
+                else "peka-anime-character-cutout.png")
+        _CUTOUTS[hug] = Image.open(os.path.join(BRAND, name)).convert("RGBA")
+    return _CUTOUTS[hug]
+
+
+def paste_character_panel(img, hug=False, width=1600, top=700):
+    """Large character in the right third over a cream curved shape.
+
+    Text stays left of the returned x (px). The character bottom fades
+    into the cream shape instead of ending in a hard crop line.
+    """
+    d = ImageDraw.Draw(img)
+    d.ellipse([W - 1900, top + 620, W + 1600, H + 1000],
+              fill="#FFF6E3", outline=BORDER, width=5)
+    for gx in range(W - 820, W - 80, 190):
+        for gy in range(H - 760, H - 90, 190):
+            d.ellipse([gx - 17, gy - 17, gx + 17, gy + 17], fill="#F6C453")
+    sparkle(d, W - 250, top + 150, 52)
+    sparkle(d, W - 130, top + 470, 38)
+    char = _cutout(hug)
+    height = round(width * char.height / char.width)
+    char = char.resize((width, height), Image.LANCZOS)
+    alpha = char.getchannel("A")
+    fade = Image.new("L", (1, height), 255)
+    fade_h = int(height * 0.16)
+    for i in range(fade_h):
+        fade.putpixel((0, height - fade_h + i),
+                      round(255 * (1 - i / fade_h)))
+    char.putalpha(Image.composite(
+        alpha, Image.new("L", (width, height), 0),
+        fade.resize((width, height))))
+    x = W - 24 - width
+    img.paste(char, (x, top), char)
+    return x - 90
+
+
+def paste_logo(img, x, y, size):
+    """Real Peka logo tile, pasted deterministically, rounded corners."""
+    logo = Image.open(os.path.join(
+        BRAND, "peka-avatar-1080.png")).convert("RGB").resize(
+        (size, size), Image.LANCZOS)
+    mask = Image.new("L", (size, size), 0)
+    ImageDraw.Draw(mask).rounded_rectangle(
+        [0, 0, size - 1, size - 1], radius=size // 6, fill=255)
+    img.paste(logo, (int(x), int(y)), mask)
+    ImageDraw.Draw(img).rounded_rectangle(
+        [x, y, x + size - 1, y + size - 1], radius=size // 6,
+        outline=BORDER, width=max(4, size // 40))
+
+
+def sparkle(d, cx, cy, r, color=ORANGE):
+    k = r * 0.22
+    d.polygon([(cx, cy - r), (cx + k, cy - k), (cx + r, cy),
+               (cx + k, cy + k), (cx, cy + r), (cx - k, cy + k),
+               (cx - r, cy), (cx - k, cy - k)], fill=color)
 
 
 def lockup(img, d, cy=110, mh=46):
-    cy_px, mh_px = X(cy), X(mh)
-    cr = _creature.resize((int(_creature.width * mh_px / _creature.height), mh_px), Image.LANCZOS)
-    mr = _cmask.resize(cr.size, Image.LANCZOS)
+    """Header corner: small logo tile + peka.ai.id (dense slides)."""
+    cy_px = X(cy)
     tf = body(34, True)
     label = "peka.ai.id"
     ascent, descent = tf.getmetrics()
     tx = X(1008) - d.textlength(label, font=tf)
     ty = cy_px - (ascent + descent) // 2
-    mx = tx - X(12) - cr.width
-    my = cy_px - mh_px // 2 - int(mh_px * 0.03)
-    img.paste(cr, (int(mx), int(my)), mr)
-    d.text((tx, ty), label, font=tf, fill=WHITE)
+    logo_size = X(48)
+    logo_x = tx - X(14) - logo_size
+    paste_logo(img, logo_x, cy_px - logo_size // 2, logo_size)
+    d.text((tx, ty), label, font=tf, fill=INK)
 
 
-def dashed_rect(d, box, color, width=3, dash=18, gap=12):
-    x0, y0, x1, y1 = box
-    w = X(width)
-    x = x0
-    while x < x1:
-        d.line([(x, y0), (min(x + X(dash), x1), y0)], fill=color, width=w)
-        d.line([(x, y1), (min(x + X(dash), x1), y1)], fill=color, width=w)
-        x += X(dash + gap)
-    y = y0
-    while y < y1:
-        d.line([(x0, y), (x0, min(y + X(dash), y1))], fill=color, width=w)
-        d.line([(x1, y), (x1, min(y + X(dash), y1))], fill=color, width=w)
-        y += X(dash + gap)
+def dashed_rect(d, box, color, width=3, dash=18, gap=12, fill=CARD):
+    """White rounded card with a black border (was a dashed outline)."""
+    d.rounded_rectangle(box, radius=X(18), fill=fill,
+                        outline=BORDER, width=X(width))
 
 
 def dashed_line(d, p0, p1, color, width=3, dash=16, gap=10):
@@ -155,54 +203,73 @@ def wrap(d, text, font, max_w):
     return lines
 
 
-def base():
-    img = Image.new("RGB", (W, H), NAVY)
+def base(panel=False):
+    img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
-    for gx in range(0, 1081, 135):
-        d.line([(X(gx), 0), (X(gx), H)], fill=GRID, width=X(1))
-    for gy in range(0, 1081, 135):
-        d.line([(0, X(gy)), (W, X(gy))], fill=GRID, width=X(1))
-    d.rectangle([X(36), X(36), X(1044), X(1044)], outline=HAIR, width=X(3))
-    for cx, cy in [(36, 36), (1044, 36), (36, 1044), (1044, 1044)]:
-        d.line([(X(cx - 14), X(cy)), (X(cx + 14), X(cy))], fill=YEL, width=X(3))
-        d.line([(X(cx), X(cy - 14)), (X(cx), X(cy + 14))], fill=YEL, width=X(3))
+    # halftone dot texture, stronger toward the top-left and
+    # bottom-right corners, always behind the content
+    for gy in range(54, 1080, 72):
+        for gx in range(54, 1080, 72):
+            corner = min(gx + gy, 2160 - gx - gy) / 2160
+            r = X(7 - 4 * corner)
+            d.ellipse([X(gx) - r, X(gy) - r, X(gx) + r, X(gy) + r],
+                      fill=HALFTONE)
+    if not panel:
+        d.rounded_rectangle([X(36), X(36), X(1044), X(1044)], radius=X(28),
+                            outline=BORDER, width=X(4))
+        sparkle(d, X(1026), X(540), X(15))
+        sparkle(d, X(1026), X(180), X(11))
+    sparkle(d, X(54), X(540), X(15))
+    sparkle(d, X(54), X(900), X(11))
     return img, d
 
 
-def header(img, d):
+def header(img, d, panel=False):
     tf = mono(32, True)
     label = "BLUEPRINT"
     tw = d.textlength(label, font=tf)
     x0, y0 = X(72), X(88)
     x1, y1 = x0 + tw + X(36), y0 + X(56)
-    dashed_rect(d, (x0, y0, x1, y1), WHITE, width=3)
+    dashed_rect(d, (x0, y0, x1, y1), INK, width=3)
     ascent, descent = tf.getmetrics()
-    d.text((x0 + X(18), y0 + (X(56) - (ascent + descent)) // 2), label, font=tf, fill=WHITE)
-    d.text((x1 + X(16), y0 + (X(56) - (ascent + descent)) // 2), "// TOOLS", font=mono(32), fill=MUTED)
-    lockup(img, d)
+    d.text((x0 + X(18), y0 + (X(56) - (ascent + descent)) // 2), label, font=tf, fill=INK)
+    d.text((x1 + X(16), y0 + (X(56) - (ascent + descent)) // 2), "// TOOLS", font=mono(32, True), fill=ORANGE)
+    if not panel:
+        lockup(img, d)
 
 
-def footer(d, page, total=4):
-    d.line([(X(72), X(984)), (X(1008), X(984))], fill=HAIR, width=X(2))
-    d.text((X(72), X(1000)), "GABUNG KE KOMUNITAS KAMI: S.PEKA.AI.ID/GABUNG", font=mono(27), fill=MUTED)
+def footer(img, d, page, total=4, panel=False):
     label = "%02d / %02d" % (page, total)
-    d.text((X(1008) - d.textlength(label, font=mono(27)), X(1000)), label, font=mono(27), fill=MUTED)
+    if panel:
+        # Small logo bottom left, footer kept in the left text column
+        # so nothing runs under the character panel.
+        right = X(620)
+        d.line([(X(72), X(984)), (right, X(984))], fill=BORDER, width=X(3))
+        paste_logo(img, X(72), X(996), X(40))
+        d.text((X(126), X(1004)), "GABUNG: S.PEKA.AI.ID/GABUNG",
+               font=mono(23, True), fill=INK)
+        d.text((right - d.textlength(label, font=mono(23, True)), X(1004)),
+               label, font=mono(23, True), fill=ORANGE)
+        return
+    d.line([(X(72), X(984)), (X(1008), X(984))], fill=BORDER, width=X(3))
+    d.text((X(72), X(1000)), "GABUNG KE KOMUNITAS KAMI: S.PEKA.AI.ID/GABUNG", font=mono(27, True), fill=INK)
+    d.text((X(1008) - d.textlength(label, font=mono(27, True)), X(1000)), label, font=mono(27, True), fill=ORANGE)
 
 
-def section_label(d, y, text):
+def section_label(d, y, text, right=1008):
     tf = mono(36, True)
-    d.text((X(72), X(y)), text, font=tf, fill=YEL)
+    d.text((X(72), X(y)), text, font=tf, fill=ORANGE)
     tw = d.textlength(text, font=tf)
-    d.line([(X(72) + tw + X(24), X(y + 24)), (X(1008), X(y + 24))], fill=HAIR, width=X(2))
+    d.line([(X(72) + tw + X(24), X(y + 24)), (X(right), X(y + 24))], fill=BORDER, width=X(3))
 
 
 def chip(d, x, y, text):
     tf = mono(32)
     tw = d.textlength(text, font=tf)
     x1, y1 = x + tw + X(52), y + X(64)
-    dashed_rect(d, (x, y, x1, y1), MUTED, width=3)
+    dashed_rect(d, (x, y, x1, y1), BORDER, width=3)
     ascent, descent = tf.getmetrics()
-    d.text((x + X(26), y + (X(64) - (ascent + descent)) // 2), text, font=tf, fill=WHITE)
+    d.text((x + X(26), y + (X(64) - (ascent + descent)) // 2), text, font=tf, fill=INK)
     return x1
 
 
@@ -230,56 +297,67 @@ def headline_block(d, lines, y0, step, start_size, max_w):
     """Draw headline lines, return the y (1080-space) for the rule below."""
     hf = fit_font(d, lines, start_size, xb, max_w)
     for i, line in enumerate(lines):
-        d.text((X(72), X(y0) + i * X(step)), line, font=hf, fill=WHITE)
+        d.text((X(72), X(y0) + i * X(step)), line, font=hf, fill=INK)
     ascent, descent = hf.getmetrics()
     rule_y = y0 + (len(lines) - 1) * step + (ascent + descent) / S + 16
     d.line([(X(72), X(rule_y)), (X(72) + d.textlength(lines[0], font=hf), X(rule_y))],
-           fill=YEL, width=X(6))
+           fill=ORANGE, width=X(6))
     return rule_y
 
 
 def cover(spec, out_dir, page, total):
-    img, d = base()
-    header(img, d)
+    # 2027 reference-card layout: character panel right third, all
+    # text narrowed to the left column (72..620 in 1080-space).
+    img, d = base(panel=True)
+    paste_character_panel(img, width=1600, top=620)
+    d = ImageDraw.Draw(img)
+    header(img, d, panel=True)
     ep = "%02d" % spec["edition"]
-    section_label(d, 212, "EDISI #%s / GAMBAR KERJA" % ep)
-    nf = fit_font(d, [spec["agent"]], 230, xb, X(936))
-    ny = X(300)
-    d.text((X(72), ny), spec["agent"], font=nf, fill=WHITE)
+    section_label(d, 212, "EDISI #%s / GAMBAR KERJA" % ep, right=620)
+    nf = fit_font(d, [spec["agent"]], 230, xb, X(548))
+    ny = X(285)
+    d.text((X(72), ny), spec["agent"], font=nf, fill=INK)
     nw = d.textlength(spec["agent"], font=nf)
-    # Rule + repo name must sit below the headline's actual ink, not below
-    # its full ascent+descent box (which leaves ~95u dead space and pushed
-    # the repo name onto the tagline at y=660). textbbox bottom is the
-    # ink bottom relative to the draw anchor.
+    # Rule + repo name sit below the headline's actual ink bottom.
     ink = d.textbbox((0, 0), spec["agent"], font=nf)
-    ly = 300 + ink[3] / S + 16
-    d.line([(X(72), X(ly)), (X(72) + nw, X(ly))], fill=YEL, width=X(5))
-    d.line([(X(72), X(ly) - X(12)), (X(72), X(ly) + X(12))], fill=YEL, width=X(5))
-    d.line([(X(72) + nw, X(ly) - X(12)), (X(72) + nw, X(ly) + X(12))], fill=YEL, width=X(5))
-    d.text((X(72), X(ly) + X(22)), spec["name"], font=mono(34), fill=MUTED)
-    for i, line in enumerate(spec["tagline"]):
-        d.text((X(72), X(660) + i * X(58)), line, font=body(46), fill=WHITE)
+    ly = 285 + ink[3] / S + 16
+    d.line([(X(72), X(ly)), (X(72) + nw, X(ly))], fill=ORANGE, width=X(5))
+    d.line([(X(72), X(ly) - X(12)), (X(72), X(ly) + X(12))], fill=ORANGE, width=X(5))
+    d.line([(X(72) + nw, X(ly) - X(12)), (X(72) + nw, X(ly) + X(12))], fill=ORANGE, width=X(5))
+    d.text((X(72), X(ly) + X(22)), spec["name"],
+           font=fit_text(d, spec["name"], mono, 34, X(548)), fill=DIM)
+    ty = ly + 88
+    for line in spec["tagline"]:
+        for wln in wrap(d, line, body(42), X(548)):
+            d.text((X(72), X(ty)), wln, font=body(42), fill=INK)
+            ty += 52
+    # Giant orange number, reference-card style.
+    stars = spec["stars"] + " STAR"
+    sf = fit_font(d, [stars], 92, xb, X(548))
+    d.text((X(72), X(ty + 14)), stars, font=sf, fill=ORANGE)
+    cy = ty + 128
     cx = X(72)
-    for text in [spec["language"].upper(), spec["license"].upper(), spec["stars"] + " STAR"]:
-        cx = chip(d, cx, X(800), text) + X(28)
+    for text in [spec["language"].upper(), spec["license"].upper()]:
+        cx = chip(d, cx, X(cy), text) + X(24)
     labels = ["INPUT", "TOOL", "OUTPUT"]
-    boxes = [("LAPTOP", 250), (spec["agent"], 300), ("HP", 250)]
-    total_w = sum(w for _, w in boxes) + 2 * 90
-    by = X(912)
-    x = X(72) + (X(936) - X(total_w)) // 2
+    boxes = [("LAPTOP", 148), (spec["agent"], 176), ("HP", 148)]
+    by = X(cy + 118)
+    x = X(72)
     for i, ((text, w), lab) in enumerate(zip(boxes, labels)):
-        d.text((x + (X(w) - d.textlength(lab, font=mono(26))) / 2, X(878)), lab, font=mono(26), fill=MUTED)
-        tf = bold(34)
+        d.text((x + (X(w) - d.textlength(lab, font=mono(24))) / 2, X(cy + 86)), lab, font=mono(24), fill=DIM)
+        tf = fit_text(d, text, bold, 30, X(w - 16))
         if text == spec["agent"]:
-            d.rectangle([x, by, x + X(w), by + X(56)], fill=YEL)
-            d.text((x + (X(w) - d.textlength(text, font=tf)) / 2, by + X(8)), text, font=tf, fill=NAVYTXT)
+            d.rounded_rectangle([x, by, x + X(w), by + X(52)], radius=X(16),
+                                fill=ORANGE, outline=BORDER, width=X(3))
+            d.text((x + (X(w) - d.textlength(text, font=tf)) / 2, by + X(8)), text, font=tf, fill=ON_ORANGE)
         else:
-            d.rectangle([x, by, x + X(w), by + X(56)], outline=WHITE, width=X(3))
-            d.text((x + (X(w) - d.textlength(text, font=tf)) / 2, by + X(8)), text, font=tf, fill=WHITE)
+            d.rounded_rectangle([x, by, x + X(w), by + X(52)], radius=X(16),
+                                fill=CARD, outline=BORDER, width=X(3))
+            d.text((x + (X(w) - d.textlength(text, font=tf)) / 2, by + X(8)), text, font=tf, fill=INK)
         if i < 2:
-            arrow(d, x + X(w) + X(12), by + X(28), x + X(w) + X(78), by + X(28), YEL, width=4)
-        x += X(w) + X(90)
-    footer(d, page, total)
+            arrow(d, x + X(w) + X(6), by + X(26), x + X(w) + X(32), by + X(26), ORANGE, width=4)
+        x += X(w) + X(38)
+    footer(img, d, page, total, panel=True)
     img.save(out_dir + "/blueprint-%02d.png" % page)
 
 
@@ -296,9 +374,11 @@ def repo_page(spec, out_dir, page, total):
     repo = spec["repo"]
     x0, x1 = X(72), X(1008)
     y0, y1 = X(272), X(960)
-    d.rectangle([x0, y0, x1, y1], fill=PANEL, outline=HAIR, width=X(3))
-    d.rectangle([x0, y0, x1, y0 + X(64)], fill=NAVY)
-    d.line([(x0, y0 + X(64)), (x1, y0 + X(64))], fill=HAIR, width=X(2))
+    d.rounded_rectangle([x0, y0, x1, y1], radius=X(24), fill=CARD,
+                        outline=BORDER, width=X(3))
+    d.rounded_rectangle([x0, y0, x1, y0 + X(64)], radius=X(24), fill=CREAM)
+    d.rectangle([x0, y0 + X(40), x1, y0 + X(64)], fill=CREAM)
+    d.line([(x0, y0 + X(64)), (x1, y0 + X(64))], fill=BORDER, width=X(2))
     cx = x0 + X(28)
     for col in ["#FF5F57", "#FEBC2E", "#28C840"]:
         d.ellipse([cx, y0 + X(21), cx + X(22), y0 + X(43)], fill=col)
@@ -309,7 +389,7 @@ def repo_page(spec, out_dir, page, total):
     if spec.get("shortlink"):
         shown = spec["shortlink"].replace("https://", "").replace("http://", "")
         short_x = x1 - X(28) - d.textlength(shown, font=mono(26, True))
-        d.text((short_x, y0 + X(17)), shown, font=mono(26, True), fill=YEL)
+        d.text((short_x, y0 + X(17)), shown, font=mono(26, True), fill=ORANGE)
         max_url_w = short_x - X(16) - url_x
     else:
         max_url_w = x1 - X(28) - url_x
@@ -319,44 +399,44 @@ def repo_page(spec, out_dir, page, total):
         truncated = True
     if truncated:
         url_text += "…"
-    d.text((url_x, y0 + X(17)), url_text, font=url_font, fill=MUTED)
+    d.text((url_x, y0 + X(17)), url_text, font=url_font, fill=DIM)
     ny = 352
-    d.text((x0 + X(28), X(ny)), spec["name"], font=bold(52), fill=WHITE)
+    d.text((x0 + X(28), X(ny)), spec["name"], font=bold(52), fill=INK)
     badge = "PUBLIC"
     bf = mono(26, True)
     bw = d.textlength(badge, font=bf) + X(36)
     bx1 = x1 - X(28)
     bx0 = bx1 - bw
-    dashed_rect(d, (bx0, X(ny + 6), bx1, X(ny + 56)), MUTED, width=3)
-    d.text((bx0 + X(18), X(ny + 14)), badge, font=bf, fill=MUTED)
+    dashed_rect(d, (bx0, X(ny + 6), bx1, X(ny + 56)), BORDER, width=3, fill=CREAM)
+    d.text((bx0 + X(18), X(ny + 14)), badge, font=bf, fill=DIM)
     lines = wrap(d, repo["desc_en"], body(30), X(880))
     yy = 424
     for ln in lines[:2]:
-        d.text((x0 + X(28), X(yy)), ln, font=body(30), fill=MUTED)
+        d.text((x0 + X(28), X(yy)), ln, font=body(30), fill=DIM)
         yy += 38
     lines = wrap(d, repo["desc_id"], semibold(38), X(880))
     yy = 508
     for ln in lines[:2]:
-        d.text((x0 + X(28), X(yy)), ln, font=semibold(38), fill=WHITE)
+        d.text((x0 + X(28), X(yy)), ln, font=semibold(38), fill=INK)
         yy += 48
-    d.line([(x0 + X(28), X(608)), (x1 - X(28), X(608))], fill=HAIR, width=X(2))
+    d.line([(x0 + X(28), X(608)), (x1 - X(28), X(608))], fill=BORDER, width=X(2))
     stats = repo["stats"][:3]
     cell_w = X(880) // 3
     for i, (val, lab) in enumerate(stats):
         sx = x0 + X(28) + i * cell_w
-        d.text((sx, X(624)), val, font=bold(44), fill=WHITE)
-        d.text((sx, X(684)), lab, font=mono(22), fill=MUTED)
+        d.text((sx, X(624)), val, font=bold(44), fill=ORANGE)
+        d.text((sx, X(684)), lab, font=mono(22), fill=DIM)
     lang = repo.get("language", spec["language"])
     lic = repo.get("license", spec["license"])
     ly = 732
-    d.text((x0 + X(28), X(ly)), "BAHASA", font=mono(26, True), fill=YEL)
+    d.text((x0 + X(28), X(ly)), "BAHASA", font=mono(26, True), fill=ORANGE)
     d.text((x0 + X(28) + d.textlength("BAHASA", font=mono(26, True)) + X(20), X(ly - 4)),
-           lang, font=semibold(34), fill=WHITE)
+           lang, font=semibold(34), fill=INK)
     lx = x0 + X(28) + cell_w * 2 - X(60)
-    d.text((lx, X(ly)), "LISENSI", font=mono(26, True), fill=YEL)
+    d.text((lx, X(ly)), "LISENSI", font=mono(26, True), fill=ORANGE)
     d.text((lx + d.textlength("LISENSI", font=mono(26, True)) + X(20), X(ly - 4)),
-           lic, font=semibold(34), fill=WHITE)
-    d.text((x0 + X(28), X(788)), "TOPIK", font=mono(26, True), fill=YEL)
+           lic, font=semibold(34), fill=INK)
+    d.text((x0 + X(28), X(780)), "TOPIK", font=mono(26, True), fill=ORANGE)
     chips = repo["topics"][:6]
     chip_y = [812, 868]
     row, cxx = 0, x0 + X(28)
@@ -368,10 +448,10 @@ def repo_page(spec, out_dir, page, total):
             cxx = x0 + X(28)
         if cxx + tw > x1 - X(28):
             break
-        dashed_rect(d, (cxx, X(chip_y[row]), cxx + tw, X(chip_y[row] + 44)), MUTED, width=3)
-        d.text((cxx + X(18), X(chip_y[row] + 9)), t, font=tf, fill=WHITE)
+        dashed_rect(d, (cxx, X(chip_y[row]), cxx + tw, X(chip_y[row] + 44)), BORDER, width=3, fill=CREAM)
+        d.text((cxx + X(18), X(chip_y[row] + 9)), t, font=tf, fill=INK)
         cxx += tw + X(16)
-    footer(d, page, total)
+    footer(img, d, page, total)
     img.save(out_dir + "/blueprint-%02d.png" % page)
 
 
@@ -389,26 +469,26 @@ def how(spec, out_dir, page, total):
     ]
     for (box, name, cap) in devices:
         dashed_line(d, ((box[0] + box[2]) // 2, (box[1] + box[3]) // 2),
-                    ((node[0] + node[2]) // 2, (node[1] + node[3]) // 2), HAIR, width=3)
+                    ((node[0] + node[2]) // 2, (node[1] + node[3]) // 2), BORDER, width=3)
     for (box, name, cap) in devices:
-        d.rectangle(box, fill=PANEL, outline=WHITE, width=X(3))
+        d.rounded_rectangle(box, radius=X(18), fill=CARD, outline=BORDER, width=X(3))
         tf = bold(34)
-        d.text(((box[0] + box[2] - d.textlength(name, font=tf)) / 2, box[1] + X(10)), name, font=tf, fill=WHITE)
+        d.text(((box[0] + box[2] - d.textlength(name, font=tf)) / 2, box[1] + X(10)), name, font=tf, fill=INK)
         cf = fit_text(d, cap, mono, 22, (box[2] - box[0]) - X(16))
-        d.text(((box[0] + box[2] - d.textlength(cap, font=cf)) / 2, box[1] + X(54)), cap, font=cf, fill=MUTED)
-    d.rectangle(node, fill=YEL)
+        d.text(((box[0] + box[2] - d.textlength(cap, font=cf)) / 2, box[1] + X(54)), cap, font=cf, fill=DIM)
+    d.rounded_rectangle(node, radius=X(18), fill=ORANGE, outline=BORDER, width=X(3))
     tf = fit_text(d, spec["agent"], xb, 44, X(192))
     ascent, descent = tf.getmetrics()
     ty = node[1] + (node[3] - node[1] - (ascent + descent)) // 2
     d.text(((node[0] + node[2] - d.textlength(spec["agent"], font=tf)) / 2, ty),
-           spec["agent"], font=tf, fill=NAVYTXT)
+           spec["agent"], font=tf, fill=ON_ORANGE)
     body_lines = wrap(d, spec["how_body"], body(36), X(936))[:2]
     by = rule_y + 300
     for ln in body_lines:
-        d.text((X(72), X(by)), ln, font=body(36), fill=WHITE)
+        d.text((X(72), X(by)), ln, font=body(36), fill=INK)
         by += 46
-    d.text((X(72), X(by + 8)), spec["how_start"], font=mono(30, True), fill=YEL)
-    footer(d, page, total)
+    d.text((X(72), X(by + 8)), spec["how_start"], font=mono(30, True), fill=ORANGE)
+    footer(img, d, page, total)
     img.save(out_dir + "/blueprint-%02d.png" % page)
 
 
@@ -431,29 +511,32 @@ def steps(spec, out_dir, page, total):
     pitch = box_h + 14
     y = X(rule_y + 14)
     for i, (st, (title_lines, desc_lines)) in enumerate(zip(spec["steps"], measured)):
-        dashed_rect(d, (X(72), y, X(1008), y + X(box_h)), HAIR, width=3)
-        d.text((X(100), y + X(34)), "%02d" % (i + 1), font=mono(40, True), fill=YEL)
+        dashed_rect(d, (X(72), y, X(1008), y + X(box_h)), BORDER, width=3)
+        d.text((X(100), y + X(34)), "%02d" % (i + 1), font=mono(40, True), fill=ORANGE)
         ty = y + X(14)
         for tline in title_lines:
-            d.text((X(196), ty), tline, font=bold(32), fill=WHITE)
+            d.text((X(196), ty), tline, font=bold(32), fill=INK)
             ty += X(38)
         for dline in desc_lines:
-            d.text((X(196), ty + X(2)), dline, font=body(28), fill=MUTED)
+            d.text((X(196), ty + X(2)), dline, font=body(28), fill=DIM)
             ty += X(32)
         y += X(pitch)
-    footer(d, page, total)
+    footer(img, d, page, total)
     img.save(out_dir + "/blueprint-%02d.png" % page)
 
 
 def follow(spec, out_dir, page, total):
-    img, d = base()
-    header(img, d)
-    section_label(d, 212, "%02d / FOLLOW + GABUNG" % page)
+    # Closing slide: hug-logo character panel, rows in the left column.
+    img, d = base(panel=True)
+    paste_character_panel(img, hug=True, width=1600, top=620)
+    d = ImageDraw.Draw(img)
+    header(img, d, panel=True)
+    section_label(d, 212, "%02d / FOLLOW + GABUNG" % page, right=620)
     lines = ["FOLLOW DAN", "GABUNG."]
-    rule_y = headline_block(d, lines, 272, 108, 118, X(936))
+    rule_y = headline_block(d, lines, 272, 92, 104, X(548))
     rows = [
-        ("FOLLOW", "@peka.ai.id di IG, Threads, TikTok."),
-        ("GABUNG", "grup WhatsApp via s.peka.ai.id/gabung."),
+        ("FOLLOW", "@peka.ai.id di semua platform."),
+        ("GABUNG", "grup WA: s.peka.ai.id/gabung"),
         ("SAVE + SHARE", "biar makin banyak yang kebantu."),
     ]
     # Shortlink printed on the last slide (Threads no-link rule, 31 Okt
@@ -463,15 +546,17 @@ def follow(spec, out_dir, page, total):
         rows.append(("LINK REPO", shown))
     else:
         rows.append(("KOMENTAR", "link repo-nya ada di komentar."))
+    # 4 stacked rows must still end above the footer
+    pitch = min(104, (964 - (rule_y + 24)) / len(rows))
+    box_h = pitch - 14
     y = X(rule_y + 24)
     for label, rest in rows:
-        dashed_rect(d, (X(72), y, X(1008), y + X(88)), HAIR, width=3)
-        lf = mono(30, True)
-        d.text((X(100), y + X(26)), label, font=lf, fill=YEL)
-        rx = X(100) + d.textlength(label, font=lf) + X(28)
-        d.text((rx, y + X(22)), rest, font=semibold(38), fill=WHITE)
-        y += X(106)
-    footer(d, page, total)
+        dashed_rect(d, (X(72), y, X(620), y + X(box_h)), BORDER, width=3)
+        d.text((X(100), y + X(12)), label, font=mono(26, True), fill=ORANGE)
+        rf = fit_text(d, rest, semibold, 34, X(492), floor=24)
+        d.text((X(100), y + X(48)), rest, font=rf, fill=INK)
+        y += X(pitch)
+    footer(img, d, page, total, panel=True)
     img.save(out_dir + "/blueprint-%02d.png" % page)
 
 

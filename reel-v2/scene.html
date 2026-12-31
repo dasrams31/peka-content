@@ -20,13 +20,25 @@
     border-radius: 50%; background: radial-gradient(circle, var(--glow) 0%, transparent 65%); }
   .glow2 { position: absolute; width: 800px; height: 800px; left: -300px; bottom: 320px;
     border-radius: 50%; background: radial-gradient(circle, var(--glow2) 0%, transparent 65%); }
+  /* Anime poster decor (31 Dec 2026 redesign): halftone dots, paper
+     blobs, sparkles. Opacity comes from the theme (--decor), so the
+     old dark themes render exactly as before. */
+  .halftone { position: absolute; inset: 0; opacity: var(--decor, 0);
+    background-image: radial-gradient(rgba(17,17,17,0.13) 3px, transparent 3.5px);
+    background-size: 38px 38px; }
+  .paper-blob { position: absolute; border-radius: 50%; opacity: var(--decor, 0);
+    background: var(--paper, #FFF6DC); }
+  .paper-blob.a { width: 760px; height: 760px; right: -340px; top: -320px; }
+  .paper-blob.b { width: 680px; height: 680px; left: -360px; bottom: 180px; }
+  .spark { position: absolute; opacity: var(--decor, 0); background: #FF6B00;
+    clip-path: polygon(50% 0%, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0% 50%, 38% 38%); }
   .mountains { position: absolute; left: 0; bottom: 0; width: 1080px; height: 480px; z-index: 1; }
   .mountains svg { display: block; width: 1080px; height: 480px; }
   .topbar { position: absolute; left: 84px; right: 84px; top: 74px; z-index: 5;
     display: flex; justify-content: space-between; align-items: center; }
   .kicker { font-family: DejaVuMonoB; font-size: 32px; letter-spacing: 5px; color: var(--accent); }
   .lockup { display: flex; align-items: center; gap: 14px; }
-  .lockup img { width: 58px; height: 58px; }
+  .lockup img { width: 44px; height: 44px; border-radius: 11px; } /* small logo, user order 31 Dec 2026 */
   .lockup span { font-family: PoppinsB; font-size: 34px; color: var(--text); }
   .scene { position: absolute; inset: 0; padding: 190px 84px 0 84px; display: none; }
   .chip { display: inline-block; font-family: DejaVuMonoB; font-size: 30px; letter-spacing: 3px;
@@ -76,6 +88,29 @@
     letter-spacing: 1px; color: var(--text); background: var(--card);
     border: 2px solid var(--card_border); padding: 26px 34px; border-radius: 18px; }
   .shortlink b { color: var(--mono); font-weight: normal; }
+  /* Reference-card character panel (31 Dec 2026): on the anime-yellow
+     theme, hook and close scenes carry the large anime character in
+     the right third over a cream curved shape, text narrowed to the
+     left. Panel bottom (1340px) stays clear of the karaoke band
+     (top ~1502px), so captions never clash with the character. */
+  #anime-panel { position: absolute; right: 0; top: 210px; width: 520px;
+    height: 1130px; z-index: 2; opacity: 0; pointer-events: none;
+    transform-origin: 70% 40%; }
+  .panel-cream { position: absolute; right: -210px; top: 190px;
+    width: 620px; height: 940px; border-radius: 50%;
+    background: var(--paper, #FFF6DC); transform: rotate(-7deg); }
+  .panel-cream.b { right: -150px; top: 800px; width: 540px;
+    height: 470px; transform: rotate(6deg); }
+  #anime-panel img { position: absolute; right: -150px; top: 0;
+    width: 700px; height: 700px; }
+  .panel-scene .scene { padding-right: 500px; }
+  .panel-scene h1 { font-size: 82px; }
+  .panel-scene .q { font-size: 66px; line-height: 1.16; }
+  .panel-scene .sub { font-size: 40px; }
+  .panel-scene .follow { font-size: 38px; }
+  .panel-scene .chip { font-size: 26px; letter-spacing: 2px; }
+  .panel-scene .shortlink { font-size: 31px; padding: 22px 26px;
+    max-width: 496px; overflow-wrap: anywhere; }
   #mascot { position: absolute; z-index: 4; aspect-ratio: 804 / 1365; transform-origin: 50% 100%; }
   #mascot img { position: absolute; inset: 0; width: 100%; height: 100%; display: none; }
   #mascot img.on { display: block; }
@@ -85,18 +120,20 @@
        right behind this zone and wash out the dim/accent words
        (measured ~1.6:1 for dim words over the light ridge). The band
        is invisible on the near-black themes. */
-    background: linear-gradient(180deg, rgba(0,0,0,0.28) 0%, rgba(0,0,0,0.48) 100%); }
+    background: var(--karaoke_bg, linear-gradient(180deg, rgba(0,0,0,0.28) 0%, rgba(0,0,0,0.48) 100%));
+    border: 3px solid var(--karaoke_border, transparent); border-radius: 28px;
+    padding: var(--karaoke_pad, 0); }
   .klines { text-align: center; }
   .kline { display: none; font-family: PoppinsSB; font-size: 56px; line-height: 1.42; }
-  .kline .w { color: var(--dim); opacity: 0.55; transition: none; text-shadow: 0 2px 14px rgba(0,0,0,0.55); }
+  .kline .w { color: var(--dim); opacity: 0.55; transition: none; text-shadow: var(--karaoke_shadow, 0 2px 14px rgba(0,0,0,0.55)); }
   .kline .w.past { color: var(--text); opacity: 1; }
   .kline .w { display: inline-block; margin-right: 0.36em; }
   .kline .w.now { color: var(--accent); opacity: 1; transform: scale(1.05); transform-origin: 0 50%; }
   .foot { position: absolute; left: 84px; right: 84px; bottom: 58px; z-index: 5; text-align: center;
     font-family: DejaVuMonoB; font-size: 26px; letter-spacing: 2px; color: var(--dim); }
   .vignette { position: absolute; inset: 0; z-index: 3; pointer-events: none;
-    background: radial-gradient(ellipse at 50% 42%, transparent 55%, rgba(0,0,0,0.42) 100%); }
-  .grain { position: absolute; inset: -60px; z-index: 3; pointer-events: none; opacity: 0.05;
+    background: var(--vignette, radial-gradient(ellipse at 50% 42%, transparent 55%, rgba(0,0,0,0.42) 100%)); }
+  .grain { position: absolute; inset: -60px; z-index: 3; pointer-events: none; opacity: var(--grain_opacity, 0.05);
     background-image: repeating-conic-gradient(rgba(255,255,255,0.6) 0% 0.0001%, transparent 0.0002% 0.0003%);
     background-size: 7px 7px; }
   #progress { position: absolute; left: 0; bottom: 0; height: 10px; background: var(--progress); width: 0; z-index: 7; }
@@ -105,6 +142,13 @@
 <body>
 <div id="stage">
   <div class="bg-grid"></div>
+  <div class="halftone"></div>
+  <div class="paper-blob a"></div>
+  <div class="paper-blob b"></div>
+  <div class="spark" style="left:26px;top:470px;width:44px;height:44px"></div>
+  <div class="spark" style="right:96px;top:150px;width:40px;height:40px"></div>
+  <div class="spark" style="left:110px;bottom:560px;width:44px;height:44px"></div>
+  <div class="spark" style="right:70px;bottom:760px;width:34px;height:34px"></div>
   <div class="glow"></div>
   <div class="glow2"></div>
   <div class="mountains"><svg viewBox="0 0 1080 480" preserveAspectRatio="none">
@@ -114,10 +158,15 @@
   </svg></div>
   <div class="topbar">
     <div class="kicker" id="top-kicker">PEKA AI</div>
-    <div class="lockup"><img src="assets/mascot-crop.png"><span>peka.ai.id</span></div>
+    <div class="lockup"><img src="assets/peka-logo.png"><span>peka.ai.id</span></div>
   </div>
   <div class="vignette"></div>
   <div class="grain" id="grain"></div>
+  <div id="anime-panel">
+    <div class="panel-cream"></div>
+    <div class="panel-cream b"></div>
+    <img src="assets/peka-anime-character-panel.png" alt="">
+  </div>
   <div id="scenes"></div>
   <div id="mascot"></div>
   <div id="karaoke"><div class="klines" id="klines"></div></div>
@@ -136,6 +185,7 @@
   let SPEC = null, WORDS = [], SCENE_SPANS = [], TOTAL = 0;
   let CHAR_ASPECT = 1365 / 804; // height / width of the character art
   let MASCOT_SCENE = -1, MASCOT_TALKING = null, MASCOT_POSE = null; // last applied state
+  let PANEL_THEME = false, PANEL_ON = null; // reference-card panel (anime-yellow hook/close)
   const MASCOT_DEFAULT = { side: 'right', bottom: 470, width: 210 };
 
   function isSpeaking(t) {
@@ -164,6 +214,8 @@
     SCENE_SPANS = spec.scene_spans || [];
     TOTAL = spec.total || 0;
     MASCOT_SCENE = -1; MASCOT_TALKING = null; MASCOT_POSE = null; // reset cached mascot state
+    PANEL_THEME = !!(spec.theme && spec.theme.panel === '1');
+    PANEL_ON = null;
     const th = spec.theme, root = document.getElementById('stage');
     for (const k of Object.keys(th)) root.style.setProperty('--' + k, th[k]);
     document.getElementById('top-kicker').textContent = spec.kicker || 'PEKA AI';
@@ -351,6 +403,11 @@
     const glow = document.querySelector('.glow');
     if (glow) glow.style.transform = 'translate(' + (Math.sin(t * 0.35) * 40).toFixed(1) +
       'px,' + (Math.cos(t * 0.28) * 30).toFixed(1) + 'px)';
+    document.querySelectorAll('.spark').forEach((sp, i) => {
+      const sc = 1 + 0.16 * Math.sin(t * 2.4 + i * 1.7);
+      sp.style.transform = 'rotate(' + (Math.sin(t * 1.8 + i) * 14).toFixed(1) +
+        'deg) scale(' + sc.toFixed(3) + ')';
+    });
     const grain = document.getElementById('grain');
     if (grain) grain.style.transform = 'translate(' + ((Math.floor(t * 24) * 37) % 11 - 5) +
       'px,' + ((Math.floor(t * 24) * 53) % 11 - 5) + 'px)';
@@ -358,6 +415,31 @@
       const p = easeSpring(clamp01((lt - 0.55) / 0.7));
       fl.style.width = (parseFloat(fl.dataset.w) * p).toFixed(1) + '%';
     });
+    // Reference-card panel: hook and close scenes on anime-yellow
+    // get the large character right, text left (CSS .panel-scene),
+    // and the Piko mascot steps aside so the two never stack. The
+    // panel springs in from the right (opacity + translate + scale,
+    // staggered after the badge), breathes on a slow sine, and exits
+    // faster than it entered on the hook. Karaoke sits below the
+    // panel bottom, so captions never run under the character.
+    const panelOn = PANEL_THEME &&
+      (SPEC.scenes[si].kind === 'hook' || SPEC.scenes[si].kind === 'close');
+    if (panelOn !== PANEL_ON) {
+      PANEL_ON = panelOn;
+      document.getElementById('stage').classList.toggle('panel-scene', panelOn);
+      document.getElementById('mascot').style.display = panelOn ? 'none' : 'block';
+      if (!panelOn) document.getElementById('anime-panel').style.opacity = '0';
+    }
+    if (panelOn) {
+      const panel = document.getElementById('anime-panel');
+      const pp = easeSpring(clamp01(lt / 0.5));
+      panel.style.opacity = (clamp01(lt / 0.35) * (1 - exitP)).toFixed(3);
+      panel.style.transform = 'translate(' +
+        ((1 - pp) * 110 + exitP * 90).toFixed(1) + 'px,' +
+        (Math.sin(t * 1.6) * 6).toFixed(1) + 'px) rotate(' +
+        (Math.sin(t * 1.1) * 0.5).toFixed(2) + 'deg) scale(' +
+        (0.96 + 0.04 * pp).toFixed(3) + ')';
+    }
     // Mascot: per-scene position/size/flip + pose + talking state.
     // spec.scenes[i].mascot = {side: 'right'|'left', bottom: px,
     // width: px, left/right: px, flip: bool}. Falls back to the v1

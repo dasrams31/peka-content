@@ -11,22 +11,19 @@ edition spec.json plus spec["steps"]:
 Usage: python3 carousel.py <spec.json> <out_dir>
 Writes slide-1.png .. slide-6.png into the out dir.
 
-Visual identity (Herlambang variant, adapted to Peka colors; matches
-animated/scene-herlambang.html frame-for-frame in spirit):
-  alternating grid-paper backgrounds: cream #F5F1E8, dark slate
-  #0D1117, Peka yellow #FFD60A; persistent top tab bar (KENAPA / ALAT /
-  LANGKAH / JALANKAN, active tab yellow-filled) on the cover slide;
-  huge condensed Anton titles with ONE Playfair-italic accent word
-  (emerald #10B981 on cream/dark, deep green #065F46 on yellow);
-  neo-brutalist chunky panels: thick black borders, hard offset
-  shadows, square corners; terminal windows (dark panel, emerald mono,
-  traffic-light dots, step label pill); Peka header lockup (mascot mark
-  + peka.ai.id) on every slide, in a white pill on yellow backgrounds
-  because the yellow mascot is invisible on yellow.
-
-Per-slide backgrounds (debut #01; future episodes keep the same
-tab -> theme mapping): cover cream / step 1 dark / step 2 yellow /
-step 3 yellow / step 4 dark / closing cream.
+Visual identity (2027 reference-card layout, user order 31 Dec
+2026): bright Peka yellow #FFD030 canvas on every slide, halftone
+dots, orange #E85D00 sparkles and accent word/number, huge condensed
+Anton titles in black with ONE orange accent word, white rounded
+cards with black borders and hard orange offset shadows, terminal
+windows as white cards with black mono text. Cover and closing use
+the large anime character panel on a cream curved shape in the
+right third with all text narrowed to the left column and a small
+real Peka logo tile bottom left; dense step slides stay full width
+with a small-logo header pill. No circular character sticker. The
+old cream/dark/yellow theme rotation is gone; theme names still map
+tabs to slides but every theme resolves to the same anime palette.
+Spec data unchanged.
 
 Layout QA (special/DESIGN_RULES.md): every text/panel box is recorded
 and checked before the PNG is saved: boxes must stay inside the content
@@ -60,59 +57,100 @@ BODY = 96
 META = 56
 CODE_FLOOR = 52
 
-EMERALD = "#10B981"
-YELLOW = "#FFD60A"
-DARK = "#0D1117"
+ORANGE = "#E85D00"
+YELLOW = "#FFD030"
+INK = "#111111"
+HALFTONE = "#F2B705"
+BRAND = os.path.join(BASE, "..", "brand")
 
-THEMES = {
-    "cream": {"bg": "#F5F1E8", "grid": (13, 17, 23, 0.07), "text": "#0D1117",
-              "dim": "#5A5648", "accent": "#10B981", "card": "#FFFFFF",
-              "card_text": "#0D1117", "chip_bg": "#FFD60A", "chip_text": "#0D1117",
-              "term_bg": "#161B22", "border": "#0D1117", "shadow": "#0D1117",
-              "footer": "#5A5648", "hot": "#FFD60A", "hot_text": "#0D1117",
-              "hot_dim": "#3D3A00"},
-    "dark": {"bg": "#0D1117", "grid": (255, 255, 255, 0.06), "text": "#F0F6FC",
-             "dim": "#8B949E", "accent": "#FFD60A", "card": "#161B22",
-             "card_text": "#F0F6FC", "chip_bg": "#FFD60A", "chip_text": "#0D1117",
-             "term_bg": "#0B0D10", "border": "#000000", "shadow": "#000000",
-             "footer": "#8B949E", "hot": "#FFD60A", "hot_text": "#0D1117",
-             "hot_dim": "#3D3A00"},
-    "yellow": {"bg": "#FFD60A", "grid": (13, 17, 23, 0.10), "text": "#0D1117",
-               "dim": "#4A4200", "accent": "#065F46", "card": "#0D1117",
-               "card_text": "#F0F6FC", "chip_bg": "#0D1117", "chip_text": "#FFD60A",
-               "term_bg": "#0D1117", "border": "#0D1117", "shadow": "#0D1117",
-               "footer": "#4A4200", "hot": "#FFFFFF", "hot_text": "#0D1117",
-               "hot_dim": "#5A5648"},
-}
+_ANIME = {"bg": "#FFD030", "grid": (17, 17, 17, 0.07), "text": "#111111",
+          "dim": "#5A4300", "accent": "#E85D00", "card": "#FFFFFF",
+          "card_text": "#111111", "chip_bg": "#111111", "chip_text": "#FFD030",
+          "term_bg": "#FFFFFF", "border": "#111111", "shadow": "#E85D00",
+          "footer": "#5A4300", "hot": "#E85D00", "hot_text": "#FFFFFF",
+          "hot_dim": "#FFE9D6"}
+THEMES = {"cream": _ANIME, "dark": _ANIME, "yellow": _ANIME}
 
 # tab -> theme, per the reel (scene-herlambang.html).
 TAB_THEMES = {"KENAPA": "cream", "ALAT": "dark", "LANGKAH": "yellow",
               "JALANKAN": "dark"}
 TABS = ["KENAPA", "ALAT", "LANGKAH", "JALANKAN"]
 # tab state colors per background theme: [active, visited, upcoming]
-TAB_COLORS = {
-    "cream": [("#FFD60A", "#0D1117"), ("#161B22", "#F0F6FC"), ("#FFFFFF", "#0D1117")],
-    "dark": [("#FFD60A", "#0D1117"), ("#23272E", "#F0F6FC"), ("#FFFFFF", "#0D1117")],
-    "yellow": [("#0D1117", "#FFD60A"), ("#FFFFFF", "#0D1117"),
-               ("rgba(255,255,255,0.45)", "#0D1117")],
-}
+_TAB_ANIME = [("#E85D00", "#FFFFFF"), ("#111111", "#FFD030"),
+              ("#FFFFFF", "#111111")]
+TAB_COLORS = {"cream": _TAB_ANIME, "dark": _TAB_ANIME, "yellow": _TAB_ANIME}
 # slide index (0-based) -> active tab for the tab bar / seclabel.
 SLIDE_TABS = ["KENAPA", "ALAT", "LANGKAH", "LANGKAH", "JALANKAN", "JALANKAN"]
 # step number -> accent word in the step title (uppercased match).
 STEP_ACCENTS = {1: "KOMPONEN", 2: "CUACA", 3: "LOOP", 4: "LOG"}
 
-MASCOT_PATH = os.path.join(BASE, "..", "piko", "piko-idle.png")
-MASCOT_H = 200
-_MASCOT = None
+# --- 2027 reference-card character panel + real logo tile ---
+# Cutouts are prebuilt by brand/make_character_cutouts.py from
+# peka-anime-character.png / peka-anime-character-hug-logo.png.
+_CUTOUTS = {}
+PANEL_WIDTH = 1450
+PANEL_TEXT_RIGHT = W - 24 - PANEL_WIDTH - 90
+PANEL_TEXT_W = PANEL_TEXT_RIGHT - MARGIN
 
 
-def mascot_image():
-    """Piko mascot, trimmed to its non-transparent content bbox."""
-    global _MASCOT
-    if _MASCOT is None:
-        im = Image.open(MASCOT_PATH).convert("RGBA")
-        _MASCOT = im.crop(im.getchannel("A").getbbox())
-    return _MASCOT
+def _cutout(hug=False):
+    if hug not in _CUTOUTS:
+        name = ("peka-anime-character-hug-logo-cutout.png" if hug
+                else "peka-anime-character-cutout.png")
+        _CUTOUTS[hug] = Image.open(os.path.join(BRAND, name)).convert("RGBA")
+    return _CUTOUTS[hug]
+
+
+def paste_character_panel(img, hug=False, width=PANEL_WIDTH, top=860):
+    """Large character in the right third over a cream curved shape.
+
+    Text stays left of PANEL_TEXT_RIGHT. The character bottom fades
+    into the cream shape instead of ending in a hard crop line.
+    """
+    d = ImageDraw.Draw(img)
+    d.ellipse([W - 1900, top + 620, W + 1600, H + 1000],
+              fill="#FFF6E3", outline=INK, width=5)
+    for gx in range(W - 820, W - 80, 190):
+        for gy in range(H - 760, H - 90, 190):
+            d.ellipse([gx - 17, gy - 17, gx + 17, gy + 17], fill="#F6C453")
+    sparkle(d, W - 250, top + 150, 52)
+    sparkle(d, W - 130, top + 470, 38)
+    char = _cutout(hug)
+    height = round(width * char.height / char.width)
+    char = char.resize((width, height), Image.LANCZOS)
+    alpha = char.getchannel("A")
+    fade = Image.new("L", (1, height), 255)
+    fade_h = int(height * 0.16)
+    for i in range(fade_h):
+        fade.putpixel((0, height - fade_h + i),
+                      round(255 * (1 - i / fade_h)))
+    char.putalpha(Image.composite(
+        alpha, Image.new("L", (width, height), 0),
+        fade.resize((width, height))))
+    x = W - 24 - width
+    img.paste(char, (x, top), char)
+    return x - 90
+
+
+def paste_logo(img, x, y, size):
+    """Real Peka logo tile, pasted deterministically, rounded corners."""
+    logo = Image.open(os.path.join(
+        BRAND, "peka-avatar-1080.png")).convert("RGB").resize(
+        (size, size), Image.LANCZOS)
+    mask = Image.new("L", (size, size), 0)
+    ImageDraw.Draw(mask).rounded_rectangle(
+        [0, 0, size - 1, size - 1], radius=size // 6, fill=255)
+    img.paste(logo, (int(x), int(y)), mask)
+    ImageDraw.Draw(img).rounded_rectangle(
+        [x, y, x + size - 1, y + size - 1], radius=size // 6,
+        outline=INK, width=max(4, size // 40))
+
+
+def sparkle(d, cx, cy, r, color=ORANGE):
+    k = r * 0.22
+    d.polygon([(cx, cy - r), (cx + k, cy - k), (cx + r, cy),
+               (cx + k, cy + k), (cx, cy + r), (cx - k, cy + k),
+               (cx - r, cy), (cx - k, cy - k)], fill=color)
 
 
 def _font(name, size):
@@ -121,10 +159,6 @@ def _font(name, size):
 
 def anton(sz):
     return _font("Anton-Regular.ttf", sz)
-
-
-def playfair(sz):
-    return _font("PlayfairDisplay-Italic.ttf", sz)
 
 
 def f(sz):
@@ -172,13 +206,14 @@ def wrap(d, text, font, max_w):
 class Layout:
     """Record every drawn box; abort on overflow or overlap."""
 
-    def __init__(self, header_bottom):
+    def __init__(self, header_bottom, right=None):
         self.header_bottom = header_bottom
+        self.right = W - MARGIN if right is None else right
         self.boxes = []
 
     def add(self, x0, y0, x1, y1, label):
         assert x0 >= MARGIN - 1, f"{label}: keluar kiri ({x0})"
-        assert x1 <= W - MARGIN + 1, f"{label}: keluar kanan ({x1})"
+        assert x1 <= self.right + 1, f"{label}: keluar kanan ({x1})"
         assert y0 >= self.header_bottom - 1, f"{label}: nabrak header ({y0})"
         assert y1 <= FOOTER_TOP + 1, f"{label}: masuk strip footer ({y1})"
         self.boxes.append((x0, y0, x1, y1, label))
@@ -203,53 +238,63 @@ def text_box(d, x, y, text, font):
 
 
 def chunky(d, box, fill, border, shadow, width=8):
-    """Neo-brutalist panel: hard offset shadow, thick border, square corners."""
+    """Anime card: white rounded panel, black border, orange offset shadow."""
     x0, y0, x1, y1 = box
-    d.rectangle([(x0 + 16, y0 + 16), (x1 + 16, y1 + 16)], fill=shadow)
-    d.rectangle(box, fill=fill, outline=border, width=width)
+    d.rounded_rectangle([(x0 + 16, y0 + 16), (x1 + 16, y1 + 16)],
+                        radius=48, fill=shadow)
+    d.rounded_rectangle(box, radius=48, fill=fill, outline=border, width=width)
 
 
 def draw_grid(d, th):
-    gc = blend(th["bg"], th["grid"])
-    step = 256
-    for x in range(0, W + 1, step):
-        d.line([(x, 0), (x, H)], fill=gc, width=2)
-    for y in range(0, H + 1, step):
-        d.line([(0, y), (W, y)], fill=gc, width=2)
+    """Halftone dot texture + orange sparkles in the free edge strips,
+    always behind the content (content starts at MARGIN)."""
+    for gy in range(180, H, 300):
+        for gx in range(180, W, 300):
+            corner = min(gx + gy, 2 * W - gx - gy) / (2 * W)
+            r = int(30 - 18 * corner)
+            d.ellipse([gx - r, gy - r, gx + r, gy + r], fill=HALFTONE)
+    sparkle(d, 120, 1100, 52)
+    sparkle(d, W - 120, 700, 44)
+    sparkle(d, 120, 3200, 44)
+    sparkle(d, W - 120, 3500, 52)
 
 
-def draw_header(d, th, seclabel, page, total, theme_name):
-    """Top bar: // section label left, Peka lockup right, footer strip.
-    Returns the mascot paste position (x, y) for the caller to paste
-    onto the image (keeps alpha handling in one place)."""
-    d.text((MARGIN, 250), f"// {seclabel}", font=mono(96, True), fill=th["text"])
-    m = mascot_image()
-    mw = max(1, round(MASCOT_H * m.width / m.height))
+def draw_header(img, d, th, seclabel, page, total, theme_name,
+                panel=False):
+    """Top bar: // section label left, white-pill lockup right (small
+    real logo tile + peka.ai.id), footer strip. Panel slides keep the
+    footer in the left column with the small logo bottom left."""
+    d.text((MARGIN, 250), f"// {seclabel}", font=mono(96, True), fill=ORANGE)
     word = "peka.ai.id"
-    wf = f(130)
-    tw = d.textlength(word, font=wf)
-    if theme_name == "yellow":
-        # white pill: the yellow mascot is invisible on yellow.
-        pw = 60 + mw + 40 + int(tw) + 60
-        ph = 260
-        px = W - MARGIN - pw
-        py = 200
-        d.rectangle([(px + 12, py + 12), (px + pw + 12, py + ph + 12)], fill="#0D1117")
-        d.rounded_rectangle([(px, py), (px + pw, py + ph)], radius=130,
-                            fill="#FFFFFF", outline="#0D1117", width=8)
-        d.text((px + 60 + mw + 40, py + 62), word, font=wf, fill="#0D1117")
-        mascot_xy = (px + 60, py + 30)
+    wf = f(118)
+    tw = int(d.textlength(word, font=wf))
+    logo_size = 140
+    pw = 48 + logo_size + 36 + tw + 56
+    ph = 240
+    px = W - MARGIN - pw
+    py = 205
+    d.rounded_rectangle([(px + 14, py + 14), (px + pw + 14, py + ph + 14)],
+                        radius=ph // 2, fill=ORANGE)
+    d.rounded_rectangle([(px, py), (px + pw, py + ph)], radius=ph // 2,
+                        fill="#FFFFFF", outline=INK, width=8)
+    paste_logo(img, px + 48, py + (ph - logo_size) // 2, logo_size)
+    d = ImageDraw.Draw(img)
+    d.text((px + 48 + logo_size + 36, py + 58), word, font=wf, fill=INK)
+    if panel:
+        paste_logo(img, MARGIN, H - 215, 130)
+        d = ImageDraw.Draw(img)
+        d.text((MARGIN + 170, H - 190), "Peka AI  @peka.ai.id",
+               font=f(60), fill=INK)
+        label = f"{page}/{total}"
+        d.text((PANEL_TEXT_RIGHT - 520
+                - d.textlength(label, font=mono(META, True)),
+                H - 190), label, font=mono(META, True), fill=ORANGE)
     else:
-        # right-align the lockup to the margin (fixed offsets overflow
-        # at the 130px wordmark size: the text alone is 663px wide).
-        text_x = W - MARGIN - int(tw)
-        mascot_xy = (text_x - 40 - mw, 200)
-        d.text((text_x, 250), word, font=wf, fill=th["text"])
-    d.text((MARGIN, H - 200), "Follow @peka.ai.id  -  Gabung: s.peka.ai.id/gabung",
-           font=body(META), fill=th["footer"])
-    d.text((W - MARGIN - 300, H - 200), f"{page}/{total}", font=mono(META, True),
-           fill=th["footer"])
-    return mascot_xy
+        d.text((MARGIN, H - 200), "Follow @peka.ai.id  -  Gabung: s.peka.ai.id/gabung",
+               font=body(META), fill=INK)
+        d.text((W - MARGIN - 300, H - 200), f"{page}/{total}", font=mono(META, True),
+               fill=ORANGE)
+    return d
 
 
 def draw_tabs(d, th, active_idx, theme_name):
@@ -263,23 +308,30 @@ def draw_tabs(d, th, active_idx, theme_name):
         x = MARGIN + i * (tw + gap)
         bg, fg = colors[0] if i == active_idx else (
             colors[1] if i < active_idx else colors[2])
-        d.rectangle([(x + 16, y + 16), (x + tw + 16, y + h + 16)], fill=th["shadow"])
-        d.rectangle([(x, y), (x + tw, y + h)], fill=bg, outline=th["border"], width=8)
+        d.rounded_rectangle([(x + 16, y + 16), (x + tw + 16, y + h + 16)],
+                            radius=44, fill=th["shadow"])
+        d.rounded_rectangle([(x, y), (x + tw, y + h)], radius=44, fill=bg,
+                            outline=th["border"], width=8)
         if i == active_idx:
-            d.rectangle([(x, y + h - 24), (x + tw, y + h)], fill=th["accent"])
+            d.rounded_rectangle([(x + 36, y + h - 40), (x + tw - 36, y + h - 18)],
+                                radius=11, fill=INK)
         nw = d.textlength(name, font=anton(100))
         d.text((x + (tw - nw) // 2, y + 52), name, font=anton(100), fill=fg)
 
 
-def base(theme_name, seclabel, page, total, with_tabs, active_idx=0):
+def base(theme_name, seclabel, page, total, with_tabs, active_idx=0,
+         panel=False, hug=False):
     th = THEMES[theme_name]
     img = Image.new("RGB", (W, H), th["bg"])
     d = ImageDraw.Draw(img)
     draw_grid(d, th)
-    mascot_xy = draw_header(d, th, seclabel, page, total, theme_name)
-    m = mascot_image()
-    mw = max(1, round(MASCOT_H * m.width / m.height))
-    img.paste(m.resize((mw, MASCOT_H), Image.LANCZOS), mascot_xy, m.resize((mw, MASCOT_H), Image.LANCZOS))
+    if panel:
+        # Below the tab bar on the cover, higher on the closing slide.
+        paste_character_panel(img, hug=hug,
+                              top=880 if with_tabs else 640)
+        d = ImageDraw.Draw(img)
+    d = draw_header(img, d, th, seclabel, page, total, theme_name,
+                    panel=panel)
     if with_tabs:
         draw_tabs(d, th, active_idx, theme_name)
     return img, d, th
@@ -296,7 +348,7 @@ def draw_lines(d, lay, x, y, lines, font, fill, lh, label):
 
 
 def word_font(word, accent, size):
-    return playfair(size) if accent else anton(size)
+    return anton(size)
 
 
 def big_title_lines(title_words, max_w, size, accent_word=None):
@@ -306,7 +358,7 @@ def big_title_lines(title_words, max_w, size, accent_word=None):
     lines, cur, cur_w = [], [], 0
     gap = int(size * 0.22)
     for w_ in title_words:
-        wf = playfair(size) if (accent_word and w_.strip(",.?!") == accent_word) else anton(size)
+        wf = anton(size)
         ww = dummylength(wf, w_)
         add = ww if not cur else gap + ww
         if cur and cur_w + add > max_w:
@@ -328,7 +380,7 @@ def dummylength(font, text):
 
 
 def draw_big_title(d, lay, lines, x, y, size, th, label="title"):
-    """Draw mixed Anton / Playfair-italic-accent title lines."""
+    """Draw Anton title lines; the accent word is orange."""
     lh = int(size * 1.08)
     gap = int(size * 0.22)
     for ln in lines:
@@ -358,6 +410,14 @@ def title_from_spec(title, max_w, size, accent_word=None):
             words = ln.split()
             lines.append([(w_, bool(accent_word and w_.strip(",.?!") == accent_word))
                           for w_ in words])
+        # Explicit lines still shrink to fit a narrowed panel column.
+        while size > 180:
+            gap = int(size * 0.22)
+            widths = [sum(anton(size).getlength(w_) for w_, _ in ln)
+                      + gap * max(0, len(ln) - 1) for ln in lines]
+            if all(w_ <= max_w for w_ in widths):
+                break
+            size -= 20
         return lines, size
     words = title.upper().split()
     return big_title_lines(words, max_w, size, accent_word)
@@ -406,30 +466,31 @@ def draw_code_panel(d, lay, x, y, code_lines, max_w, th, label="terminal",
     # label pill: white rounded rect, dark mono text
     lbl_w = d.textlength(label, font=mono(64, True)) + 72
     d.rounded_rectangle([(x + 300, y + 42), (x + 300 + lbl_w, y + 118)],
-                        radius=38, fill="#FFFFFF", outline="#0D1117", width=4)
-    d.text((x + 336, y + 52), label, font=mono(64, True), fill="#0D1117")
+                        radius=38, fill=ORANGE, outline=INK, width=4)
+    d.text((x + 336, y + 52), label, font=mono(64, True), fill="#FFFFFF")
     ly = y + 180
     for ln in lines:
         if terminal and ln.startswith("$ "):
-            d.text((x + 80, ly), "$", font=font, fill="#FF6B5E")
+            d.text((x + 80, ly), "$", font=font, fill=ORANGE)
             d.text((x + 80 + d.textlength("$ ", font=font), ly), ln[2:],
-                   font=font, fill=EMERALD)
+                   font=font, fill=INK)
         elif terminal and (ln.startswith("memanggil") or ln.startswith("Jawaban")):
-            d.text((x + 80, ly), ln, font=font, fill="#8B949E")
+            d.text((x + 80, ly), ln, font=font, fill="#5A4300")
         else:
-            d.text((x + 80, ly), ln, font=font, fill=EMERALD)
+            d.text((x + 80, ly), ln, font=font, fill=INK)
         ly += lh
     return y + panel_h
 
 
 def draw_panel(d, lay, x, y, lines, th, fill, border, text_fill, label,
-               font=None, lh=None):
+               font=None, lh=None, right=None):
     """Chunky text panel; lines already wrapped. Returns bottom y."""
     font = font or body(BODY)
     lh = lh or int(BODY * 1.45)
+    right = W - MARGIN if right is None else right
     panel_h = 100 + len(lines) * lh
-    chunky(d, (x, y, W - MARGIN, y + panel_h), fill, border, th["shadow"])
-    lay.add(x, y, W - MARGIN, y + panel_h, label)
+    chunky(d, (x, y, right, y + panel_h), fill, border, th["shadow"])
+    lay.add(x, y, right + 16, y + panel_h + 16, label)
     ty = y + 50
     for ln in lines:
         check_clean(ln)
@@ -440,28 +501,31 @@ def draw_panel(d, lay, x, y, lines, th, fill, border, text_fill, label,
 
 def slide_cover(spec, s, page, total, shortlink):
     th_name = "cream"
-    img, d, th = base(th_name, "kenapa", page, total, with_tabs=True, active_idx=0)
-    lay = Layout(HEADER_WITH_TABS)
+    img, d, th = base(th_name, "kenapa", page, total, with_tabs=True,
+                      active_idx=0, panel=True)
+    lay = Layout(HEADER_WITH_TABS, right=PANEL_TEXT_RIGHT)
     # --- measure pass: total content height, then centre vertically ---
-    tlines, tsize = title_from_spec(s["title"], CONTENT_W, COVER_TITLE, "PERTAMAMU")
-    sub_lines = wrap(d, s["sub"], body(BODY), CONTENT_W)
-    try_lines = wrap(d, s["try_now"], body(BODY), CONTENT_W - 160)
+    # All cover text is narrowed to the left column beside the panel.
+    tlines, tsize = title_from_spec(s["title"], PANEL_TEXT_W, COVER_TITLE, "PERTAMAMU")
+    sub_lines = wrap(d, s["sub"], body(BODY), PANEL_TEXT_W)
+    try_lines = wrap(d, s["try_now"], body(BODY), PANEL_TEXT_W - 176)
     info = f"{len(spec['steps'])} LANGKAH   |   BUTUH: {'  -  '.join(spec['prerequisites'])}"
-    info_lines = wrap(d, info, mono(64, True), CONTENT_W)
-    result_lines = wrap(d, s["result"], body(BODY), CONTENT_W - 160) if s.get("result") else []
+    info_lines = wrap(d, info, mono(64, True), PANEL_TEXT_W)
+    result_lines = wrap(d, s["result"], body(BODY), PANEL_TEXT_W - 176) if s.get("result") else []
     title_h = len(tlines) * int(tsize * 1.08)
-    content_h = (200 + 60 + title_h + 60 + len(sub_lines) * int(BODY * 1.45) + 80
-                 + (100 + len(try_lines) * int(BODY * 1.45)) + 80
-                 + len(info_lines) * 110 + 80
+    content_h = (200 + 60 + title_h + 60 + len(sub_lines) * int(BODY * 1.45) + 56
+                 + (100 + len(try_lines) * int(BODY * 1.45)) + 56
+                 + len(info_lines) * 110 + 56
                  + (100 + len(result_lines) * int(BODY * 1.45)))
     avail = FOOTER_TOP - HEADER_WITH_TABS
     y = HEADER_WITH_TABS + max(0, (avail - content_h) // 2)
     # --- draw pass ---
     chip = f"EDISI #{spec['episode']:02d}"
     chip_w = 160 + int(d.textlength(chip, font=mono(88, True)))
-    d.rectangle([(MARGIN + 16, y + 16), (MARGIN + 16 + chip_w, y + 216)], fill=th["shadow"])
-    d.rectangle([(MARGIN, y), (MARGIN + chip_w, y + 200)], fill=th["chip_bg"],
-                outline=th["border"], width=8)
+    d.rounded_rectangle([(MARGIN + 16, y + 16), (MARGIN + 16 + chip_w, y + 216)],
+                        radius=48, fill=th["shadow"])
+    d.rounded_rectangle([(MARGIN, y), (MARGIN + chip_w, y + 200)], radius=48,
+                        fill=th["chip_bg"], outline=th["border"], width=8)
     d.text((MARGIN + 80, y + 52), chip, font=mono(88, True), fill=th["chip_text"])
     lay.add(MARGIN, y, MARGIN + chip_w + 16, y + 216, "chip")
     y += 200 + 60
@@ -469,16 +533,17 @@ def slide_cover(spec, s, page, total, shortlink):
     y += 60
     y = draw_lines(d, lay, MARGIN, y, sub_lines, body(BODY), th["dim"],
                    int(BODY * 1.45), "sub")
-    y += 80
+    y += 56
     y = draw_panel(d, lay, MARGIN, y, try_lines, th, th["hot"], th["border"],
-                   th["hot_text"], "try-panel")
-    y += 80
+                   th["hot_text"], "try-panel", right=PANEL_TEXT_RIGHT - 16)
+    y += 56
     y = draw_lines(d, lay, MARGIN, y, info_lines, mono(64, True), th["dim"],
                    110, "info")
-    y += 80
+    y += 56
     if result_lines:
         y = draw_panel(d, lay, MARGIN, y, result_lines, th, th["card"],
-                       EMERALD, th["card_text"], "result-panel")
+                       ORANGE, th["card_text"], "result-panel",
+                       right=PANEL_TEXT_RIGHT - 16)
     lay.check()
     return img
 
@@ -520,7 +585,7 @@ def slide_step(spec, s, page, total, shortlink):
     top = y
     # --- draw pass ---
     num = f"{step['n']:02d}"
-    d.text((MARGIN, y), num, font=anton(TITLE), fill=EMERALD)
+    d.text((MARGIN, y), num, font=anton(TITLE), fill=ORANGE)
     lay.add(*text_box(d, MARGIN, y, num, anton(TITLE)), "rail-num")
     y = draw_big_title(d, lay, tlines, tx, y, tsize, th, "step-title")
     y += 50
@@ -565,44 +630,49 @@ def slide_step(spec, s, page, total, shortlink):
 
 def slide_closing(spec, s, page, total, shortlink):
     th_name = "cream"
-    img, d, th = base(th_name, "jalankan", page, total, with_tabs=False)
-    lay = Layout(HEADER_NO_TABS)
-    # --- measure pass ---
-    tlines, tsize = title_from_spec(s["title"], CONTENT_W, COVER_TITLE, "GILIRANMU")
+    img, d, th = base(th_name, "jalankan", page, total, with_tabs=False,
+                      panel=True, hug=True)
+    lay = Layout(HEADER_NO_TABS, right=PANEL_TEXT_RIGHT)
+    # --- measure pass --- (text narrowed beside the character panel)
+    tlines, tsize = title_from_spec(s["title"], PANEL_TEXT_W, 300, "GILIRANMU")
     close_lines = []
     for ln in s["lines"]:
-        close_lines.extend(wrap(d, ln, body(BODY), CONTENT_W))
-    tip_lines = wrap(d, f"TIPS: {spec['tip']}", body(BODY), CONTENT_W - 160)
-    follow = ["Follow @peka.ai.id, edisi Tutorial Agent berikutnya tiap minggu.",
-              "Gabung komunitas lewat s.peka.ai.id/gabung.",
-              "Save + share kalau tutorialnya kepakai."]
+        close_lines.extend(wrap(d, ln, body(88), PANEL_TEXT_W))
+    tip_lines = wrap(d, f"TIPS: {spec['tip']}", body(88), PANEL_TEXT_W - 176)
+    follow = []
+    for ln in ["Follow @peka.ai.id, edisi Tutorial Agent berikutnya tiap minggu.",
+               "Gabung komunitas lewat s.peka.ai.id/gabung.",
+               "Save + share kalau tutorialnya kepakai."]:
+        follow.extend(wrap(d, ln, body(88), PANEL_TEXT_W - 176))
     title_h = len(tlines) * int(tsize * 1.08)
-    content_h = (title_h + 60 + (BODY + 4) + 120
-                 + len(close_lines) * int(BODY * 1.45) + 60 * len(s["lines"])
-                 + (100 + len(tip_lines) * int(BODY * 1.45)) + 80
-                 + (100 + len(follow) * int(BODY * 1.45)))
+    content_h = (title_h + 48 + 92 + 104
+                 + len(close_lines) * 127 + 40 * len(s["lines"])
+                 + (100 + len(tip_lines) * 127) + 44
+                 + (100 + len(follow) * 127))
     avail = FOOTER_TOP - HEADER_NO_TABS
     y = HEADER_NO_TABS + max(0, (avail - content_h) // 2)
     # --- draw pass ---
     y = draw_big_title(d, lay, tlines, MARGIN, y, tsize, th, "title")
-    y += 60
+    y += 48
     short = shortlink.replace("https://", "")
     check_clean(short)
-    d.text((MARGIN, y), short, font=f(BODY + 4), fill=EMERALD)
-    lay.add(*text_box(d, MARGIN, y, short, f(BODY + 4)), "shortlink")
-    y += 120
+    d.text((MARGIN, y), short, font=f(92), fill=ORANGE)
+    lay.add(*text_box(d, MARGIN, y, short, f(92)), "shortlink")
+    y += 104
     for ln in s["lines"]:
-        for wln in wrap(d, ln, body(BODY), CONTENT_W):
+        for wln in wrap(d, ln, body(88), PANEL_TEXT_W):
             check_clean(wln)
-            d.text((MARGIN, y), wln, font=body(BODY), fill=th["text"])
-            lay.add(*text_box(d, MARGIN, y, wln, body(BODY)), "closing-line")
-            y += int(BODY * 1.45)
-        y += 60
-    y = draw_panel(d, lay, MARGIN, y, tip_lines, th, th["card"], "#F59E0B",
-                   th["card_text"], "tip-panel")
-    y += 80
-    y = draw_panel(d, lay, MARGIN, y, follow, th, th["card"], EMERALD,
-                   th["card_text"], "follow-panel")
+            d.text((MARGIN, y), wln, font=body(88), fill=th["text"])
+            lay.add(*text_box(d, MARGIN, y, wln, body(88)), "closing-line")
+            y += 127
+        y += 40
+    y = draw_panel(d, lay, MARGIN, y, tip_lines, th, th["card"], ORANGE,
+                   th["card_text"], "tip-panel", font=body(88), lh=127,
+                   right=PANEL_TEXT_RIGHT - 16)
+    y += 44
+    y = draw_panel(d, lay, MARGIN, y, follow, th, th["card"], ORANGE,
+                   th["card_text"], "follow-panel", font=body(88), lh=127,
+                   right=PANEL_TEXT_RIGHT - 16)
     lay.check()
     return img
 

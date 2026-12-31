@@ -1,8 +1,15 @@
 #!/usr/bin/env python3
 """Threads carousel designer for tutorial-mirror editions.
 
-Peka yellow/black theme (NOT the HM premium paper theme, NOT the SPILL
-paper theme). Square 4096x4096 PIL slides, driven by the "carousel"
+2027 reference-card layout (user order 31 Dec 2026): bright Peka
+yellow #FFD030 canvas, halftone dots, orange #E85D00 sparkles and
+keyword/number accents, big black type narrowed to the left two
+thirds, large anime character panel on a cream curved shape in the
+right third (cover and closing; dense points/text/code slides stay
+full width), small real Peka logo tile bottom left on panel slides.
+No circular character sticker. Spec data unchanged. Square
+4096x4096 PIL slides,
+driven by the "carousel"
 section of the edition spec.json:
   {"slides": [{"type": "cover", "title": [...], "sub": "..."},
               {"type": "points", "title": "...",
@@ -28,12 +35,15 @@ from PIL import Image, ImageDraw, ImageFont
 BASE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(BASE, "animated", "assets")
 W = H = 4096
-BG = "#111111"
-CARD = "#1b1b1b"
-YELLOW = "#ffd60a"
-INK = "#f5f1e8"
-GRAY = "#8a8a8a"
-HAIR = "#2a2a2a"
+BG = "#FFD030"
+CARD = "#FFFFFF"
+CREAM = "#FFF3C4"
+HALFTONE = "#F2B705"
+ORANGE = "#E85D00"
+INK = "#111111"
+GRAY = "#5A4300"
+HAIR = "#111111"
+BRAND = os.path.join(BASE, "..", "brand")
 MARGIN = 240
 CONTENT_W = W - 2 * MARGIN
 
@@ -52,6 +62,88 @@ def body(sz):
 
 def mono(sz, bold=False):
     return _font("DejaVuSansMono-Bold.ttf" if bold else "DejaVuSansMono.ttf", sz)
+
+
+
+# --- 2027 reference-card character panel + real logo tile ---
+# Cutouts are prebuilt by brand/make_character_cutouts.py from
+# peka-anime-character.png / peka-anime-character-hug-logo.png.
+_CUTOUTS = {}
+PANEL_TEXT_W = 2140  # left column width on panel slides (margin 240)
+
+
+def _cutout(hug=False):
+    if hug not in _CUTOUTS:
+        name = ("peka-anime-character-hug-logo-cutout.png" if hug
+                else "peka-anime-character-cutout.png")
+        _CUTOUTS[hug] = Image.open(os.path.join(BRAND, name)).convert("RGBA")
+    return _CUTOUTS[hug]
+
+
+def paste_character_panel(img, hug=False, width=1600, top=620):
+    """Large character in the right third over a cream curved shape.
+
+    Text stays left of the returned x. The character bottom fades
+    into the cream shape instead of ending in a hard crop line.
+    """
+    d = ImageDraw.Draw(img)
+    d.ellipse([W - 1900, top + 620, W + 1600, H + 1000],
+              fill="#FFF6E3", outline=INK, width=5)
+    for gx in range(W - 820, W - 80, 190):
+        for gy in range(H - 760, H - 90, 190):
+            d.ellipse([gx - 17, gy - 17, gx + 17, gy + 17], fill="#F6C453")
+    sparkle(d, W - 250, top + 150, 52)
+    sparkle(d, W - 130, top + 470, 38)
+    char = _cutout(hug)
+    height = round(width * char.height / char.width)
+    char = char.resize((width, height), Image.LANCZOS)
+    alpha = char.getchannel("A")
+    fade = Image.new("L", (1, height), 255)
+    fade_h = int(height * 0.16)
+    for i in range(fade_h):
+        fade.putpixel((0, height - fade_h + i),
+                      round(255 * (1 - i / fade_h)))
+    char.putalpha(Image.composite(
+        alpha, Image.new("L", (width, height), 0),
+        fade.resize((width, height))))
+    x = W - 24 - width
+    img.paste(char, (x, top), char)
+    return x - 90
+
+
+def paste_logo(img, x, y, size):
+    """Real Peka logo tile, pasted deterministically, rounded corners."""
+    logo = Image.open(os.path.join(
+        BRAND, "peka-avatar-1080.png")).convert("RGB").resize(
+        (size, size), Image.LANCZOS)
+    mask = Image.new("L", (size, size), 0)
+    ImageDraw.Draw(mask).rounded_rectangle(
+        [0, 0, size - 1, size - 1], radius=size // 6, fill=255)
+    img.paste(logo, (int(x), int(y)), mask)
+    ImageDraw.Draw(img).rounded_rectangle(
+        [x, y, x + size - 1, y + size - 1], radius=size // 6,
+        outline=INK, width=max(4, size // 40))
+
+
+def sparkle(d, cx, cy, r, color=ORANGE):
+    k = r * 0.22
+    d.polygon([(cx, cy - r), (cx + k, cy - k), (cx + r, cy),
+               (cx + k, cy + k), (cx, cy + r), (cx - k, cy + k),
+               (cx - r, cy), (cx - k, cy - k)], fill=color)
+
+
+def decor(d):
+    """Halftone dot texture + orange sparkles in the free edge strips,
+    always behind the content (content starts at MARGIN)."""
+    for gy in range(180, H, 300):
+        for gx in range(180, W, 300):
+            corner = min(gx + gy, 2 * W - gx - gy) / (2 * W)
+            r = int(30 - 18 * corner)
+            d.ellipse([gx - r, gy - r, gx + r, gy + r], fill=HALFTONE)
+    sparkle(d, 120, 1100, 52)
+    sparkle(d, W - 120, 700, 44)
+    sparkle(d, 120, 3200, 44)
+    sparkle(d, W - 120, 3500, 52)
 
 
 def wrap(d, text, font, max_w):
@@ -73,28 +165,52 @@ def check_clean(text):
     assert "\u2014" not in text and "\u2013" not in text, f"dash terlarang: {text[:60]}"
 
 
-def base(page, total):
+def base(page, total, panel=False, hug=False):
     img = Image.new("RGB", (W, H), BG)
     d = ImageDraw.Draw(img)
-    d.text((MARGIN, 150), "TUTORIAL PEKA", font=mono(72, True), fill=YELLOW)
-    # lockup mascot sized to fit fully above the rule (mascot is tall,
-    # aspect h/w ~2.22, so width follows from a 230px height budget)
-    mas = Image.open(os.path.join(ASSETS, "mascot-p-clear.png")).convert("RGBA")
-    mas_h = 230
-    mas_w = int(mas_h * mas.width / mas.height)
-    mas = mas.resize((mas_w, mas_h))
-    img.paste(mas, (W - MARGIN - mas_w - 420, 140), mas)
-    d.text((W - MARGIN - 400, 165), "peka.ai.id", font=f(84), fill=INK)
-    d.line([(MARGIN, 380), (W - MARGIN, 380)], fill=HAIR, width=6)
-    d.rectangle([(MARGIN, 380), (MARGIN + 320, 380)], fill=YELLOW, width=6)
-    d.text((MARGIN, H - 200), "Follow @peka.ai.id  -  Gabung: s.peka.ai.id/gabung",
-           font=body(56), fill=GRAY)
-    d.text((W - MARGIN - 300, H - 200), f"{page}/{total}", font=mono(56, True), fill=GRAY)
+    decor(d)
+    if panel:
+        paste_character_panel(img, hug=hug, width=1600, top=620)
+        d = ImageDraw.Draw(img)
+    d.text((MARGIN, 150), "TUTORIAL PEKA", font=mono(72, True), fill=ORANGE)
+    if not panel:
+        # header corner lockup on dense slides: small logo + wordmark
+        word = "peka.ai.id"
+        wf = f(84)
+        tx = W - MARGIN - d.textlength(word, font=wf)
+        logo_size = 150
+        paste_logo(img, tx - 36 - logo_size, 150, logo_size)
+        d = ImageDraw.Draw(img)
+        d.text((tx, 165), word, font=wf, fill=INK)
+    rule_right = MARGIN + PANEL_TEXT_W if panel else W - MARGIN
+    d.line([(MARGIN, 380), (rule_right, 380)], fill=HAIR, width=8)
+    d.line([(MARGIN, 380), (MARGIN + 320, 380)], fill=ORANGE, width=14)
+    if panel:
+        # Small logo bottom left; footer stays in the left column.
+        paste_logo(img, MARGIN, H - 215, 140)
+        d = ImageDraw.Draw(img)
+        d.text((MARGIN + 180, H - 185), "Peka AI  @peka.ai.id",
+               font=f(64), fill=INK)
+        d.text((MARGIN, H - 330), "Gabung: s.peka.ai.id/gabung",
+               font=body(58), fill=INK)
+        label = f"{page}/{total}"
+        d.text((rule_right - 560 - d.textlength(label, font=mono(56, True)),
+                H - 185), label, font=mono(56, True), fill=ORANGE)
+    else:
+        d.text((MARGIN, H - 200), "Follow @peka.ai.id  -  Gabung: s.peka.ai.id/gabung",
+               font=body(56), fill=INK)
+        d.text((W - MARGIN - 300, H - 200), f"{page}/{total}", font=mono(56, True), fill=ORANGE)
     return img, d
 
 
-def draw_title(d, title, y, size=170):
-    lines = title if isinstance(title, list) else wrap(d, title, f(size), CONTENT_W)
+def draw_title(d, title, y, size=170, max_w=CONTENT_W):
+    if isinstance(title, list):
+        lines = title
+        while size > 90 and any(
+                d.textlength(ln, font=f(size)) > max_w for ln in lines):
+            size -= 10
+    else:
+        lines = wrap(d, title, f(size), max_w)
     for ln in lines:
         check_clean(ln)
         d.text((MARGIN, y), ln, font=f(size), fill=INK)
@@ -103,21 +219,20 @@ def draw_title(d, title, y, size=170):
 
 
 def slide_cover(spec, page, total):
-    img, d = base(page, total)
+    img, d = base(page, total, panel=True)
     y = 560
-    y = draw_title(d, spec["title"], y, 200)
-    for ln in wrap(d, spec["sub"], body(96), CONTENT_W):
+    y = draw_title(d, spec["title"], y, 210, max_w=PANEL_TEXT_W)
+    y += 40
+    for ln in wrap(d, spec["sub"], body(96), PANEL_TEXT_W):
         check_clean(ln)
-        d.text((MARGIN, y + 40), ln, font=body(96), fill=GRAY)
+        d.text((MARGIN, y), ln, font=body(96), fill=GRAY)
         y += 140
-    # big mascot, fully inside the canvas (bottom above the footer)
-    mas = Image.open(os.path.join(ASSETS, "mascot-p-clear.png")).convert("RGBA")
-    big_h = int(900 * mas.height / mas.width)
-    mas = mas.resize((900, big_h))
-    img.paste(mas, (W - MARGIN - 900, H - 260 - big_h), mas)
-    d.text((MARGIN, H - 420), "Tutorial praktis buat kamu,",
-           font=body(72), fill=GRAY)
-    d.text((MARGIN, H - 330), "langsung bisa dicoba hari ini.", font=body(72), fill=GRAY)
+    y = max(y + 90, H - 860)
+    d.line([(MARGIN, y), (MARGIN + 420, y)], fill=ORANGE, width=16)
+    d.text((MARGIN, y + 60), "Tutorial praktis buat kamu,",
+           font=body(78), fill=INK)
+    d.text((MARGIN, y + 170), "langsung bisa dicoba hari ini.",
+           font=body(78), fill=INK)
     return img
 
 
@@ -127,10 +242,14 @@ def slide_points(spec, page, total):
     for i, item in enumerate(spec["items"]):
         check_clean(item["head"])
         check_clean(item["body"])
-        d.text((MARGIN, y), f"{i + 1}", font=f(150), fill=YELLOW)
+        body_lines = wrap(d, item["body"], body(92), CONTENT_W - 260)
+        card_h = 210 + len(body_lines) * 132 + 40
+        d.rounded_rectangle([(MARGIN - 48, y - 16), (W - MARGIN + 48, y + card_h)],
+                            radius=56, fill=CARD, outline=INK, width=7)
+        d.text((MARGIN, y), f"{i + 1}", font=f(150), fill=ORANGE)
         d.text((MARGIN + 260, y + 18), item["head"], font=f(110), fill=INK)
         y += 210
-        for ln in wrap(d, item["body"], body(92), CONTENT_W - 260):
+        for ln in body_lines:
             d.text((MARGIN + 260, y), ln, font=body(92), fill=INK)
             y += 132
         y += 90
@@ -151,9 +270,9 @@ def slide_text(spec, page, total):
         while size > 52 and d.textlength(code, font=mono(size, True)) > CONTENT_W - 160:
             size -= 4
         y += 60
-        d.rounded_rectangle([(MARGIN, y), (W - MARGIN, y + 260)], radius=40, fill=CARD,
-                            outline=YELLOW, width=6)
-        d.text((MARGIN + 80, y + 78), code, font=mono(size, True), fill=YELLOW)
+        d.rounded_rectangle([(MARGIN, y), (W - MARGIN, y + 260)], radius=48, fill=CARD,
+                            outline=INK, width=7)
+        d.text((MARGIN + 80, y + 78), code, font=mono(size, True), fill=INK)
     return img
 
 
@@ -190,8 +309,8 @@ def slide_code(spec, page, total):
     size, lines = fit_code_lines(d, spec["code"], inner)
     font = mono(size)
     panel_h = 200 + len(lines) * int(size * 1.45)
-    d.rounded_rectangle([(MARGIN, y), (W - MARGIN, y + panel_h)], radius=40,
-                        fill=CARD, outline=YELLOW, width=6)
+    d.rounded_rectangle([(MARGIN, y), (W - MARGIN, y + panel_h)], radius=48,
+                        fill=CARD, outline=INK, width=7)
     d.ellipse([(MARGIN + 70, y + 62), (MARGIN + 110, y + 102)], fill="#ff5f57")
     d.ellipse([(MARGIN + 140, y + 62), (MARGIN + 180, y + 102)], fill="#febc2e")
     d.ellipse([(MARGIN + 210, y + 62), (MARGIN + 250, y + 102)], fill="#28c840")
@@ -210,18 +329,21 @@ def slide_code(spec, page, total):
 
 
 def slide_closing(spec, page, total):
-    img, d = base(page, total)
-    y = draw_title(d, spec["title"], 560, 190) + 40
+    img, d = base(page, total, panel=True, hug=True)
+    y = draw_title(d, spec["title"], 560, 200, max_w=PANEL_TEXT_W) + 40
     short = spec["shortlink"].replace("https://", "")
     # proportional bold, not mono: a monospace font gives every "." a
     # full-width cell, so s.peka.ai.id renders as "s . peka . ai . id"
-    d.text((MARGIN, y + 60), short, font=f(120), fill=YELLOW)
-    y += 320
+    size = 130
+    while size > 80 and d.textlength(short, font=f(size)) > PANEL_TEXT_W:
+        size -= 10
+    d.text((MARGIN, y + 60), short, font=f(size), fill=ORANGE)
+    y += 340
     for ln in spec["lines"]:
         check_clean(ln)
-        for wln in wrap(d, ln, body(96), CONTENT_W):
-            d.text((MARGIN, y), wln, font=body(96), fill=INK)
-            y += 140
+        for wln in wrap(d, ln, body(92), PANEL_TEXT_W):
+            d.text((MARGIN, y), wln, font=body(92), fill=INK)
+            y += 134
         y += 30
     return img
 

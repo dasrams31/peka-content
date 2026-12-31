@@ -66,7 +66,7 @@ def main():
     spec_path = sys.argv[1]
     out_dir = sys.argv[2]
     args = sys.argv[3:]
-    theme_name = "dark-grid"
+    theme_name = None  # default resolved below: spec theme_name, else anime-yellow
     no_render = False
     music_lane = None
     no_music = False
@@ -95,6 +95,8 @@ def main():
         music_lane = spec.get("music_lane", "cyberpunk")
     assert music_lane in MUSIC_LANES, f"unknown music lane {music_lane}"
     spec["music_lane"] = music_lane
+    if theme_name is None:
+        theme_name = spec.get("theme_name", "anime-yellow")
     with open(os.path.join(BASE, "themes.json"), encoding="utf-8") as fh:
         themes = json.load(fh)
     assert theme_name in themes, f"unknown theme {theme_name}"

@@ -1,35 +1,42 @@
 #!/usr/bin/env python3
-"""Build IG/FB story 1080x1920 v3: ajakan gabung Komunitas Peka AI.
-Tidy edition: fewer elements, strict center column, even rhythm.
-Mascot directly on dark bg with soft glow (no disc), no floating bubbles,
-no chips row. One big word + one clean line + divider + two slim cards.
+"""Build IG/FB story 1080x1920: ajakan gabung Komunitas Peka AI.
+
+Reference card layout (31 Dec 2026, see ../ANIME-DESIGN-SYSTEM.md):
+bright Peka yellow canvas, large anime character panel on the right
+over a cream curved shape, headline and subtitle narrowed to the left
+column, group cards full width below the panel, small real logo tile
+plus peka.ai.id at the bottom. Same invitation copy as before.
 """
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageFont, ImageFilter
 
 W, H = 1080, 1920
-OUT = Path("/home/hatch/workspace/peka-content/community-story/2026-11-07/story-1080x1920.png")
+OUT = Path("/home/hatch/workspace/peka-content/community-story/anime-sample-story.png")
 OUT.parent.mkdir(parents=True, exist_ok=True)
-MASCOT = "/home/hatch/workspace/peka-content/piko/piko-speaking.png"
+LOGO = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
+CHARACTER = "/home/hatch/workspace/peka-content/brand/peka-anime-character-hug-logo.png"
 
-BASE = (14, 14, 16)
+BASE = (255, 208, 48)
 WHITE = (255, 255, 255)
 YELLOW = (255, 214, 10)
-GREY = (148, 163, 184)
+BLACK = (17, 17, 17)
+ORANGE = (255, 107, 0)
+CREAM = (255, 246, 220)
+GREY = (60, 45, 0)
 GREEN = (37, 211, 102)
 BLUE = (34, 158, 217)
 
 def font(name, size):
     return ImageFont.truetype(f"/usr/share/fonts/truetype/dejavu/{name}.ttf", size)
 
-F_BIG = font("DejaVuSans-Bold", 132)
-F_SUB = font("DejaVuSans-Bold", 76)
-F_BODY = font("DejaVuSans", 37)
+F_BIG = font("DejaVuSans-Bold", 80)
+F_SUB = font("DejaVuSans-Bold", 60)
+F_BODY = font("DejaVuSans", 34)
 F_CARD_T = font("DejaVuSans-Bold", 44)
 F_CARD_L = font("DejaVuSans-Bold", 34)
 F_NOTE = font("DejaVuSans", 37)
-F_FOOT = font("DejaVuSans-Bold", 46)
-F_PILL = font("DejaVuSans-Bold", 32)
+F_FOOT = font("DejaVuSans-Bold", 30)
+F_PILL = font("DejaVuSans-Bold", 21)
 
 img = Image.new("RGB", (W, H), BASE)
 d = ImageDraw.Draw(img)
@@ -43,54 +50,78 @@ def text_center(y, text, f, fill):
     d.text(((W - w) / 2, y), text, font=f, fill=fill)
     return y + h
 
-def tracked_center(y, text, f, fill, tracking=16):
-    widths = [d.textbbox((0, 0), ch, font=f)[2] for ch in text]
-    total = sum(widths) + tracking * (len(text) - 1)
-    x = (W - total) / 2
-    for ch, w in zip(text, widths):
-        d.text((x, y), ch, font=f, fill=fill)
-        x += w + tracking
+def keyed_character(path):
+    """Character figure cut out of its yellow background by flood-fill
+    keying from the borders, so the asset yellow blends into the canvas
+    and the enclosed yellow P mascot body survives."""
+    im = Image.open(path).convert("RGB")
+    r, g, b = im.split()
+    mask = r.point(lambda v: 255 if v > 225 else 0)
+    mask = ImageChops.darker(mask, g.point(lambda v: 255 if v > 185 else 0))
+    mask = ImageChops.darker(mask, b.point(lambda v: 255 if v < 125 else 0))
+    mask = ImageChops.darker(
+        mask, ImageChops.subtract(r, b).point(lambda v: 255 if v > 125 else 0))
+    w, h = im.size
+    for xy in [(0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1),
+               (w // 2, 0), (0, h // 2), (w - 1, h // 2), (w // 2, h - 1)]:
+        if mask.getpixel(xy) == 255:
+            ImageDraw.floodfill(mask, xy, 128)
+    alpha = mask.point(lambda v: 0 if v == 128 else 255)
+    alpha = alpha.filter(ImageFilter.MinFilter(7)).filter(
+        ImageFilter.GaussianBlur(1.0))
+    out = im.convert("RGBA")
+    out.putalpha(alpha)
+    return out.crop(out.getchannel("A").getbbox())
 
-# faint dot grid (very subtle)
-for gx in range(38, W, 76):
-    for gy in range(38, H, 76):
-        d.ellipse([gx - 2, gy - 2, gx + 2, gy + 2], fill=(24, 24, 28))
+def character_panel(img, height, top, overflow=30):
+    """Large character panel on the right over a cream curved shape,
+    like the Selamat Menyambut 2027 reference card."""
+    fig = keyed_character(CHARACTER)
+    fw = int(fig.width * height / fig.height)
+    fig = fig.resize((fw, height), Image.LANCZOS)
+    x = W - fw + overflow
+    d = ImageDraw.Draw(img)
+    d.ellipse([x + fw * 0.28, top + height * 0.38,
+               W + fw * 0.50, top + height * 1.24], fill=CREAM)
+    img.paste(fig, (x, top), fig)
+    return ImageDraw.Draw(img)
 
-# soft yellow glow behind mascot
-glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-gd = ImageDraw.Draw(glow)
-gd.ellipse([290, 190, 790, 690], fill=(255, 214, 10, 45))
-glow = glow.filter(ImageFilter.GaussianBlur(100))
-img.paste(glow, (0, 0), glow)
-d = ImageDraw.Draw(img)
+# halftone dots and sparkles on the text side
+for gx in range(30, W, 64):
+    for gy in range(30, H, 64):
+        d.ellipse([gx - 3, gy - 3, gx + 3, gy + 3], fill=(255, 190, 20))
+for sx, sy, r in [(90, 90, 22), (640, 110, 18), (80, 900, 18),
+                  (120, 1620, 20), (960, 1620, 22)]:
+    d.polygon([(sx, sy - r), (sx + r // 4, sy - r // 4), (sx + r, sy),
+               (sx + r // 4, sy + r // 4), (sx, sy + r),
+               (sx - r // 4, sy + r // 4), (sx - r, sy),
+               (sx - r // 4, sy - r // 4)], fill=ORANGE)
+d.ellipse([-300, 1680, 260, 2200], fill=CREAM)
 
-# yellow frame
-d.rectangle([0, 0, W - 1, H - 1], outline=YELLOW, width=10)
+# large character panel, right side
+d = character_panel(img, 840, 360)
 
-# top pill: KOMUNITAS PEKA AI
+# top pill: KOMUNITAS PEKA AI, small branding, top left
 pill_text = "KOMUNITAS PEKA AI"
 pw, ph = text_size(pill_text, F_PILL)
-px0 = (W - pw) // 2 - 34
-py0, py1 = 110, 110 + ph + 30
-d.rounded_rectangle([px0, py0, px0 + pw + 68, py1], radius=(py1 - py0) // 2, fill=YELLOW)
-d.text((px0 + 34, py0 + 13), pill_text, font=F_PILL, fill=(17, 17, 17))
+px0, py0 = 70, 120
+d.rounded_rectangle([px0, py0, px0 + pw + 44, py0 + ph + 20],
+                    radius=(ph + 20) // 2, fill=BLACK)
+d.text((px0 + 22, py0 + 9), pill_text, font=F_PILL, fill=YELLOW)
 
-# mascot, centered, no disc
-mascot = Image.open(MASCOT).convert("RGBA").resize((460, 460), Image.LANCZOS)
-img.paste(mascot, (540 - 230, 230), mascot)
-d = ImageDraw.Draw(img)
+# headline, left column, clear of the character
+d.text((70, 200), "GABUNG", font=F_BIG, fill=BLACK)
+d.text((70, 315), "Komunitas", font=F_SUB, fill=BLACK)
+d.text((70, 390), "Peka AI", font=F_SUB, fill=ORANGE)
 
-# title
-tracked_center(770, "GABUNG", F_BIG, YELLOW, tracking=18)
-text_center(930, "Komunitas Peka AI", F_SUB, WHITE)
-
-# subtitle
-text_center(1060, "Info AI terbaru, bansos, dan diskusi.", F_BODY, GREY)
+# subtitle, left column
+d.text((70, 500), "Info AI terbaru,", font=F_BODY, fill=GREY)
+d.text((70, 546), "bansos dan diskusi.", font=F_BODY, fill=GREY)
 
 # divider
-d.rectangle([495, 1160, 585, 1165], fill=YELLOW)
+d.rectangle([70, 640, 160, 646], fill=ORANGE)
 
-# group cards (slim, uniform)
+# group cards (slim, uniform), full width below the panel
 def wa_icon(cx, cy, r, color):
     import math
     d.arc([cx - r, cy - r, cx + r, cy + r], start=195, end=345, fill=color, width=12)
@@ -112,15 +143,22 @@ def card(y0, h, bg, title, link, icon_fn, icon_color):
     d.ellipse([icx - ir, icy - ir, icx + ir, icy + ir], fill=WHITE)
     icon_fn(icx, icy, 30, icon_color)
     tx = x0 + 195
-    d.text((tx, y0 + 40), title, font=F_CARD_T, fill=WHITE)
-    d.text((tx, y0 + 100), link, font=F_CARD_L, fill=WHITE)
+    d.text((tx, y0 + 36), title, font=F_CARD_T, fill=WHITE)
+    d.text((tx, y0 + 96), link, font=F_CARD_L, fill=WHITE)
 
-card(1240, 170, GREEN, "Gabung Grup WhatsApp", "s.peka.ai.id/k4iKBr", wa_icon, GREEN)
-card(1440, 170, BLUE, "Gabung Grup Telegram", "s.peka.ai.id/pP4SHD", tg_icon, BLUE)
+card(1180, 165, GREEN, "Gabung Grup WhatsApp", "s.peka.ai.id/k4iKBr", wa_icon, GREEN)
+card(1375, 165, BLUE, "Gabung Grup Telegram", "s.peka.ai.id/pP4SHD", tg_icon, BLUE)
 
-# footer
-text_center(1690, "Gratis, tanpa daftar.", F_NOTE, GREY)
-text_center(1760, "peka.ai.id", F_FOOT, YELLOW)
+# footer: note, then small logo tile plus peka.ai.id
+text_center(1600, "Gratis, tanpa daftar.", F_NOTE, GREY)
+logo = Image.open(LOGO).convert("RGB").resize((52, 52), Image.LANCZOS)
+logo_mask = Image.new("L", (52, 52), 0)
+ImageDraw.Draw(logo_mask).rounded_rectangle([0, 0, 51, 51], radius=16, fill=255)
+fw, _ = text_size("peka.ai.id", F_FOOT)
+lx = (W - (52 + 16 + fw)) // 2
+img.paste(logo, (lx, 1692), logo_mask)
+d = ImageDraw.Draw(img)
+d.text((lx + 68, 1702), "peka.ai.id", font=F_FOOT, fill=BLACK)
 
 img.save(OUT, "PNG")
 print(f"saved {OUT} {img.size}")

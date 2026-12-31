@@ -215,3 +215,67 @@ fails with `Cannot access 'COMIC_MOTIF' before initialization`.
 - `styles/peka-komik/demo/` (6s, two eras, one moon → sun morph):
   build OK, tile deterministic: true, stills eyeballed against
   `look-night.png` / `look-morning.png`.
+
+## Anime redesign, locked 31 December 2026
+
+User order 31 December 2026: Komik Peka redesigned to anime style,
+following `~/workspace/peka-content/ANIME-DESIGN-SYSTEM.md`. This section
+supersedes the two-era navy/cream ground and Piko-only hero above for new
+episodes; old rendered episodes stay as they are.
+
+- Ground: bright Peka yellow poster canvas with halftone dots, orange
+  sparkles, white rounded shapes, speed lines. Night confusion beats use
+  a dark navy panel inset on the yellow canvas, not a full dark ground.
+- Hero: one original anime character as visual guide, reference look
+  `brand/peka-anime-character-hug-logo.png` (brown bob, cream cardigan),
+  reacting to the pain point, pointing at the hook number, celebrating
+  the payoff. Piko the logo mark stays as her companion prop, hugged or
+  beside her, never replaced by a font letter.
+- Real logo tile (`brand/peka-avatar-1080.png`, yellow P on black rounded
+  tile) is pasted deterministically in a corner of cover and closing
+  frames, retained as before. Never ask the image model to draw it.
+- Speech bubbles, starburst shout, thick black panel frames, and halftone
+  corners stay; bubble text carries the dialogue, big black type carries
+  the hook, orange carries the single biggest number or keyword.
+- Voiceover: `id-ID-GadisNeural` pitch +25Hz rate +15%, no rubberband,
+  locked 31 December 2026. Bubble pop still syncs to voice line start.
+- Motion: spring pop entrances with overshoot, stagger 0.14 to 0.20s,
+  exit 0.35s, idle sine bob on the character, deterministic render,
+  1080x1920 yuv420p 30s. Frame-check every scene before posting.
+- Sample panel: `styles/peka-komik/anime-sample-panel.png`.
+
+## Reference card layout, locked 31 December 2026
+
+User order 31 December 2026, following the Reference card layout section
+of `~/workspace/peka-content/ANIME-DESIGN-SYSTEM.md` (reference
+`brand/peka-anime-reference-card-2027.jpg`). This supersedes the hero
+placement above for new episodes; the small circle character sticker and
+the centred character box are retired as the main character treatment.
+
+- Cover, hook, and closing panels: large anime character panel occupying
+  the right third of the 1080x1920 canvas, upper body, waving or
+  reacting, on a cream curved shape behind her that separates character
+  from text. Asset `brand/peka-anime-character.png` for the panel,
+  `brand/peka-anime-character-hug-logo.png` where hugging the Piko
+  mascot fits. Her yellow background blends into the yellow canvas; the
+  panel's left edge is elliptical, fading top and bottom into the cream
+  shape, never a straight cut through her hair or face.
+- All headline, number, speech bubble, and body text narrowed to the
+  left two thirds (about 520px on a 1080 canvas). Text and bubbles never
+  run under or over the character; the bubble tail may cross the cream
+  shape toward her, never her face. A covered word is a failed design.
+- Giant orange number or keyword, big black condensed headline above it,
+  speech bubble below, sparkles and halftone accents, thick black panel
+  frame over the whole panel.
+- Small real logo tile plus Peka AI and @peka.ai.id at the bottom left
+  (about 64px tile on 1080), following the closing logo size rule. The
+  Follow text stays in the left column, clear of the character.
+- Dense dialogue panels stay clean without the large panel when it would
+  crowd the bubbles; cover and closing panels always use it.
+- Motion: the character panel slides in from the right with an eased
+  overshoot (opacity plus translate, never a lone fade), headline and
+  bubble stagger after it, idle sine bob on the character, bubble pop
+  still syncs to the voice line start. Deterministic render, frame-check
+  every scene before posting.
+- Sample panel: `styles/peka-komik/anime-sample-panel.png`, rendered by
+  `styles/peka-komik/render_anime_sample_panel.py`.

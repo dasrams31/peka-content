@@ -1,26 +1,44 @@
 #!/usr/bin/env python3
 """Prompt Harian carousel generator (2 slides, 4096x4096).
 
-Design: two-tone flip. Slide 1 = Peka yellow with giant black type and a
-tilted chat-bubble teaser. Slide 2 = black with the full prompt inside a
-yellow chat bubble (mono type), usage tips, and a comment trigger.
-Locked Peka lockup top-right on both slides (mascot + peka.ai.id).
+Reference card layout (locked 31 Dec 2026, see
+../ANIME-DESIGN-SYSTEM.md "Reference card layout"): bright yellow
+#FFD030 canvas, a large anime character panel occupying the right
+third on a cream curved shape, all text narrowed to the left two
+thirds (never under the character), giant black/orange type,
+halftone dots and sparkles, and the small real Peka logo tile
+bottom left. No small circular character sticker. Slide 1 is the
+poster cover (giant type + chat-bubble teaser in the left
+column), slide 2 is the dense full-prompt slide (clean, no large
+panel, per the dense-slide rule).
 
 Usage: python3 prompt_harian.py <spec.json>
 Spec: {"episode": 1, "category": "KONTEN", "title": "...", "prompt": "...",
        "tips": ["...", "...", "..."], "out_dir": "/abs/path"}
 """
 import json
+import os
 import sys
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 S = 4096
-YELLOW = (255, 214, 10)
+ANIME_YELLOW = (255, 208, 48)  # #FFD030
+ORANGE = (232, 93, 0)  # #E85D00
+YELLOW = ANIME_YELLOW
 BLACK = (17, 17, 17)
 INK = (22, 22, 22)
+CREAM = (255, 248, 231)
 WHITE = (255, 255, 255)
-GRAY = (168, 168, 158)
+GRAY = (74, 64, 44)
+
+# Reference card geometry: text in the left two thirds, character
+# panel on the right third, clear of the character's waving hand.
+TEXT_X = 220
+TEXT_W = 2140
+TEXT_RIGHT = TEXT_X + TEXT_W  # 2360
+PANEL_X = 2200
+PANEL_W = 1980
 
 FB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FR = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
@@ -40,38 +58,168 @@ def mono(sz, bold=False):
     return ImageFont.truetype(FMB if bold else FM, sz)
 
 
-# --- mascot with chroma-key (same source as spill/spill.py) ---
-_m = Image.open("/home/hatch/workspace/peka-logo/mascot-p.png").convert("RGB")
-_mmask = Image.new("L", _m.size, 0)
-_mp = _m.load()
-_mk = _mmask.load()
-for yy in range(_m.size[1]):
-    for xx in range(_m.size[0]):
-        r, g, b = _mp[xx, yy]
-        if r > 30 or g > 30 or b > 30:
-            _mk[xx, yy] = 255
-_creature = _m.crop(_mmask.getbbox())
-_cmask = _mmask.crop(_mmask.getbbox())
+# --- brand assets: real logo tile + anime character panel art ---
+_BRAND = "/home/hatch/workspace/peka-content/brand"
+_logo_tile = Image.open(f"{_BRAND}/peka-avatar-1080.png").convert("RGB")
+_cutout_cache = {}
+
+
+def _cutout(name):
+    """Character art with its yellow background keyed out.
+
+    The source PNGs are RGB on a flat yellow backdrop. Yellow pixels
+    connected to the top/left/right borders (plus the bottom
+    corners, so the mascot stem touching the bottom edge survives)
+    are background; small enclosed yellow pockets inside hair loops
+    are background too, while the large yellow mascot components of
+    the hug-logo art are kept. Alpha is eroded and feathered to
+    kill the yellow fringe.
+    """
+    if name in _cutout_cache:
+        return _cutout_cache[name]
+    import numpy as np
+    from scipy import ndimage
+
+    im = Image.open(f"{_BRAND}/{name}").convert("RGB")
+    a = np.asarray(im).astype(np.int16)
+    r, g, b = a[:, :, 0], a[:, :, 1], a[:, :, 2]
+    yellow = (r > 200) & (g > 170) & (b < 140) & ((r - b) > 110) & ((g - b) > 80)
+    lab, _ = ndimage.label(yellow)
+    sizes = np.bincount(lab.ravel())
+    h, w = yellow.shape
+    border = set(np.unique(lab[0, :])) | set(np.unique(lab[:, 0])) \
+        | set(np.unique(lab[:, w - 1])) \
+        | set(np.unique(lab[h - 1, :500])) \
+        | set(np.unique(lab[h - 1, w - 400:]))
+    border.discard(0)
+    keep = set()
+    for i, sl in enumerate(ndimage.find_objects(lab), start=1):
+        if sl is None or sizes[i] < 5000:
+            continue
+        area = (sl[0].stop - sl[0].start) * (sl[1].stop - sl[1].start)
+        if sizes[i] >= 25000 or sizes[i] / area > 0.7:
+            keep.add(i)
+    bg = np.isin(lab, list(border)) | (yellow & ~np.isin(lab, list(keep)))
+    alpha = np.where(bg, 0, 255).astype(np.uint8)
+    alpha = ndimage.binary_erosion(alpha > 0, iterations=2).astype(np.uint8) * 255
+    alpha = np.asarray(Image.fromarray(alpha).filter(ImageFilter.GaussianBlur(1.5)))
+    out = Image.fromarray(np.dstack([np.asarray(im), alpha]), "RGBA")
+    _cutout_cache[name] = out
+    return out
 
 
 def lockup(img, cy, mh, color, chip=None):
-    """Locked Peka lockup: mascot + 'peka.ai.id', right edge at x=3876."""
+    """Real Peka logo tile (pasted, never generated) + 'peka.ai.id',
+    right edge at x=3876. Kept for the dense slide 2 header; the
+    poster cover uses logo_small() bottom left instead."""
     d = ImageDraw.Draw(img)
-    cr = _creature.resize((int(_creature.width * mh / _creature.height), mh), Image.LANCZOS)
-    mr = _cmask.resize(cr.size, Image.LANCZOS)
     tf = f(int(mh * 0.74))
     label = "peka.ai.id"
     ascent, descent = tf.getmetrics()
     tx = 3876 - d.textlength(label, font=tf)
     ty = cy - (ascent + descent) // 2
-    mx = int(tx - 52 - cr.width)
+    mx = int(tx - 52 - mh)
     my = cy - mh // 2
     if chip is not None:
         pad = 40
-        d.rounded_rectangle([mx - pad, my - pad, mx + cr.width + pad, my + mh + pad],
-                            radius=68, fill=chip)
-    img.paste(cr, (mx, my), mr)
+        d.rounded_rectangle([mx - pad, my - pad, 3876 + pad, my + mh + pad],
+                            radius=68, fill=WHITE, outline=INK, width=10)
+    tile = _logo_tile.resize((mh, mh), Image.LANCZOS)
+    mask = Image.new("L", (mh, mh), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, mh, mh],
+                                           radius=int(mh * 0.22), fill=255)
+    img.paste(tile, (mx, my), mask)
+    d.rounded_rectangle([mx, my, mx + mh, my + mh], radius=int(mh * 0.22),
+                        outline=INK if chip is not None else color,
+                        width=max(4, mh // 28))
     d.text((tx, ty), label, font=tf, fill=color)
+
+
+def logo_small(img, x=TEXT_X, y=S - 256, mh=170):
+    """Small real logo tile + 'Peka AI | @peka.ai.id', bottom left,
+    per the reference card and the closing logo size rule."""
+    d = ImageDraw.Draw(img)
+    tile = _logo_tile.resize((mh, mh), Image.LANCZOS)
+    mask = Image.new("L", (mh, mh), 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, mh, mh],
+                                           radius=int(mh * 0.22), fill=255)
+    img.paste(tile, (x, y), mask)
+    d.rounded_rectangle([x, y, x + mh, y + mh], radius=int(mh * 0.22),
+                        outline=INK, width=6)
+    tx = x + mh + 44
+    ty = y + (mh - 128) // 2
+    d.text((tx, ty), "Peka ", font=f(104), fill=INK)
+    tx += d.textlength("Peka ", font=f(104))
+    d.text((tx, ty), "AI", font=f(104), fill=ORANGE)
+    tx += d.textlength("AI", font=f(104)) + 36
+    d.line([tx, ty + 8, tx, ty + 116], fill=INK, width=6)
+    d.text((tx + 36, ty + 10), "@peka.ai.id", font=fr(92), fill=INK)
+
+
+def halftone(img, x0, y0, cols, rows, spacing=118):
+    """Manga halftone dot cluster; dot radius grows diagonally."""
+    d = ImageDraw.Draw(img)
+    dot = (244, 166, 32)
+    for j in range(rows):
+        for i in range(cols):
+            r = 10 + 22 * (i + j) / max(1, cols + rows - 2)
+            cx, cy = x0 + i * spacing, y0 + j * spacing
+            d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=dot)
+
+
+def sparkle(d, cx, cy, r, fill=ORANGE):
+    """Four-point anime sparkle with a black sticker outline."""
+    pts = [(cx, cy - r), (cx + r * 0.22, cy - r * 0.22), (cx + r, cy),
+           (cx + r * 0.22, cy + r * 0.22), (cx, cy + r),
+           (cx - r * 0.22, cy + r * 0.22), (cx - r, cy),
+           (cx - r * 0.22, cy - r * 0.22)]
+    d.polygon(pts, fill=fill, outline=INK, width=max(4, r // 14))
+
+
+def character_panel(img, hug=False, top=200):
+    """Large anime character panel on the right third, over a cream
+    curved shape, per the reference card. Draw this first, then the
+    left-column text (which never crosses TEXT_RIGHT)."""
+    d = ImageDraw.Draw(img)
+    d.ellipse([2520, 1050, 5300, 4700], fill=CREAM)
+    d.arc([2452, 982, 5232, 4632], start=90, end=270, fill=ORANGE, width=10)
+    art = _cutout("peka-anime-character-hug-logo.png" if hug
+                  else "peka-anime-character.png")
+    art = art.resize((PANEL_W, PANEL_W), Image.LANCZOS)
+    img.paste(art, (PANEL_X, top), art)
+    # Cream wave in front of the character so the cropped waist
+    # disappears behind the curve, like the reference card.
+    d = ImageDraw.Draw(img)
+    wave = []
+    for t in [i / 24 for i in range(25)]:
+        x = (1 - t) ** 2 * 2390 + 2 * (1 - t) * t * 3300 + t ** 2 * S
+        y = (1 - t) ** 2 * (top + 1820) + 2 * (1 - t) * t * (top + 1620) \
+            + t ** 2 * (top + 1860)
+        wave.append((x, y))
+    d.polygon(wave + [(S, S), (2880, S), (2620, 3300), (2520, 2600)],
+              fill=CREAM)
+    d.line(wave, fill=ORANGE, width=10)
+    halftone(img, 3380, 3060, cols=5, rows=5)
+    d = ImageDraw.Draw(img)
+    sparkle(d, 3880, 210, 52)
+    sparkle(d, 3160, 2620, 58)
+    sparkle(d, 3720, 3560, 66)
+    sparkle(d, 2960, 3820, 44, fill=INK)
+
+
+_KEYWORDS = {"GRATIS", "GRATISAN", "SELAMANYA"}
+
+
+def text_highlight(d, xy, text, font, base=INK, accent=ORANGE):
+    """Draw text with numbers and keywords in orange, the rest in base."""
+    x, y = xy
+    space = d.textlength(" ", font=font)
+    for word in text.split(" "):
+        hot = (any(c.isdigit() for c in word)
+               or word.strip(".,:;!").upper() in _KEYWORDS)
+        d.text((x, y), word, font=font, fill=accent if hot else base)
+        x += d.textlength(word, font=font) + space
+    return x
 
 
 def wrap(d, text, font, max_w):
@@ -89,6 +237,14 @@ def wrap(d, text, font, max_w):
     return lines
 
 
+def fit_size(d, text, start, max_w, min_size=60):
+    """Largest font size <= start whose single line fits max_w."""
+    size = start
+    while size > min_size and d.textlength(text, font=f(size)) > max_w:
+        size -= 8
+    return size
+
+
 def pill(d, x, y, text, font, fill=None, txt=None, outline=None, pad_x=68, pad_y=32):
     tw = d.textlength(text, font=font)
     ascent, descent = font.getmetrics()
@@ -100,62 +256,97 @@ def pill(d, x, y, text, font, fill=None, txt=None, outline=None, pad_x=68, pad_y
 
 
 def slide1(spec):
-    img = Image.new("RGB", (S, S), YELLOW)
+    img = Image.new("RGB", (S, S), ANIME_YELLOW)
+    character_panel(img, hug=False, top=200)
+    halftone(img, 60, 40, cols=7, rows=2)
     d = ImageDraw.Draw(img)
-    lockup(img, cy=256, mh=208, color=INK, chip=BLACK)
 
-    # chips row
-    x = pill(d, 220, 600, f"EDISI #{spec['episode']:02d}", f(104), fill=BLACK, txt=YELLOW)
-    pill(d, x + 52, 600, spec["category"].upper(), f(104), fill=None, txt=INK, outline=INK)
+    # chips row, shrunk to stay inside the left column
+    chip1 = f"EDISI #{spec['episode']:02d}"
+    chip2 = spec["category"].upper()
+    size = 104
+    while size > 68:
+        w = d.textlength(chip1, font=f(size)) + 136 + 52 \
+            + d.textlength(chip2, font=f(size)) + 136
+        if w <= TEXT_W:
+            break
+        size -= 8
+    x = pill(d, TEXT_X, 220, chip1, f(size), fill=BLACK, txt=ANIME_YELLOW)
+    pill(d, x + 52, 220, chip2, f(size), fill=WHITE, txt=INK, outline=INK)
 
-    # giant type
-    d.text((208, 940), "PROMPT", font=f(660), fill=INK)
-    d.text((208, 1600), "HARIAN", font=f(660), fill=INK)
+    # giant type, narrowed to the left two thirds; the episode
+    # number is the giant orange keyword of this pillar
+    gsize = fit_size(d, "PROMPT", 520, TEXT_W, min_size=360)
+    y = 520
+    d.text((TEXT_X - 12, y), "PROMPT", font=f(gsize), fill=INK)
+    y += int(gsize * 1.16)
+    d.text((TEXT_X - 12 + 12, y + 12), "HARIAN", font=f(gsize), fill=INK)
+    d.text((TEXT_X - 12, y), "HARIAN", font=f(gsize), fill=ORANGE)
+    y += int(gsize * 1.24)
+    d.line([TEXT_X, y, TEXT_X + 1500, y - 26], fill=ORANGE, width=26)
+    y += 84
 
-    # use-case headline
-    hl = wrap(d, spec["title"], f(176), 3660)
-    if len(hl) > 2:
-        raise SystemExit("OVERFLOW: title wraps to >2 lines at 176px")
-    y = 2420
+    # use-case headline in the left column
+    hl = wrap(d, spec["title"], f(156), TEXT_W)
+    if len(hl) > 3:
+        hl = wrap(d, spec["title"], f(132), TEXT_W)
+    if len(hl) > 3:
+        raise SystemExit("OVERFLOW: title wraps to >3 lines")
+    tsize = 156 if len(wrap(d, spec["title"], f(156), TEXT_W)) <= 3 else 132
     for ln in hl:
-        d.text((220, y), ln, font=f(176), fill=INK)
-        y += 224
+        text_highlight(d, (TEXT_X, y), ln, f(tsize), base=INK)
+        y += int(tsize * 1.28)
+    y += 56
 
-    # tilted chat bubble teaser (drawn on its own layer, rotated -2 deg)
-    bw, bh = 3120, 660
+    # tilted chat bubble teaser, left column width
+    bw, bh = TEXT_W - 60, 640
     layer = Image.new("RGBA", (bw + 160, bh + 160), (0, 0, 0, 0))
     ld = ImageDraw.Draw(layer)
-    ld.rounded_rectangle([80, 80, 80 + bw, 80 + bh], radius=108, fill=WHITE)
+    ld.rounded_rectangle([80, 80, 80 + bw, 80 + bh], radius=108, fill=WHITE,
+                         outline=INK, width=14)
     ld.polygon([(360, 80 + bh - 4), (660, 80 + bh - 4), (430, 80 + bh + 124)], fill=WHITE)
+    ld.line([(360, 80 + bh - 4), (430, 80 + bh + 124)], fill=INK, width=12)
+    ld.line([(660, 80 + bh - 4), (430, 80 + bh + 124)], fill=INK, width=12)
     tag = "ISI PROMPT-NYA"
     tag_w = ld.textlength(tag, font=f(80)) + 152
     ld.rounded_rectangle([80, 80, 80 + tag_w, 236], radius=48, fill=BLACK)
-    ld.text((156, 116), tag, font=f(80), fill=YELLOW)
+    ld.text((156, 116), tag, font=f(80), fill=ANIME_YELLOW)
     teaser = spec["prompt"]
     if len(teaser) > 118:
         teaser = teaser[:118].rsplit(" ", 1)[0] + "..."
-    tl = wrap(ld, teaser, mono(94), bw - 220)
+    tl = wrap(ld, teaser, mono(88), bw - 220)
     ty = 300
     for ln in tl[:3]:
-        ld.text((190, ty), ln, font=mono(94), fill=INK)
-        ty += 128
+        text_highlight(ld, (190, ty), ln, mono(88), base=INK)
+        ty += 122
     layer = layer.rotate(2, resample=Image.BICUBIC, expand=True)
-    img.paste(layer, (300, 2870), layer)
+    img.paste(layer, (TEXT_X - 40, y), layer)
+    y += bh + 220
 
-    # bottom strip
-    d.rectangle([0, S - 336, S, S], fill=BLACK)
-    d.text((220, S - 244), "GESER BUAT PROMPTNYA →", font=f(116), fill=YELLOW)
-    tail = "GABUNG KE KOMUNITAS KAMI: S.PEKA.AI.ID/GABUNG"
-    d.text((3876 - d.textlength(tail, font=fr(68)), S - 220), tail, font=fr(68), fill=YELLOW)
+    # footer block in the left column, clear of the panel: geser
+    # line, gabung shortlink, small logo bottom left
+    d = ImageDraw.Draw(img)
+    geser = "GESER BUAT PROMPTNYA →"
+    d.text((TEXT_X, y), geser,
+           font=f(fit_size(d, geser, 116, TEXT_W)), fill=INK)
+    y += 168
+    d.text((TEXT_X, y), "Gabung: s.peka.ai.id/gabung",
+           font=mono(76, bold=True), fill=ORANGE)
+    logo_small(img)
+    sparkle(d, 2320, 3720, 44)
     return img
 
 
 def slide2(spec):
-    img = Image.new("RGB", (S, S), BLACK)
+    """Dense slide: full prompt bubble, clean, no large panel (it
+    would crowd the prompt text), small logo lockup top right."""
+    img = Image.new("RGB", (S, S), ANIME_YELLOW)
+    halftone(img, 60, 56, cols=12, rows=2)
+    halftone(img, 3220, 56, cols=7, rows=3)
     d = ImageDraw.Draw(img)
-    lockup(img, cy=256, mh=208, color=YELLOW)
+    lockup(img, cy=240, mh=180, color=INK)
 
-    pill(d, 220, 600, "PROMPT SIAP SALIN", f(104), fill=YELLOW, txt=INK)
+    pill(d, 220, 600, "PROMPT SIAP SALIN", f(104), fill=BLACK, txt=ANIME_YELLOW)
 
     # prompt bubble, auto-fit font
     box_x, box_w = 220, 3656
@@ -171,48 +362,57 @@ def slide2(spec):
         raise SystemExit("OVERFLOW: prompt too long for the bubble")
     box_y = 940
     box_h = need
-    d.rounded_rectangle([box_x, box_y, box_x + box_w, box_y + box_h], radius=112, fill=YELLOW)
+    d.rounded_rectangle([box_x, box_y, box_x + box_w, box_y + box_h], radius=112,
+                        fill=WHITE, outline=INK, width=14)
     d.polygon([(box_x + 260, box_y + box_h - 4), (box_x + 600, box_y + box_h - 4),
-               (box_x + 350, box_y + box_h + 128)], fill=YELLOW)
+               (box_x + 350, box_y + box_h + 128)], fill=WHITE)
+    d.line([(box_x + 260, box_y + box_h - 4), (box_x + 350, box_y + box_h + 128)],
+           fill=INK, width=12)
+    d.line([(box_x + 600, box_y + box_h - 4), (box_x + 350, box_y + box_h + 128)],
+           fill=INK, width=12)
     # copy glyph lives in the band above the text so it never touches it;
     # the band also carries its label (it used to be empty except for the
     # glyph, which read as a mistake on the render).
     gx, gy = box_x + box_w - 380, box_y + 72
     d.rounded_rectangle([gx + 52, gy, gx + 192, gy + 140], radius=24, outline=INK, width=14)
-    d.rounded_rectangle([gx, gy + 52, gx + 140, gy + 192], radius=24, outline=INK, width=14, fill=YELLOW)
+    d.rounded_rectangle([gx, gy + 52, gx + 140, gy + 192], radius=24, outline=INK, width=14, fill=WHITE)
     d.text((box_x + 130, box_y + 110), "SALIN PROMPT INI", font=mono(88, bold=True), fill=INK)
     ty = box_y + 320
     for ln in lines:
-        d.text((box_x + 130, ty), ln, font=pf, fill=INK)
+        text_highlight(d, (box_x + 130, ty), ln, pf, base=INK)
         ty += int(size * 1.42)
 
     # tips (gaps widened so a short prompt does not leave a ~450px
-    # black void between the last tip and the footer hairline)
+    # void between the last tip and the footer hairline)
     y = box_y + box_h + 320
-    d.text((220, y), "CARA PAKAI", font=f(104), fill=YELLOW)
+    d.text((220, y), "CARA PAKAI", font=f(104), fill=INK)
     y += 184
     for tip in spec["tips"][:3]:
         tl = wrap(d, tip, fr(112), 3380)
-        d.rectangle([220, y + 44, 284, y + 108], fill=YELLOW)
+        d.rectangle([220, y + 44, 284, y + 108], fill=ORANGE, outline=INK, width=6)
         for ln in tl:
-            d.text((370, y), ln, font=fr(112), fill=WHITE)
+            text_highlight(d, (370, y), ln, fr(112), base=INK)
             y += 148
         y += 72
 
     # footer trigger
-    d.line([220, S - 600, 3876, S - 600], fill=(70, 70, 70), width=6)
-    d.text((220, S - 490), "Udah nyoba? Spill hasilnya di komentar.", font=f(124), fill=WHITE)
+    d.line([220, S - 600, 3876, S - 600], fill=ORANGE, width=8)
+    text_highlight(d, (220, S - 490),
+                   "Udah nyoba? Spill hasilnya di komentar.", f(124), base=INK)
     foot = f"Prompt Harian #{spec['episode']:02d} - besok 12:30"
     d.text((220, S - 280), foot, font=fr(92), fill=GRAY)
     join = "GABUNG KE KOMUNITAS KAMI: S.PEKA.AI.ID/GABUNG"
-    d.text((3876 - d.textlength(join, font=fr(72)), S - 270), join, font=fr(72), fill=GRAY)
+    d.text((3876 - d.textlength(join, font=mono(68, bold=True)), S - 270),
+           join, font=mono(68, bold=True), fill=ORANGE)
+
+    sparkle(d, 2050, 700, 54)
+    sparkle(d, 300, 470, 40)
     return img
 
 
 def main():
     spec = json.load(open(sys.argv[1]))
     out = spec["out_dir"]
-    import os
     os.makedirs(out, exist_ok=True)
     slide1(spec).save(f"{out}/prompt-01.png")
     slide2(spec).save(f"{out}/prompt-02.png")

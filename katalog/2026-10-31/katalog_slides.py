@@ -1,7 +1,12 @@
 """Peka-design catalog slides, generic template.
 
-Peka visual language: yellow #FFD60A, black #111111, cream text,
-mascot lockup, community footer + page number. Slides are 4096x4096:
+Reference card layout (31 Dec 2026, see ../ANIME-DESIGN-SYSTEM.md):
+bright Peka yellow canvas, large anime character panel on the right
+third over a cream curved shape on the cover and the closing slide,
+text narrowed to the left two thirds, giant orange starting price,
+small real Peka logo tile bottom left, community footer + page
+number. Middle price slides stay clean without the panel so prices
+never clash with the character. Slides are 4096x4096:
 one cover plus as many product slides as the list needs. Products are
 grouped by section (one header per brand, one row per duration
 variant) and paginated greedily so no slide overflows: at most ~2640px
@@ -15,7 +20,7 @@ import json
 import os
 from collections import OrderedDict
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(_HERE, "..", "prices.json"), encoding="utf-8") as _fh:
@@ -26,11 +31,12 @@ MIN_PRICE = min(p["price_num"] for p in PRODUCTS)
 START_LABEL = f"{MIN_PRICE}K."
 
 W = H = 4096
-YELLOW = (255, 214, 10)
+YELLOW = (255, 208, 48)
 BLACK = (17, 17, 17)
-CREAM = (246, 241, 230)
-MUTED = (170, 165, 150)
-CARD_LINE = (246, 241, 230, 90)
+CREAM = BLACK
+MUTED = (92, 70, 0)
+ORANGE = (255, 107, 0)
+CARD_LINE = (17, 17, 17, 70)
 
 FONTS = "/home/hatch/workspace/sertiku-poster/fonts"
 FB = f"{FONTS}/Poppins-Bold.ttf"
@@ -38,7 +44,9 @@ FX = f"{FONTS}/Poppins-ExtraBold.ttf"
 FS = f"{FONTS}/Poppins-SemiBold.ttf"
 FM = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 
-MASCOT = "/home/hatch/workspace/peka-content/blueprint/animated/assets/mascot-keyed.png"
+LOGO = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
+CHARACTER = "/home/hatch/workspace/peka-content/brand/peka-anime-character-hug-logo.png"
+CHARACTER_PANEL = "/home/hatch/workspace/peka-content/brand/peka-anime-character.png"
 OUT = _HERE
 
 M = 420  # content margin inside the card
@@ -73,28 +81,114 @@ def dashed_rect(d, box, fill, width=4, dash=36, gap=26):
         y += dash + gap
 
 
-def base():
+def sparkle(d, sx, sy, r, fill=ORANGE):
+    d.polygon([(sx, sy - r), (sx + r // 4, sy - r // 4), (sx + r, sy),
+               (sx + r // 4, sy + r // 4), (sx, sy + r),
+               (sx - r // 4, sy + r // 4), (sx - r, sy),
+               (sx - r // 4, sy - r // 4)], fill=fill)
+
+
+def logo_tile(size):
+    """Real Peka logo on a black rounded tile, pasted deterministically."""
+    logo = Image.open(LOGO).convert("RGB")
+    tile = logo.resize((size, size), Image.LANCZOS)
+    mask = Image.new("L", (size, size), 0)
+    ImageDraw.Draw(mask).rounded_rectangle(
+        [0, 0, size - 1, size - 1], radius=size // 5, fill=255)
+    out = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    out.paste(tile, (0, 0))
+    out.putalpha(mask)
+    return out
+
+
+_keyed_cache = {}
+
+
+def _keyed_character(path, flip=False):
+    """Character figure cut out of its yellow background.
+
+    Flood-fill keying from the borders keeps enclosed yellow (the P
+    mascot body in the hug asset) while the canvas yellow shows through
+    everywhere else, so the asset yellow blends into the canvas.
+    """
+    key = (path, flip)
+    if key in _keyed_cache:
+        return _keyed_cache[key]
+    im = Image.open(path).convert("RGB")
+    r, g, b = im.split()
+    mask = r.point(lambda v: 255 if v > 225 else 0)
+    mask = ImageChops.darker(mask, g.point(lambda v: 255 if v > 185 else 0))
+    mask = ImageChops.darker(mask, b.point(lambda v: 255 if v < 125 else 0))
+    mask = ImageChops.darker(
+        mask, ImageChops.subtract(r, b).point(lambda v: 255 if v > 125 else 0))
+    w, h = im.size
+    for xy in [(0, 0), (w - 1, 0), (0, h - 1), (w - 1, h - 1),
+               (w // 2, 0), (0, h // 2), (w - 1, h // 2), (w // 2, h - 1)]:
+        if mask.getpixel(xy) == 255:
+            ImageDraw.floodfill(mask, xy, 128)
+    alpha = mask.point(lambda v: 0 if v == 128 else 255)
+    alpha = alpha.filter(ImageFilter.MinFilter(7)).filter(
+        ImageFilter.GaussianBlur(1.0))
+    out = im.convert("RGBA")
+    out.putalpha(alpha)
+    out = out.crop(out.getchannel("A").getbbox())
+    if flip:
+        out = ImageOps.mirror(out)
+    _keyed_cache[key] = out
+    return out
+
+
+def character_panel(img, path, height, top, overflow=200, flip=False):
+    """Large character panel on the right third over a cream curve,
+    like the Selamat Menyambut 2027 reference card. Text stays in the
+    left two thirds, clear of the figure."""
+    fig = _keyed_character(path, flip=flip)
+    fw = int(fig.width * height / fig.height)
+    fig = fig.resize((fw, height), Image.LANCZOS)
+    x = W - fw + overflow
+    d = ImageDraw.Draw(img, "RGBA")
+    d.ellipse([x + fw * 0.28, top + height * 0.38,
+               W + fw * 0.50, top + height * 1.24], fill=(255, 246, 220))
+    img.paste(fig, (x, top), fig)
+    return ImageDraw.Draw(img, "RGBA")
+
+
+def base(border=True):
     img = Image.new("RGB", (W, H), YELLOW)
     d = ImageDraw.Draw(img, "RGBA")
-    d.rounded_rectangle([160, 160, 3936, 3936], radius=90, fill=BLACK)
-    dashed_rect(d, [240, 240, 3856, 3856], CARD_LINE, width=4)
+    for gx in range(90, W, 190):
+        for gy in range(90, H, 190):
+            d.ellipse([gx - 9, gy - 9, gx + 9, gy + 9], fill=(255, 190, 20))
+    d.ellipse([3150, -650, 4650, 650], fill=(255, 246, 220))
+    d.ellipse([-700, 3350, 700, 4650], fill=(255, 246, 220))
+    for sx, sy, r in [(300, 330, 70), (3720, 360, 56), (360, 3720, 60),
+                      (3780, 3680, 76), (3520, 3000, 44)]:
+        sparkle(d, sx, sy, r)
+    if border:
+        dashed_rect(d, [190, 190, 3906, 3906], (17, 17, 17, 110), width=5)
     return img, d
 
 
-def footer(d, page, total):
+def footer(img, d, page, total):
+    # Small real logo tile bottom left (reference card layout), then the
+    # gabung line; page number bottom right on the cream sweep.
+    tile = logo_tile(150)
+    img.paste(tile, (M, 3510), tile)
+    d = ImageDraw.Draw(img, "RGBA")
     fy = 3560
     f_foot = ImageFont.truetype(FS, 44)
     tracked(d, "GABUNG KE KOMUNITAS KAMI: S.PEKA.AI.ID/GABUNG", f_foot,
-            MUTED, M, fy, 5)
+            MUTED, M + 200, fy, 5)
     f_pg = ImageFont.truetype(FB, 44)
     pg = f"{page:02d} / {total:02d}"
     pw = d.textlength(pg, font=f_pg)
-    d.text((3936 - M + 80 - pw, fy), pg, font=f_pg, fill=YELLOW)
+    d.text((3936 - M + 80 - pw, fy), pg, font=f_pg, fill=ORANGE)
+    return d
 
 
 def header_row(d, kicker):
     f_kick = ImageFont.truetype(FB, 52)
-    tracked(d, kicker, f_kick, YELLOW, M, 470, 8)
+    tracked(d, kicker, f_kick, ORANGE, M, 470, 8)
 
 
 def product_rows(d, blocks, y):
@@ -102,19 +196,19 @@ def product_rows(d, blocks, y):
     f_item = ImageFont.truetype(FS, 124)
     f_price = ImageFont.truetype(FB, 150)
     for si, (sec_name, items) in enumerate(blocks):
-        tracked(d, sec_name, f_sec, YELLOW, M, y, 10)
+        tracked(d, sec_name, f_sec, ORANGE, M, y, 10)
         y += 180
         for label, price in items:
             d.text((M, y), label, font=f_item, fill=CREAM)
             pw = d.textlength(price, font=f_price)
-            d.text((W - M - pw, y - 14), price, font=f_price, fill=YELLOW)
+            d.text((W - M - pw, y - 14), price, font=f_price, fill=ORANGE)
             lx = M + d.textlength(label, font=f_item) + 70
             rx = W - M - pw - 70
             dot_y = y + 82
             x = lx
             while x < rx:
                 d.ellipse([x, dot_y, x + 12, dot_y + 12],
-                          fill=(170, 165, 150, 170))
+                          fill=(92, 70, 0, 150))
                 x += 52
             y += 230
             d.line([M, y, W - M, y], fill=CARD_LINE, width=3)
@@ -199,7 +293,7 @@ def paginate(sections):
 
 SECTIONS = sections_of(PRODUCTS)
 PAGES = paginate(SECTIONS)
-TOTAL = 1 + len(PAGES)
+TOTAL = 1 + len(PAGES) + 1  # cover + price slides + closing
 
 # Row indices per page, for the "01 - 03" header ranges.
 _row_starts = []
@@ -213,36 +307,28 @@ ROW_RANGES = [
 ]
 
 # ---------------- cover ----------------
-img, d = base()
+img, d = base(border=False)
+d = character_panel(img, CHARACTER_PANEL, 2650, 750, overflow=260, flip=True)
 header_row(d, "KATALOG HARI INI")
 
-mascot = Image.open(MASCOT)
-mw, mh = mascot.size
-mh2 = 1260
-mascot = mascot.resize((int(mh2 * mw / mh), mh2), Image.LANCZOS)
-img.paste(mascot, (W - M - mascot.width - 60, 600), mascot)
-
-f_h = ImageFont.truetype(FX, 300)
-d.text((M - 8, 760), "AKUN", font=f_h, fill=CREAM)
-d.text((M - 8, 1080), "PREMIUM", font=f_h, fill=CREAM)
-f_h2 = ImageFont.truetype(FX, 300)
-t2 = START_LABEL
-d.text((M - 8, 1440), "MULAI ", font=f_h2, fill=CREAM)
-w_pre = d.textlength("MULAI ", font=f_h2)
-hl_w = d.textlength(t2, font=f_h2)
-d.rounded_rectangle([M - 8 + w_pre - 24, 1440 - 40,
-                     M - 8 + w_pre + hl_w + 24, 1440 + 372],
-                    radius=36, fill=YELLOW)
-d.text((M - 8 + w_pre, 1440), t2, font=f_h2, fill=BLACK)
+f_h = ImageFont.truetype(FX, 320)
+d.text((M - 8, 680), "AKUN", font=f_h, fill=CREAM)
+d.text((M - 8, 1010), "PREMIUM", font=f_h, fill=CREAM)
+d.text((M - 8, 1340), "MULAI", font=f_h, fill=CREAM)
+# Giant orange starting price, the reference card number treatment.
+f_price_big = ImageFont.truetype(FX, 560)
+d.text((M - 8, 1660), START_LABEL, font=f_price_big, fill=ORANGE)
+price_w = d.textlength(START_LABEL, font=f_price_big)
+d.rounded_rectangle([M, 2320, M + price_w, 2368], radius=24, fill=ORANGE)
 
 f_sub = ImageFont.truetype(FS, 84)
-d.text((M, 1960), f"{len(PRODUCTS)} akun ready hari ini.", font=f_sub, fill=CREAM)
-d.text((M, 2075), f"{DATE_LABEL}.", font=f_sub, fill=MUTED)
+d.text((M, 2480), f"{len(PRODUCTS)} akun ready hari ini.", font=f_sub, fill=CREAM)
+d.text((M, 2600), f"{DATE_LABEL}.", font=f_sub, fill=MUTED)
 
 f_geser = ImageFont.truetype(FM, 62)
-tracked(d, "GESER BUAT LIHAT HARGANYA  >>", f_geser, YELLOW, M, 3040, 4)
+tracked(d, "GESER BUAT LIHAT HARGANYA  >>", f_geser, BLACK, M, 3040, 4)
 
-footer(d, 1, TOTAL)
+footer(img, d, 1, TOTAL)
 img.save(f"{OUT}/peka-katalog-01.png")
 print("saved slide 1")
 
@@ -254,15 +340,41 @@ for pi, page in enumerate(PAGES):
     y = product_rows(d, page, Y_TOP)
     if pi == len(PAGES) - 1:
         band_y = y + 200
-        d.rounded_rectangle([M, band_y, W - M, band_y + 250], radius=48, fill=YELLOW)
+        d.rounded_rectangle([M, band_y, W - M, band_y + 250], radius=48, fill=BLACK)
         f_cta = ImageFont.truetype(FB, 96)
         cta = "MAU?  CHAT:  MAU [NAMA PRODUK]"
         cw = d.textlength(cta, font=f_cta)
-        d.text(((W - cw) / 2, band_y + 72), cta, font=f_cta, fill=BLACK)
+        d.text(((W - cw) / 2, band_y + 72), cta, font=f_cta, fill=YELLOW)
         f_note = ImageFont.truetype(FS, 72)
         note = "Atau gabung grup WA: s.peka.ai.id/gabung"
         nw = d.textlength(note, font=f_note)
         d.text(((W - nw) / 2, band_y + 320), note, font=f_note, fill=CREAM)
-    footer(d, pi + 2, TOTAL)
+    # Middle price slides stay clean: no character panel over prices.
+    footer(img, d, pi + 2, TOTAL)
     img.save(f"{OUT}/peka-katalog-{pi + 2:02d}.png")
     print(f"saved slide {pi + 2}")
+
+# ---------------- closing ----------------
+img, d = base(border=False)
+d = character_panel(img, CHARACTER, 2700, 700, overflow=180)
+header_row(d, "KATALOG HARI INI")
+
+f_follow = ImageFont.truetype(FX, 340)
+d.text((M - 8, 760), "Follow", font=f_follow, fill=CREAM)
+f_handle = ImageFont.truetype(FX, 240)
+d.text((M - 8, 1160), "@peka.ai.id", font=f_handle, fill=ORANGE)
+
+f_sub = ImageFont.truetype(FS, 84)
+d.text((M, 1620), "Info AI terbaru, bansos,", font=f_sub, fill=CREAM)
+d.text((M, 1740), "dan diskusi tiap hari.", font=f_sub, fill=CREAM)
+
+d.text((M, 2040), "Gabung grup WhatsApp:", font=f_sub, fill=MUTED)
+d.rounded_rectangle([M, 2180, M + 1500, 2410], radius=56, fill=BLACK)
+f_link = ImageFont.truetype(FB, 96)
+link = "s.peka.ai.id/gabung"
+lw = d.textlength(link, font=f_link)
+d.text((M + (1500 - lw) / 2, 2242), link, font=f_link, fill=YELLOW)
+
+footer(img, d, TOTAL, TOTAL)
+img.save(f"{OUT}/peka-katalog-{TOTAL:02d}.png")
+print(f"saved closing slide {TOTAL}")
