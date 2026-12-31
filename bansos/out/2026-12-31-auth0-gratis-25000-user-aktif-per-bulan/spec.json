@@ -1,0 +1,30 @@
+{
+  "band": "AUTH0 - LOGIN GRATIS 25.000 USER",
+  "catch": "Jujur: lewat 25.000 user aktif wajib pindah paket berbayar. Custom domain tetap minta verifikasi kartu, log cuma disimpan 1 hari, dan MFA Pro serta role management tidak termasuk di Free.",
+  "category": "Auth / Login / Developer",
+  "fields": {
+    "deadline": "Tidak dicantumkan resmi",
+    "nilai": "25.000 user aktif/bulan",
+    "sumber": "auth0.com",
+    "untuk": "Developer aplikasi"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2026-12-31-auth0-gratis-25000-user-aktif-per-bulan",
+  "program": "Auth0 Gratis 25.000 User",
+  "shortlink": "https://s.peka.ai.id/ffNPiq",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Buka halaman harga resmi Auth0",
+    "Daftar akun, pilih paket Free",
+    "Buat aplikasi di dashboard Auth0",
+    "Pasang login Auth0 ke aplikasimu"
+  ],
+  "syarat": [
+    "25.000 user aktif per bulan, $0",
+    "Tanpa kartu kredit buat daftar",
+    "Login sosial tanpa batas + passkey",
+    "Lewat 25.000 user wajib berbayar, log 1 hari"
+  ],
+  "theme": "kuning",
+  "theme_name": "anime-yellow"
+}

@@ -1,0 +1,5 @@
+Auth0 gratis: login buat 25.000 user aktif per bulan, tanpa kartu kredit.
+Bikin login sendiri kelihatannya gampang, sampai lupa password, login Google, dan passkey ikut antre. Paket Free Auth0 sudah termasuk login sosial tanpa batas, passwordless, passkey, 5 organisasi, dan 1 custom domain.
+Cara mulainya: daftar akun Auth0 dan pilih paket Free, buat aplikasi di dashboard, lalu pasang loginnya ke aplikasimu.
+Jujur: lewat 25.000 user aktif per bulan wajib pindah paket berbayar. Custom domain tetap minta verifikasi kartu, log cuma disimpan 1 hari, dan MFA Pro serta role management tidak termasuk di Free. Paket berbayar Essentials mulai $35 per bulan.
+Save dulu, share ke teman yang login aplikasinya masih bikin sendiri. Login aplikasimu bikin sendiri atau pakai layanan kayak Auth0? Linknya ada di akhir video. Music: Mechanolith by Kevin MacLeod #AI #Auth0 #Developer #Login #Cloud #Gratis

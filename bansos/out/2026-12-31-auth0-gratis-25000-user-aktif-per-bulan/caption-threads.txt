@@ -1,0 +1,5 @@
+Auth0 gratis: login buat 25.000 user aktif per bulan, tanpa kartu.
+Bikin login sendiri itu kelihatannya gampang, sampai urusan lupa password, login Google, sama passkey ikut antre. Di paket Free ini login sosialnya tanpa batas, ada passwordless, passkey, dan 5 organisasi.
+Jujur: lewat 25.000 user aktif wajib pindah berbayar. Custom domain minta verifikasi kartu, log cuma 1 hari, MFA Pro dan role management tidak termasuk.
+Linknya ada di slide terakhir.
+Login aplikasimu bikin sendiri atau pakai layanan kayak Auth0? #AI

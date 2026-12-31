@@ -1,0 +1,30 @@
+{
+  "program": "Auth0 Gratis 25.000 User",
+  "headline": [
+    "AUTH0 GRATIS",
+    "25.000 USER",
+    "TANPA KARTU"
+  ],
+  "headline_hl": 1,
+  "nilai": "Login buat 25.000 user aktif/bulan",
+  "syarat": [
+    "25.000 user aktif per bulan, $0",
+    "Tanpa kartu kredit buat daftar",
+    "Login sosial tanpa batas + passkey",
+    "Lewat 25.000 user wajib berbayar, log 1 hari"
+  ],
+  "steps": [
+    "Buka halaman harga resmi Auth0",
+    "Daftar akun, pilih paket Free",
+    "Buat aplikasi di dashboard Auth0",
+    "Pasang login Auth0 ke aplikasimu"
+  ],
+  "closing": [
+    "Lewat 25.000 user, wajib berbayar.",
+    "Log Free cuma 1 hari, ya."
+  ],
+  "closing_q": "Login aplikasimu bikin sendiri atau pakai Auth0?",
+  "shortlink": "https://s.peka.ai.id/ffNPiq",
+  "shortlink_label": "LINK KLAIM: ",
+  "theme_name": "anime-yellow"
+}
