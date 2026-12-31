@@ -311,7 +311,7 @@ class Slide:
         self.d.text((MARGIN + 280, y + 95), "GABUNG: S.PEKA.AI.ID/GABUNG",
                     font=f, fill=self.t["text"])
         label = f"{self.idx:02d} / {self.total:02d}"
-        self.d.text((self.text_right - 620 - f.getlength(label), y + 95),
+        self.d.text((self.text_right - f.getlength(label), y + 95),
                     label, font=f, fill=self.t["accent"])
 
     def ghost(self, text, x=None, y=560):
