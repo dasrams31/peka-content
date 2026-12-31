@@ -1,0 +1,16 @@
+10 foto jadi 1 poster, edit 100 kali detailnya tetap dijaga.
+
+Qwen-Image-3.5 rilis 30 Desember. Satu permintaan bisa bawa sampai 10 foto referensi, orang, produk, properti, sama latarnya disatukan. Hasilnya sampai 2K, latar transparan bisa langsung, teksnya puluhan bahasa.
+
+Cobanya gampang: buka QwenCloud, cari qwen-image-3.5, upload 3 foto dulu, terus tulis mau jadi apa. Catatannya jujur ya, ini berbayar per gambar, output 1K $0,012 dan tiap foto input $0,008. Cloud saja, nggak ada versi unduhan, dan klaim 100 edit itu dari Qwen sendiri, belum ada tes independen.
+
+Save dulu, biar gampang dicari lagi pas mau bikin poster.
+
+Linknya ada di akhir video.
+
+Kamu tim 10 foto atau tim 1 prompt?
+
+Follow @peka.ai.id, kalau kontennya kepakai, terus gabung komunitasnya biar nggak ketinggalan kabar AI kayak gini.
+
+Music: Monkeys Spinning Monkeys by Kevin MacLeod
+#AI #ModelAI #EditFoto #BelajarAI #Teknologi #Poster
