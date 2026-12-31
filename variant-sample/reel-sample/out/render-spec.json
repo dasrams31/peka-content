@@ -1,0 +1,423 @@
+{
+  "title": "Sampel Reel Anti Monoton",
+  "kicker": "PEKA AI",
+  "theme_name": "anime-cyberpunk",
+  "content_type": "reel",
+  "edition_key": "reel-sample-20270101-cyberpunk",
+  "music_lane": "anime-cartoon",
+  "scenes": [
+    {
+      "kind": "hook",
+      "role": "hook",
+      "badge": "DESAIN BARU",
+      "headline": [
+        "KARAKTERNYA",
+        "<span class=\"hl\">HIDUP</span>"
+      ],
+      "sub": "Posisi dan ekspresi berubah tiap scene.",
+      "narration": "Lihat, karakternya sekarang terasa hidup."
+    },
+    {
+      "kind": "beat",
+      "role": "problem",
+      "stat": "5",
+      "stat_label": "tema zigzag, kuning tidak mendominasi lagi",
+      "narration": "Lima tema bergantian zigzag, tidak kuning terus."
+    },
+    {
+      "kind": "beat",
+      "role": "steps",
+      "stat": "28",
+      "stat_label": "signature template beda tiap jenis konten",
+      "narration": "Tiap jenis konten punya ciri desainnya sendiri."
+    },
+    {
+      "kind": "close",
+      "role": "closing",
+      "headline": [
+        "Rapi, beda,",
+        "<span class=\"hl\">tidak monoton.</span>"
+      ],
+      "follow": "Follow <b>@peka.ai.id</b> buat lihat edisi berikutnya.",
+      "shortlink": "s.peka.ai.id/gabung",
+      "shortlink_label": "GABUNG: ",
+      "narration": "Rapi, beda, dan tidak monoton lagi."
+    }
+  ],
+  "theme": {
+    "label": "Anime Cyberpunk Neon",
+    "description": "Rotating theme 2 (31 Dec 2026): tall adult anime character in neon techwear jacket and skirt, indigo canvas, cyan accent, magenta sparkles, real Peka logo. Same reference-card panel layout, hook big and readable in 2 seconds.",
+    "bg": "#171233",
+    "bg2": "#241A52",
+    "card": "#241C4E",
+    "card_border": "#22D3EE",
+    "accent": "#22D3EE",
+    "accent2": "#F472B6",
+    "text": "#FFFFFF",
+    "dim": "#C4B5FD",
+    "mono": "#F472B6",
+    "chip_bg": "#22D3EE",
+    "chip_text": "#171233",
+    "bar_other": "#A5B4FC",
+    "bar_track": "#2E2570",
+    "grid": "rgba(34,211,238,0.10)",
+    "glow": "rgba(34,211,238,0.25)",
+    "glow2": "rgba(244,114,182,0.18)",
+    "progress": "#22D3EE",
+    "mascot": "bottom-right",
+    "decor": "1",
+    "paper": "#2A1F5C",
+    "karaoke_bg": "rgba(36,28,78,0.94)",
+    "karaoke_border": "#22D3EE",
+    "karaoke_pad": "20px 26px",
+    "karaoke_shadow": "none",
+    "vignette": "radial-gradient(ellipse at 50% 42%, transparent 62%, rgba(10,6,40,0.35) 100%)",
+    "grain_opacity": "0.03",
+    "panel": "1",
+    "character_asset": "assets/peka-anime-character-cyberpunk.png",
+    "panel_side": "left"
+  },
+  "variant": {
+    "content_type": "reel",
+    "signature": "poster reel",
+    "motif": "halftone-poster",
+    "role": "poster guide",
+    "position": "left-panel",
+    "expression": "surprised",
+    "gaze": "number",
+    "panel_shape": "diagonal",
+    "scale": "standard",
+    "kicker_pos": "top-left",
+    "number_pos": "center",
+    "card_style": "sticker",
+    "footer_pos": "bottom-center",
+    "flip": false,
+    "text_align": "left",
+    "hook_style": "highlight-band",
+    "type_scale": "standard",
+    "kicker_style": "underline",
+    "number_style": "outline",
+    "highlight": "underline-brush",
+    "outline_shadow": "outline",
+    "bubble_style": "tag",
+    "border_style": "dashed",
+    "bg_pattern": "speedlines",
+    "decor": "hearts-none",
+    "edition_key": "reel-sample-20270101-cyberpunk"
+  },
+  "living": [
+    {
+      "content_type": "reel",
+      "signature": "poster reel",
+      "motif": "halftone-poster",
+      "role": "hook",
+      "position": "left-panel",
+      "expression": "surprised",
+      "gaze": "viewer",
+      "panel_shape": "diagonal",
+      "scale": "standard",
+      "kicker_pos": "top-left",
+      "number_pos": "center",
+      "card_style": "sticker",
+      "footer_pos": "bottom-center",
+      "flip": false,
+      "text_align": "left",
+      "hook_style": "highlight-band",
+      "type_scale": "standard",
+      "kicker_style": "underline",
+      "number_style": "outline",
+      "highlight": "underline-brush",
+      "outline_shadow": "outline",
+      "bubble_style": "tag",
+      "border_style": "dashed",
+      "bg_pattern": "speedlines",
+      "decor": "hearts-none",
+      "edition_key": "reel-sample-20270101-cyberpunk",
+      "slide": 1
+    },
+    {
+      "content_type": "reel",
+      "signature": "poster reel",
+      "motif": "halftone-poster",
+      "role": "problem",
+      "position": "right-panel",
+      "expression": "confused",
+      "gaze": "side",
+      "panel_shape": "diagonal",
+      "scale": "standard",
+      "kicker_pos": "top-left",
+      "number_pos": "center",
+      "card_style": "sticker",
+      "footer_pos": "bottom-center",
+      "flip": false,
+      "text_align": "left",
+      "hook_style": "highlight-band",
+      "type_scale": "standard",
+      "kicker_style": "underline",
+      "number_style": "outline",
+      "highlight": "underline-brush",
+      "outline_shadow": "outline",
+      "bubble_style": "tag",
+      "border_style": "dashed",
+      "bg_pattern": "speedlines",
+      "decor": "hearts-none",
+      "edition_key": "reel-sample-20270101-cyberpunk",
+      "slide": 2
+    },
+    {
+      "content_type": "reel",
+      "signature": "poster reel",
+      "motif": "halftone-poster",
+      "role": "steps",
+      "position": "peek-right",
+      "expression": "focused",
+      "gaze": "hook",
+      "panel_shape": "diagonal",
+      "scale": "standard",
+      "kicker_pos": "top-left",
+      "number_pos": "center",
+      "card_style": "sticker",
+      "footer_pos": "bottom-center",
+      "flip": false,
+      "text_align": "left",
+      "hook_style": "highlight-band",
+      "type_scale": "standard",
+      "kicker_style": "underline",
+      "number_style": "outline",
+      "highlight": "underline-brush",
+      "outline_shadow": "outline",
+      "bubble_style": "tag",
+      "border_style": "dashed",
+      "bg_pattern": "speedlines",
+      "decor": "hearts-none",
+      "edition_key": "reel-sample-20270101-cyberpunk",
+      "slide": 3
+    },
+    {
+      "content_type": "reel",
+      "signature": "poster reel",
+      "motif": "halftone-poster",
+      "role": "closing",
+      "position": "bottom-center",
+      "expression": "excited",
+      "gaze": "viewer",
+      "panel_shape": "diagonal",
+      "scale": "standard",
+      "kicker_pos": "top-left",
+      "number_pos": "center",
+      "card_style": "sticker",
+      "footer_pos": "bottom-center",
+      "flip": false,
+      "text_align": "left",
+      "hook_style": "highlight-band",
+      "type_scale": "standard",
+      "kicker_style": "underline",
+      "number_style": "outline",
+      "highlight": "underline-brush",
+      "outline_shadow": "outline",
+      "bubble_style": "tag",
+      "border_style": "dashed",
+      "bg_pattern": "speedlines",
+      "decor": "hearts-none",
+      "edition_key": "reel-sample-20270101-cyberpunk",
+      "slide": 4
+    }
+  ],
+  "character_expressions": {},
+  "words": [
+    {
+      "text": "Lihat,",
+      "start": 0.1,
+      "end": 0.57825,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "karakternya",
+      "start": 0.893458,
+      "end": 1.567374,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "sekarang",
+      "start": 1.567375,
+      "end": 2.023916,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "terasa",
+      "start": 2.023916,
+      "end": 2.393457,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "hidup.",
+      "start": 2.393458,
+      "end": 2.784749,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Lima",
+      "start": 3.928,
+      "end": 4.2758329999999996,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "tema",
+      "start": 4.2758329999999996,
+      "end": 4.612791,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "bergantian",
+      "start": 4.612791,
+      "end": 5.188874,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "zigzag,",
+      "start": 5.1888749999999995,
+      "end": 5.645416,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "tidak",
+      "start": 5.928,
+      "end": 6.243207999999999,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "kuning",
+      "start": 6.243207999999999,
+      "end": 6.580166,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "terus.",
+      "start": 6.580166,
+      "end": 7.167123999999999,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "Tiap",
+      "start": 8.308,
+      "end": 8.601458000000001,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "jenis",
+      "start": 8.601458000000001,
+      "end": 8.862333,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "konten",
+      "start": 8.862333,
+      "end": 9.286249,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "punya",
+      "start": 9.28625,
+      "end": 9.547125,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "ciri",
+      "start": 9.547125,
+      "end": 9.905833,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "desainnya",
+      "start": 9.905833,
+      "end": 10.471041,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "sendiri.",
+      "start": 10.471041,
+      "end": 11.090624,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "Rapi,",
+      "start": 12.232000000000001,
+      "end": 12.840708000000001,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "beda,",
+      "start": 13.188541,
+      "end": 13.721166000000002,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "dan",
+      "start": 14.003750000000002,
+      "end": 14.210250000000002,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "tidak",
+      "start": 14.210250000000002,
+      "end": 14.536333,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "monoton",
+      "start": 14.536333,
+      "end": 14.992874,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "lagi.",
+      "start": 14.992875000000002,
+      "end": 15.482000000000001,
+      "scene": 3,
+      "line": 3
+    }
+  ],
+  "scene_spans": [
+    {
+      "start": 0.0,
+      "end": 3.528
+    },
+    {
+      "start": 3.528,
+      "end": 7.908
+    },
+    {
+      "start": 7.908,
+      "end": 11.832
+    },
+    {
+      "start": 11.832,
+      "end": 16.212
+    }
+  ],
+  "total": 17.012
+}
