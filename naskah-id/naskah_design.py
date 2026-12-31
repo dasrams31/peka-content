@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# ANIME LOCK 31 Dec 2026: old template, do not use for new Peka content.
+# Use the anime-yellow reference-card layout in ANIME-DESIGN-SYSTEM.md.
 """Editorial carousel for the naskah-id repo spotlight (2026-10-26).
 
 Same fresh paper system as the Hallmark spotlight: warm paper, ink

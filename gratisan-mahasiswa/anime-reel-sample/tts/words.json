@@ -1,0 +1,199 @@
+{
+  "voice": "id-ID-GadisNeural",
+  "pitch": "+25Hz",
+  "rate": "+15%",
+  "gap": 0.3,
+  "tail": 0.8,
+  "duration": 15.812,
+  "audio_duration": 15.1,
+  "words": [
+    {
+      "text": "Unity",
+      "start": 0.1,
+      "end": 0.57825,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Pro",
+      "start": 0.57825,
+      "end": 0.784791,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "gratis",
+      "start": 0.784791,
+      "end": 1.165207,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "satu",
+      "start": 1.165208,
+      "end": 1.415208,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "tahun",
+      "start": 1.415208,
+      "end": 1.773916,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "buat",
+      "start": 1.773916,
+      "end": 2.078249,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "mahasiswa.",
+      "start": 2.07825,
+      "end": 2.860875,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Verifikasi",
+      "start": 4.0,
+      "end": 4.804333,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "SheerID,",
+      "start": 4.804333,
+      "end": 5.597791,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "tanpa",
+      "start": 5.847833,
+      "end": 6.293457999999999,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "watermark.",
+      "start": 6.293457999999999,
+      "end": 6.902165999999999,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "Klaim",
+      "start": 8.044,
+      "end": 8.489666,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "di",
+      "start": 8.489666,
+      "end": 8.707041,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "Unity",
+      "start": 8.707041,
+      "end": 9.152707,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "Student",
+      "start": 9.152708,
+      "end": 9.598333,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "Plan.",
+      "start": 9.598333,
+      "end": 10.054874,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "Linknya",
+      "start": 11.176,
+      "end": 11.610791,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "di",
+      "start": 11.610791,
+      "end": 11.741207000000001,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "akhir",
+      "start": 11.741208,
+      "end": 12.045541,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "video,",
+      "start": 12.045583,
+      "end": 12.632541,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "follow",
+      "start": 12.893375,
+      "end": 13.36075,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "Peka",
+      "start": 13.360791,
+      "end": 13.795582,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "AI.",
+      "start": 13.795583,
+      "end": 14.284708,
+      "scene": 3,
+      "line": 3
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.1,
+      "end": 3.6,
+      "first_word": 0.1,
+      "last_word_end": 2.860875
+    },
+    {
+      "start": 4.0,
+      "end": 7.644,
+      "first_word": 4.0,
+      "last_word_end": 6.902165999999999
+    },
+    {
+      "start": 8.044,
+      "end": 10.776,
+      "first_word": 8.044,
+      "last_word_end": 10.054874
+    },
+    {
+      "start": 11.176,
+      "end": 15.012,
+      "first_word": 11.176,
+      "last_word_end": 14.284708
+    }
+  ],
+  "word_count": 23
+}

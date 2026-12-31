@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# ANIME LOCK 31 Dec 2026: old template, do not use for new Peka content.
+# Use the anime-yellow reference-card layout in ANIME-DESIGN-SYSTEM.md.
 """Peka Homeless Media - Designer: news carousel PNGs (2048x2048, 2K).
 
 Usage:

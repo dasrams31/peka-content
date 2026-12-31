@@ -2,10 +2,12 @@
 
 Motion-graphics reel for Peka Gratisan Mahasiswa (standard reels: animated,
 fullscreen 4K, FYP). Same pipeline family as `hm/animated/`,
-`spill/animated/` and `bansos/animated/`. Base design = the locked
-ticket system (`gm_design.py` + `bansos_design.py` tiket theme):
-cream ticket + red stamp, syarat/cara-klaim cards, yellow closing.
-Adapted to vertical with slight modifications only, no redesign.
+`spill/animated/` and `bansos/animated/`. Base design = anime-yellow reference-card layout 2027 (locked
+31 Dec 2026, ANIME-DESIGN-SYSTEM.md): yellow #FFD030 canvas, halftone,
+cream shape, tall adult full-body character panel right third with
+spring entrance and breathing bob, text narrowed left, orange stamp.
+The old black ticket template is retired; do not restore it.
+Voiceover, when used, is id-ID-GadisNeural pitch +25Hz rate +15%.
 
 ## Files
 

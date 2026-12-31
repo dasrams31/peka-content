@@ -80,6 +80,22 @@
   .foot { position: absolute; left: 80px; right: 80px; bottom: 56px; font-family: DejaVu; font-size: 28px; color: #8FA6C2; }
   .foot-line { position: absolute; left: 80px; right: 80px; bottom: 112px; height: 2px; background: #3D5A80; }
   #progress { position: absolute; left: 0; bottom: 0; height: 10px; background: #FFD60A; width: 0; }
+
+/* ANIME LOCK 31 Dec 2026: every Peka reel uses the anime-yellow
+   reference-card layout, tall adult full-body character right third,
+   text narrowed left, no old dark/cream/navy template. */
+body,#stage{background:#FFD030!important}
+#stage{background-image:radial-gradient(rgba(232,93,0,.22) 5px,transparent 6px)!important;background-size:72px 72px!important}
+.scene{background:#FFD030!important;padding-right:400px!important}
+.black,.yellow{background:#FFD030!important}
+.foot{right:400px!important}
+h1{font-size:76px!important} h2{font-size:72px!important}
+.anime-cream{position:absolute;right:-230px;top:430px;width:720px;height:1580px;background:#FFF6E0;border-radius:50%;z-index:2;pointer-events:none}
+.anime-char{position:absolute;right:-20px;top:540px;width:500px;height:1310px;z-index:3;pointer-events:none;transform-origin:85% 100%}
+.anime-char img{width:100%;height:100%;object-fit:contain;display:block}
+.anime-spark{position:absolute;color:#E85D00;z-index:3;pointer-events:none}
+#progress{background:#E85D00!important;z-index:6!important}
+.frame{border-color:#E85D00!important}.cross{color:#E85D00!important}.stamp{border-color:#111!important}.stamp span,.lockup span,h1,.sub,.chip,.box,.pname,.pdescid,.pstat b{color:#111!important}.counter,.repo,.pdesc,.pstat span,.pbadge,.labels{color:#444!important}.section{color:#E85D00!important}.section::after{background:#E85D00!important}.chip,.box{border-color:#111!important}.box.mid{background:#E85D00!important;color:#fff!important;border-color:#E85D00!important}.arr{color:#E85D00!important}.note{color:#333!important;border-color:#E85D00!important}.note b{color:#E85D00!important}.win,.winbody{background:#FFFDF4!important}.win{border:3px solid #111!important}.pstat{border-color:#111!important}.pbadge{border-color:#111!important}.rule{background:#E85D00!important}.rule::before,.rule::after{background:#E85D00!important}
 </style>
 </head>
 <body>
@@ -217,6 +233,19 @@
     document.getElementById('progress').style.width = (t / TOTAL * 1080) + 'px';
   };
   renderAt(0);
+</script>
+
+<script>
+(function(){var st=document.getElementById('stage');if(!st||document.querySelector('.anime-char'))return;
+var d=document.createElement('div');d.innerHTML='<div class="anime-cream"></div><div class="anime-char" id="animeChar"><img src="assets/character-fullbody-adult-tall.png"></div><div class="anime-spark" style="right:430px;top:300px;font-size:64px">&#10022;</div><div class="anime-spark" style="right:90px;top:210px;font-size:48px">&#10022;</div>';
+while(d.firstChild)st.appendChild(d.firstChild);
+var orig=window.renderAt;
+window.renderAt=function(t){if(orig)orig(t);var el=document.getElementById('animeChar');if(!el)return;
+var lt=((t%4)+4)%4;var p=Math.max(0,Math.min(1,(lt-0.15)/0.7));var sp=1-Math.pow(1-p,3)+Math.sin(p*Math.PI)*0.06*(1-p);
+var bob=(Math.sin(lt*2.2)-1)*5;var br=1+Math.sin(lt*2.2)*0.004;
+el.style.opacity=Math.max(0,Math.min(1,(lt-0.15)/0.4));
+el.style.transform='translate('+(90*(1-sp)).toFixed(1)+'px,'+bob.toFixed(2)+'px) scale('+br.toFixed(4)+')';};
+})();
 </script>
 </body>
 </html>

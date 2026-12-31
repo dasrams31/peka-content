@@ -238,3 +238,24 @@ mascot, head to shoes) is the main character for everything:
 - Sticker treatments (giveaway, jualan, info card) show the whole
   tall figure inside the circle on yellow, never a cropped torso.
 - Social profile logos and logo tiles do not change.
+
+## All-content anime lock, 31 December 2026 (user order, applies to everything)
+
+Every Peka content surface uses the latest anime design from now on:
+reel (reel-v2 and every pillar animated template), carousel, story,
+katalog slides, katalog reel and story, komik, blog cover, spotlight,
+and TikTok package. No old template may be picked by any cron: the
+black ticket reel, dark-grid, navy-tech, peka-yellow dark, cream
+premium, and navy blueprint looks are retired. Old reel-v2 theme names
+dark-grid, navy-tech, and peka-yellow are aliased to anime-yellow in
+themes.json so a stale cron instruction still renders anime. The
+Gratisan Mahasiswa and Gratisan AI animated reels were rebuilt
+31 December 2026 from the black ticket template to this layout:
+yellow #FFD030 canvas, halftone, cream shape, tall adult full-body
+character panel right third with spring entrance and breathing bob,
+text narrowed to the left column, orange stamp and accents, small
+real logo. Bansos, Prompt, SPILL, HM, Blueprint, Tutorial Mirror,
+Agent Tutorial, Hallmark, Jualan Prompt, Log Peka, and Naskah animated
+templates carry the same anime lock overlay and recolor. Voiceover
+everywhere is id-ID-GadisNeural pitch +25Hz rate +15%, no rubberband.
+Already-aired editions are not deleted or reposted for design alone.

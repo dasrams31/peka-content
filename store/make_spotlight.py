@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFont
 BASE = os.path.dirname(os.path.abspath(__file__))
 S = 2048 / 1080
 W = H = 2048
-BG = "#111111"; YEL = "#ffd60a"; WHT = "#ffffff"; BLK = "#111111"; GRY = "#9a9a9a"
+BG = "#FFD030"; YEL = "#E85D00"; WHT = "#111111"; BLK = "#111111"; GRY = "#444444"  # anime lock 31 Dec 2026
 FB = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 FR = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 FM = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
@@ -45,17 +45,17 @@ def lockup(img, d):
     tx = X(1010) - txt_w
     mx = tx - gap - cr.width
     img.paste(cr, (int(mx), int(cy - mh / 2)), mr)
-    d.text((tx, cy - X(17)), "peka.ai.id", font=tf, fill=YEL)
+    d.text((tx, cy - X(17)), "peka.ai.id", font=tf, fill=BLK)
 
 def badge(d, label="PEKA STORE"):
     font = f(36)
     w = d.textlength(label, font=font) + X(60)
-    d.rounded_rectangle([X(70), X(60), X(70) + w, X(130)], radius=X(35), fill=YEL)
-    d.text((X(100), X(73)), label, font=font, fill=BLK)
+    d.rounded_rectangle([X(70), X(60), X(70) + w, X(130)], radius=X(35), fill=BLK)
+    d.text((X(100), X(73)), label, font=font, fill="#FFD030")
 
 def texture(d):
     for i in range(0, X(420), X(52)):
-        d.line([(W - i, 0), (W, i)], fill="#181818", width=X(16))
+        d.ellipse([W-i, i//2, W-i+X(10), i//2+X(10)], fill="#E85D00")
 
 def footer(d, i, n):
     d.text((X(70), X(1015)), "PEKA STORE · SPOTLIGHT", font=f(24, False), fill=GRY)
@@ -66,7 +66,7 @@ def headline(d, lines, y0):
     y = X(y0)
     for line, col, sz0 in lines:
         sz = sz0
-        while d.textlength(line, font=f(sz)) > W - X(140) and sz > 20:
+        while d.textlength(line, font=f(sz)) > X(600) and sz > 20:
             sz -= 2
         d.text((X(70), y), line, font=f(sz), fill=col)
         y += int(X(sz) * 1.14)
@@ -80,7 +80,7 @@ def rows(d, items, y0):
             nsz -= 2
         d.text((X(70), y), name, font=f(nsz), fill=WHT)
         pw = d.textlength(price, font=mono(46))
-        d.text((X(1010) - pw, y - X(2)), price, font=mono(46), fill=YEL)
+        d.text((X(640) - pw, y - X(2)), price, font=mono(46), fill=YEL)
         y += X(58)
         if note:
             d.text((X(70), y), note, font=f(28, False), fill=GRY)
@@ -91,19 +91,19 @@ def rows(d, items, y0):
 def price_hero(d, price, per, y0):
     # huge centered price, starting below the headline
     sz = 210
-    while d.textlength(price, font=f(sz)) > W - X(280) and sz > 40:
+    while d.textlength(price, font=f(sz)) > X(560) and sz > 40:
         sz -= 4
     pw = d.textlength(price, font=f(sz))
     y = y0 + X(10)
-    d.text(((W - pw) / 2, y), price, font=f(sz), fill=YEL)
+    d.text((X(70), y), price, font=f(sz), fill=YEL)
     per_w = d.textlength(per, font=f(40, False))
-    d.text(((W - per_w) / 2, y + int(X(sz) * 1.05)), per, font=f(40, False), fill=GRY)
+    d.text((X(70), y + int(X(sz) * 1.05)), per, font=f(40, False), fill=GRY)
     return y + int(X(sz) * 1.05) + X(70)
 
 def cta(d, y, order_text):
-    d.rounded_rectangle([X(70), y, X(1010), y + X(150)], radius=X(18), fill=YEL)
-    d.text((X(110), y + X(28)), "READY STOCK", font=f(44), fill=BLK)
-    d.text((X(110), y + X(88)), f'ORDER? DM: "{order_text}"', font=f(32), fill=BLK)
+    d.rounded_rectangle([X(70), y, X(680), y + X(150)], radius=X(18), fill=BLK)
+    d.text((X(110), y + X(28)), "READY STOCK", font=f(44), fill="#FFD030")
+    d.text((X(110), y + X(88)), f'ORDER? DM: "{order_text}"', font=f(26), fill="#FFD030")
     return y + X(150)
 
 SPOTS = [
@@ -120,6 +120,16 @@ SPOTS = [
      "hero": ("34K", "1 Tahun"), "cta": "MAU MICROSOFT 365"},
 ]
 
+def character_panel(img, d):
+    # Anime lock 31 Dec 2026: tall adult full-body character, right third,
+    # cream shape behind, shoes at bottom edge, text narrowed left.
+    d.ellipse([X(620), X(300), X(1250), X(1250)], fill="#FFF6E0")
+    ch = Image.open("/home/hatch/workspace/peka-content/brand/peka-anime-character-fullbody-adult-tall.png").convert("RGBA")
+    bbox = ch.getbbox(); ch = ch.crop(bbox)
+    h = X(760); w = int(ch.width * h / ch.height)
+    ch = ch.resize((w, h), Image.LANCZOS)
+    img.paste(ch, (W - w + X(10), H - h), ch)
+
 def main():
     outdir = os.path.join(BASE, "spotlight")
     os.makedirs(outdir, exist_ok=True)
@@ -127,7 +137,7 @@ def main():
     for idx, s in enumerate(SPOTS, 1):
         img = Image.new("RGB", (W, H), BG)
         d = ImageDraw.Draw(img)
-        texture(d); badge(d); lockup(img, d)
+        texture(d); character_panel(img, d); badge(d); lockup(img, d)
         y = headline(d, s["head"], 200)
         if s.get("rows"):
             y = rows_at(d, s["rows"], y + X(30))
@@ -146,7 +156,7 @@ def rows_at(d, items, y):
             nsz -= 2
         d.text((X(70), y), name, font=f(nsz), fill=WHT)
         pw = d.textlength(price, font=mono(46))
-        d.text((X(1010) - pw, y - X(2)), price, font=mono(46), fill=YEL)
+        d.text((X(640) - pw, y - X(2)), price, font=mono(46), fill=YEL)
         y += X(58)
         if note:
             d.text((X(70), y), note, font=f(28, False), fill=GRY)

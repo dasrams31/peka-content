@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# ANIME LOCK 31 Dec 2026: old template, do not use for new Peka content.
+# Use the anime-yellow reference-card layout in ANIME-DESIGN-SYSTEM.md.
 """Fresh editorial carousel for the Hallmark repo spotlight (2026-10-25).
 
 Palette inspired by Hallmark's own theme screenshots (Dusk warmth +

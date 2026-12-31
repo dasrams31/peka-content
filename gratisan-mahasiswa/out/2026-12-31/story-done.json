@@ -1,0 +1,10 @@
+{
+  "ig": {
+    "at": "2026-12-31T07:24:35.445646+00:00",
+    "result": "{\"_meta\":{\"data\":{\"fbids\":[18141536527675404],\"message_ids\":[]},\"tool_call_id\":\"call_01a2cafc53a7767993cafa994e82b021\"},\"media_fbid\":\"18141536527675404\"}"
+  },
+  "fb": {
+    "at": "2026-12-31T07:31:47.196732+00:00",
+    "result": "{\"_meta\":{\"data\":{\"fbids\":[1040337165199633,1399217353266190,122131679901497807],\"message_ids\":[]},\"tool_call_id\":\"call_01a2cafc53a7767993cafa994e82b021\"},\"model_response_guidance\":\"The Page published this story as itself. story_id and story_url can be null: then say it was published without a link, and never invent one.\",\"page_id\":\"1399217353266190\",\"story_id\":\"1040337165199633\",\"story_url\":\"https://facebook.com/stories/122113236819497807/UzpfSVNDOjEwNDAzMzcxNjUxOTk2MzM=/?view_single=1\"}"
+  }
+}

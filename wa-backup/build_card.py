@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# ANIME LOCK 31 Dec 2026: old template, do not use for new Peka content.
+# Use the anime-yellow reference-card layout in ANIME-DESIGN-SYSTEM.md.
 """Build broadcast card 1080x1350 v3: ajakan gabung 2 grup WhatsApp.
 Back to the proven story style (mascot + tracked title), stripped down:
 no pill, no divider, no extra body lines, no fake WA icons in cards.

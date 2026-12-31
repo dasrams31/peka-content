@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# ANIME LOCK 31 Dec 2026: old template, do not use for new Peka content.
+# Use the anime-yellow reference-card layout in ANIME-DESIGN-SYSTEM.md.
 """Generate Peka Store price-list slide deck (2048x2048, 2K) from products.json.
 Usage: python3 make_slides.py
 Output: slides/slide-01.png ... slide-08.png
