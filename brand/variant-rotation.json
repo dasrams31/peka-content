@@ -1,18 +1,18 @@
 {
   "last_by_type": {
-    "bandingin": "float-near-number|wink|shelf|hero|top-left|left|bottom-center|center|big-number-first|dots",
+    "bandingin": "peek-right|wink|shelf|standard|above-number|right-of-kicker|bottom-left|center|outline-shadow|plain",
     "story": "float-near-number|wink|circle-ring|hero|top-left|left|bottom-right|staggered|highlight-band|speedlines",
-    "bansos": "right-panel|excited|ticket|hero|top-center|right-of-kicker|bottom-left|left|big-number-first|dots",
-    "spill": "bottom-corner-left|surprised|diagonal|standard|above-number|bottom-band|bottom-right|staggered|split-lines|diagonal-stripes",
-    "prompt": "bottom-corner-right|focused|blob|compact|top-left|bottom-band|bottom-center|left|split-lines|grid",
-    "hm": "bottom-corner-right|surprised|arch|standard|top-left|center|bottom-left|staggered|sticker-pop|halftone",
-    "katalog": "float-near-number|smile|none-float|standard|above-number|center|bottom-right|left|sticker-pop|plain",
-    "komik": "peek-left|smile|ticket|standard|rotated-edge|center|bottom-right|left|big-number-first|speedlines",
+    "bansos": "diagonal-panel|surprised|burst|standard|rotated-edge|bottom-band|bottom-center|right|highlight-band|halftone",
+    "spill": "peek-right|excited|none-float|compact|above-number|bottom-band|bottom-center|right|outline-shadow|speedlines",
+    "prompt": "left-panel|focused|shelf|compact|top-center|left|bottom-center|right|outline-shadow|halftone",
+    "hm": "peek-right|proud|diagonal|hero|above-number|left|bottom-left|center|big-number-first|diagonal-stripes",
+    "katalog": "float-near-number|excited|diagonal|compact|rotated-edge|bottom-band|bottom-right|left|condensed-stack|speedlines",
+    "komik": "bottom-corner-right|confused|ticket|compact|rotated-edge|bottom-band|bottom-left|left|split-lines|dots",
     "coba-dulu": "bottom-corner-left|smile|blob|hero|top-left|bottom-band|bottom-left|center|outline-shadow|halftone",
     "gratisan-ai": "right-panel|wink|shelf|compact|rotated-edge|right-of-kicker|bottom-center|right|big-number-first|dots"
   },
-  "last_global": "float-near-number|wink|shelf|hero|top-left|left|bottom-center|center|big-number-first|dots",
-  "last_at": 1798730212.0713782,
+  "last_global": "peek-right|wink|shelf|standard|above-number|right-of-kicker|bottom-left|center|outline-shadow|plain",
+  "last_at": 1798736494.5638418,
   "counter": {
     "story": 3
   }
