@@ -500,3 +500,23 @@ a brief wink-asset blink every ~3.4s where the wink asset exists
 (anime-yellow; other themes keep their pose character with motion).
 Sample: `variant-sample/living-carousel.jpg` (surprised right,
 thinking bottom-left, wink left, footer readable on all slides).
+
+## Anti-stretch / anti-crop character, locked 1 January 2027
+
+User complaint 1 Jan 2027: grid edition 9 must be replaced, design
+neater, Peka character looked broken. Root causes fixed: peek
+positions cropped the character at the frame edge, character height
+could reach the top edge, and all generated expression assets had a
+deformed mascot antenna. Locked rules, all content:
+- Character always whole full body: uniform contain scale only,
+  never non-uniform resize/stretch, head and feet never cropped,
+  safe margins on every side, height capped at 86% of canvas.
+  `paste_character()` in `brand/peka_variants.py` enforces this;
+  peek positions are inset at the edge, still 100% whole.
+- Mascot P keeps its asset proportions; never stretch it.
+- Generated expression assets retired (deformed antenna/mascot);
+  expression picks fall back to the clean theme character until
+  clean expression art exists. Never ship a deformed asset.
+- Grid sample re-rendered neat (`brand/render_variant_grid.py`):
+  edition 9 is astronaut bottom-center price-tag, totally different
+  from edition 1 yellow right-panel; yellow appears once in 9.

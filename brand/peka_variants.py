@@ -84,15 +84,11 @@ DECORS = ["sparkles", "speedlines", "stars", "hearts-none", "arrows",
 # points up, astronaut floats thumbs-up) plus flip/gaze/motif cues.
 # Builders must use expression_asset() and never claim an expression
 # asset that is not there.
-EXPRESSION_ASSETS = {
-    ("anime-yellow", "surprised"): "expressions/anime-yellow-surprised.png",
-    ("anime-yellow", "thinking"): "expressions/anime-yellow-thinking.png",
-    ("anime-yellow", "excited"): "expressions/anime-yellow-excited.png",
-    ("anime-yellow", "wink"): "expressions/anime-yellow-wink.png",
-    ("anime-yellow", "proud"): "expressions/anime-yellow-excited.png",
-    ("anime-yellow", "focused"): "expressions/anime-yellow-thinking.png",
-    ("anime-yellow", "confused"): "expressions/anime-yellow-thinking.png",
-}
+EXPRESSION_ASSETS = {}
+# All generated expression assets retired 1 Jan 2027 (user: karakter
+# hancur): antenna/mascot deformed in every file. Expression picks
+# fall back to the clean theme character; pose/position/flip/motion
+# carry the living variation until clean expression art exists.
 
 # Locked signature per content type. motif = deterministic drawn
 # element, card_style default, character role, preferred pools.
@@ -502,11 +498,18 @@ def paste_character(img, theme, variant, box=None, width_factor=1.0):
     shape = variant.get("panel_shape", "arch")
 
     def place(width, x, bottom=H):
+        # ANTI-STRETCH / ANTI-CROP (locked 1 Jan 2027, user: karakter
+        # hancur, nomor 9 ganti, lebih rapi): uniform contain only,
+        # whole full-body character inside safe margins - head and
+        # feet never cropped, never non-uniform resize, mascot keeps
+        # its asset proportions. Height capped at 86% of canvas.
+        margin_x, margin_top = W * 0.025, H * 0.045
+        max_h = min(bottom - margin_top, H * 0.86)
         height = int(char.height * width / char.width)
-        if height > bottom * 0.98:
-            height = int(bottom * 0.98)
+        if height > max_h:
+            height = int(max_h)
             width = int(char.width * height / char.height)
-            x = min(x, W - width - W * 0.01) if x > W / 2 else x
+        x = max(margin_x, min(x, W - width - margin_x))
         resized = char.resize((int(width), height), Image.LANCZOS)
         img.paste(resized, (int(x), int(bottom - height)), resized)
         return height
@@ -587,12 +590,12 @@ def paste_character(img, theme, variant, box=None, width_factor=1.0):
         return ("right", int(x - W * 0.04))
     if pos in ("peek-right", "peek-left"):
         width = W * 0.30 * factor
-        # peek: only part of her enters the frame from the edge,
-        # head and torso visible, hook column stays clear
-        x = W - width * 0.82 if pos == "peek-right" else -width * 0.18
+        # peek: inset at the edge, whole character, hook column clear
+        # peek = inset at the edge, character still 100% whole
+        x = W - width - W * 0.025 if pos == "peek-right" else W * 0.025
         place(width, x)
-        return ("right", int(W - width * 0.82)) if pos == "peek-right" \
-            else ("left", int(width * 0.82))
+        return ("right", int(x - W * 0.02)) if pos == "peek-right" \
+            else ("left", int(x + width + W * 0.02))
     width = W * 0.31 * factor
     x = W - width
     place(width, x)
