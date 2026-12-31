@@ -1,0 +1,45 @@
+{
+ "agent": "HERMES",
+ "next": "OPENCODE",
+ "episode": 71,
+ "theme_name": "anime-cyberpunk",
+ "date": "2026-12-31",
+ "repos": [
+  {
+   "name": "huggingface/funes",
+   "stars": "2RB",
+   "desc": "Sesi agent kemarin hilang, konteks diceritakan ulang? funes dari Hugging Face memori sesi agent yang awet dan bisa dicari lagi. Disukai 1.881 orang.",
+   "cocok": "Buat yang capek mengulang konteks sesi lama ke agent.",
+   "shortlink": "https://s.peka.ai.id/v8WqFh"
+  },
+  {
+   "name": "scope-recall/scope-recall-hermes",
+   "stars": "553",
+   "desc": "Hermes lupa cerita minggu lalu? scope-recall-hermes memori jangka panjang lokal, satu SQLite, recall berbasis sumber. Disukai 553 orang.",
+   "cocok": "Buat pengguna Hermes yang datanya pengin tetap lokal.",
+   "shortlink": "https://s.peka.ai.id/8o8iTV"
+  },
+  {
+   "name": "VasiHemanth/tokentelemetry",
+   "stars": "402",
+   "desc": "Token Hermes habis lari ke mana? tokentelemetry dashboard token, sesi, panggilan tool, dan reasoning lintas agent. Disukai 402 orang.",
+   "cocok": "Buat yang pengin tahu sesi mana yang paling boros token.",
+   "shortlink": "https://s.peka.ai.id/ZvQVfm"
+  },
+  {
+   "name": "AtlasOmnia/hermes-tool-router",
+   "stars": "159",
+   "desc": "Tool Hermes banyak, agent salah pilih? hermes-tool-router routing tool deterministik yang fail-open, opsi fallback model lokal. Disukai 159 orang.",
+   "cocok": "Buat pengguna Hermes dengan tool yang makin banyak.",
+   "shortlink": "https://s.peka.ai.id/3RFmQI"
+  },
+  {
+   "name": "rarf/hermes-quota-plugin",
+   "stars": "117",
+   "desc": "Kuota Hermes habis, sisa provider nggak kelihatan? hermes-quota-plugin tampilkan kuota per provider di Hermes Desktop. Disukai 117 orang.",
+   "cocok": "Buat yang sering kena rate limit mendadak di Hermes.",
+   "shortlink": "https://s.peka.ai.id/mkuzGJ"
+  }
+ ],
+ "out_dir": "/home/hatch/workspace/peka-content/spill/out/2026-12-31/carousel"
+}

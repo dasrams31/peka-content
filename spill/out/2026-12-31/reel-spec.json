@@ -1,0 +1,53 @@
+{
+  "agent": "HERMES",
+  "episode": 71,
+  "next": "OPENCODE",
+  "theme_name": "anime-cyberpunk",
+  "repos": [
+    {
+      "name": "huggingface/funes",
+      "stars": "2RB",
+      "install": "npx skills add huggingface/funes -g",
+      "penjelasan": "Sesi agent kemarin hilang, konteks diceritakan ulang dari nol? funes dari Hugging Face memori sesi agent yang awet dan bisa dicari lagi.",
+      "cocok": "Buat yang capek mengulang konteks sesi lama ke agent.",
+      "shortlink": "https://s.peka.ai.id/v8WqFh",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-31/shots/huggingface-funes.png"
+    },
+    {
+      "name": "scope-recall/scope-recall-hermes",
+      "stars": "553",
+      "install": "npx skills add scope-recall/scope-recall-hermes -g",
+      "penjelasan": "Hermes lupa cerita minggu lalu? scope-recall-hermes memori jangka panjang lokal dalam satu SQLite, recall-nya berbasis sumber.",
+      "cocok": "Buat pengguna Hermes yang datanya pengin tetap lokal.",
+      "shortlink": "https://s.peka.ai.id/8o8iTV",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-31/shots/scope-recall-scope-recall-hermes.png"
+    },
+    {
+      "name": "VasiHemanth/tokentelemetry",
+      "stars": "402",
+      "install": "npx skills add VasiHemanth/tokentelemetry -g",
+      "penjelasan": "Token Hermes habis lari ke mana nggak kelihatan? tokentelemetry melacak token, sesi, panggilan tool, dan reasoning lintas agent.",
+      "cocok": "Buat yang pengin tahu sesi mana yang paling boros token.",
+      "shortlink": "https://s.peka.ai.id/ZvQVfm",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-31/shots/VasiHemanth-tokentelemetry.png"
+    },
+    {
+      "name": "AtlasOmnia/hermes-tool-router",
+      "stars": "159",
+      "install": "npx skills add AtlasOmnia/hermes-tool-router -g",
+      "penjelasan": "Tool Hermes makin banyak, agent salah pilih tool? hermes-tool-router routing tool deterministik yang fail-open dengan fallback model lokal.",
+      "cocok": "Buat pengguna Hermes dengan tool yang makin banyak.",
+      "shortlink": "https://s.peka.ai.id/3RFmQI",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-31/shots/AtlasOmnia-hermes-tool-router.png"
+    },
+    {
+      "name": "rarf/hermes-quota-plugin",
+      "stars": "117",
+      "install": "npx skills add rarf/hermes-quota-plugin -g",
+      "penjelasan": "Kuota Hermes habis, sisa provider nggak kelihatan? hermes-quota-plugin menampilkan kuota dan rate limit per provider di Hermes Desktop.",
+      "cocok": "Buat yang sering kena rate limit mendadak di Hermes.",
+      "shortlink": "https://s.peka.ai.id/mkuzGJ",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2026-12-31/shots/rarf-hermes-quota-plugin.png"
+    }
+  ]
+}

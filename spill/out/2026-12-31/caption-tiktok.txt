@@ -1,0 +1,1 @@
+Kuota Hermes habis di tengah tugas, sisa provider nggak kelihatan? 5 repo Hermes buat kuota, token, dan memori konteks, save dulu biar nggak hilang. Repo mana yang mau kamu coba duluan? Link tiap repo ada di videonya masing-masing. Music: Oppressive Gloom by Kevin MacLeod #fyp #HermesAgent #AI #Coding #GitHub

@@ -1,0 +1,7 @@
+Kuota Hermes kamu habis di tengah tugas, sisa tiap provider nggak kelihatan?
+
+SPILL REPO #71: SKILL HERMES. Yang paling kepakai malam ini hermes-quota-plugin. Dia nampilin kuota dan rate limit per provider langsung di Hermes Desktop, ada chip di status bar, panel khusus, dan CLI dari cache lokal. Langkah pertamanya gampang: cek provider mana yang masih lega sebelum mulai tugas panjang, biar nggak berhenti di tengah jalan.
+
+Empat repo lainnya ada buat memori sesi agent dari Hugging Face yang disukai 1.881 orang, memori jangka panjang lokal Hermes dalam satu SQLite, dashboard token dan sesi lintas agent, dan routing tool Hermes yang fail-open. Catatan jujur: edisi ini bukan lima koleksi skill murni, ini repo Hermes paling relevan buat pain kuota dan konteks.
+
+Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. Share ke teman yang lagi butuh skill AI.

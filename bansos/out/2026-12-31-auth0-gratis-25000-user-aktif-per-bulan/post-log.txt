@@ -1,5 +1,9 @@
-threads: PENDING re-run dari chat utama (Threads hanya diposting dari sesi chat)
+threads: https://www.threads.com/@peka.ai.id/post/Dhna6lzDFya
+instagram: https://www.instagram.com/reel/DhnWUJmsu5m/
 instagram media: 18403439338207853
-facebook: 
+facebook: FAILED gate/timeout 300s, tidak tayang
 shortlink: https://s.peka.ai.id/ffNPiq
 blog: https://blog.peka.ai.id/p/auth0-gratis-25000-user-aktif-per-bulan
+arsip: https://bansos.peka.ai.id/bansos/auth0-gratis-25000-user-aktif-per-bulan
+story: STORY_IG_OK, FB SKIP (FB tidak tayang)
+broadcast: channel message_id=523

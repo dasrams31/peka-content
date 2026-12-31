@@ -21,3 +21,17 @@
   package manual. series.txt stays 12 and posted.log not written
   until posting succeeds. Verify live before any retry, one send
   per destination.
+
+## 2026-12-31 posting (main chat)
+- Anti-dobel live clean: Threads profile, IG posts, FB page list
+  had no Qwen-Image edition before posting.
+- Threads carousel 6 stills: https://www.threads.com/@peka.ai.id/post/DhnNNslk4SA
+  Caption instruction fixed to slide terakhir for carousel.
+- IG reel: https://www.instagram.com/reel/DhnNPuDTnmB/
+- FB reel: https://facebook.com/reel/4758532564471200/
+  First FB attempt cut by service restart, verified not aired
+  live, retry once succeeded. No duplicate.
+- Story IG OK. Story FB UNKNOWN timeout, pending stamp kept,
+  do not retry without live check.
+- posted.log appended, series.txt 12 to 13. TikTok package manual:
+  renders/share.mp4, renders/cover.jpg, caption-tiktok.txt.

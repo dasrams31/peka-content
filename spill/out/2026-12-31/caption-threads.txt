@@ -1,0 +1,1 @@
+SPILL REPO #71: SKILL HERMES. Kuota Hermes kamu habis di tengah tugas, sisa tiap provider nggak kelihatan? hermes-quota-plugin nampilin kuota dan rate limit per provider di Hermes Desktop. Mulai dari cek provider mana yang masih lega sebelum tugas panjang. Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. #AI
