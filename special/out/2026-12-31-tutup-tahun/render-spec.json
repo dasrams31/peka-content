@@ -1,0 +1,991 @@
+{
+  "character": {
+    "aspect_ratio": 1.6729,
+    "poses": {
+      "base": {
+        "closed": "assets/character/piko-anime-base-closed.png",
+        "open": "assets/character/piko-anime-base-open.png"
+      },
+      "present": {
+        "closed": "assets/character/piko-anime-present-closed.png",
+        "open": "assets/character/piko-anime-present-open.png"
+      },
+      "wave": {
+        "closed": "assets/character/piko-anime-wave-closed.png",
+        "open": "assets/character/piko-anime-wave-open.png"
+      }
+    }
+  },
+  "kicker": "TUTUP TAHUN 2026",
+  "music_lane": "light",
+  "rate": "+15%",
+  "scenes": [
+    {
+      "badge": "TUTUP TAHUN 2026",
+      "headline": [
+        "2026 DALAM",
+        "ANGKA"
+      ],
+      "kind": "hook",
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 260
+      },
+      "narration": "2026 kami tutup pakai angka, bukan janji. Satu tahun, tiga circle jalan bareng: Peka AI, RuteStrip, dan PremiApp.",
+      "pose": "wave",
+      "sub": "Satu tahun, tiga circle: Peka AI, RuteStrip, PremiApp."
+    },
+    {
+      "badge": "PEKA AI",
+      "kind": "beat",
+      "lines": [
+        "Repo skill baru tiap malam",
+        "Prompt siap pakai tiap edisi",
+        "Bukan cuma janji di caption"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "narration": "Peka AI sampai SPILL Repo edisi tujuh puluh dan Prompt Harian nomor empat puluh enam. Repo dan prompt baru tiap hari, bukan cuma janji di caption.",
+      "pose": "present",
+      "stat": "#70",
+      "stat_label": "SPILL Repo, Prompt Harian sampai #46"
+    },
+    {
+      "badge": "RUTESTRIP",
+      "kind": "beat",
+      "lines": [
+        "Info gunung tiap hari",
+        "Sertifikat dimoderasi satu-satu",
+        "Yang tayang bukti beneran naik"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 170
+      },
+      "narration": "RuteStrip Linimasanya sampai postingan sembilan puluh tujuh. Info gunung tiap hari, sertifikat pendakian dimoderasi satu satu, biar yang tayang beneran bukti naik.",
+      "pose": "base",
+      "stat": "p/97",
+      "stat_label": "Linimasa RuteStrip AI"
+    },
+    {
+      "badge": "PREMIAPP",
+      "kind": "beat",
+      "lines": [
+        "Libur sampai 2 Januari 2027",
+        "Buka lagi 3 Januari 06.00 WIB",
+        "Konten Peka tetap jalan"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "narration": "PremiBot ditutup delapan ratus lima puluh lima pengguna, delapan ratus dua puluh tujuh terverifikasi. Sekarang libur dulu sampai dua Januari, buka lagi tiga Januari jam enam pagi.",
+      "pose": "present",
+      "stat": "855",
+      "stat_label": "pengguna PremiBot, 827 terverifikasi"
+    },
+    {
+      "follow": "Follow <b>@peka.ai.id</b> dan gabung komunitasnya, 2027 kita gas lagi.",
+      "headline": [
+        "Kamu tim repo,",
+        "prompt, atau",
+        "gunung?"
+      ],
+      "kind": "close",
+      "mascot": {
+        "bottom": 620,
+        "side": "right",
+        "width": 180
+      },
+      "narration": "Rekap lengkapnya ada di blog, linknya tercetak di akhir video ini. Tahun ini kamu paling sering kepakai yang mana, repo, prompt, atau info gunung?",
+      "pose": "wave",
+      "shortlink": "s.peka.ai.id/jqfAHd",
+      "shortlink_label": "BACA REKAPNYA: "
+    }
+  ],
+  "theme_name": "anime-yellow",
+  "title": "Tutup Tahun 2026: 2026 dalam angka",
+  "theme": {
+    "label": "Anime Yellow",
+    "description": "Peka anime x AI house style (user order 31 Dec 2026): bright Peka yellow poster, black type, orange for the biggest number, white rounded cards, halftone dots and sparkles, real Peka logo lockup. Hook and close scenes use the 2027 reference-card layout: large anime character panel in the right third over a cream curved shape, text narrowed to the left, karaoke below the panel. Default theme for new editions.",
+    "bg": "#FFD030",
+    "bg2": "#FFC400",
+    "card": "#FFFFFF",
+    "card_border": "#111111",
+    "accent": "#E85D00",
+    "accent2": "#111111",
+    "text": "#111111",
+    "dim": "#4A3800",
+    "mono": "#C2410C",
+    "chip_bg": "#111111",
+    "chip_text": "#FFD60A",
+    "bar_other": "#111111",
+    "bar_track": "#FFF3C4",
+    "grid": "rgba(17,17,17,0.07)",
+    "glow": "rgba(255,255,255,0.38)",
+    "glow2": "rgba(255,107,0,0.16)",
+    "progress": "#E85D00",
+    "mascot": "bottom-right",
+    "decor": "1",
+    "paper": "#FFF6DC",
+    "karaoke_bg": "rgba(255,246,220,0.94)",
+    "karaoke_border": "#111111",
+    "karaoke_pad": "20px 26px",
+    "karaoke_shadow": "none",
+    "vignette": "radial-gradient(ellipse at 50% 42%, transparent 62%, rgba(180,110,0,0.18) 100%)",
+    "grain_opacity": "0.03",
+    "panel": "1"
+  },
+  "words": [
+    {
+      "text": "2026",
+      "start": 0.1,
+      "end": 1.360874,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "kami",
+      "start": 1.360875,
+      "end": 1.643458,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "tutup",
+      "start": 1.643458,
+      "end": 2.002166,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "pakai",
+      "start": 2.002166,
+      "end": 2.284791,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "angka,",
+      "start": 2.284791,
+      "end": 2.784791,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "bukan",
+      "start": 3.034791,
+      "end": 3.426082,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "janji.",
+      "start": 3.426083,
+      "end": 4.013041,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Satu",
+      "start": 4.734791,
+      "end": 5.136957,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "tahun,",
+      "start": 5.136958,
+      "end": 5.647833,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "tiga",
+      "start": 5.941291,
+      "end": 6.234749,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "circle",
+      "start": 6.234791,
+      "end": 6.647832,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "jalan",
+      "start": 6.647833,
+      "end": 6.995666,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "bareng:",
+      "start": 6.995666,
+      "end": 7.473916,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "Peka",
+      "start": 7.767375,
+      "end": 8.169541,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "AI,",
+      "start": 8.169583,
+      "end": 8.626124,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "RuteStrip,",
+      "start": 8.854333,
+      "end": 9.560874,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "dan",
+      "start": 9.810875,
+      "end": 10.039125,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "PremiApp.",
+      "start": 10.039125,
+      "end": 10.626083,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Peka",
+      "start": 11.776,
+      "end": 12.156416,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "AI",
+      "start": 12.156416,
+      "end": 12.493374,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "sampai",
+      "start": 12.493375,
+      "end": 12.841208,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "SPILL",
+      "start": 12.841208,
+      "end": 13.178166000000001,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "Repo",
+      "start": 13.178166000000001,
+      "end": 13.449916,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "edisi",
+      "start": 13.449916,
+      "end": 13.852082,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "tujuh",
+      "start": 13.852083,
+      "end": 14.210791,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "puluh",
+      "start": 14.210791,
+      "end": 14.667291,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "dan",
+      "start": 14.667291,
+      "end": 14.873832,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Prompt",
+      "start": 14.873833000000001,
+      "end": 15.134708,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Harian",
+      "start": 15.134708,
+      "end": 15.504249,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "nomor",
+      "start": 15.50425,
+      "end": 15.819458000000001,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "empat",
+      "start": 15.819458000000001,
+      "end": 16.189041,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "puluh",
+      "start": 16.189041,
+      "end": 16.428166,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "enam.",
+      "start": 16.428166,
+      "end": 16.884707,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Repo",
+      "start": 17.606416,
+      "end": 18.062957,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "dan",
+      "start": 18.062958000000002,
+      "end": 18.269458,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "prompt",
+      "start": 18.269458,
+      "end": 18.584666,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "baru",
+      "start": 18.584708,
+      "end": 18.812958000000002,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "tiap",
+      "start": 18.812958000000002,
+      "end": 19.084708,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "hari,",
+      "start": 19.084708,
+      "end": 19.573833,
+      "scene": 1,
+      "line": 5
+    },
+    {
+      "text": "bukan",
+      "start": 19.867291,
+      "end": 20.182499,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "cuma",
+      "start": 20.182541,
+      "end": 20.399915999999997,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "janji",
+      "start": 20.399915999999997,
+      "end": 20.910791,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "di",
+      "start": 20.910791,
+      "end": 21.084707,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "caption.",
+      "start": 21.084708,
+      "end": 21.693416,
+      "scene": 1,
+      "line": 6
+    },
+    {
+      "text": "RuteStrip",
+      "start": 22.828000000000003,
+      "end": 23.480166,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "Linimasanya",
+      "start": 23.480166,
+      "end": 24.219291000000002,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "sampai",
+      "start": 24.219291000000002,
+      "end": 24.556249,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "postingan",
+      "start": 24.556250000000002,
+      "end": 25.121458,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "sembilan",
+      "start": 25.121458,
+      "end": 25.577999000000002,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "puluh",
+      "start": 25.578000000000003,
+      "end": 25.795375,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "tujuh.",
+      "start": 25.795375,
+      "end": 26.338833,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "Info",
+      "start": 27.060625,
+      "end": 27.484541,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "gunung",
+      "start": 27.484541,
+      "end": 27.821457000000002,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "tiap",
+      "start": 27.821458,
+      "end": 28.093208,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "hari,",
+      "start": 28.093208,
+      "end": 28.571458,
+      "scene": 2,
+      "line": 8
+    },
+    {
+      "text": "sertifikat",
+      "start": 28.864958,
+      "end": 29.495374,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "pendakian",
+      "start": 29.495375000000003,
+      "end": 29.973625000000002,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "dimoderasi",
+      "start": 29.973666,
+      "end": 30.473666,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "satu",
+      "start": 30.473666,
+      "end": 30.777999,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "satu,",
+      "start": 30.778000000000002,
+      "end": 31.267125,
+      "scene": 2,
+      "line": 9
+    },
+    {
+      "text": "biar",
+      "start": 31.560625,
+      "end": 31.854083000000003,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "yang",
+      "start": 31.854083000000003,
+      "end": 32.006249000000004,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "tayang",
+      "start": 32.00625,
+      "end": 32.354083,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "beneran",
+      "start": 32.354083,
+      "end": 32.723666,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "bukti",
+      "start": 32.723666,
+      "end": 33.071457,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "naik.",
+      "start": 33.071458,
+      "end": 33.430166,
+      "scene": 2,
+      "line": 10
+    },
+    {
+      "text": "PremiBot",
+      "start": 34.571125,
+      "end": 35.201541,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "ditutup",
+      "start": 35.201541,
+      "end": 35.636331999999996,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "delapan",
+      "start": 35.636333,
+      "end": 35.962416,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "ratus",
+      "start": 35.962416,
+      "end": 36.375457,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "lima",
+      "start": 36.375458,
+      "end": 36.658083,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "puluh",
+      "start": 36.658083,
+      "end": 36.929791,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "lima",
+      "start": 36.929791,
+      "end": 37.179791,
+      "scene": 3,
+      "line": 11
+    },
+    {
+      "text": "pengguna,",
+      "start": 37.179791,
+      "end": 37.777623999999996,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "delapan",
+      "start": 38.081958,
+      "end": 38.451541,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "ratus",
+      "start": 38.451541,
+      "end": 38.864582,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "dua",
+      "start": 38.864582999999996,
+      "end": 39.103708,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "puluh",
+      "start": 39.103708,
+      "end": 39.342833,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "tujuh",
+      "start": 39.342833,
+      "end": 39.744999,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "terverifikasi.",
+      "start": 39.745041,
+      "end": 40.821124,
+      "scene": 3,
+      "line": 12
+    },
+    {
+      "text": "Sekarang",
+      "start": 41.54775,
+      "end": 42.04775,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "libur",
+      "start": 42.04775,
+      "end": 42.319458,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "dulu",
+      "start": 42.319458,
+      "end": 42.678166,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "sampai",
+      "start": 42.678166,
+      "end": 43.015124,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "dua",
+      "start": 43.015125,
+      "end": 43.286874999999995,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "Januari,",
+      "start": 43.286874999999995,
+      "end": 43.949916,
+      "scene": 3,
+      "line": 13
+    },
+    {
+      "text": "buka",
+      "start": 44.243375,
+      "end": 44.515125,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "lagi",
+      "start": 44.515125,
+      "end": 44.786874999999995,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "tiga",
+      "start": 44.786874999999995,
+      "end": 45.134708,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "Januari",
+      "start": 45.134708,
+      "end": 45.645583,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "jam",
+      "start": 45.645583,
+      "end": 45.895583,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "enam",
+      "start": 45.895583,
+      "end": 46.254249,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "pagi.",
+      "start": 46.25425,
+      "end": 46.765125,
+      "scene": 3,
+      "line": 14
+    },
+    {
+      "text": "Rekap",
+      "start": 47.907999999999994,
+      "end": 48.29929099999999,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "lengkapnya",
+      "start": 48.29929099999999,
+      "end": 48.74495699999999,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "ada",
+      "start": 48.74495799999999,
+      "end": 49.02758299999999,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "di",
+      "start": 49.02758299999999,
+      "end": 49.13624899999999,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "blog,",
+      "start": 49.13624999999999,
+      "end": 49.462332999999994,
+      "scene": 4,
+      "line": 15
+    },
+    {
+      "text": "linknya",
+      "start": 49.766707999999994,
+      "end": 50.09279099999999,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "tercetak",
+      "start": 50.09279099999999,
+      "end": 50.63624899999999,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "di",
+      "start": 50.63624999999999,
+      "end": 50.755832999999996,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "akhir",
+      "start": 50.755832999999996,
+      "end": 51.114540999999996,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "video",
+      "start": 51.114540999999996,
+      "end": 51.50583199999999,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "ini.",
+      "start": 51.505832999999996,
+      "end": 51.95149899999999,
+      "scene": 4,
+      "line": 16
+    },
+    {
+      "text": "Tahun",
+      "start": 52.673207999999995,
+      "end": 52.988415999999994,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "ini",
+      "start": 52.988415999999994,
+      "end": 53.281873999999995,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "kamu",
+      "start": 53.281915999999995,
+      "end": 53.56454099999999,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "paling",
+      "start": 53.56454099999999,
+      "end": 53.836248999999995,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "sering",
+      "start": 53.83624999999999,
+      "end": 54.10799999999999,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "kepakai",
+      "start": 54.10799999999999,
+      "end": 54.52104099999999,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "yang",
+      "start": 54.52104099999999,
+      "end": 54.68408199999999,
+      "scene": 4,
+      "line": 17
+    },
+    {
+      "text": "mana,",
+      "start": 54.684082999999994,
+      "end": 55.16233299999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "repo,",
+      "start": 55.488415999999994,
+      "end": 56.04274899999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "prompt,",
+      "start": 56.33624999999999,
+      "end": 56.90145799999999,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "atau",
+      "start": 57.15145799999999,
+      "end": 57.423207999999995,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "info",
+      "start": 57.423207999999995,
+      "end": 57.792790999999994,
+      "scene": 4,
+      "line": 18
+    },
+    {
+      "text": "gunung?",
+      "start": 57.792790999999994,
+      "end": 58.271041,
+      "scene": 4,
+      "line": 18
+    }
+  ],
+  "scene_spans": [
+    {
+      "start": 0.0,
+      "end": 11.376
+    },
+    {
+      "start": 11.376,
+      "end": 22.428
+    },
+    {
+      "start": 22.428,
+      "end": 34.176
+    },
+    {
+      "start": 34.171,
+      "end": 47.508
+    },
+    {
+      "start": 47.508,
+      "end": 59.016
+    }
+  ],
+  "total": 59.816
+}
