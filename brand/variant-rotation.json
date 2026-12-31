@@ -10,10 +10,10 @@
     "komik": "bottom-corner-right|confused|ticket|compact|rotated-edge|bottom-band|bottom-left|left|split-lines|dots",
     "coba-dulu": "bottom-corner-left|smile|blob|hero|top-left|bottom-band|bottom-left|center|outline-shadow|halftone",
     "gratisan-ai": "right-panel|wink|shelf|compact|rotated-edge|right-of-kicker|bottom-center|right|big-number-first|dots",
-    "reel": "left-panel|surprised|diagonal|standard|top-left|center|bottom-center|left|highlight-band|speedlines"
+    "reel": "right-panel|surprised|shelf|standard|above-number|left|bottom-left|center|highlight-band|diagonal-stripes"
   },
-  "last_global": "left-panel|surprised|diagonal|standard|top-left|center|bottom-center|left|highlight-band|speedlines",
-  "last_at": 1798739081.2730107,
+  "last_global": "right-panel|surprised|shelf|standard|above-number|left|bottom-left|center|highlight-band|diagonal-stripes",
+  "last_at": 1798741622.0864415,
   "counter": {
     "story": 3
   }

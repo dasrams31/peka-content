@@ -1,0 +1,220 @@
+{
+  "voice": "id-ID-GadisNeural",
+  "pitch": "+25Hz",
+  "rate": "+15%",
+  "gap": 0.3,
+  "tail": 0.8,
+  "duration": 16.508,
+  "audio_duration": 15.796,
+  "words": [
+    {
+      "text": "Lihat,",
+      "start": 0.1,
+      "end": 0.57825,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "sekarang",
+      "start": 0.860875,
+      "end": 1.295666,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "aku",
+      "start": 1.295666,
+      "end": 1.578249,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "lompat",
+      "start": 1.57825,
+      "end": 2.0565,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "dan",
+      "start": 2.056541,
+      "end": 2.284791,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "menunjuk.",
+      "start": 2.284791,
+      "end": 2.817416,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Lima",
+      "start": 3.952,
+      "end": 4.299833,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "tema",
+      "start": 4.299833,
+      "end": 4.636791,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "bergantian",
+      "start": 4.636791,
+      "end": 5.212873999999999,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "zigzag,",
+      "start": 5.212875,
+      "end": 5.669416,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "tidak",
+      "start": 5.952,
+      "end": 6.267208,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "kuning",
+      "start": 6.267208,
+      "end": 6.604165999999999,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "terus.",
+      "start": 6.604165999999999,
+      "end": 7.191124,
+      "scene": 1,
+      "line": 1
+    },
+    {
+      "text": "Tiap",
+      "start": 8.332,
+      "end": 8.625458000000002,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "jenis",
+      "start": 8.625458000000002,
+      "end": 8.886333,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "konten",
+      "start": 8.886333,
+      "end": 9.310249,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "punya",
+      "start": 9.310250000000002,
+      "end": 9.571125,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "ciri",
+      "start": 9.571125,
+      "end": 9.929833,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "desainnya",
+      "start": 9.929833,
+      "end": 10.495041,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "sendiri.",
+      "start": 10.495041,
+      "end": 11.114624000000001,
+      "scene": 2,
+      "line": 2
+    },
+    {
+      "text": "Posisi",
+      "start": 12.256000000000002,
+      "end": 12.788625000000003,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "dan",
+      "start": 12.788625000000003,
+      "end": 12.940791000000003,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "ekspresiku",
+      "start": 12.940791000000003,
+      "end": 13.669041000000002,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "berubah",
+      "start": 13.669041000000002,
+      "end": 14.092957000000002,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "tiap",
+      "start": 14.092958000000003,
+      "end": 14.408166000000001,
+      "scene": 3,
+      "line": 3
+    },
+    {
+      "text": "scene.",
+      "start": 14.408166000000001,
+      "end": 14.984249000000002,
+      "scene": 3,
+      "line": 3
+    }
+  ],
+  "scenes": [
+    {
+      "start": 0.1,
+      "end": 3.552,
+      "first_word": 0.1,
+      "last_word_end": 2.817416
+    },
+    {
+      "start": 3.952,
+      "end": 7.932,
+      "first_word": 3.952,
+      "last_word_end": 7.191124
+    },
+    {
+      "start": 8.332,
+      "end": 11.856000000000002,
+      "first_word": 8.332,
+      "last_word_end": 11.114624000000001
+    },
+    {
+      "start": 12.256000000000002,
+      "end": 15.708000000000002,
+      "first_word": 12.256000000000002,
+      "last_word_end": 14.984249000000002
+    }
+  ],
+  "word_count": 26
+}

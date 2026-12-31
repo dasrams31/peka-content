@@ -136,6 +136,13 @@ def main():
                 "/home/hatch/workspace/peka-content/brand", rel_e), dst_e)
             expr_assets[expr] = "assets/expressions/" + \
                 os.path.basename(rel_e)
+    # Expression aliases (1 Jan 2027): roles asking for confused/
+    # focused/proud/smile reuse the nearest real pose asset so the
+    # character visibly changes pose instead of freezing.
+    for alias, real in (("confused", "thinking"), ("focused", "excited"),
+                        ("proud", "excited"), ("smile", "wink")):
+        if alias not in expr_assets and real in expr_assets:
+            expr_assets[alias] = expr_assets[real]
     spec["character_expressions"] = expr_assets
     rel, is_expr = expression_asset(theme_name, variant["expression"],
                                     _TH[theme_name]["character"])

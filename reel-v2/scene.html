@@ -515,8 +515,13 @@
         if (src && img.getAttribute('src') !== src) img.src = src;
         const leftSide = ['left-panel','peek-left','bottom-corner-left']
           .includes(living.position);
-        document.getElementById('stage').classList
-          .toggle('panel-left', leftSide);
+        const stageEl = document.getElementById('stage');
+        stageEl.classList.toggle('panel-left', leftSide);
+        // Living position per scene (1 Jan 2027): swap pos-* class so
+        // the character visibly relocates every scene, not just L/R.
+        [...stageEl.classList].filter(c => c.startsWith('pos-'))
+          .forEach(c => stageEl.classList.remove(c));
+        stageEl.classList.add('pos-' + living.position);
       }
       // blink: brief wink-asset swap every ~3.4s when available
       const exprs2 = SPEC.character_expressions || {};
@@ -527,16 +532,32 @@
         if (want && img2.getAttribute('src') !== want) img2.src = want;
       }
       const pp = easeSpring(clamp01(lt / 0.5));
-      const bob = (Math.sin(t * 1.9) - 1) * 5; // -10..0, into the bleed margin
-      const breathe = 0.97 + 0.03 * pp + 0.008 * Math.sin(t * 1.9 + 0.6);
       panel.style.opacity = (clamp01(lt / 0.35) * (1 - exitP)).toFixed(3);
       const dir = document.getElementById('stage')
         .classList.contains('panel-left') ? -1 : 1;
+      // Living motion (1 Jan 2027, user: character must visibly jump,
+      // sway and point, not just hold the mascot): entrance hop,
+      // repeating small jumps, body sway, side-to-side drift and a
+      // pointing pulse on excited/wink poses. Uniform scale only,
+      // origin at the feet, so the figure never distorts or crops.
+      const posName = living ? living.position : 'right-panel';
+      const posScale = {'bottom-center': 0.66, 'bottom-corner-right': 0.74,
+        'bottom-corner-left': 0.74, 'float-near-number': 0.8,
+        'peek-right': 0.86, 'peek-left': 0.86}[posName] || 1;
+      const posX = {'float-near-number': -190, 'peek-right': -70,
+        'peek-left': 70, 'bottom-center': 0}[posName] || 0;
+      const hopIn = -110 * Math.sin(Math.PI * clamp01(lt / 0.75));
+      const hopCycle = (lt % 1.5) / 1.5;
+      const hop = -46 * Math.pow(Math.sin(Math.PI * hopCycle), 1.5);
+      const sway = Math.sin(t * 2.3) * 2.4;
+      const drift = Math.sin(t * 1.7) * 16;
+      const pointing = living && ['excited','wink'].includes(living.expression);
+      const pulse = pointing ? 1 + 0.022 * Math.sin(t * 6.5) : 1;
+      const breathe = (0.97 + 0.03 * pp) * posScale * pulse;
       panel.style.transform = 'translate(' +
-        (dir * ((1 - pp) * 110 + exitP * 90)).toFixed(1) + 'px,' +
-        bob.toFixed(1) + 'px) rotate(' +
-        (Math.sin(t * 1.1) * 0.4).toFixed(2) + 'deg) scale(' +
-        breathe.toFixed(4) + ')';
+        (posX + drift + dir * ((1 - pp) * 160 + exitP * 120)).toFixed(1) + 'px,' +
+        (hopIn + hop).toFixed(1) + 'px) rotate(' +
+        sway.toFixed(2) + 'deg) scale(' + breathe.toFixed(4) + ')';
     }
     // Mascot: per-scene position/size/flip + pose + talking state.
     // spec.scenes[i].mascot = {side: 'right'|'left', bottom: px,

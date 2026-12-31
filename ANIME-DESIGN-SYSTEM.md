@@ -520,3 +520,24 @@ deformed mascot antenna. Locked rules, all content:
 - Grid sample re-rendered neat (`brand/render_variant_grid.py`):
   edition 9 is astronaut bottom-center price-tag, totally different
   from edition 1 yellow right-panel; yellow appears once in 9.
+
+## Living motion, locked 1 January 2027 (all content, no exception)
+
+User complaint 1 Jan 2027: reel character did not change position,
+only held Peka, no finger/jump movement. Applies to ALL content
+without exception: carousel, reel, story, katalog, komik, blog
+cover, spotlight, TikTok package, every pillar and every active or
+reusable builder. Locked:
+- Position visibly relocates every slide/scene (right, left,
+  bottom-center, bottom corner, float near number, peek inset),
+  via living_sequence(); never the same spot twice in a row.
+- Pose/expression follows content: hook surprised, problem
+  thinking finger, steps excited pointing up, result proud,
+  closing wink pointing at viewer. Pose aliases in
+  expression_asset() map confused/focused/proud/smile to the
+  nearest real pose so no slide freezes holding the mascot.
+- Reel motion is big and readable: spring entrance with a hop,
+  repeating small jumps, body sway, side drift, pointing pulse
+  on excited/wink. Uniform scale, feet origin, whole character,
+  never stretched/cropped/clashing with text/footer/shortlink.
+- Carousel/static: pose, position and expression differ per slide.

@@ -84,11 +84,12 @@ DECORS = ["sparkles", "speedlines", "stars", "hearts-none", "arrows",
 # points up, astronaut floats thumbs-up) plus flip/gaze/motif cues.
 # Builders must use expression_asset() and never claim an expression
 # asset that is not there.
-EXPRESSION_ASSETS = {}
-# All generated expression assets retired 1 Jan 2027 (user: karakter
-# hancur): antenna/mascot deformed in every file. Expression picks
-# fall back to the clean theme character; pose/position/flip/motion
-# carry the living variation until clean expression art exists.
+# Expression pose assets (cleaned 1 Jan 2027: deformed fork antenna
+# erased and redrawn as the mascot ball, hair zoom-checked).
+EXPRESSION_ASSETS = {
+    ("anime-yellow", e): f"expressions/anime-yellow-{e}.png"
+    for e in ("surprised", "thinking", "excited", "wink")
+}
 
 # Locked signature per content type. motif = deterministic drawn
 # element, card_style default, character role, preferred pools.
@@ -311,6 +312,11 @@ def pick_variant(content_type="carousel", edition_key=None, pinned=None,
 def expression_asset(theme_name, expression, theme_character):
     """Real expression asset path relative to brand/, or the theme
     character as honest fallback. Returns (path, is_expression)."""
+    # Pose aliases (1 Jan 2027): confused/focused/proud/smile reuse
+    # the nearest real pose (thinking finger, pointing-up excited,
+    # wink pointing at viewer) so no slide/scene freezes holding P.
+    expression = {"confused": "thinking", "focused": "excited",
+                  "proud": "excited", "smile": "wink"}.get(expression, expression)
     rel = EXPRESSION_ASSETS.get((theme_name, expression))
     if rel and os.path.exists(os.path.join(BRAND, rel)):
         return rel, True
