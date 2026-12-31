@@ -311,6 +311,12 @@ def main() -> int:
                     help="Lewati cek dedupe (hanya untuk re-post atas perintah user).")
     args = ap.parse_args()
 
+    # One-time hold (user order 31 Dec 2026): skip the 1 Jan 2027 slot
+    # while PremiBot is on holiday. Next katalog (5 Jan 2027) runs normal.
+    if wib_now().strftime("%Y-%m-%d") == "2027-01-01" and not args.force:
+        print("libur_skip katalog 2027-01-01 ditahan sekali, PremiBot libur")
+        return 0
+
     paused_until = broadcast_paused()
     if paused_until:
         print(f"PAUSED broadcast channel ditunda sampai {paused_until} WIB "
