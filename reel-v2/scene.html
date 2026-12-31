@@ -42,7 +42,8 @@
   .lockup span { font-family: PoppinsB; font-size: 34px; color: var(--text); }
   .scene { position: absolute; inset: 0; padding: 190px 84px 0 84px; display: none; }
   .chip { display: inline-block; font-family: DejaVuMonoB; font-size: 30px; letter-spacing: 3px;
-    background: var(--chip_bg); color: var(--chip_text); padding: 16px 26px; border-radius: 999px; }
+    line-height: 1; text-indent: 3px; text-align: center;
+    background: var(--chip_bg); color: var(--chip_text); padding: 18px 30px; border-radius: 999px; }
   h1 { font-family: PoppinsB; font-size: 118px; line-height: 1.04; color: var(--text); margin-top: 44px; }
   h1 .hl { color: var(--accent); }
   .sub { font-family: PoppinsSB; font-size: 48px; line-height: 1.35; color: var(--dim); margin-top: 40px; }
@@ -114,8 +115,8 @@
      1462px tall, head at ~484px, shoes at ~1930px so the bob never
      opens a gap at the bottom edge; figure left edge ~541px, clear
      of the 505px text column, mascot bowl inside the right edge. */
-  #anime-panel img { position: absolute; right: -11px; top: 476px;
-    width: 558px; height: 1462px; }
+  #anime-panel img { position: absolute; right: -11px; bottom: -12px;
+    width: auto; height: auto; max-width: 558px; max-height: 1462px; }
   .panel-scene .scene { padding-right: 575px; padding-top: 300px; }
   .panel-scene #karaoke { left: 84px; right: 610px; bottom: 190px;
     min-height: 220px; }
@@ -126,7 +127,15 @@
   .panel-scene .q { font-size: 62px; line-height: 1.16; }
   .panel-scene .sub { font-size: 38px; }
   .panel-scene .follow { font-size: 36px; }
-  .panel-scene .chip { font-size: 25px; letter-spacing: 2px; }
+  .panel-scene .chip { font-size: 25px; letter-spacing: 2px; text-indent: 2px; }
+  /* Sakura theme (31 Dec 2026): character panel on the LEFT, text right. */
+  .panel-left #anime-panel { right: auto; left: 0; transform-origin: 15% 100%; }
+  .panel-left .panel-cream { right: auto; left: -140px; transform: rotate(7deg); }
+  .panel-left .panel-cream.b { right: auto; left: -120px; transform: rotate(-6deg); }
+  .panel-left #anime-panel img { right: auto; left: -11px; }
+  .panel-left.panel-scene .scene { padding-right: 84px; padding-left: 575px; }
+  .panel-left.panel-scene #karaoke { left: 610px; right: 84px; }
+  .panel-left.panel-scene .foot { left: 600px; right: 84px; text-align: right; }
   .panel-scene .shortlink { font-size: 28px; padding: 20px 24px;
     max-width: 421px; overflow-wrap: anywhere; }
   #mascot { position: absolute; z-index: 4; aspect-ratio: 804 / 1365; transform-origin: 50% 100%; }
@@ -235,6 +244,8 @@
     PANEL_THEME = !!(spec.theme && spec.theme.panel === '1');
     if (spec.theme && spec.theme.character_asset)
       document.getElementById('panel-char').src = spec.theme.character_asset;
+    document.getElementById('stage').classList.toggle('panel-left',
+      !!(spec.theme && spec.theme.panel_side === 'left'));
     PANEL_ON = null;
     const th = spec.theme, root = document.getElementById('stage');
     for (const k of Object.keys(th)) root.style.setProperty('--' + k, th[k]);
@@ -458,8 +469,10 @@
       const bob = (Math.sin(t * 1.9) - 1) * 5; // -10..0, into the bleed margin
       const breathe = 0.97 + 0.03 * pp + 0.008 * Math.sin(t * 1.9 + 0.6);
       panel.style.opacity = (clamp01(lt / 0.35) * (1 - exitP)).toFixed(3);
+      const dir = document.getElementById('stage')
+        .classList.contains('panel-left') ? -1 : 1;
       panel.style.transform = 'translate(' +
-        ((1 - pp) * 110 + exitP * 90).toFixed(1) + 'px,' +
+        (dir * ((1 - pp) * 110 + exitP * 90)).toFixed(1) + 'px,' +
         bob.toFixed(1) + 'px) rotate(' +
         (Math.sin(t * 1.1) * 0.4).toFixed(2) + 'deg) scale(' +
         breathe.toFixed(4) + ')';

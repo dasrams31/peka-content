@@ -33,6 +33,16 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
+def _theme_character_name():
+    """5-theme rotation character (31 Dec 2026): same theme as the
+    edition reel/carousel, halo-cleaned asset."""
+    import sys as _sys
+    _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import character_name
+    return character_name()
+
+
+
 BASE = os.path.dirname(os.path.abspath(__file__))
 ASSETS = os.path.join(BASE, "animated", "assets")
 W = H = 4096
@@ -77,7 +87,7 @@ PANEL_TEXT_W = 2140  # left column width on panel slides (margin 240)
 def _cutout(hug=False):
     if "tall" not in _CUTOUTS:
         im = Image.open(os.path.join(
-            BRAND, "peka-anime-character-fullbody-adult-tall.png")
+            BRAND, _theme_character_name())
         ).convert("RGBA")
         _CUTOUTS["tall"] = im.crop(im.getchannel("A").getbbox())
     return _CUTOUTS["tall"]

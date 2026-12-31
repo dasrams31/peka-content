@@ -24,6 +24,16 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+def _theme_character_name():
+    """5-theme rotation character (31 Dec 2026): same theme as the
+    edition reel/carousel, halo-cleaned asset."""
+    import sys as _sys
+    _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import character_name
+    return character_name()
+
+
+
 S = 4096
 ANIME_YELLOW = (255, 208, 48)  # #FFD030
 ORANGE = (232, 93, 0)  # #E85D00
@@ -78,7 +88,7 @@ def _cutout(name=None):
     """
     if "tall" not in _cutout_cache:
         im = Image.open(
-            f"{_BRAND}/peka-anime-character-fullbody-adult-tall.png"
+            f"{_BRAND}/{_theme_character_name()}"
         ).convert("RGBA")
         _cutout_cache["tall"] = im.crop(im.getchannel("A").getbbox())
     return _cutout_cache["tall"]

@@ -278,3 +278,14 @@ the centred character box are retired as the main character treatment.
   every scene before posting.
 - Sample panel: `styles/peka-komik/anime-sample-panel.png`, rendered by
   `styles/peka-komik/render_anime_sample_panel.py`.
+
+## Five-theme rotation, locked 31 December 2026
+
+Komik follows the same five rotating outfit themes as every other
+Peka content type (see ANIME-DESIGN-SYSTEM.md): anime-yellow,
+anime-cyberpunk, anime-kampus, anime-sakura (panel left), and
+anime-astronaut. One episode, one theme: ground colour, accent,
+character outfit and pose come from the edition theme in
+`brand/peka_themes.py`; character assets are halo-cleaned, no yellow
+fringe around the hair. The yellow-ground description above is the
+anime-yellow theme instance of this rule.

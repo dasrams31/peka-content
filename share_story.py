@@ -33,6 +33,16 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+def _theme_character_name():
+    """5-theme rotation character (31 Dec 2026): same theme as the
+    edition reel/carousel, halo-cleaned asset."""
+    import sys as _sys
+    _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import character_name
+    return character_name()
+
+
+
 IG_ACCOUNT_ID = "17841426380826261"
 FB_PAGE_ID = "1399217353266190"
 W, H = 1080, 1920
@@ -43,8 +53,25 @@ GREY = (60, 45, 0)
 ORANGE = (255, 107, 0)
 BLACK = (17, 17, 17)
 CREAM = (255, 246, 220)
-CHARACTER_PANEL = ("/home/hatch/workspace/peka-content/brand/"
-                   "peka-anime-character-fullbody-adult-tall.png")
+# 5-theme rotation colours (31 Dec 2026): story/katalog follow the
+# same edition theme as reel/carousel.
+try:
+    import sys as _sys2
+    _sys2.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import theme as _edition_theme
+    _t = _edition_theme()
+    def _hex(s):
+        s = s.lstrip("#")
+        return tuple(int(s[i:i + 2], 16) for i in (0, 2, 4))
+    BASE = YELLOW = _hex(_t["bg"])
+    ORANGE = _hex(_t["accent"])
+    BLACK = _hex(_t["text"])
+    CREAM = _hex(_t["text"]) if CREAM == (17, 17, 17) else _hex(_t["panel"])
+    GREY = _hex(_t["dim"])
+except Exception:
+    pass
+CHARACTER_PANEL = ("/home/hatch/workspace/peka-content/brand/" +
+                   _theme_character_name())
 LOGO_TILE = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
 
 

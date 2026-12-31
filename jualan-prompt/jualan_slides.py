@@ -12,6 +12,16 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
+def _theme_character_name():
+    """5-theme rotation character (31 Dec 2026): same theme as the
+    edition reel/carousel, halo-cleaned asset."""
+    import sys as _sys
+    _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import character_name
+    return character_name()
+
+
+
 YELLOW = (255, 208, 48)  # #FFD030 canvas
 ORANGE = (232, 93, 0)    # #E85D00
 BLACK = (22, 22, 22)
@@ -109,7 +119,7 @@ def character_sticker(img, x, y, d_px):
     global _char_cache
     if _char_cache is None:
         _src = Image.open(
-            BRAND + "/peka-anime-character-fullbody-adult-tall.png"
+            BRAND + "/" + _theme_character_name()
         ).convert("RGBA")
         _char_cache = _src.crop(_src.getchannel("A").getbbox())
     ss = 4

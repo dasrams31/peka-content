@@ -13,12 +13,39 @@ by a card or footer band. Same invitation copy as before.
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
+def _theme_character_name():
+    """5-theme rotation character (31 Dec 2026): same theme as the
+    edition reel/carousel, halo-cleaned asset."""
+    import sys as _sys
+    _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import character_name
+    return character_name()
+
+
+
 W, H = 1080, 1920
 OUT = Path("/home/hatch/workspace/peka-content/community-story/anime-sample-story.png")
 OUT.parent.mkdir(parents=True, exist_ok=True)
 LOGO = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
-CHARACTER = ("/home/hatch/workspace/peka-content/brand/"
-             "peka-anime-character-fullbody-adult-tall.png")
+# 5-theme rotation colours (31 Dec 2026): story/katalog follow the
+# same edition theme as reel/carousel.
+try:
+    import sys as _sys2
+    _sys2.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import theme as _edition_theme
+    _t = _edition_theme()
+    def _hex(s):
+        s = s.lstrip("#")
+        return tuple(int(s[i:i + 2], 16) for i in (0, 2, 4))
+    BASE = YELLOW = _hex(_t["bg"])
+    ORANGE = _hex(_t["accent"])
+    BLACK = _hex(_t["text"])
+    CREAM = _hex(_t["text"]) if CREAM == (17, 17, 17) else _hex(_t["panel"])
+    GREY = _hex(_t["dim"])
+except Exception:
+    pass
+CHARACTER = ("/home/hatch/workspace/peka-content/brand/" +
+             _theme_character_name())
 
 BASE = (255, 208, 48)
 WHITE = (255, 255, 255)

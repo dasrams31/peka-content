@@ -66,8 +66,9 @@ real Peka logo bottom left). That look is the new house style.
   black condensed headline above it; bright Peka yellow background with
   sparkles and halftone accents; small real logo tile plus Peka AI and
   @peka.ai.id at the bottom left, pasted deterministically after generation
-  from `brand/peka-avatar-1080.png`, never drawn by the image model. Asset
-  `brand/peka-anime-character-fullbody-adult-tall.png` for the panel.
+  from `brand/peka-avatar-1080.png`, never drawn by the image model. Panel character, outfit, panel side, background, and accent come
+  from the edition theme in the five-theme rotation below; asset is
+  the theme character from `brand/peka_themes.py`, halo-cleaned.
   No small circle character sticker as the main character treatment. The
   blog cover is not a screenshot, not a dark template, and not the square
   carousel slide cropped; it is composed as its own 16:9 poster in the
@@ -260,38 +261,63 @@ templates carry the same anime lock overlay and recolor. Voiceover
 everywhere is id-ID-GadisNeural pitch +25Hz rate +15%, no rubberband.
 Already-aired editions are not deleted or reposted for design alone.
 
-## Three rotating outfit themes, locked 31 December 2026
+## Five rotating outfit themes, locked 31 December 2026
 
-User order: Peka content has several themes with different outfits,
-minimum three themes, including reel and carousel; different theme
-and colour too, still anime; neat, attractive, easy to go viral, big
-hook readable in 2 seconds, high contrast, no clashes, FYP caption
-formula unchanged. The same tall adult full-body character and the
-real Peka logo stay in every theme; outfit, background colour, and
-accent colour differ:
+User orders: Peka content has several themes with different outfits,
+minimum three themes including reel and carousel, different theme and
+colour too, still anime, neat attractive easy to go viral, big hook
+readable in 2 seconds, high contrast, no clashes, FYP caption formula
+unchanged; then themes 4 and 5 with different concepts, different
+character position and pose, different outfits; the themes apply to
+EVERY Peka content type: carousel, reel, story share, community
+story, katalog slides/reel/story, Komik, blog cover, TikTok package.
+The same tall adult character and the real Peka logo stay in every
+theme; outfit, pose, panel position, background, and accent differ:
 
 1. `anime-yellow` (main): long cream skirt and cream cardigan,
-   yellow #FFD030 canvas, orange #E85D00 accent.
-   Asset `brand/peka-anime-character-fullbody-adult-tall.png`.
+   hugging the mascot, panel right, yellow #FFD030 canvas, orange
+   #E85D00 accent. Asset
+   `brand/peka-anime-character-fullbody-adult-tall.png`.
 2. `anime-cyberpunk`: neon techwear jacket and dark pleated skirt,
-   indigo #171233 canvas, cyan #22D3EE accent, magenta sparkles,
-   white hook type. Asset `brand/peka-anime-character-cyberpunk.png`.
+   panel right, indigo #171233 canvas, cyan #22D3EE accent.
+   Asset `brand/peka-anime-character-cyberpunk.png`.
 3. `anime-kampus`: orange varsity jacket, campus tote, long cream
-   skirt, sky #8FE3FF canvas, coral #FF6B35 accent, navy hook type.
+   skirt, panel right, sky #8FE3FF canvas, coral #FF6B35 accent.
    Asset `brand/peka-anime-character-kampus.png`.
+4. `anime-sakura`: modern pink kimono with long skirt, pointing-up
+   pose, panel LEFT with text on the right, sakura pink #FFD9E8
+   canvas, magenta #E8437A accent.
+   Asset `brand/peka-anime-character-sakura.png`.
+5. `anime-astronaut`: white-teal astronaut jacket and long white
+   skirt, floating thumbs-up pose with the mascot floating at her
+   shoulder, panel right, deep teal #073B4C canvas, yellow #FFD60A
+   accent. Asset `brand/peka-anime-character-astronaut.png`.
+
+No yellow halo (locked 31 Dec 2026, user rejected the first cleanup):
+character assets are cleaned by `brand/clean_character_halo.py` v2 -
+yellow background islands and moss speckles behind the hair removed,
+yellow edge fringe erased/repainted from clean interior colour,
+yellowish hair highlight strands repainted clean brown, hair holes
+filled brown, mascot P and its antenna ball kept saturated yellow.
+Never use an uncleaned cutout. Before claiming clean, zoom the hair
+of every theme on a dark background (2x nearest-neighbour head crop,
+see `theme-rotation-sample/hair-zoom/before-after-*.jpg`) and check
+the strand edges, top hair, eyes, skin, and clothing for damage. Kicker pills such as SPILL REPO are optically
+centered with letter tracking and even padding in carousel and reel.
 
 Rotation: `brand/peka_themes.py` `pick_theme()` advances
-`brand/theme-rotation.json`, so consecutive editions rotate
-yellow -> cyberpunk -> kampus -> yellow. Reel-v2 (`build_reel.py`,
-themes in `reel-v2/themes.json`, panel character swaps via
-`character_asset` in `scene.html`) and the Threads carousel
-(`threads-carousel/carousel.py --theme`) both use it. One edition
-keeps one theme across reel, carousel, story, and cover: pin the
-same `theme_name` in the edition spec so a re-render never switches
-theme mid-edition. Layout stays the 2027 reference card: character
-panel right third full to the bottom edge, text narrowed left, hook
-big and high contrast, nothing covered, small real logo. Samples:
-`theme-rotation-sample/` (carousel and reel still per theme).
+`brand/theme-rotation.json`, consecutive editions rotate yellow ->
+cyberpunk -> kampus -> sakura -> astronaut -> yellow. One edition,
+one theme across every destination: the first unpinned pick stamps
+the theme and further picks within 45 minutes reuse it, and the
+edition spec pins the same `theme_name` for reel and carousel so a
+re-render never switches theme mid-edition. Reel-v2
+(`build_reel.py`, themes in `reel-v2/themes.json`, panel character
+and side via `character_asset`/`panel_side` in `scene.html`) and the
+Threads carousel (`threads-carousel/carousel.py --theme`, panel side
+from the theme) both use it; story, katalog, komik, and blog-cover
+builders take the same theme character and colours. Samples:
+`theme-rotation-sample/` (4K carousel slide and reel still per theme).
 
 ## 4K quality lock, 31 December 2026
 

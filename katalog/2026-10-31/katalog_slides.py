@@ -22,6 +22,16 @@ from collections import OrderedDict
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
+def _theme_character_name():
+    """5-theme rotation character (31 Dec 2026): same theme as the
+    edition reel/carousel, halo-cleaned asset."""
+    import sys as _sys
+    _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import character_name
+    return character_name()
+
+
+
 _HERE = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(_HERE, "..", "prices.json"), encoding="utf-8") as _fh:
     _PRICES = json.load(_fh)
@@ -45,8 +55,25 @@ FS = f"{FONTS}/Poppins-SemiBold.ttf"
 FM = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 
 LOGO = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
-CHARACTER = ("/home/hatch/workspace/peka-content/brand/"
-             "peka-anime-character-fullbody-adult-tall.png")
+# 5-theme rotation colours (31 Dec 2026): story/katalog follow the
+# same edition theme as reel/carousel.
+try:
+    import sys as _sys2
+    _sys2.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import theme as _edition_theme
+    _t = _edition_theme()
+    def _hex(s):
+        s = s.lstrip("#")
+        return tuple(int(s[i:i + 2], 16) for i in (0, 2, 4))
+    BASE = YELLOW = _hex(_t["bg"])
+    ORANGE = _hex(_t["accent"])
+    BLACK = _hex(_t["text"])
+    CREAM = _hex(_t["text"]) if CREAM == (17, 17, 17) else _hex(_t["panel"])
+    GREY = _hex(_t["dim"])
+except Exception:
+    pass
+CHARACTER = ("/home/hatch/workspace/peka-content/brand/" +
+             _theme_character_name())
 CHARACTER_PANEL = CHARACTER
 OUT = _HERE
 

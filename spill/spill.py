@@ -24,6 +24,16 @@ import os
 
 from PIL import Image, ImageDraw, ImageFont
 
+def _theme_character_name():
+    """5-theme rotation character (31 Dec 2026): same theme as the
+    edition reel/carousel, halo-cleaned asset."""
+    import sys as _sys
+    _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import character_name
+    return character_name()
+
+
+
 S = 4096 / 1080
 W = H = 4096
 CANVAS = "#FFD030"
@@ -44,7 +54,7 @@ FM = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf"
 
 BRAND = "/home/hatch/workspace/peka-content/brand"
 CHARACTER = os.path.join(
-    BRAND, "peka-anime-character-fullbody-adult-tall.png")
+    BRAND, _theme_character_name())
 CUTOUT = CHARACTER
 LOGO_TILE = os.path.join(BRAND, "peka-avatar-1080.png")
 

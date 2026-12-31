@@ -8,6 +8,16 @@ real logo tile pasted separately. Data and layout unchanged.
 """
 from PIL import Image, ImageDraw, ImageFont
 
+def _theme_character_name():
+    """5-theme rotation character (31 Dec 2026): same theme as the
+    edition reel/carousel, halo-cleaned asset."""
+    import sys as _sys
+    _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import character_name
+    return character_name()
+
+
+
 W, H = 1080, 1480
 BG = (255, 208, 48)      # #FFD030
 ORANGE = (232, 93, 0)    # #E85D00
@@ -58,7 +68,7 @@ d.line([(70, 215), (740, 215)], fill=ORANGE, width=4)
 # circular character sticker, top-right corner clear of the title:
 # tall adult full-body figure whole inside the circle on yellow
 _src = Image.open(
-    BRAND + "/peka-anime-character-fullbody-adult-tall.png").convert("RGBA")
+    BRAND + "/" + _theme_character_name()).convert("RGBA")
 _char = _src.crop(_src.getchannel("A").getbbox())
 _d = 240
 _big = Image.new("RGB", (_d * 4, _d * 4), (255, 208, 48))

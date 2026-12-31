@@ -15,6 +15,16 @@ import os
 
 from PIL import Image, ImageDraw, ImageFont
 
+def _theme_character_name():
+    """5-theme rotation character (31 Dec 2026): same theme as the
+    edition reel/carousel, halo-cleaned asset."""
+    import sys as _sys
+    _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import character_name
+    return character_name()
+
+
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 1080, 1920
 BLACK = (17, 17, 17)
@@ -31,7 +41,7 @@ FX = f"{FONTS}/Poppins-ExtraBold.ttf"
 FS = f"{FONTS}/Poppins-SemiBold.ttf"
 BRAND = "/home/hatch/workspace/peka-content/brand"
 LOGO = f"{BRAND}/peka-avatar-1080.png"
-CHARACTER = f"{BRAND}/peka-anime-character-fullbody-adult-tall.png"
+CHARACTER = f"{BRAND}/{_theme_character_name()}"
 
 
 def sparkle(d, sx, sy, r, fill=ORANGE_DARK):

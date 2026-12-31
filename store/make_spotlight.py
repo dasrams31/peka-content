@@ -7,6 +7,16 @@ import os
 
 from PIL import Image, ImageDraw, ImageFont
 
+def _theme_character_name():
+    """5-theme rotation character (31 Dec 2026): same theme as the
+    edition reel/carousel, halo-cleaned asset."""
+    import sys as _sys
+    _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import character_name
+    return character_name()
+
+
+
 BASE = os.path.dirname(os.path.abspath(__file__))
 S = 2048 / 1080
 W = H = 2048
@@ -124,7 +134,7 @@ def character_panel(img, d):
     # Anime lock 31 Dec 2026: tall adult full-body character, right third,
     # cream shape behind, shoes at bottom edge, text narrowed left.
     d.ellipse([X(620), X(300), X(1250), X(1250)], fill="#FFF6E0")
-    ch = Image.open("/home/hatch/workspace/peka-content/brand/peka-anime-character-fullbody-adult-tall.png").convert("RGBA")
+    ch = Image.open("/home/hatch/workspace/peka-content/brand/" + _theme_character_name()).convert("RGBA")
     bbox = ch.getbbox(); ch = ch.crop(bbox)
     h = X(760); w = int(ch.width * h / ch.height)
     ch = ch.resize((w, h), Image.LANCZOS)

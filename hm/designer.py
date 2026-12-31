@@ -20,6 +20,16 @@ import os
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont, ImageOps
 
+def _theme_character_name():
+    """5-theme rotation character (31 Dec 2026): same theme as the
+    edition reel/carousel, halo-cleaned asset."""
+    import sys as _sys
+    _sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+    from peka_themes import character_name
+    return character_name()
+
+
+
 S = 4096 / 1080
 W = H = 4096
 BG = "#111111"; YEL = "#ffd60a"; WHT = "#ffffff"; BLK = "#111111"; GRY = "#9a9a9a"
@@ -796,7 +806,7 @@ def cta_premium(args, n):
 ANIME_YEL = "#FFD030"
 ANIME_ORANGE = "#E85D00"
 ANIME_CREAM = "#FFF6E0"
-CHARACTER = "/home/hatch/workspace/peka-content/brand/peka-anime-character-fullbody-adult-tall.png"
+CHARACTER = "/home/hatch/workspace/peka-content/brand/" + _theme_character_name()
 CHARACTER_PANEL = CHARACTER
 LOGO_TILE = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
 

@@ -121,6 +121,7 @@ def _cutout(hug=False, character="peka-anime-character-fullbody-adult-tall.png")
 
 
 def paste_character_panel(img, hug=False, width=1275, top=760, theme=None):
+    side = (theme or {}).get("side", "right")
     """Tall adult full-body character panel in the right third,
     full bleed to the
     bottom edge of the canvas (locked 31 Dec 2026).
@@ -137,24 +138,36 @@ def paste_character_panel(img, hug=False, width=1275, top=760, theme=None):
     # edge so the shape itself is full bleed too.
     panel = theme["panel"] if theme else "#FFF6E3"
     outline = theme["border"] if theme else INK
-    d.ellipse([SIZE - 1550, top + 250, SIZE + 1950, SIZE + 1100],
-              fill=panel, outline=outline, width=5)
-    for gx in range(SIZE - 820, SIZE - 80, 190):
+    if side == "left":
+        d.ellipse([-1950, top + 250, 1550, SIZE + 1100],
+                  fill=panel, outline=outline, width=5)
+    else:
+        d.ellipse([SIZE - 1550, top + 250, SIZE + 1950, SIZE + 1100],
+                  fill=panel, outline=outline, width=5)
+    dot_range = range(80, 820, 190) if side == "left" else \
+        range(SIZE - 820, SIZE - 80, 190)
+    for gx in dot_range:
         for gy in range(top + 720, SIZE - 90, 190):
             d.ellipse([gx - 17, gy - 17, gx + 17, gy + 17],
                       fill=theme["dot"] if theme else "#F6C453")
     acc = theme["accent"] if theme else ORANGE
-    sparkle(d, SIZE - 250, top + 150, 52, acc)
-    sparkle(d, SIZE - 130, top + 470, 38, acc)
+    if side == "left":
+        sparkle(d, 250, top + 150, 52, acc)
+        sparkle(d, 130, top + 470, 38, acc)
+    else:
+        sparkle(d, SIZE - 250, top + 150, 52, acc)
+        sparkle(d, SIZE - 130, top + 470, 38, acc)
     char = _cutout(hug, theme["character"] if theme else
                    "peka-anime-character-fullbody-adult-tall.png")
     height = round(width * char.height / char.width)
     char = char.resize((width, height), Image.LANCZOS)
-    x = SIZE - 24 - width
+    x = 24 if side == "left" else SIZE - 24 - width
     # Bottom-anchored with a small overshoot past the edge, so the
     # torso ends at the canvas edge itself, never at a fade line.
     img.paste(char, (x, SIZE + 24 - height), char)
-    return x - 90
+    # Text boundary: right edge of text column (panel right) or
+    # left edge of text column (panel left, sakura theme).
+    return x + width + 90 if side == "left" else x - 90
 
 
 def paste_logo(img, x, y, size):
@@ -247,10 +260,16 @@ class Slide:
         self._grid()
         # 2027 reference-card panel behind all text; every renderer
         # narrows its text to self.text_w in the left column.
-        self.text_right = paste_character_panel(
+        boundary = paste_character_panel(
             self.img, hug=hug, width=panel_width, top=panel_top,
             theme=theme)
-        self.text_w = self.text_right - MARGIN
+        if theme.get("side") == "left":
+            self.x0 = boundary
+            self.text_right = SIZE - MARGIN
+        else:
+            self.x0 = MARGIN
+            self.text_right = boundary
+        self.text_w = self.text_right - self.x0
         self.d = ImageDraw.Draw(self.img)
 
     def _grid(self):
@@ -266,23 +285,36 @@ class Slide:
                            (140, 3200, 44), (SIZE - 140, 3500, 52)):
             sparkle(d, sx, sy, sr, self.t["accent"])
 
-    def chip(self, x, y, text, size=92, bg=None, fg=None, pad_x=44, pad_y=26,
-             max_w=None):
+    def chip(self, x, y, text, size=92, bg=None, fg=None, pad_x=60,
+             pad_y=34, max_w=None, tracking=10):
+        """Kicker pill (e.g. SPILL REPO): text optically centered with
+        letter tracking, even padding, never baseline-shifted."""
         bg = bg or self.t["chip_bg"]
         fg = fg or self.t["chip_text"]
+
+        def text_w(sz):
+            f = F_B(sz)
+            return sum(f.getlength(c) for c in text) + \
+                tracking * max(0, len(text) - 1)
+
         if max_w:
-            while size > 56 and F_B(size).getlength(text) + 2 * pad_x > max_w:
+            while size > 56 and text_w(size) + 2 * pad_x > max_w:
                 size -= 6
         f = F_B(size)
-        tw = f.getlength(text)
+        tw = text_w(size)
         h = size + 2 * pad_y
         self.d.rounded_rectangle([x, y, x + tw + 2 * pad_x, y + h],
-                                 radius=h // 2, fill=bg, outline=self.t["border"], width=6)
-        self.d.text((x + pad_x, y + pad_y - 6), text, font=f, fill=fg)
+                                 radius=h // 2, fill=bg,
+                                 outline=self.t["border"], width=6)
+        cx = x + pad_x
+        for c in text:
+            self.d.text((cx, y + h / 2), c, font=f, fill=fg,
+                        anchor="lm")
+            cx += f.getlength(c) + tracking
         return x + tw + 2 * pad_x
 
     def header(self, kicker):
-        self.chip(MARGIN, 280, kicker, max_w=self.text_w)
+        self.chip(self.x0, 280, kicker, max_w=self.text_w)
         # small real logo tile in the top-right corner, page left of it
         logo_size = 140
         logo_x = SIZE - MARGIN - logo_size
@@ -294,32 +326,34 @@ class Slide:
                     font=f, fill=self.t["dim"])
         # progress hairline, kept in the left text column
         y = 470
-        self.d.line([(MARGIN, y), (self.text_right, y)],
+        self.d.line([(self.x0, y), (self.text_right, y)],
                     fill=self.t["border"], width=6)
         w = int(self.text_w * self.idx / self.total)
-        self.d.line([(MARGIN, y), (MARGIN + w, y)],
+        self.d.line([(self.x0, y), (self.x0 + w, y)],
                     fill=self.t["accent"], width=12)
 
     def footer(self):
         # Small logo bottom left; footer stays in the left column so
         # nothing runs under the character panel.
         y = 3790
-        self.d.line([(MARGIN, y), (self.text_right, y)],
+        self.d.line([(self.x0, y), (self.text_right, y)],
                     fill=self.t["border"], width=4)
-        paste_logo(self.img, MARGIN, y + 30, 230)
+        paste_logo(self.img, self.x0, y + 30, 230)
         self.d = ImageDraw.Draw(self.img)
         f = F_MONO(88)
-        self.d.text((MARGIN + 280, y + 95), "GABUNG: S.PEKA.AI.ID/GABUNG",
+        self.d.text((self.x0 + 280, y + 95), "GABUNG: S.PEKA.AI.ID/GABUNG",
                     font=f, fill=self.t["text"])
         label = f"{self.idx:02d} / {self.total:02d}"
-        self.d.text((self.text_right - f.getlength(label), y + 95),
+        label_end = self.text_right if self.t.get("side") == "left" \
+            else min(self.text_right, SIZE - 1650)
+        self.d.text((label_end - f.getlength(label), y + 95),
                     label, font=f, fill=self.t["accent"])
 
     def ghost(self, text, x=None, y=560):
         ov = Image.new("RGBA", (SIZE, SIZE), (0, 0, 0, 0))
         od = ImageDraw.Draw(ov)
         f = F_XB(880)
-        xx = MARGIN if x is None else x
+        xx = self.x0 if x is None else x
         od.text((xx, y), text, font=f, fill=self.t["accent"] + (42,))
         self.img.paste(Image.alpha_composite(self.img.convert("RGBA"), ov))
         self.d = ImageDraw.Draw(self.img)
@@ -343,19 +377,19 @@ def render_cover(spec, theme, idx, total):
     f = F_XB(size)
     y = 1080
     for ln in lines:
-        s.d.text((MARGIN, y), ln, font=f, fill=theme["text"])
+        s.d.text((s.x0, y), ln, font=f, fill=theme["text"])
         y += int(size * 1.15)
     sub = strip_tags(hook.get("sub", ""))
     if sub:
         for ln in wrap_rich(sub, F_B(128), F_SB(128), s.text_w):
-            draw_rich(s.d, MARGIN, y + 60, ln, F_B(128), F_SB(128),
+            draw_rich(s.d, s.x0, y + 60, ln, F_B(128), F_SB(128),
                       theme["dim"])
             y += 168
     m = hook.get("mascot", {})
     s.mascot(hook.get("pose", "wave"), m.get("side", "right"),
              width=820, bottom=560, flip=m.get("flip", False))
     f2 = F_MONO(92)
-    s.d.text((MARGIN, 3300), "GESER BUAT BACA  >>", font=f2,
+    s.d.text((s.x0, 3300), "GESER BUAT BACA  >>", font=f2,
              fill=theme["accent"])
     s.footer()
     return s.img
@@ -384,20 +418,20 @@ def render_stat(spec, scene, theme, idx, total, num):
     stat = scene.get("stat", "")
     y = 1320
     if stat:
-        s.d.text((MARGIN, y), stat,
+        s.d.text((s.x0, y), stat,
                  font=fit_stat_font(stat, 560, s.text_w),
                  fill=theme["accent"])
         y += 640
     label = scene.get("stat_label", "")
     if label:
         for ln in wrap_rich(label, F_B(118), F_SB(118), s.text_w):
-            draw_rich(s.d, MARGIN, y, ln, F_B(118), F_SB(118),
+            draw_rich(s.d, s.x0, y, ln, F_B(118), F_SB(118),
                       theme["dim"])
             y += 168
         y += 60
     for text in scene.get("lines", []):
         for ln in wrap_rich(text, F_B(132), F_SB(132), s.text_w):
-            draw_rich(s.d, MARGIN, y, ln, F_B(132), F_SB(132),
+            draw_rich(s.d, s.x0, y, ln, F_B(132), F_SB(132),
                       theme["text"], accent=theme["accent"])
             y += 190
         y += 30
@@ -415,14 +449,14 @@ def render_bars(spec, scene, theme, idx, total, num):
     stat = scene.get("stat", "")
     y = 1150
     if stat:
-        s.d.text((MARGIN, y), stat,
+        s.d.text((s.x0, y), stat,
                  font=fit_stat_font(stat, 520, s.text_w),
                  fill=theme["accent"])
         y += 610
     label = scene.get("stat_label", "")
     if label:
         for ln in wrap_rich(label, F_B(118), F_SB(118), s.text_w):
-            draw_rich(s.d, MARGIN, y, ln, F_B(118), F_SB(118),
+            draw_rich(s.d, s.x0, y, ln, F_B(118), F_SB(118),
                       theme["dim"])
             y += 168
     bars = scene.get("bars", [])
@@ -431,8 +465,8 @@ def render_bars(spec, scene, theme, idx, total, num):
     for b in bars:
         lab = b["label"]
         val = b["value"]
-        s.d.text((MARGIN, y), lab, font=F_B(118), fill=theme["text"])
-        lx = MARGIN + F_B(118).getlength(lab)
+        s.d.text((s.x0, y), lab, font=F_B(118), fill=theme["text"])
+        lx = s.x0 + F_B(118).getlength(lab)
         if b.get("tag"):
             s.chip(lx + 44, y - 6, b["tag"], size=76,
                    bg=theme["accent"], fg=(255, 255, 255),
@@ -445,12 +479,12 @@ def render_bars(spec, scene, theme, idx, total, num):
         y += 190
         track_h = 130
         fill_w = int(s.text_w * val / maxv)
-        s.d.rounded_rectangle([MARGIN, y, s.text_right, y + track_h],
+        s.d.rounded_rectangle([s.x0, y, s.text_right, y + track_h],
                               radius=track_h // 2, fill=theme["bar_track"],
                               outline=theme["border"], width=6)
         if fill_w > track_h:
             s.d.rounded_rectangle(
-                [MARGIN, y, MARGIN + fill_w, y + track_h],
+                [s.x0, y, s.x0 + fill_w, y + track_h],
                 radius=track_h // 2,
                 fill=theme["accent"] if b.get("accent")
                 else theme["bar_other"])
@@ -468,11 +502,11 @@ def render_lines(spec, scene, theme, idx, total, num):
     y = 1560
     for text in scene.get("lines", []):
         # accent square bullet
-        s.d.ellipse([MARGIN, y + 42, MARGIN + 56, y + 98],
+        s.d.ellipse([s.x0, y + 42, s.x0 + 56, y + 98],
                     fill=theme["accent"], outline=theme["border"], width=5)
         yy = y
         for ln in wrap_rich(text, F_B(150), F_SB(150), s.text_w - 140):
-            draw_rich(s.d, MARGIN + 140, yy, ln, F_B(150), F_SB(150),
+            draw_rich(s.d, s.x0 + 140, yy, ln, F_B(150), F_SB(150),
                       theme["text"], accent=theme["accent"])
             yy += 210
         y = yy + 90
@@ -497,15 +531,15 @@ def render_close(spec, scene, theme, idx, total, link=None):
     f = F_XB(size)
     y = 1000
     for ln in lines:
-        s.d.text((MARGIN, y), ln, font=f, fill=theme["text"])
+        s.d.text((s.x0, y), ln, font=f, fill=theme["text"])
         y += int(size * 1.2)
     follow = strip_tags(scene.get("follow", ""))
     if follow:
         for ln in wrap_rich(follow, F_B(120), F_SB(120), s.text_w):
-            draw_rich(s.d, MARGIN, y + 60, ln, F_B(120), F_SB(120),
+            draw_rich(s.d, s.x0, y + 60, ln, F_B(120), F_SB(120),
                       theme["dim"])
             y += 170
-    s.chip(MARGIN, 2650, "GABUNG KOMUNITAS: S.PEKA.AI.ID/GABUNG",
+    s.chip(s.x0, 2650, "GABUNG KOMUNITAS: S.PEKA.AI.ID/GABUNG",
            size=96, bg=None, fg=None, max_w=s.text_w)
     if link:
         txt = f"BACA SELENGKAPNYA: {link}"
@@ -516,11 +550,11 @@ def render_close(spec, scene, theme, idx, total, link=None):
         tw = lf.getlength(txt)
         pad_x, pad_y = 44, 26
         h = lsize + 2 * pad_y
-        x0, y0 = MARGIN, 2900
+        x0, y0 = s.x0, 2900
         s.d.rounded_rectangle([x0, y0, x0 + tw + 2 * pad_x, y0 + h],
                               radius=h // 2, fill=theme["card"],
                               outline=theme["border"], width=6)
-        s.d.text((x0 + pad_x, y0 + pad_y - 6), txt, font=lf,
+        s.d.text((x0 + pad_x, y0 + h / 2), txt, font=lf, anchor="lm",
                  fill=theme["accent"])
     m = scene.get("mascot", {})
     s.mascot(scene.get("pose", "wave"), m.get("side", "right"),
