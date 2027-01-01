@@ -1,0 +1,6 @@
+Trial 2027-01-01: sample fresh graduate data analyst profile run through the edition prompt.
+Input: jabatan Data Analyst, skill SQL/Python/Excel/Tableau, pengalaman magang dashboard laporan mingguan.
+Output: 5 LinkedIn headlines, each under 120 characters.
+Strongest: Data Analyst | SQL & Python | 12 laporan mingguan jadi otomatis (63 characters)
+Reason: jabatan jelas di depan, 2 skill paling dicari disebut, hasil terukur 12 laporan otomatis.
+Result: 5 headlines in about 2 minutes.

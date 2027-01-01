@@ -1,0 +1,9 @@
+PROMPT HARIAN #47: salin prompt ini buat headline LinkedIn yang bikin HRD berhenti scroll.
+Profil kosong jadi 5 pilihan headline maks 120 karakter, lengkap dengan jabatan, 2 skill paling dicari, dan 1 hasil terukur.
+
+Prompt-nya, tinggal salin:
+Kamu perekrut senior. Ini profilku: [JABATAN TUJUAN, SKILL, PENGALAMAN]. Buat 5 headline LinkedIn maks 120 karakter: sebut jabatan, 2 skill paling dicari, dan 1 hasil terukur. Jangan pakai kata generik seperti passionate. Tandai yang paling kuat dan alasannya dalam 1 kalimat.
+
+Headline kamu sekarang nyebut jabatan atau cuma nama kampus? Save dulu biar nggak nyari lagi pas butuh.
+Prompt baru Senin, Rabu, Jumat jam 12:30. Follow @peka.ai.id biar nggak ketinggalan.
+Music: Marty Gots a Plan by Kevin MacLeod

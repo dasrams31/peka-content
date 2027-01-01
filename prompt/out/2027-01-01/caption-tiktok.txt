@@ -1,0 +1,7 @@
+5 headline LinkedIn jadi dalam 2 menit, yang paling kuat cuma 63 karakter.
+PROMPT HARIAN #47: salin prompt ini buat headline LinkedIn yang bikin HRD berhenti scroll. Save dulu biar nggak hilang pas lagi update profil.
+Prompt-nya, tinggal salin:
+Kamu perekrut senior. Ini profilku: [JABATAN TUJUAN, SKILL, PENGALAMAN]. Buat 5 headline LinkedIn maks 120 karakter: sebut jabatan, 2 skill paling dicari, dan 1 hasil terukur. Jangan pakai kata generik seperti passionate. Tandai yang paling kuat dan alasannya dalam 1 kalimat.
+Headline kamu sekarang nyebut jabatan atau cuma nama kampus?
+#fyp #PromptAI #Karier #LinkedIn #FreshGraduate #TipsKarier #PekaAI
+Music: Marty Gots a Plan by Kevin MacLeod

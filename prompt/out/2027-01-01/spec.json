@@ -1,0 +1,12 @@
+{
+  "episode": 47,
+  "category": "KARIER",
+  "title": "Headline LinkedIn yang bikin HRD berhenti scroll",
+  "prompt": "Kamu perekrut senior. Ini profilku: [JABATAN TUJUAN, SKILL, PENGALAMAN]. Buat 5 headline LinkedIn maks 120 karakter: sebut jabatan, 2 skill paling dicari, dan 1 hasil terukur. Jangan pakai kata generik seperti passionate. Tandai yang paling kuat dan alasannya dalam 1 kalimat.",
+  "tips": [
+    "Isi hasil terukurmu, misal hemat 5 jam per minggu.",
+    "Pakai kata kunci jabatan dari lowongan incaranmu.",
+    "Ganti headline tiap target jabatanmu berubah."
+  ],
+  "out_dir": "/home/hatch/workspace/peka-content/prompt/out/2027-01-01"
+}

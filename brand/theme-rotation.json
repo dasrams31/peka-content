@@ -1,9 +1,10 @@
 {
-  "next": 7,
-  "last": "anime-kampus",
-  "last_at": 1798775322.420686,
+  "next": 0,
+  "last": "anime-cyberpunk",
+  "last_at": 1798781333.7250621,
   "editions": {
     "2027-01-01-grok-5-beta": "anime-astronaut",
-    "2027-01-01-bandingin-grok-5-vs-claude-opus-5-6": "anime-sakura"
+    "2027-01-01-bandingin-grok-5-vs-claude-opus-5-6": "anime-sakura",
+    "2027-01-01-prompt-47": "anime-cyberpunk"
   }
 }
