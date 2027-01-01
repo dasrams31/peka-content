@@ -1,1 +1,3 @@
 PENDING connector authorization reset 2027-01-01, belum tayang, posting dari chat pakai threads-carousel/ absolut
+
+PENDING 2027-01-02 chat: 2x publish-post carousel 8 slide terputus service restart, cek live profil+search sesudahnya SPILL #72 belum tayang, tidak ada proses threads-cli. Jangan retry tanpa cek live dulu.
