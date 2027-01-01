@@ -1,7 +1,7 @@
 {
   "last_by_type": {
     "bandingin": "bottom-corner-left|focused|none-float|compact|rotated-edge|bottom-band|bottom-left|center|outline-shadow|speedlines",
-    "story": "float-near-number|surprised|blob|compact|top-left|center|bottom-center|staggered|big-number-first|diagonal-stripes",
+    "story": "left-panel|excited|circle-ring|compact|top-left|bottom-band|bottom-center|staggered|outline-shadow|diagonal-stripes",
     "bansos": "diagonal-panel|surprised|burst|standard|rotated-edge|bottom-band|bottom-center|right|highlight-band|halftone",
     "spill": "peek-right|excited|none-float|compact|above-number|bottom-band|bottom-center|right|outline-shadow|speedlines",
     "prompt": "diagonal-panel|smile|blob|standard|top-center|left|bottom-center|left|big-number-first|sparkles",
@@ -13,10 +13,10 @@
     "reel": "right-panel|surprised|shelf|standard|above-number|left|bottom-left|center|highlight-band|diagonal-stripes",
     "model-watch": "float-near-number|surprised|shelf|standard|top-left|right-of-kicker|bottom-right|staggered|sticker-pop|plain"
   },
-  "last_global": "float-near-number|surprised|blob|compact|top-left|center|bottom-center|staggered|big-number-first|diagonal-stripes",
-  "last_at": 1798788760.704723,
+  "last_global": "left-panel|excited|circle-ring|compact|top-left|bottom-band|bottom-center|staggered|outline-shadow|diagonal-stripes",
+  "last_at": 1798793076.0155697,
   "counter": {
-    "story": 5,
+    "story": 6,
     "katalog": 2
   }
 }
