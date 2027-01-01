@@ -582,3 +582,20 @@ Bukti penilaian 29-31 Des 2026: suplai pulih (Threads 16 edisi/3 hari) tapi medi
 
 ## DESAIN ANIME x AI + CAPTION FYP (perintah user 31 Desember 2026)
 Redesain total semua desain konten Peka: ala kombinasi AI dan anime, karakter anime original sebagai pemandu visual di latar kuning Peka, logo asli ditempel deterministik sesudah generate. Caption lebih menarik dan berpotensi FYP dengan formula hook nama besar plus angka, cerita relatable pendek, pertanyaan pilihan paksa. Detail wajib baca: ~/workspace/peka-content/ANIME-DESIGN-SYSTEM.md. Aturan terkunci lain tetap menang.
+
+## MODEL-WATCH LANGSUNG POSTING (perintah user 1 Jan 2027, PERMANEN)
+
+Perintah user: "Boleh apapun itu kamu langsung post aja". Edisi khusus model flagship yang terverifikasi resmi (pengumuman resmi vendor: nama model + tanggal rilis + benchmark berangka + harga + ketersediaan) LANGSUNG dibangun DAN diposting tanpa tanya dulu, tanpa tawaran posting. Instruksi lama "jangan posting" / "akhiri dengan tawaran posting" untuk model-watch DICABUT. Belum terverifikasi resmi = jangan bangun, jangan posting, catat di watch.log dan diam seperti biasa.
+
+Urutan wajib sesudah build terverifikasi (dimensi slide, codec/durasi reel, shortlink 307, blog 200, caption bebas link/dash/perintah install):
+1. Cek live anti-dobel SEBELUM posting tiap destinasi: profil Threads/IG/FB, `special/posted.log`, `special/seen_models.json`, dan dedupe/PENDING broadcast. Destinasi yang sudah tayang jangan dikirim lagi, pakai link yang sudah ada. Satu edisi satu kirim per destinasi. Gate/timeout: verifikasi live dulu sebelum menyimpulkan gagal, jangan retry buta.
+2. Threads: carousel + reply berantai, root + maks 4 balasan, tepat satu #AI, tanpa link di teks.
+3. Instagram dan Facebook Page: reel voiceover (voiceover-reel.mp4 + cover + caption reel masing-masing), bukan carousel.
+4. Story hanya untuk platform yang benar-benar tayang, via `share_story.py` dengan `--ig` dan/atau `--fb` sesuai bukti tayang.
+5. Patch links blog edisi dengan URL Threads/IG/FB yang benar-benar tayang, verifikasi blog 200.
+6. Broadcast channel Peka SEKALI via `telegram_channel.py --type special` (judul, cover, link Threads/IG/FB/blog yang benar-benar tayang saja; PENDING dan dedupe bawaan skrip, tanpa `--force`, tanpa kirim grup terpisah karena channel auto-forward ke grup).
+7. Paket TikTok manual SEKALI ke chat user: reel + caption-tiktok.txt siap salin + link yang tayang. Posting TikTok tetap manual user.
+8. Catat `special/posted.log` (format `YYYY-MM-DD|special|<slug>|<shortlink>`) dan tandai model handled di `special/seen_models.json` sesudah posting terverifikasi.
+9. Laporan akhir ke chat: link semua destinasi yang tayang + status story/broadcast apa adanya, termasuk parsial bila ada. Tanpa tawaran posting, tanpa tanya izin.
+
+Aturan terkunci tetap menang penuh: tanpa link di teks postingan platform mana pun (shortlink hanya di visual + satu kalimat instruksi), tanpa perintah install/terminal di caption, tanpa em-dash/en-dash, angka jujur termasuk kekalahan model baru, desain anime rotasi 5 tema layout kartu 2027, voiceover cewek natural id-ID-GadisNeural pitch +25Hz rate +15%, satu edisi satu tema dan satu kirim per destinasi.
