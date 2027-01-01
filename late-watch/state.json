@@ -11,6 +11,10 @@
       "alerted": true,
       "alerted_at": "13:45",
       "note": "DITAHAN sekali saja 1 Jan 2027 atas perintah user (PremiBot libur); bukan telat, jangan alert hari ini"
+    },
+    "blueprint": {
+      "alerted": true,
+      "alerted_at": "21:45"
     }
   }
 }
