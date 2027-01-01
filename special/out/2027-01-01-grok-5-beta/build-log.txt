@@ -67,3 +67,15 @@ Programmatic check: no links, no em/en dash, no install commands,
 one link-instruction sentence each, one forced-choice question.
 
 NOTHING POSTED anywhere. No story, no broadcast.
+
+VERIFICATION (completed 2027-01-01):
+- [x] slide dimensions 4096x4096 (all 6, PIL check)
+- [x] voiceover-reel.mp4 ffprobe: h264, 2160x3840, yuv420p, aac, 56.52s
+- [x] voiceover-cover.jpg from ffmpeg -ss 1
+- [x] hook (t=3s), mid (t=26s), closing (t=53s) frames read from final mp4
+- [x] shortlink 307 -> https://spacexsi.com/news/grok-5
+- [x] blog JSON valid + live 200, shortlink in body
+- [x] captions clean (programmatic check)
+- Render note: runtime restart interrupted build_reel at frame 1336/1372;
+  resumed render.py directly (skips existing frames), encoded with the
+  same picked track, frames deleted after verify.
