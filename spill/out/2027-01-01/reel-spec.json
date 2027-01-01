@@ -1,48 +1,53 @@
 {
- "agent": "OPENCODE",
- "episode": 72,
- "next": "ANTIGRAVITY",
- "theme_name": "anime-kampus",
- "repos": [
-  {
-   "name": "jazzenchen/agent-hud-open",
-   "stars": "3RB",
-   "install": "brew install --cask jazzenchen/tap/agent-hud",
-   "penjelasan": "Kuota OpenCode habis, sisa token nggak kelihatan? agent-hud-open HUD kuota, token, dan sesi buat 25 lebih coding agent. Disukai 2.633 orang.",
-   "cocok": "Buat yang pakai banyak coding agent dan sering kaget kuota habis di tengah tugas.",
-   "shortlink": "https://s.peka.ai.id/lpv79L"
-  },
-  {
-   "name": "AVIDS2/memorix",
-   "stars": "1RB",
-   "install": "npm install -g memorix",
-   "penjelasan": "Keputusan proyek hilang tiap ganti tool? memorix memori lokal-first, berbagi konteks proyek ke 20 lebih coding tool lewat MCP. Disukai 1.020 orang.",
-   "cocok": "Buat yang pindah-pindah coding tool dan capek mengulang konteks proyek yang sama.",
-   "shortlink": "https://s.peka.ai.id/qJ1y43"
-  },
-  {
-   "name": "raiyanyahya/recall",
-   "stars": "778",
-   "install": "/plugin install recall@recall",
-   "penjelasan": "Token boros buat jelasin proyek tiap sesi? recall memori awet buat Claude Code dan OpenCode, sepenuhnya offline. Disukai 778 orang.",
-   "cocok": "Buat pengguna OpenCode yang pengin memori proyek awet tanpa kirim data keluar.",
-   "shortlink": "https://s.peka.ai.id/iIzN9L"
-  },
-  {
-   "name": "ranxianglei/opencode-acp",
-   "stars": "286",
-   "install": "npx skills add ranxianglei/opencode-acp -g",
-   "penjelasan": "Konteks OpenCode penuh, sesi panjang mulai lemot? opencode-acp memangkas konteks aktif, 200 ribu token diklaim cukup. Disukai 286 orang.",
-   "cocok": "Buat pengguna OpenCode dengan sesi panjang yang konteksnya cepat penuh.",
-   "shortlink": "https://s.peka.ai.id/Dnn2B1"
-  },
-  {
-   "name": "sdwolf4103/opencode-working-memory",
-   "stars": "201",
-   "install": "npx skills add sdwolf4103/opencode-working-memory -g",
-   "penjelasan": "OpenCode lupa isi workspace tiap sesi baru? opencode-working-memory memori workspace otomatis, tanpa panggilan API tambahan. Disukai 201 orang.",
-   "cocok": "Buat pengguna OpenCode yang pengin memori workspace otomatis tanpa biaya API ekstra.",
-   "shortlink": "https://s.peka.ai.id/98rYZP"
-  }
- ]
+  "agent": "OPENCODE",
+  "episode": 72,
+  "next": "ANTIGRAVITY",
+  "theme_name": "anime-kampus",
+  "repos": [
+    {
+      "name": "jazzenchen/agent-hud-open",
+      "stars": "3RB",
+      "install": "brew install --cask jazzenchen/tap/agent-hud",
+      "penjelasan": "Kuota OpenCode habis, sisa token nggak kelihatan? agent-hud-open HUD kuota, token, dan sesi buat 25 lebih coding agent. Disukai 2.633 orang.",
+      "cocok": "Buat yang pakai banyak coding agent dan sering kaget kuota habis di tengah tugas.",
+      "shortlink": "https://s.peka.ai.id/lpv79L",
+      "shot": "shots/jazzenchen-agent-hud-open.png"
+    },
+    {
+      "name": "AVIDS2/memorix",
+      "stars": "1RB",
+      "install": "npm install -g memorix",
+      "penjelasan": "Keputusan proyek hilang tiap ganti tool? memorix memori lokal-first, berbagi konteks proyek ke 20 lebih coding tool lewat MCP. Disukai 1.020 orang.",
+      "cocok": "Buat yang pindah-pindah coding tool dan capek mengulang konteks proyek yang sama.",
+      "shortlink": "https://s.peka.ai.id/qJ1y43",
+      "shot": "shots/AVIDS2-memorix.png"
+    },
+    {
+      "name": "raiyanyahya/recall",
+      "stars": "778",
+      "install": "/plugin install recall@recall",
+      "penjelasan": "Token boros buat jelasin proyek tiap sesi? recall memori awet buat Claude Code dan OpenCode, sepenuhnya offline. Disukai 778 orang.",
+      "cocok": "Buat pengguna OpenCode yang pengin memori proyek awet tanpa kirim data keluar.",
+      "shortlink": "https://s.peka.ai.id/iIzN9L",
+      "shot": "shots/raiyanyahya-recall.png"
+    },
+    {
+      "name": "ranxianglei/opencode-acp",
+      "stars": "286",
+      "install": "npx skills add ranxianglei/opencode-acp -g",
+      "penjelasan": "Konteks OpenCode penuh, sesi panjang mulai lemot? opencode-acp memangkas konteks aktif, 200 ribu token diklaim cukup. Disukai 286 orang.",
+      "cocok": "Buat pengguna OpenCode dengan sesi panjang yang konteksnya cepat penuh.",
+      "shortlink": "https://s.peka.ai.id/Dnn2B1",
+      "shot": "shots/ranxianglei-opencode-acp.png"
+    },
+    {
+      "name": "sdwolf4103/opencode-working-memory",
+      "stars": "201",
+      "install": "npx skills add sdwolf4103/opencode-working-memory -g",
+      "penjelasan": "OpenCode lupa isi workspace tiap sesi baru? opencode-working-memory memori workspace otomatis, tanpa panggilan API tambahan. Disukai 201 orang.",
+      "cocok": "Buat pengguna OpenCode yang pengin memori workspace otomatis tanpa biaya API ekstra.",
+      "shortlink": "https://s.peka.ai.id/98rYZP",
+      "shot": "shots/sdwolf4103-opencode-working-memory.png"
+    }
+  ]
 }

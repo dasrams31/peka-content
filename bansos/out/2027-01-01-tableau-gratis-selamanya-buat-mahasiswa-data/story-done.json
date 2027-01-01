@@ -2,5 +2,9 @@
   "ig": {
     "at": "2027-01-01T18:35:25.342352+00:00",
     "result": "{\"_meta\":{\"data\":{\"fbids\":[18120090593168398],\"message_ids\":[]},\"tool_call_id\":\"call_01a2d288dfa971f9bd4ad34d245ae1d9\"},\"media_fbid\":\"18120090593168398\"}"
+  },
+  "fb": {
+    "at": "2027-01-01T19:25:41.470453+00:00",
+    "result": "{\"_meta\":{\"data\":{\"fbids\":[1399217353266190,4605713309696148,122132013675497807],\"message_ids\":[]},\"tool_call_id\":\"call_01a2d2b5d21075c5b85a9177fc426c38\"},\"model_response_guidance\":\"The Page published this story as itself. story_id and story_url can be null: then say it was published without a link, and never invent one.\",\"page_id\":\"1399217353266190\",\"story_id\":\"4605713309696148\",\"story_url\":\"https://facebook.com/stories/122113236819497807/UzpfSVNDOjQ2MDU3MTMzMDk2OTYxNDg=/?view_single=1\"}"
   }
 }

@@ -3,3 +3,10 @@ instagram media: 18119794481136844
 facebook: 
 shortlink: https://s.peka.ai.id/DCTdrU
 blog: https://blog.peka.ai.id/p/tableau-gratis-selamanya-buat-mahasiswa-data
+threads: https://www.threads.com/@peka.ai.id/post/Dhqi235DmHw
+instagram: https://www.instagram.com/reel/Dhp4bbuTGCT/
+facebook: https://facebook.com/reel/1425354099503472/ (gate timeout ternyata tayang, terverifikasi live)
+story fb: OK
+blog: 200, links ditambal
+archive: https://bansos.peka.ai.id/bansos/tableau-gratis-selamanya-buat-mahasiswa-data (200)
+channel: https://t.me/peka_aichannel/529

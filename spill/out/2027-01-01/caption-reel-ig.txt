@@ -1,0 +1,8 @@
+Kuota OpenCode kamu habis di tengah tugas, sisa token nggak kelihatan?
+
+5 repo ini bantu kamu lihat sisa kuota sekilas, simpan memori proyek lintas tool, dan pangkas konteks biar sesi panjang tetap ringan. Save dulu, biar gampang dicari lagi pas kuota mepet.
+
+Repo mana yang mau kamu coba duluan?
+Link tiap repo ada di videonya masing-masing.
+Music: Fluffing A Duck by Kevin MacLeod
+#OpenCode #AIAgent #CodingAgent #GitHub #AITools #ProgrammerIndonesia #PekaAI
