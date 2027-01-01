@@ -43,10 +43,11 @@ def main():
         run([
             "ffmpeg", "-y", "-v", "error",
             "-threads", "2",
-            "-framerate", fps, "-i", f"{frames_dir}/f%04d.png",
+            "-framerate", fps, "-i", f"{frames_dir}/f%04d.jpg",
             "-i", audio,
+            "-vf", "scale=in_range=full:out_range=tv,format=yuv420p",
             "-c:v", "libx264", "-preset", "veryfast",
-            "-pix_fmt", "yuv420p", "-r", fps,
+            "-pix_fmt", "yuv420p", "-color_range", "tv", "-r", fps,
             "-c:a", "aac", "-b:a", "192k",
             "-shortest", "-movflags", "+faststart", out_mp4,
         ])
@@ -56,7 +57,7 @@ def main():
         run([
             "ffmpeg", "-y", "-v", "error",
             "-threads", "2",
-            "-framerate", fps, "-i", f"{frames_dir}/f%04d.png",
+            "-framerate", fps, "-i", f"{frames_dir}/f%04d.jpg",
             "-i", audio,
             "-stream_loop", "-1", "-i", music,
             "-filter_complex",
@@ -65,8 +66,9 @@ def main():
             f"afade=t=out:st={fade_out_start:.3f}:d=1[mus];"
             f"[1:a][mus]amix=inputs=2:duration=first:normalize=0[aout]",
             "-map", "0:v", "-map", "[aout]",
+            "-vf", "scale=in_range=full:out_range=tv,format=yuv420p",
             "-c:v", "libx264", "-preset", "veryfast",
-            "-pix_fmt", "yuv420p", "-r", fps,
+            "-pix_fmt", "yuv420p", "-color_range", "tv", "-r", fps,
             "-c:a", "aac", "-b:a", "192k",
             "-shortest", "-movflags", "+faststart", out_mp4,
         ])

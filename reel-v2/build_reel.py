@@ -115,6 +115,9 @@ def main():
     variant = pick_variant(spec.get("content_type", "reel"),
                            spec.get("edition_key") or spec.get("title"),
                            pinned=spec.get("variant"))
+    # One edition one theme: stamp the edition theme so living
+    # poses keep this outfit on every scene.
+    variant["theme_signature"] = theme_name
     spec["variant"] = variant
     # Living character: per-scene expression/position sequence
     scenes = spec.get("scenes") or []
@@ -123,32 +126,24 @@ def main():
               sc.get("role")) for sc in scenes]
     spec["living"] = living_sequence(variant, max(len(scenes), 1),
                                      roles) if scenes else []
-    expr_assets = {}
-    for expr in ("surprised", "thinking", "excited", "wink",
-                 "proud", "focused", "confused", "smile"):
-        rel_e, is_e = clean_pose_asset(expr)
-        if True:
-            dst_e = os.path.join(BASE, "assets", "poses",
-                                 os.path.basename(rel_e))
-            os.makedirs(os.path.dirname(dst_e), exist_ok=True)
-            shutil.copyfile(os.path.join(
-                "/home/hatch/workspace/peka-content/brand", rel_e), dst_e)
-            expr_assets[expr] = "assets/poses/" + \
-                os.path.basename(rel_e)
+    # Every expression uses the edition theme character (one edition
+    # one theme); clean_pose_asset rotated outfits per expression,
+    # so a kampus edition showed sakura/astronaut in the reel.
+    theme_char = _TH[theme_name]["character"]
+    dst_t = os.path.join(BASE, "assets", "poses",
+                         os.path.basename(theme_char))
+    os.makedirs(os.path.dirname(dst_t), exist_ok=True)
+    shutil.copyfile(os.path.join(
+        "/home/hatch/workspace/peka-content/brand", theme_char), dst_t)
+    theme_char_asset = "assets/poses/" + os.path.basename(theme_char)
+    expr_assets = {expr: theme_char_asset for expr in
+                   ("surprised", "thinking", "excited", "wink",
+                    "proud", "focused", "confused", "smile")}
     # Clean poses only (1 Jan 2027 ban): expression_asset maps every
     # expression to an approved theme character; banned art never
     # reaches assets/poses.
     spec["character_expressions"] = expr_assets
-    rel, is_expr = expression_asset(theme_name, variant["expression"],
-                                    _TH[theme_name]["character"])
-    if is_expr:
-        dst = os.path.join(BASE, "assets", "poses",
-                           os.path.basename(rel))
-        os.makedirs(os.path.dirname(dst), exist_ok=True)
-        shutil.copyfile(os.path.join(
-            "/home/hatch/workspace/peka-content/brand", rel), dst)
-        spec["theme"]["character_asset"] = \
-            "assets/poses/" + os.path.basename(rel)
+    spec["theme"]["character_asset"] = theme_char_asset
     if variant["position"] in ("left-panel", "peek-left",
                                "bottom-corner-left"):
         spec["theme"]["panel_side"] = "left"
@@ -200,10 +195,36 @@ def main():
         print("skipped render (--no-render)")
         return
 
-    # 3. Render frames, encode, verify.
+    # 3. Render frames, encode, verify. Frames shard across parallel
+    # render workers (FRAME_OFFSET/FRAME_STEP): one worker rendered
+    # ~16 frames/min at 2160x3840 on this VM, ~80 min per reel.
     frames_dir = os.path.join(out_dir, "frames")
-    run([MEGUMI_PY, os.path.join(BASE, "render.py"), render_spec_path,
-         frames_dir, str(FPS), str(SCALE)], log)
+    workers = max(1, int(os.environ.get("REEL_RENDER_WORKERS", "4")))
+    if workers == 1:
+        run([MEGUMI_PY, os.path.join(BASE, "render.py"), render_spec_path,
+             frames_dir, str(FPS), str(SCALE)], log)
+    else:
+        procs = []
+        for w in range(workers):
+            env = dict(os.environ, FRAME_OFFSET=str(w),
+                       FRAME_STEP=str(workers))
+            cmd = [MEGUMI_PY, os.path.join(BASE, "render.py"),
+                   render_spec_path, frames_dir, str(FPS), str(SCALE)]
+            log.write(f"$ FRAME_OFFSET={w} FRAME_STEP={workers} "
+                      + " ".join(cmd) + "\n")
+            procs.append(subprocess.Popen(
+                cmd, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+                text=True, env=env))
+        log.flush()
+        failed = []
+        for w, p in enumerate(procs):
+            out, _ = p.communicate()
+            log.write(f"--- render worker {w} rc={p.returncode}\n{out}")
+            if p.returncode != 0:
+                failed.append(w)
+        log.flush()
+        if failed:
+            raise RuntimeError(f"render workers failed: {failed}")
     out_mp4 = os.path.join(out_dir, "reel.mp4")
     cover = os.path.join(out_dir, "reel-cover.jpg")
     encode_cmd = ["python3", os.path.join(BASE, "encode.py"), frames_dir,

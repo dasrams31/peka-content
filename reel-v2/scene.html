@@ -336,7 +336,10 @@
       }
       if (s.kind === 'beat') {
         if (s.stat) { const st = el('div', 'stat', s.stat);
-          if (s.stat.length > 7) st.style.fontSize = '160px'; // long stat (e.g. "1.202 km") fits one line
+          // Fit the panel text column (~421px): a fixed 160px clipped
+          // "9 BAGIAN" at the canvas edge. Scale by length, no wrap.
+          st.style.whiteSpace = 'nowrap';
+          st.style.fontSize = Math.min(230, Math.floor(415 / (0.60 * s.stat.length))) + 'px';
           markIn(st, 0.15, 0.5, 0, 60); sc.appendChild(st); }
         if (s.stat_label) { const sl = el('div', 'stat-label', s.stat_label); markIn(sl, 0.32, 0.45, 0, 40); sc.appendChild(sl); }
         if (s.lines) {

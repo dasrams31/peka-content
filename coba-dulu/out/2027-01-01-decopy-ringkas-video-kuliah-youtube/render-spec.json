@@ -29,7 +29,8 @@
     "border_style": "none",
     "bg_pattern": "halftone",
     "decor": "stars",
-    "edition_key": "2027-01-01-coba-dulu-decopy-ringkas-video-kuliah"
+    "edition_key": "2027-01-01-coba-dulu-decopy-ringkas-video-kuliah",
+    "theme_signature": "anime-kampus"
   },
   "kicker": "DECOPY AI",
   "music_lane": "light",
@@ -175,7 +176,7 @@
     "vignette": "radial-gradient(ellipse at 50% 42%, transparent 62%, rgba(14,116,144,0.18) 100%)",
     "grain_opacity": "0.03",
     "panel": "1",
-    "character_asset": "assets/peka-anime-character-kampus.png",
+    "character_asset": "assets/poses/peka-anime-character-kampus.png",
     "panel_side": "right"
   },
   "living": [
@@ -206,8 +207,9 @@
       "bg_pattern": "halftone",
       "decor": "stars",
       "edition_key": "2027-01-01-coba-dulu-decopy-ringkas-video-kuliah",
+      "theme_signature": "anime-kampus",
       "slide": 1,
-      "pose_theme": "anime-sakura"
+      "pose_theme": "anime-kampus"
     },
     {
       "content_type": "coba-dulu",
@@ -236,8 +238,9 @@
       "bg_pattern": "halftone",
       "decor": "stars",
       "edition_key": "2027-01-01-coba-dulu-decopy-ringkas-video-kuliah",
+      "theme_signature": "anime-kampus",
       "slide": 2,
-      "pose_theme": "anime-astronaut"
+      "pose_theme": "anime-kampus"
     },
     {
       "content_type": "coba-dulu",
@@ -266,8 +269,9 @@
       "bg_pattern": "halftone",
       "decor": "stars",
       "edition_key": "2027-01-01-coba-dulu-decopy-ringkas-video-kuliah",
+      "theme_signature": "anime-kampus",
       "slide": 3,
-      "pose_theme": "anime-sakura"
+      "pose_theme": "anime-kampus"
     },
     {
       "content_type": "coba-dulu",
@@ -296,8 +300,9 @@
       "bg_pattern": "halftone",
       "decor": "stars",
       "edition_key": "2027-01-01-coba-dulu-decopy-ringkas-video-kuliah",
+      "theme_signature": "anime-kampus",
       "slide": 4,
-      "pose_theme": "anime-astronaut"
+      "pose_theme": "anime-kampus"
     },
     {
       "content_type": "coba-dulu",
@@ -326,19 +331,20 @@
       "bg_pattern": "halftone",
       "decor": "stars",
       "edition_key": "2027-01-01-coba-dulu-decopy-ringkas-video-kuliah",
+      "theme_signature": "anime-kampus",
       "slide": 5,
-      "pose_theme": "anime-astronaut"
+      "pose_theme": "anime-kampus"
     }
   ],
   "character_expressions": {
-    "surprised": "assets/poses/peka-anime-character-astronaut.png",
-    "thinking": "assets/poses/peka-anime-character-cyberpunk.png",
-    "excited": "assets/poses/peka-anime-character-sakura.png",
-    "wink": "assets/poses/peka-anime-character-astronaut.png",
-    "proud": "assets/poses/peka-anime-character-astronaut.png",
-    "focused": "assets/poses/peka-anime-character-sakura.png",
+    "surprised": "assets/poses/peka-anime-character-kampus.png",
+    "thinking": "assets/poses/peka-anime-character-kampus.png",
+    "excited": "assets/poses/peka-anime-character-kampus.png",
+    "wink": "assets/poses/peka-anime-character-kampus.png",
+    "proud": "assets/poses/peka-anime-character-kampus.png",
+    "focused": "assets/poses/peka-anime-character-kampus.png",
     "confused": "assets/poses/peka-anime-character-kampus.png",
-    "smile": "assets/poses/peka-anime-character-fullbody-adult-tall.png"
+    "smile": "assets/poses/peka-anime-character-kampus.png"
   },
   "words": [
     {

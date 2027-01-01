@@ -47,12 +47,19 @@ async def render_frames(spec_path, out_dir, fps, scale):
     os.makedirs(out_dir, exist_ok=True)
     p, browser, page = await open_page(spec, scale)
     n = int(fps * dur)
-    for i in range(n):
-        path = os.path.join(out_dir, f"f{i:04d}.png")
+    # Parallel workers: FRAME_OFFSET/FRAME_STEP shard frames across
+    # processes (each frame file is written by exactly one worker).
+    offset = int(os.environ.get("FRAME_OFFSET", "0"))
+    step = int(os.environ.get("FRAME_STEP", "1"))
+    for i in range(offset, n, step):
+        # JPEG intermediates: PNG screenshots at 2160x3840 are ~3.5 MB
+        # and capped rendering at ~20 frames/min on this VM; the final
+        # encode is h264 anyway, so q90 JPEG loses nothing visible.
+        path = os.path.join(out_dir, f"f{i:04d}.jpg")
         if os.path.exists(path):
             continue  # resume: frame already rendered, skip it
         await page.evaluate(f"window.renderAt({i / fps})")
-        await page.screenshot(path=path)
+        await page.screenshot(path=path, type="jpeg", quality=90)
         if i % 120 == 0:
             print(f"frame {i}/{n}", flush=True)
     await browser.close()
