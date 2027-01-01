@@ -10,10 +10,11 @@
     "komik": "bottom-corner-right|confused|ticket|compact|rotated-edge|bottom-band|bottom-left|left|split-lines|dots",
     "coba-dulu": "bottom-corner-left|smile|blob|hero|top-left|bottom-band|bottom-left|center|outline-shadow|halftone",
     "gratisan-ai": "right-panel|wink|shelf|compact|rotated-edge|right-of-kicker|bottom-center|right|big-number-first|dots",
-    "reel": "right-panel|surprised|shelf|standard|above-number|left|bottom-left|center|highlight-band|diagonal-stripes"
+    "reel": "right-panel|surprised|shelf|standard|above-number|left|bottom-left|center|highlight-band|diagonal-stripes",
+    "model-watch": "float-near-number|surprised|shelf|standard|top-left|right-of-kicker|bottom-right|staggered|sticker-pop|plain"
   },
-  "last_global": "float-near-number|excited|ticket|hero|top-left|bottom-band|bottom-left|staggered|split-lines|sparkles",
-  "last_at": 1798763904.2792864,
+  "last_global": "float-near-number|surprised|shelf|standard|top-left|right-of-kicker|bottom-right|staggered|sticker-pop|plain",
+  "last_at": 1798768093.8929603,
   "counter": {
     "story": 3,
     "katalog": 2

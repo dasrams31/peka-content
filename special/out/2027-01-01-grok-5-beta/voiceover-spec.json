@@ -1,0 +1,198 @@
+{
+  "character": {
+    "aspect_ratio": 1.6729,
+    "poses": {
+      "base": {
+        "closed": "assets/character/piko-anime-base-closed.png",
+        "open": "assets/character/piko-anime-base-open.png"
+      },
+      "present": {
+        "closed": "assets/character/piko-anime-present-closed.png",
+        "open": "assets/character/piko-anime-present-open.png"
+      },
+      "wave": {
+        "closed": "assets/character/piko-anime-wave-closed.png",
+        "open": "assets/character/piko-anime-wave-open.png"
+      }
+    }
+  },
+  "content_type": "model-watch",
+  "edition_key": "2027-01-01-grok-5-beta",
+  "kicker": "GROK 5 BETA",
+  "music_lane": "anime-cartoon",
+  "rate": "+15%",
+  "scenes": [
+    {
+      "badge": "BARU RILIS 31 DES 2026",
+      "headline": [
+        "GROK 5",
+        "BETA"
+      ],
+      "kind": "hook",
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 260
+      },
+      "narration": "Grok 5 rilis beta 31 Desember. Skor 60, naik 25 poin, tapi belum nomor satu.",
+      "pose": "wave",
+      "role": "hook",
+      "sub": "Skor 60, naik 25 poin. Tapi belum nomor satu, dan belum buat semua orang."
+    },
+    {
+      "bars": [
+        {
+          "color": "#A8DADC",
+          "display": "65",
+          "label": "Claude Opus 5.6",
+          "max": 100,
+          "tag": "TERTINGGI",
+          "value": 65
+        },
+        {
+          "accent": true,
+          "color": "#FF7A00",
+          "display": "60",
+          "label": "Grok 5 beta",
+          "max": 100,
+          "value": 60
+        },
+        {
+          "color": "#2EC4B6",
+          "display": "59",
+          "label": "Gemini 4 Neon",
+          "max": 100,
+          "value": 59
+        }
+      ],
+      "kind": "beat",
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "narration": "Artificial Analysis kasih 60. Opus 65, Fable 62, Astra 61. Jujur, dia kalah.",
+      "pose": "present",
+      "role": "problem",
+      "stat": "60",
+      "stat_label": "AA Intelligence Index. Kalah dari Fable 5.2 skor 62 dan Astra skor 61."
+    },
+    {
+      "bars": [
+        {
+          "accent": true,
+          "color": "#FF7A00",
+          "display": "79%",
+          "label": "Grok 5 beta",
+          "max": 100,
+          "tag": "TERTINGGI",
+          "value": 79
+        },
+        {
+          "color": "#A8DADC",
+          "display": "13%",
+          "label": "Grok 4.7",
+          "max": 100,
+          "value": 13
+        }
+      ],
+      "kind": "beat",
+      "mascot": {
+        "bottom": 480,
+        "flip": true,
+        "side": "left",
+        "width": 160
+      },
+      "narration": "Terminal Bench Science lompat ke 79 persen, dari 13. Briefcase nomor satu, Elo 1822.",
+      "pose": "base",
+      "role": "steps",
+      "stat": "79%",
+      "stat_label": "Terminal-Bench-Science. Grok 4.7 cuma 13 persen."
+    },
+    {
+      "badge": "JUJUR AJA",
+      "kind": "beat",
+      "lines": [
+        "1,8 triliun parameter, 100 triliun token",
+        "Dilatih 11 hari di 220 ribu GPU"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "side": "right",
+        "width": 170
+      },
+      "narration": "Mesinnya 1,8 triliun parameter, dilatih 11 hari di 220 ribu GPU. Halusinasi 6 persen.",
+      "pose": "present",
+      "role": "steps",
+      "stat": "1822",
+      "stat_label": "Elo AA-Briefcase, nomor satu. Halusinasi 6 persen."
+    },
+    {
+      "kind": "beat",
+      "lines": [
+        "Harga list <b>$2 / $6</b> per 1 jt token",
+        "API cuma tim enterprise terpilih"
+      ],
+      "mascot": {
+        "bottom": 470,
+        "flip": true,
+        "side": "left",
+        "width": 170
+      },
+      "narration": "Beta 1 dolar masuk, 3 keluar per sejuta token. Tapi API cuma enterprise terpilih.",
+      "pose": "present",
+      "role": "result",
+      "stat": "$1 / $3",
+      "stat_label": "Harga beta per 1 jt token, masuk / keluar. Belum rilis umum."
+    },
+    {
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "headline": [
+        "Lo tim Grok 5",
+        "atau Opus",
+        "yang skor 65?"
+      ],
+      "kind": "close",
+      "mascot": {
+        "bottom": 620,
+        "side": "right",
+        "width": 180
+      },
+      "narration": "Lo tim Grok 5 murah, atau Opus skor 65? Follow Peka AI.",
+      "pose": "wave",
+      "role": "closing",
+      "shortlink": "s.peka.ai.id/Nfixot"
+    }
+  ],
+  "theme_name": "anime-astronaut",
+  "title": "GROK 5 BETA: skor 60, belum nomor satu",
+  "variant": {
+    "bg_pattern": "plain",
+    "border_style": "dashed",
+    "bubble_style": "speech",
+    "card_style": "terminal",
+    "content_type": "model-watch",
+    "decor": "hearts-none",
+    "edition_key": "2027-01-01-grok-5-beta",
+    "expression": "surprised",
+    "flip": true,
+    "footer_pos": "bottom-right",
+    "gaze": "hook",
+    "highlight": "stabilo",
+    "hook_style": "sticker-pop",
+    "kicker_pos": "top-left",
+    "kicker_style": "tag",
+    "motif": "radar",
+    "number_pos": "right-of-kicker",
+    "number_style": "circle-badge",
+    "outline_shadow": "soft-shadow",
+    "panel_shape": "shelf",
+    "position": "float-near-number",
+    "role": "watching the radar",
+    "scale": "standard",
+    "signature": "radar launch pad",
+    "text_align": "staggered",
+    "type_scale": "compact-dense"
+  }
+}

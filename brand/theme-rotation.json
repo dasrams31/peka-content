@@ -1,6 +1,8 @@
 {
-  "next": 4,
-  "last": "anime-sakura",
-  "last_at": 1798763343.2047164,
-  "editions": {}
+  "next": 5,
+  "last": "anime-astronaut",
+  "last_at": 1798767544.5080442,
+  "editions": {
+    "2027-01-01-grok-5-beta": "anime-astronaut"
+  }
 }

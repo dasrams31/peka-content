@@ -1,0 +1,69 @@
+Grok 5 beta special edition (2027-01-01) - build log
+======================================================
+
+FACT SOURCE (parent-verified, single source of truth):
+- Official: SpaceX Super Intelligence "Introducing Grok 5",
+  https://spacexsi.com/news/grok-5, published 2026-12-31. Beta only,
+  no general availability, no GA date, API limited to selected
+  enterprise teams, model id grok-5-beta.
+- Independent: Artificial Analysis article 2026-12-31, Intelligence
+  Index 60 (high and max), Briefcase Elo 1822, Terminal-Bench-Science
+  79% vs 13%, Terminal-Bench 4.1 68% vs 25%, hallucination 6%.
+- Losses written honestly everywhere: Opus 5.6 65, Fable 5.2 62,
+  GPT-6.3 Astra 61, all above Grok 5 at 60.
+- Context discrepancy noted in blog: docs 576,000 tokens vs AA 500K.
+- Vendor claims labeled as vendor claims. No invented numbers.
+
+THEME / VARIANT:
+- pick_theme(edition_key=2027-01-01-grok-5-beta) -> anime-astronaut
+  (next in zigzag rotation after anime-sakura).
+- pick_variant(model-watch, edition_key) -> signature "radar launch
+  pad", motif radar, position float-near-number, expression surprised,
+  kicker tag, hook sticker-pop. Pinned in voiceover-spec.json.
+- One theme consistent: deep teal canvas, yellow accent, Grok bars
+  orange, astronaut character in carousel and blog cover. Reel
+  living poses rotate the five clean approved characters per scene
+  (builder living_sequence), positions change every scene.
+
+SHORTLINK:
+- code=Nfixot, https://s.peka.ai.id/Nfixot, admin user_id 1,
+  ip_hash 12ca17b49af2289436f303e0166030a2, direct DB insert.
+- Target follows previous-edition pattern (official announcement):
+  https://spacexsi.com/news/grok-5. curl -I: 307 to exact target.
+
+CAROUSEL (grok_design.py, custom after threads-carousel builder QA
+rejected: radar motif crossed sub text, outfit changed per slide):
+- 6 slides 4096x4096, astronaut character full body on cream panel
+  to bottom edge, position alternates right/left/right/left/right/
+  right with flips, real logo small top corner, footer gabung chip
+  on text side, page numbers clear of character.
+- Bars: slide 2 AA Index 5 models (65/62/61/60/59, longest = 65),
+  slide 3 two charts (79 vs 13, 68 vs 25), exact values at bar end,
+  Grok 5 orange on every chart, max 2 charts per slide.
+- QA: all 6 previews read at 768px. Defects fixed: chip text
+  clipped slide 1, "WA" touching panel slide 6. Re-rendered clean.
+
+REEL VOICEOVER reel-v2 (theme anime-astronaut):
+- Narration register "lo", id-ID-GadisNeural pitch +25Hz rate +15%,
+  no rubberband. First draft 129 words ran 77.0s (too long at the
+  locked rate), trimmed to 82 words, audio 56.52s, total 57.19s.
+- Stills QA per scene before full render (stills/still-*.jpg):
+  scenes 4 and 5 lines overflowed into karaoke, trimmed to 2 lines,
+  re-checked clean. Karaoke sentence-first with punctuation.
+- Music anime-cartoon pool: Happy Boy End Theme by Kevin MacLeod,
+  volume 0.12 under voiceover, credit in captions.
+
+BLOG:
+- ~/workspace/peka-content/blog/grok-5-beta-skor-60-belum-nomor-satu.json
+- Live 200 at blog.peka.ai.id/p/grok-5-beta-skor-60-belum-nomor-satu,
+  body contains shortlink, no em/en dash. Cover blog-cover.png
+  2048x1152 anime-astronaut (kicker clip patched deterministically).
+- image field grok-5-beta.png, cover upload follows posting step
+  pattern from previous editions.
+
+CAPTIONS: caption-threads.txt (hook 38 chars, one #AI) + reply 1-4,
+caption-reel-ig.txt, caption-reel-fb.txt, caption-tiktok.txt.
+Programmatic check: no links, no em/en dash, no install commands,
+one link-instruction sentence each, one forced-choice question.
+
+NOTHING POSTED anywhere. No story, no broadcast.
