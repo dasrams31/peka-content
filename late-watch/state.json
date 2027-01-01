@@ -15,6 +15,10 @@
     "blueprint": {
       "alerted": true,
       "alerted_at": "21:45"
+    },
+    "spill-repo": {
+      "alerted": true,
+      "alerted_at": "22:45"
     }
   }
 }
