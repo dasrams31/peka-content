@@ -1,0 +1,1004 @@
+{
+  "title": "Bandingin Model: Grok 5 vs Claude Opus 5.6",
+  "content_type": "bandingin",
+  "edition_key": "2027-01-01-bandingin-grok-5-vs-claude-opus-5-6",
+  "theme_name": "anime-sakura",
+  "variant": {
+    "content_type": "bandingin",
+    "signature": "versus split screen",
+    "motif": "versus-split",
+    "role": "referee between two sides",
+    "position": "bottom-corner-left",
+    "expression": "focused",
+    "gaze": "side",
+    "panel_shape": "none-float",
+    "scale": "compact",
+    "kicker_pos": "rotated-edge",
+    "number_pos": "bottom-band",
+    "card_style": "split",
+    "footer_pos": "bottom-left",
+    "flip": true,
+    "text_align": "center",
+    "hook_style": "outline-shadow",
+    "type_scale": "poster",
+    "kicker_style": "underline",
+    "number_style": "accent-solid",
+    "highlight": "box",
+    "outline_shadow": "outline",
+    "bubble_style": "none",
+    "border_style": "dashed",
+    "bg_pattern": "speedlines",
+    "decor": "confetti",
+    "edition_key": "2027-01-01-bandingin-grok-5-vs-claude-opus-5-6"
+  },
+  "kicker": "GROK 5 VS CLAUDE OPUS 5.6",
+  "rate": "+15%",
+  "shortlink": "s.peka.ai.id/LfUsjN",
+  "character": {
+    "aspect_ratio": 1.6729,
+    "poses": {
+      "base": {
+        "closed": "assets/character/piko-anime-base-closed.png",
+        "open": "assets/character/piko-anime-base-open.png"
+      },
+      "present": {
+        "closed": "assets/character/piko-anime-present-closed.png",
+        "open": "assets/character/piko-anime-present-open.png"
+      },
+      "wave": {
+        "closed": "assets/character/piko-anime-wave-closed.png",
+        "open": "assets/character/piko-anime-wave-open.png"
+      }
+    }
+  },
+  "sources": [
+    "SpaceX Super Intelligence, Introducing Grok 5, 31 Des 2026, dibaca 1 Jan 2027 di halaman resmi: beta, API 50% off selama beta, harga list $2/$6 per 1 jt token input/output dan cached $0,20, biaya per tugas CodeBench 4.1 Grok 5 Beta $4,27 lawan Opus 5.6 $15,62, biaya AA Briefcase Grok 5 Beta $7,93 lawan Opus 5.6 $22,29. Angka biaya per tugas ini tabel vendor SpaceXSI, bukan reproduksi independen Peka.",
+    "Artificial Analysis, artikel Grok 5, 31 Des 2026, dibaca 1 Jan 2027: Grok 5 skor 60 Intelligence Index, high dan max sama 60 dengan biaya per tugas indeks $2,98 lawan $6,97, AA-Briefcase max 1822 Elo peringkat 1, Terminal-Bench 4.1 68% dan Terminal-Bench-Science 79%, halusinasi AA-Omniscience 6%, harga standar $2/$6 dan konteks 500 ribu token di halaman AA.",
+    "Tabel perbandingan SpaceXSI yang dikutip halaman resmi dan ringkasan benchmark 31 Des 2026: AA Intelligence Index v5.1.1 Grok 5 60 lawan Claude Opus 5.6 65, CodeBench 4.1 Grok 5 67,5% lawan Opus 5.6 63,9%. Harga Opus 5.6 $4/$20 per 1 jt token dari pengumuman Anthropic 21 Des 2026, diverifikasi edisi Bandingin 22 dan 25 Des 2026."
+  ],
+  "scenes": [
+    {
+      "kind": "hook",
+      "badge": "BIAYA CODING BEDA 3X",
+      "headline": [
+        "GROK 5",
+        "VS OPUS 5.6"
+      ],
+      "sub": "Yang bayar API coding, ini taruhannya.",
+      "pose": "wave",
+      "mascot": {
+        "side": "right",
+        "bottom": 470,
+        "width": 260
+      },
+      "narration": "Grok 5 baru beta. Yang bayar API coding, taruhannya ini: biaya tugas sepertiga Opus 5.6."
+    },
+    {
+      "kind": "beat",
+      "stat": "60",
+      "stat_label": "AA Intelligence Index, Grok 5",
+      "bars": [
+        {
+          "label": "Claude Opus 5.6",
+          "value": 65,
+          "accent": true,
+          "tag": "MENANG",
+          "display": "65"
+        },
+        {
+          "label": "Grok 5",
+          "value": 60,
+          "display": "60"
+        }
+      ],
+      "pose": "present",
+      "mascot": {
+        "side": "left",
+        "bottom": 470,
+        "width": 170,
+        "flip": true
+      },
+      "narration": "Indeks Artificial Analysis, Grok 60, Opus 65. Pintar keseluruhan, Opus belum kegeser."
+    },
+    {
+      "kind": "beat",
+      "stat": "67,5%",
+      "stat_label": "CodeBench 4.1, Grok 5",
+      "bars": [
+        {
+          "label": "Grok 5",
+          "value": 67.5,
+          "accent": true,
+          "tag": "MENANG",
+          "display": "67,5%"
+        },
+        {
+          "label": "Claude Opus 5.6",
+          "value": 63.9,
+          "display": "63,9%"
+        }
+      ],
+      "pose": "base",
+      "mascot": {
+        "side": "left",
+        "bottom": 480,
+        "width": 160,
+        "flip": true
+      },
+      "narration": "CodeBench 4.1 versi SpaceX, Grok 67,5 persen, Opus 63,9. Angka vendor ya."
+    },
+    {
+      "kind": "beat",
+      "stat": "$4,27",
+      "stat_label": "Biaya per tugas coding, Grok 5",
+      "lines": [
+        "Opus 5.6 <b>$15,62</b> per tugas",
+        "Briefcase <b>$7,93</b> lawan <b>$22,29</b>"
+      ],
+      "pose": "present",
+      "mascot": {
+        "side": "left",
+        "bottom": 470,
+        "width": 170,
+        "flip": true
+      },
+      "narration": "Per tugas coding, Grok 4,27 dolar, Opus 15,62. Briefcase, 7,93 lawan 22,29."
+    },
+    {
+      "kind": "beat",
+      "stat": "$1/$3",
+      "stat_label": "Token Grok 5 selama beta, per 1 jt",
+      "lines": [
+        "List Grok 5 <b>$2/$6</b>, beta diskon 50%",
+        "Opus 5.6 <b>$4/$20</b> per 1 jt token"
+      ],
+      "pose": "base",
+      "mascot": {
+        "side": "left",
+        "bottom": 470,
+        "width": 170,
+        "flip": true
+      },
+      "narration": "Token Grok beta 1 dan 3 dolar. Opus 4 dan 20. Grok buat volume, Opus buat tersulit."
+    },
+    {
+      "kind": "close",
+      "headline": [
+        "Kamu tim",
+        "Grok 5 atau",
+        "tim Opus 5.6?"
+      ],
+      "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+      "shortlink": "s.peka.ai.id/LfUsjN",
+      "pose": "wave",
+      "mascot": {
+        "side": "right",
+        "bottom": 620,
+        "width": 180
+      },
+      "narration": "Kamu tim Grok 5 atau tim Opus 5.6? Follow Peka AI kalau kepakai."
+    }
+  ],
+  "music_lane": "anime-cartoon",
+  "theme": {
+    "label": "Anime Sakura Kimono",
+    "description": "Rotating theme 4 (31 Dec 2026): tall adult anime character in modern pink kimono, pointing pose, sakura canvas, character panel on the LEFT, text right, real Peka logo.",
+    "bg": "#FFD9E8",
+    "bg2": "#FFC2D9",
+    "card": "#FFFFFF",
+    "card_border": "#7A1E44",
+    "accent": "#E8437A",
+    "accent2": "#7A1E44",
+    "text": "#4A1030",
+    "dim": "#8A4A66",
+    "mono": "#C2185B",
+    "chip_bg": "#7A1E44",
+    "chip_text": "#FFFFFF",
+    "bar_other": "#7A1E44",
+    "bar_track": "#FFE9F2",
+    "grid": "rgba(122,30,68,0.08)",
+    "glow": "rgba(255,255,255,0.4)",
+    "glow2": "rgba(232,67,122,0.18)",
+    "progress": "#E8437A",
+    "mascot": "bottom-right",
+    "decor": "1",
+    "paper": "#FFF3F8",
+    "karaoke_bg": "rgba(255,243,248,0.94)",
+    "karaoke_border": "#7A1E44",
+    "karaoke_pad": "20px 26px",
+    "karaoke_shadow": "none",
+    "vignette": "radial-gradient(ellipse at 50% 42%, transparent 62%, rgba(180,60,110,0.16) 100%)",
+    "grain_opacity": "0.03",
+    "panel": "1",
+    "panel_side": "left",
+    "character_asset": "assets/peka-anime-character-sakura.png"
+  },
+  "living": [
+    {
+      "content_type": "bandingin",
+      "signature": "versus split screen",
+      "motif": "versus-split",
+      "role": "hook",
+      "position": "bottom-corner-left",
+      "expression": "surprised",
+      "gaze": "viewer",
+      "panel_shape": "none-float",
+      "scale": "compact",
+      "kicker_pos": "rotated-edge",
+      "number_pos": "bottom-band",
+      "card_style": "split",
+      "footer_pos": "bottom-left",
+      "flip": true,
+      "text_align": "center",
+      "hook_style": "outline-shadow",
+      "type_scale": "poster",
+      "kicker_style": "underline",
+      "number_style": "accent-solid",
+      "highlight": "box",
+      "outline_shadow": "outline",
+      "bubble_style": "none",
+      "border_style": "dashed",
+      "bg_pattern": "speedlines",
+      "decor": "confetti",
+      "edition_key": "2027-01-01-bandingin-grok-5-vs-claude-opus-5-6",
+      "slide": 1,
+      "pose_theme": "anime-sakura"
+    },
+    {
+      "content_type": "bandingin",
+      "signature": "versus split screen",
+      "motif": "versus-split",
+      "role": "problem",
+      "position": "left-panel",
+      "expression": "confused",
+      "gaze": "side",
+      "panel_shape": "none-float",
+      "scale": "compact",
+      "kicker_pos": "rotated-edge",
+      "number_pos": "bottom-band",
+      "card_style": "split",
+      "footer_pos": "bottom-left",
+      "flip": true,
+      "text_align": "center",
+      "hook_style": "outline-shadow",
+      "type_scale": "poster",
+      "kicker_style": "underline",
+      "number_style": "accent-solid",
+      "highlight": "box",
+      "outline_shadow": "outline",
+      "bubble_style": "none",
+      "border_style": "dashed",
+      "bg_pattern": "speedlines",
+      "decor": "confetti",
+      "edition_key": "2027-01-01-bandingin-grok-5-vs-claude-opus-5-6",
+      "slide": 2,
+      "pose_theme": "anime-astronaut"
+    },
+    {
+      "content_type": "bandingin",
+      "signature": "versus split screen",
+      "motif": "versus-split",
+      "role": "steps",
+      "position": "right-panel",
+      "expression": "focused",
+      "gaze": "hook",
+      "panel_shape": "none-float",
+      "scale": "compact",
+      "kicker_pos": "rotated-edge",
+      "number_pos": "bottom-band",
+      "card_style": "split",
+      "footer_pos": "bottom-left",
+      "flip": true,
+      "text_align": "center",
+      "hook_style": "outline-shadow",
+      "type_scale": "poster",
+      "kicker_style": "underline",
+      "number_style": "accent-solid",
+      "highlight": "box",
+      "outline_shadow": "outline",
+      "bubble_style": "none",
+      "border_style": "dashed",
+      "bg_pattern": "speedlines",
+      "decor": "confetti",
+      "edition_key": "2027-01-01-bandingin-grok-5-vs-claude-opus-5-6",
+      "slide": 3,
+      "pose_theme": "anime-sakura"
+    },
+    {
+      "content_type": "bandingin",
+      "signature": "versus split screen",
+      "motif": "versus-split",
+      "role": "steps",
+      "position": "peek-right",
+      "expression": "thinking",
+      "gaze": "hook",
+      "panel_shape": "none-float",
+      "scale": "compact",
+      "kicker_pos": "rotated-edge",
+      "number_pos": "bottom-band",
+      "card_style": "split",
+      "footer_pos": "bottom-left",
+      "flip": true,
+      "text_align": "center",
+      "hook_style": "outline-shadow",
+      "type_scale": "poster",
+      "kicker_style": "underline",
+      "number_style": "accent-solid",
+      "highlight": "box",
+      "outline_shadow": "outline",
+      "bubble_style": "none",
+      "border_style": "dashed",
+      "bg_pattern": "speedlines",
+      "decor": "confetti",
+      "edition_key": "2027-01-01-bandingin-grok-5-vs-claude-opus-5-6",
+      "slide": 4,
+      "pose_theme": "anime-astronaut"
+    },
+    {
+      "content_type": "bandingin",
+      "signature": "versus split screen",
+      "motif": "versus-split",
+      "role": "result",
+      "position": "bottom-center",
+      "expression": "proud",
+      "gaze": "number",
+      "panel_shape": "none-float",
+      "scale": "compact",
+      "kicker_pos": "rotated-edge",
+      "number_pos": "bottom-band",
+      "card_style": "split",
+      "footer_pos": "bottom-left",
+      "flip": true,
+      "text_align": "center",
+      "hook_style": "outline-shadow",
+      "type_scale": "poster",
+      "kicker_style": "underline",
+      "number_style": "accent-solid",
+      "highlight": "box",
+      "outline_shadow": "outline",
+      "bubble_style": "none",
+      "border_style": "dashed",
+      "bg_pattern": "speedlines",
+      "decor": "confetti",
+      "edition_key": "2027-01-01-bandingin-grok-5-vs-claude-opus-5-6",
+      "slide": 5,
+      "pose_theme": "anime-sakura"
+    },
+    {
+      "content_type": "bandingin",
+      "signature": "versus split screen",
+      "motif": "versus-split",
+      "role": "closing",
+      "position": "peek-left",
+      "expression": "excited",
+      "gaze": "viewer",
+      "panel_shape": "none-float",
+      "scale": "compact",
+      "kicker_pos": "rotated-edge",
+      "number_pos": "bottom-band",
+      "card_style": "split",
+      "footer_pos": "bottom-left",
+      "flip": true,
+      "text_align": "center",
+      "hook_style": "outline-shadow",
+      "type_scale": "poster",
+      "kicker_style": "underline",
+      "number_style": "accent-solid",
+      "highlight": "box",
+      "outline_shadow": "outline",
+      "bubble_style": "none",
+      "border_style": "dashed",
+      "bg_pattern": "speedlines",
+      "decor": "confetti",
+      "edition_key": "2027-01-01-bandingin-grok-5-vs-claude-opus-5-6",
+      "slide": 6,
+      "pose_theme": "anime-astronaut"
+    }
+  ],
+  "character_expressions": {
+    "surprised": "assets/poses/peka-anime-character-astronaut.png",
+    "thinking": "assets/poses/peka-anime-character-cyberpunk.png",
+    "excited": "assets/poses/peka-anime-character-sakura.png",
+    "wink": "assets/poses/peka-anime-character-astronaut.png",
+    "proud": "assets/poses/peka-anime-character-astronaut.png",
+    "focused": "assets/poses/peka-anime-character-sakura.png",
+    "confused": "assets/poses/peka-anime-character-kampus.png",
+    "smile": "assets/poses/peka-anime-character-fullbody-adult-tall.png"
+  },
+  "words": [
+    {
+      "text": "Grok",
+      "start": 0.1,
+      "end": 0.415208,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "5",
+      "start": 0.415208,
+      "end": 0.752166,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "baru",
+      "start": 0.752166,
+      "end": 1.099999,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "beta.",
+      "start": 1.1,
+      "end": 1.6,
+      "scene": 0,
+      "line": 0
+    },
+    {
+      "text": "Yang",
+      "start": 2.32175,
+      "end": 2.582625,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "bayar",
+      "start": 2.582625,
+      "end": 2.897833,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "API",
+      "start": 2.897833,
+      "end": 3.213041,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "coding,",
+      "start": 3.213041,
+      "end": 3.702166,
+      "scene": 0,
+      "line": 1
+    },
+    {
+      "text": "taruhannya",
+      "start": 3.973916,
+      "end": 4.484791,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "ini:",
+      "start": 4.484791,
+      "end": 4.963041,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "biaya",
+      "start": 5.256541,
+      "end": 5.593457,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "tugas",
+      "start": 5.593458,
+      "end": 5.984749,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "sepertiga",
+      "start": 5.984791,
+      "end": 6.419582,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Opus",
+      "start": 6.419583,
+      "end": 6.919583,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "5.6.",
+      "start": 6.919583,
+      "end": 8.093458,
+      "scene": 0,
+      "line": 2
+    },
+    {
+      "text": "Indeks",
+      "start": 9.232000000000001,
+      "end": 9.677666000000002,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "Artificial",
+      "start": 9.677666000000002,
+      "end": 10.395041,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "Analysis,",
+      "start": 10.395041,
+      "end": 11.286332000000002,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "Grok",
+      "start": 11.590708000000001,
+      "end": 11.840708000000001,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "60,",
+      "start": 11.840708000000001,
+      "end": 12.612457000000001,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "Opus",
+      "start": 12.884166,
+      "end": 13.231999000000002,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "65.",
+      "start": 13.232000000000001,
+      "end": 14.351541000000001,
+      "scene": 1,
+      "line": 3
+    },
+    {
+      "text": "Pintar",
+      "start": 15.073291000000001,
+      "end": 15.486332,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "keseluruhan,",
+      "start": 15.486333000000002,
+      "end": 16.236333000000002,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "Opus",
+      "start": 16.508083000000003,
+      "end": 16.910249,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "belum",
+      "start": 16.91025,
+      "end": 17.268958,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "kegeser.",
+      "start": 17.268958,
+      "end": 17.899374,
+      "scene": 1,
+      "line": 4
+    },
+    {
+      "text": "CodeBench",
+      "start": 19.036000000000005,
+      "end": 19.470791000000002,
+      "scene": 2,
+      "line": 5
+    },
+    {
+      "text": "4.1",
+      "start": 19.470791000000002,
+      "end": 20.405583000000004,
+      "scene": 2,
+      "line": 5
+    },
+    {
+      "text": "versi",
+      "start": 20.405583000000004,
+      "end": 20.742541000000003,
+      "scene": 2,
+      "line": 5
+    },
+    {
+      "text": "SpaceX,",
+      "start": 20.742541000000003,
+      "end": 21.459916000000003,
+      "scene": 2,
+      "line": 5
+    },
+    {
+      "text": "Grok",
+      "start": 21.764250000000004,
+      "end": 21.992500000000003,
+      "scene": 2,
+      "line": 6
+    },
+    {
+      "text": "67,5",
+      "start": 21.992541000000003,
+      "end": 23.351207900000006,
+      "scene": 2,
+      "line": 6
+    },
+    {
+      "text": "persen,",
+      "start": 23.351208000000003,
+      "end": 23.829458000000002,
+      "scene": 2,
+      "line": 6
+    },
+    {
+      "text": "Opus",
+      "start": 24.122958000000004,
+      "end": 24.427291000000004,
+      "scene": 2,
+      "line": 6
+    },
+    {
+      "text": "63,9.",
+      "start": 24.427291000000004,
+      "end": 26.155541000000003,
+      "scene": 2,
+      "line": 6
+    },
+    {
+      "text": "Angka",
+      "start": 26.877291000000003,
+      "end": 27.268582000000002,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "vendor",
+      "start": 27.268625000000004,
+      "end": 27.736000000000004,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "ya.",
+      "start": 27.736000000000004,
+      "end": 28.105583000000003,
+      "scene": 2,
+      "line": 7
+    },
+    {
+      "text": "Per",
+      "start": 29.248000000000008,
+      "end": 29.421916000000007,
+      "scene": 3,
+      "line": 8
+    },
+    {
+      "text": "tugas",
+      "start": 29.421916000000007,
+      "end": 29.79145700000001,
+      "scene": 3,
+      "line": 8
+    },
+    {
+      "text": "coding,",
+      "start": 29.791458000000006,
+      "end": 30.280583000000007,
+      "scene": 3,
+      "line": 8
+    },
+    {
+      "text": "Grok",
+      "start": 30.595833000000006,
+      "end": 30.813208000000007,
+      "scene": 3,
+      "line": 8
+    },
+    {
+      "text": "4,27",
+      "start": 30.813208000000007,
+      "end": 32.019749000000004,
+      "scene": 3,
+      "line": 8
+    },
+    {
+      "text": "dolar,",
+      "start": 32.01975000000001,
+      "end": 32.465416000000005,
+      "scene": 3,
+      "line": 8
+    },
+    {
+      "text": "Opus",
+      "start": 32.758875,
+      "end": 33.11758300000001,
+      "scene": 3,
+      "line": 8
+    },
+    {
+      "text": "15,62.",
+      "start": 33.11758300000001,
+      "end": 34.84583200000001,
+      "scene": 3,
+      "line": 8
+    },
+    {
+      "text": "Briefcase,",
+      "start": 35.567583000000006,
+      "end": 36.491499000000005,
+      "scene": 3,
+      "line": 9
+    },
+    {
+      "text": "7,93",
+      "start": 36.86104100000001,
+      "end": 38.176248900000004,
+      "scene": 3,
+      "line": 9
+    },
+    {
+      "text": "lawan",
+      "start": 38.17625000000001,
+      "end": 38.534958,
+      "scene": 3,
+      "line": 9
+    },
+    {
+      "text": "22,29.",
+      "start": 38.534958,
+      "end": 40.60016590000001,
+      "scene": 3,
+      "line": 9
+    },
+    {
+      "text": "Token",
+      "start": 41.74,
+      "end": 42.120416,
+      "scene": 4,
+      "line": 10
+    },
+    {
+      "text": "Grok",
+      "start": 42.120416,
+      "end": 42.359541,
+      "scene": 4,
+      "line": 10
+    },
+    {
+      "text": "beta",
+      "start": 42.359583,
+      "end": 42.620416,
+      "scene": 4,
+      "line": 10
+    },
+    {
+      "text": "1",
+      "start": 42.620416,
+      "end": 43.098666,
+      "scene": 4,
+      "line": 10
+    },
+    {
+      "text": "dan",
+      "start": 43.098708,
+      "end": 43.348708,
+      "scene": 4,
+      "line": 10
+    },
+    {
+      "text": "3",
+      "start": 43.348708,
+      "end": 43.685666,
+      "scene": 4,
+      "line": 10
+    },
+    {
+      "text": "dolar.",
+      "start": 43.685666,
+      "end": 44.207416,
+      "scene": 4,
+      "line": 10
+    },
+    {
+      "text": "Opus",
+      "start": 44.929125,
+      "end": 45.309541,
+      "scene": 4,
+      "line": 11
+    },
+    {
+      "text": "4",
+      "start": 45.309583,
+      "end": 45.766083,
+      "scene": 4,
+      "line": 11
+    },
+    {
+      "text": "dan",
+      "start": 45.766083,
+      "end": 45.994333,
+      "scene": 4,
+      "line": 11
+    },
+    {
+      "text": "20.",
+      "start": 45.994333,
+      "end": 46.766083,
+      "scene": 4,
+      "line": 11
+    },
+    {
+      "text": "Grok",
+      "start": 47.494333,
+      "end": 47.809541,
+      "scene": 4,
+      "line": 12
+    },
+    {
+      "text": "buat",
+      "start": 47.809583,
+      "end": 48.037833,
+      "scene": 4,
+      "line": 12
+    },
+    {
+      "text": "volume,",
+      "start": 48.037833,
+      "end": 48.613916,
+      "scene": 4,
+      "line": 12
+    },
+    {
+      "text": "Opus",
+      "start": 48.896541,
+      "end": 49.298707,
+      "scene": 4,
+      "line": 12
+    },
+    {
+      "text": "buat",
+      "start": 49.298708,
+      "end": 49.581291,
+      "scene": 4,
+      "line": 12
+    },
+    {
+      "text": "tersulit.",
+      "start": 49.581291,
+      "end": 50.081291,
+      "scene": 4,
+      "line": 12
+    },
+    {
+      "text": "Kamu",
+      "start": 51.227125,
+      "end": 51.618415999999996,
+      "scene": 5,
+      "line": 13
+    },
+    {
+      "text": "tim",
+      "start": 51.618415999999996,
+      "end": 51.857541,
+      "scene": 5,
+      "line": 13
+    },
+    {
+      "text": "Grok",
+      "start": 51.857541,
+      "end": 52.085791,
+      "scene": 5,
+      "line": 13
+    },
+    {
+      "text": "5",
+      "start": 52.085791,
+      "end": 52.433623999999995,
+      "scene": 5,
+      "line": 13
+    },
+    {
+      "text": "atau",
+      "start": 52.433625,
+      "end": 52.759707999999996,
+      "scene": 5,
+      "line": 13
+    },
+    {
+      "text": "tim",
+      "start": 52.759707999999996,
+      "end": 52.987958,
+      "scene": 5,
+      "line": 13
+    },
+    {
+      "text": "Opus",
+      "start": 52.987958,
+      "end": 53.444499,
+      "scene": 5,
+      "line": 13
+    },
+    {
+      "text": "5.6?",
+      "start": 53.4445,
+      "end": 54.477123999999996,
+      "scene": 5,
+      "line": 13
+    },
+    {
+      "text": "Follow",
+      "start": 55.20375,
+      "end": 55.649375,
+      "scene": 5,
+      "line": 14
+    },
+    {
+      "text": "Peka",
+      "start": 55.649375,
+      "end": 55.997208,
+      "scene": 5,
+      "line": 14
+    },
+    {
+      "text": "AI",
+      "start": 55.997208,
+      "end": 56.268958,
+      "scene": 5,
+      "line": 14
+    },
+    {
+      "text": "kalau",
+      "start": 56.268958,
+      "end": 56.627666,
+      "scene": 5,
+      "line": 14
+    },
+    {
+      "text": "kepakai.",
+      "start": 56.627666,
+      "end": 57.290707,
+      "scene": 5,
+      "line": 14
+    }
+  ],
+  "scene_spans": [
+    {
+      "start": 0.0,
+      "end": 8.832
+    },
+    {
+      "start": 8.832,
+      "end": 18.636
+    },
+    {
+      "start": 18.636,
+      "end": 28.848
+    },
+    {
+      "start": 28.848,
+      "end": 41.34
+    },
+    {
+      "start": 41.34,
+      "end": 50.832
+    },
+    {
+      "start": 50.827,
+      "end": 58.044
+    }
+  ],
+  "total": 58.844
+}

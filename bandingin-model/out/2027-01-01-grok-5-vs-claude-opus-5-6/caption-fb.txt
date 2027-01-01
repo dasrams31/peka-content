@@ -1,0 +1,10 @@
+Yang bayar API coding, ini taruhannya: Grok 5 biaya per tugas coding $4,27, Claude Opus 5.6 $15,62. Sepertiga kurang dikit.
+Skor AA Intelligence Index: Grok 60, Opus 65. Opus belum kegeser buat pintar keseluruhan.
+CodeBench 4.1: Grok 67,5%, Opus 63,9%. Catatan jujur, ini tabel vendor SpaceX.
+Briefcase kerja kantoran: Grok $7,93 per tugas, Opus $22,29. Elo Grok 1822, peringkat 1 kata Artificial Analysis.
+Token Grok list $2/$6, selama beta jadi $1/$3 per 1 jt token. Opus $4/$20. Akses Grok masih beta terbatas ya.
+Verdict: pilih Grok 5 kalau volume coding dan biaya harian yang terasa. Pilih Opus 5.6 kalau tugas tersulit yang gagalnya mahal.
+Save dulu, tabelnya kepakai pas milih routing model.
+Linknya ada di akhir video.
+Kamu tim Grok 5 atau tim Opus 5.6?
+Music: Sneaky Adventure by Kevin MacLeod

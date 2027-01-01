@@ -1,0 +1,6 @@
+Yang bayar API coding, ini taruhannya: Grok 5 biaya tugasnya $4,27, Opus 5.6 $15,62.
+Skor AA Grok 60, Opus masih 65. CodeBench Grok 67,5% lawan 63,9%, itu tabel vendor SpaceX ya.
+Verdict: Grok buat volume coding, Opus buat tugas tersulit.
+Linknya ada di slide terakhir.
+Kamu tim Grok 5 atau tim Opus 5.6?
+#AI

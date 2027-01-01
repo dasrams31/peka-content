@@ -1,0 +1,42 @@
+{
+  "spec": "/home/hatch/workspace/peka-content/bandingin-model/out/2027-01-01-grok-5-vs-claude-opus-5-6/spec.json",
+  "theme": "anime-sakura",
+  "variant": {
+    "content_type": "bandingin",
+    "signature": "versus split screen",
+    "motif": "versus-split",
+    "role": "referee between two sides",
+    "position": "bottom-corner-left",
+    "expression": "focused",
+    "gaze": "side",
+    "panel_shape": "none-float",
+    "scale": "compact",
+    "kicker_pos": "rotated-edge",
+    "number_pos": "bottom-band",
+    "card_style": "split",
+    "footer_pos": "bottom-left",
+    "flip": true,
+    "text_align": "center",
+    "hook_style": "outline-shadow",
+    "type_scale": "poster",
+    "kicker_style": "underline",
+    "number_style": "accent-solid",
+    "highlight": "box",
+    "outline_shadow": "outline",
+    "bubble_style": "none",
+    "border_style": "dashed",
+    "bg_pattern": "speedlines",
+    "decor": "confetti",
+    "edition_key": "2027-01-01-bandingin-grok-5-vs-claude-opus-5-6"
+  },
+  "title": "Bandingin Model: Grok 5 vs Claude Opus 5.6",
+  "link": "S.PEKA.AI.ID/LfUsjN",
+  "slides": [
+    "threads-carousel-01.png",
+    "threads-carousel-02.png",
+    "threads-carousel-03.png",
+    "threads-carousel-04.png",
+    "threads-carousel-05.png",
+    "threads-carousel-06.png"
+  ]
+}
