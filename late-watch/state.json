@@ -20,5 +20,11 @@
       "alerted": true,
       "alerted_at": "22:45"
     }
-  }
+  },
+  "closing_sent": true,
+  "closing_sent_at": "23:45",
+  "closing_missing": [
+    "blueprint",
+    "spill-repo"
+  ]
 }
