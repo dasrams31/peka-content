@@ -1,0 +1,57 @@
+{
+  "band": "TABLEAU - GRATIS TANPA RENEWAL",
+  "catch": "Jujur: ini Tableau Desktop Public Edition buat belajar, bukan buat komersial. Publish hanya bisa ke Tableau Public yang terbuka buat siapa saja, tidak bisa ke Tableau Cloud. Kalau dosen minta Tableau Cloud, dosen yang harus minta lisensi kelas.",
+  "category": "Data / Dashboard / Mahasiswa",
+  "fields": {
+    "deadline": "Tidak dicantumkan resmi",
+    "nilai": "Gratis, tanpa renewal",
+    "sumber": "tableau.com",
+    "untuk": "Mahasiswa belajar data"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2027-01-01-tableau-gratis-selamanya-buat-mahasiswa-data",
+  "program": "Tableau Gratis Selamanya",
+  "shortlink": "https://s.peka.ai.id/DCTdrU",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Buka halaman Tableau for Students",
+    "Klik Get Tableau for Free",
+    "Buat profil Tableau Public",
+    "Download, bikin dashboard pertamamu"
+  ],
+  "syarat": [
+    "Gratis buat belajar, tanpa renewal",
+    "Mahasiswa + pembelajar paruh waktu bisa",
+    "Analisis sampai 15 juta baris data",
+    "Bukan komersial, publish ke Public saja"
+  ],
+  "theme_name": "anime-yellow",
+  "variant": {
+    "content_type": "bansos",
+    "signature": "ticket with stamp",
+    "motif": "ticket-stamp",
+    "role": "holding the claim ticket",
+    "position": "bottom-center",
+    "expression": "smile",
+    "gaze": "side",
+    "panel_shape": "ticket",
+    "scale": "standard",
+    "kicker_pos": "top-left",
+    "number_pos": "center",
+    "card_style": "ticket",
+    "footer_pos": "bottom-left",
+    "flip": true,
+    "text_align": "left",
+    "hook_style": "sticker-pop",
+    "type_scale": "poster",
+    "kicker_style": "tag",
+    "number_style": "outline",
+    "highlight": "stabilo",
+    "outline_shadow": "outline",
+    "bubble_style": "burst",
+    "border_style": "none",
+    "bg_pattern": "grid",
+    "decor": "stars",
+    "edition_key": "2027-01-01-tableau-gratis-selamanya-buat-mahasiswa-data"
+  }
+}

@@ -1,0 +1,5 @@
+Tableau gratis selamanya buat mahasiswa, tanpa renewal tahunan.
+Lagi belajar data tapi dashboard portofolio masih kosong? Tableau for Students sekarang lewat Desktop Public Edition. Daftar Tableau Public, download, lalu bikin visualisasi dari spreadsheet tugas, data magang, atau data skripsimu. Workbook bisa disimpan lokal di laptop.
+Cara mulainya: buka halaman Tableau for Students, klik Get Tableau for Free, buat profil Tableau Public, lalu download dan bikin dashboard pertamamu.
+Jujur: ini buat belajar saja, bukan buat komersial. Publish hanya bisa ke Tableau Public yang terbuka buat siapa saja, tidak bisa ke Tableau Cloud. Kalau dosen minta Tableau Cloud, dosen yang harus minta lisensi kelas.
+Save dulu, share ke teman yang lagi kejar portofolio data. Dashboard pertamamu mau data apa? Linknya ada di akhir video. Music: Monkeys Spinning Monkeys by Kevin MacLeod #AI #Tableau #Mahasiswa #DataAnalyst #Dashboard #Gratis

@@ -1,0 +1,5 @@
+Tableau gratis selamanya buat mahasiswa, tanpa renewal tahunan.
+Lagi belajar data tapi dashboard portofolio masih kosong? Tableau for Students sekarang lewat Desktop Public Edition: daftar Tableau Public, download, langsung bikin visualisasi dari spreadsheet tugas atau data skripsimu.
+Jujur: buat belajar saja, bukan komersial. Publish hanya ke Tableau Public, tidak bisa ke Tableau Cloud.
+Linknya ada di slide terakhir.
+Dashboard pertamamu mau data apa: penjualan, nilai kuliah, atau data skripsi? #AI
