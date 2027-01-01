@@ -1,0 +1,9 @@
+Kuota OpenCode kamu habis di tengah tugas, sisa token nggak kelihatan sama sekali?
+
+SPILL REPO #72 bedah 5 repo OpenCode soal kuota, konteks, dan memori. Yang paling kepakai agent-hud-open: kuota, token, dan sesi 25 lebih coding agent tampil sekilas, jadi kamu tahu sisa sebelum tugas panjang dimulai.
+
+Ada juga memorix buat memori proyek lintas 20 lebih tool, recall yang sepenuhnya offline, opencode-acp buat memangkas konteks, dan opencode-working-memory tanpa biaya API tambahan.
+
+Link tiap repo ada di slide-nya masing-masing.
+Repo mana yang mau kamu coba duluan?
+Share ke teman yang lagi butuh skill AI.

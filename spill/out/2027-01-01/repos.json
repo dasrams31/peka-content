@@ -1,0 +1,67 @@
+[
+ {
+  "name": "jazzenchen/agent-hud-open",
+  "stars": 2633,
+  "forks": 254,
+  "lang": "Rust",
+  "lic": "Apache-2.0",
+  "updated": "2027-01-01",
+  "install": "brew install --cask jazzenchen/tap/agent-hud",
+  "desc": "Kuota OpenCode habis, sisa token nggak kelihatan? agent-hud-open HUD kuota, token, dan sesi buat 25 lebih coding agent. Disukai 2.633 orang.",
+  "long": "Kuota OpenCode kamu habis di tengah tugas, sisa token dan sesi aktif nggak kelihatan? agent-hud-open adalah HUD buat Claude Code, Codex, dan 25 lebih coding agent lain. Kuota, token, dan sesi tampil sekilas, permintaan agent bisa dijawab, dan kamu bisa lompat balik ke sesi dalam satu klik. Jalan di Mac, Windows, Linux, bahkan HP dan jam tangan. Disukai 2.633 orang, lisensi Apache-2.0.",
+  "cocok": "Buat yang pakai banyak coding agent dan sering kaget kuota habis di tengah tugas.",
+  "shortlink": "https://s.peka.ai.id/lpv79L"
+ },
+ {
+  "name": "AVIDS2/memorix",
+  "stars": 1020,
+  "forks": 104,
+  "lang": "TypeScript",
+  "lic": "Apache-2.0",
+  "updated": "2026-12-30",
+  "install": "npm install -g memorix",
+  "desc": "Keputusan proyek hilang tiap ganti tool? memorix memori lokal-first, berbagi konteks proyek ke 20 lebih coding tool lewat MCP. Disukai 1.020 orang.",
+  "long": "Keputusan proyek kemarin hilang tiap ganti tool, konteks diceritakan ulang dari nol? memorix adalah memori lokal-first buat coding agent. Keputusan proyek, konteks kode, dan pelajaran penting dibagikan lewat MCP ke 20 lebih coding tool, termasuk Claude Code, Codex, dan Cursor. Datanya tetap lokal, jadi riwayat proyek nggak numpang di server orang. Disukai 1.020 orang, lisensi Apache-2.0.",
+  "cocok": "Buat yang pindah-pindah coding tool dan capek mengulang konteks proyek yang sama.",
+  "shortlink": "https://s.peka.ai.id/qJ1y43"
+ },
+ {
+  "name": "raiyanyahya/recall",
+  "stars": 778,
+  "forks": 46,
+  "lang": "Python",
+  "lic": "MIT",
+  "updated": "2026-09-07",
+  "install": "/plugin install recall@recall",
+  "desc": "Token boros buat jelasin proyek tiap sesi? recall memori awet buat Claude Code dan OpenCode, sepenuhnya offline. Disukai 778 orang.",
+  "long": "Token kamu boros cuma buat menjelaskan proyek yang sama tiap sesi baru? recall memberi Claude Code dan OpenCode memori yang awet, sepenuhnya offline. Konteks proyek disimpan lokal, jadi sesi berikutnya agent langsung nyambung tanpa cerita ulang. Hemat token, hemat waktu, dan data nggak keluar dari mesin kamu. Disukai 778 orang, lisensi MIT.",
+  "cocok": "Buat pengguna OpenCode yang pengin memori proyek awet tanpa kirim data keluar.",
+  "shortlink": "https://s.peka.ai.id/iIzN9L"
+ },
+ {
+  "name": "ranxianglei/opencode-acp",
+  "stars": 286,
+  "forks": 20,
+  "lang": "TypeScript",
+  "lic": "NOASSERTION",
+  "updated": "2026-11-23",
+  "install": "npx skills add ranxianglei/opencode-acp -g",
+  "desc": "Konteks OpenCode penuh, sesi panjang mulai lemot? opencode-acp memangkas konteks aktif, 200 ribu token diklaim cukup. Disukai 286 orang.",
+  "long": "Konteks OpenCode kamu penuh, sesi panjang mulai lemot dan token cepat habis? opencode-acp adalah Active Context Pruning, pengelolaan konteks yang dipandu model langsung di OpenCode. Konteks lama dipangkas aktif supaya yang tersisa cuma yang relevan, dan pembuatnya mengklaim 200 ribu token sudah cukup. Sesi panjang tetap ringan tanpa buang konteks penting. Disukai 286 orang.",
+  "cocok": "Buat pengguna OpenCode dengan sesi panjang yang konteksnya cepat penuh.",
+  "shortlink": "https://s.peka.ai.id/Dnn2B1"
+ },
+ {
+  "name": "sdwolf4103/opencode-working-memory",
+  "stars": 201,
+  "forks": 12,
+  "lang": "TypeScript",
+  "lic": "MIT",
+  "updated": "2026-10-23",
+  "install": "npx skills add sdwolf4103/opencode-working-memory -g",
+  "desc": "OpenCode lupa isi workspace tiap sesi baru? opencode-working-memory memori workspace otomatis, tanpa panggilan API tambahan. Disukai 201 orang.",
+  "long": "OpenCode kamu lupa isi workspace tiap sesi baru dimulai? opencode-working-memory adalah memori otomatis buat agent OpenCode: memori workspace yang awet, konteks sesi panas, dan ekstraksi memori dari compaction. Semua jalan tanpa panggilan API tambahan, jadi nggak ada biaya token ekstra buat mengingat. Sesi berikutnya langsung nyambung ke pekerjaan kemarin. Disukai 201 orang, lisensi MIT.",
+  "cocok": "Buat pengguna OpenCode yang pengin memori workspace otomatis tanpa biaya API ekstra.",
+  "shortlink": "https://s.peka.ai.id/98rYZP"
+ }
+]

@@ -1,0 +1,1 @@
+Kuota OpenCode kamu habis di tengah tugas, sisa token nggak kelihatan? SPILL REPO #72: agent-hud-open nampilin kuota, token, dan sesi 25 lebih coding agent sekilas. Mulai dari cek sisa kuota sebelum tugas panjang. Repo mana yang mau kamu coba duluan? Link tiap repo ada di slide-nya masing-masing. #AI
