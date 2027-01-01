@@ -1,10 +1,11 @@
 {
-  "next": 2,
-  "last": "anime-cyberpunk",
-  "last_at": 1798793075.996419,
+  "next": 3,
+  "last": "anime-kampus",
+  "last_at": 1798797591.9800491,
   "editions": {
     "2027-01-01-grok-5-beta": "anime-astronaut",
     "2027-01-01-bandingin-grok-5-vs-claude-opus-5-6": "anime-sakura",
-    "2027-01-01-prompt-47": "anime-cyberpunk"
+    "2027-01-01-prompt-47": "anime-cyberpunk",
+    "2027-01-01-coba-dulu-decopy-ringkas-video-kuliah": "anime-kampus"
   }
 }

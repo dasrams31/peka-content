@@ -1,0 +1,148 @@
+{
+ "title": "Coba Dulu #16: Decopy AI ringkas kuliah MIT 45 menit",
+ "content_type": "coba-dulu",
+ "edition_key": "2027-01-01-coba-dulu-decopy-ringkas-video-kuliah",
+ "theme_name": "anime-kampus",
+ "variant": {
+  "content_type": "coba-dulu",
+  "signature": "lab checklist",
+  "motif": "checklist",
+  "role": "tester with checklist",
+  "position": "peek-right",
+  "expression": "smile",
+  "gaze": "side",
+  "panel_shape": "arch",
+  "scale": "hero",
+  "kicker_pos": "above-number",
+  "number_pos": "left",
+  "card_style": "sticker",
+  "footer_pos": "bottom-center",
+  "flip": true,
+  "text_align": "center",
+  "hook_style": "highlight-band",
+  "type_scale": "poster",
+  "kicker_style": "underline",
+  "number_style": "accent-solid",
+  "highlight": "stabilo",
+  "outline_shadow": "flat",
+  "bubble_style": "sticker",
+  "border_style": "none",
+  "bg_pattern": "halftone",
+  "decor": "stars",
+  "edition_key": "2027-01-01-coba-dulu-decopy-ringkas-video-kuliah"
+ },
+ "kicker": "DECOPY AI",
+ "music_lane": "light",
+ "rate": "+15%",
+ "shortlink": "s.peka.ai.id/DVULFD",
+ "character": {
+  "aspect_ratio": 1.6729,
+  "poses": {
+   "base": {
+    "closed": "assets/character/piko-anime-base-closed.png",
+    "open": "assets/character/piko-anime-base-open.png"
+   },
+   "present": {
+    "closed": "assets/character/piko-anime-present-closed.png",
+    "open": "assets/character/piko-anime-present-open.png"
+   },
+   "wave": {
+    "closed": "assets/character/piko-anime-wave-closed.png",
+    "open": "assets/character/piko-anime-wave-open.png"
+   }
+  }
+ },
+ "sources": [
+  "Uji nyata Peka 1 Jan 2027 di decopy.ai/youtube-video-summarizer tanpa login: video MIT OpenCourseWare 6.006 Lecture 1 Algorithms and Computation (45:38) ditempel, bahasa Indonesian dipilih, ringkasan lengkap tampil sekitar 20 detik, Bahasa Indonesia, 9 bagian garis waktu, 6 poin utama, 5 FAQ, mind map 14 cabang, tanpa permintaan login atau bayar.",
+  "Halaman resmi Decopy yang dibaca saat uji: video bercaption diringkas dari shared monthly free allowance tanpa batas durasi; video tanpa caption butuh kredit transkrip, maks 4 jam; jumlah jatah gratis tidak ditulis, klaim 50 per hari dari review pihak ketiga tidak diklaim.",
+  "Summarize.tech dicoba lebih dulu 1 Jan 2027 dan mati total: 503 DEPLOYMENT_PAUSED, jadi topik diganti Decopy."
+ ],
+ "scenes": [
+  {
+   "kind": "hook",
+   "badge": "COBA DULU #16",
+   "headline": [
+    "KULIAH MIT 45 MENIT",
+    "RINGKAS 20 DETIK"
+   ],
+   "sub": "Gratis tanpa daftar, hasil Bahasa Indonesia.",
+   "pose": "wave",
+   "mascot": {
+    "side": "right",
+    "bottom": 470,
+    "width": 260
+   },
+   "narration": "Kuliah MIT empat puluh lima menit, aku ringkas jadi poin Bahasa Indonesia dalam dua puluh detik. Gratis, tanpa daftar."
+  },
+  {
+   "kind": "beat",
+   "stat": "3 LANGKAH",
+   "stat_label": "tempel link, pilih bahasa, klik",
+   "lines": [
+    "Tempel link YouTube-nya",
+    "Pilih bahasa Indonesian",
+    "Klik Summarize, tunggu sebentar"
+   ],
+   "pose": "present",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Tempel link YouTube-nya, pilih bahasa Indonesian, klik Summarize. Aku pakai kuliah algoritma MIT, empat puluh lima menit tiga puluh delapan detik."
+  },
+  {
+   "kind": "beat",
+   "stat": "9 BAGIAN",
+   "stat_label": "garis waktu, dari 00:00 sampai 45:31",
+   "lines": [
+    "6 poin utama siap dibaca",
+    "5 FAQ buat bahan belajar",
+    "Mind map 14 cabang"
+   ],
+   "pose": "base",
+   "mascot": {
+    "side": "right",
+    "bottom": 470,
+    "width": 170
+   },
+   "narration": "Keluar garis waktu sembilan bagian, enam poin utama, lima FAQ, dan mind map empat belas cabang. Semua Bahasa Indonesia, padahal kuliahnya Inggris."
+  },
+  {
+   "kind": "beat",
+   "badge": "JUJUR AJA",
+   "lines": [
+    "Gratisnya jatah bulanan bersama",
+    "Jumlah jatahnya tidak ditulis",
+    "Tanpa caption butuh kredit",
+    "Transkripnya tetap Inggris"
+   ],
+   "pose": "base",
+   "mascot": {
+    "side": "left",
+    "bottom": 470,
+    "width": 170,
+    "flip": true
+   },
+   "narration": "Jujur aja, gratisnya jatah bulanan bersama, jumlahnya tidak ditulis. Video tanpa caption butuh kredit transkrip, jadi cek lagi poin pentingnya."
+  },
+  {
+   "kind": "close",
+   "headline": [
+    "Kamu tim nonton full,",
+    "atau tim ringkasan",
+    "dulu?"
+   ],
+   "follow": "Follow <b>@peka.ai.id</b> kalau kontennya kepakai.",
+   "shortlink": "s.peka.ai.id/DVULFD",
+   "pose": "wave",
+   "mascot": {
+    "side": "right",
+    "bottom": 620,
+    "width": 180
+   },
+   "narration": "Tempel link video kuliah terpanjang di daftar tontonan kamu, baca poin utamanya dulu. Kamu tim nonton full, atau tim ringkasan dulu?"
+  }
+ ]
+}

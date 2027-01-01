@@ -414,19 +414,25 @@ def draw_motif(draw, variant, theme, box, scale=1.0):
         draw.ellipse([cx - r, cy - r, cx + r, cy + r], fill=card,
                      outline=ink, width=lw)
     elif motif == "checklist":
+        # Rows fit inside the box height (blog cover zone is only 200px;
+        # fixed 76px spacing overflowed past the card into the logo row).
         draw.rounded_rectangle(box, radius=int(28 * scale), fill=card,
                                outline=ink, width=lw)
-        for i in range(4):
-            yy = y0 + int((60 + i * 76) * scale)
-            draw.rounded_rectangle([x0 + int(50 * scale), yy,
-                                    x0 + int(110 * scale), yy + int(60 * scale)],
-                                   radius=int(12 * scale), outline=ink, width=lw)
-            draw.line([x0 + int(62 * scale), yy + int(32 * scale),
-                       x0 + int(80 * scale), yy + int(50 * scale),
-                       x0 + int(104 * scale), yy + int(12 * scale)],
+        rows = 4
+        row_h = (y1 - y0) / rows
+        box_sz = min(int(60 * scale), int(row_h * 0.68))
+        for i in range(rows):
+            yy = int(y0 + i * row_h + (row_h - box_sz) / 2)
+            bx = x0 + int(50 * scale)
+            draw.rounded_rectangle([bx, yy, bx + box_sz, yy + box_sz],
+                                   radius=max(4, box_sz // 5),
+                                   outline=ink, width=lw)
+            draw.line([bx + int(box_sz * 0.2), yy + int(box_sz * 0.53),
+                       bx + int(box_sz * 0.45), yy + int(box_sz * 0.8),
+                       bx + int(box_sz * 0.85), yy + int(box_sz * 0.2)],
                       fill=accent, width=max(lw, int(9 * scale)))
-            draw.line([x0 + int(150 * scale), yy + int(30 * scale),
-                       x1 - int(60 * scale), yy + int(30 * scale)],
+            draw.line([x0 + int(150 * scale), yy + box_sz // 2,
+                       x1 - int(60 * scale), yy + box_sz // 2],
                       fill=_hex(theme["dim"]), width=lw)
     elif motif in ("comic-burst", "starburst", "spotlight"):
         import math
@@ -588,9 +594,11 @@ def paste_character(img, theme, variant, box=None, width_factor=1.0):
         place(width, x)
         return ("left", int(x + width + W * 0.03))
     if pos == "bottom-center":
-        width = W * 0.26 * factor
-        # landscape: center-bottom sits right of the hook column
-        x = (W * 0.68 - width / 2) if W > H else (W - width) / 2
+        # Center-bottom sits right of the hook/text column on every
+        # canvas; a truly centered hero-scale character covered the
+        # beat text on square carousel slides.
+        width = min(W * 0.22 * factor, W * 0.25)
+        x = W * 0.74 - width / 2
         panel_shape(x - W * 0.05, H * 0.52, x + width + W * 0.05, H)
         height = place(width, x)
         return ("top", int(H - height - H * 0.02))
@@ -892,8 +900,17 @@ def living_variant(base, idx, total, role=None):
                                    % len(POSITION_CYCLE)]
     v["role"] = role
     v["slide"] = idx
-    # Clean pose cycle (banned expression art never used): sakura
-    # pointing, astronaut thumbs-up, kampus, cyberpunk, yellow.
+    # One edition one theme (locked 31 Dec 2026): when the edition
+    # theme is known, the character outfit stays that theme on every
+    # slide/scene; living motion comes from position/flip/scale.
+    # The old pose cycle rotated outfits (sakura/astronaut) inside a
+    # kampus edition, so the edition outfit never appeared at all.
+    edition_theme = base.get("theme_signature") or base.get("theme_name")
+    if edition_theme in CLEAN_POSE_ASSETS:
+        v["pose_theme"] = edition_theme
+        return v
+    # Clean pose cycle fallback (banned expression art never used):
+    # sakura pointing, astronaut thumbs-up, kampus, cyberpunk, yellow.
     pose_cycle = ["anime-sakura", "anime-astronaut", "anime-kampus",
                   "anime-cyberpunk", "anime-yellow"]
     if role in ("steps", "result"):

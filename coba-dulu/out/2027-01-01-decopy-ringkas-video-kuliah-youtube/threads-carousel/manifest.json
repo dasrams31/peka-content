@@ -1,0 +1,41 @@
+{
+  "spec": "/home/hatch/workspace/peka-content/coba-dulu/out/2027-01-01-decopy-ringkas-video-kuliah-youtube/spec.json",
+  "theme": "anime-kampus",
+  "variant": {
+    "content_type": "coba-dulu",
+    "signature": "lab checklist",
+    "motif": "checklist",
+    "role": "tester with checklist",
+    "position": "peek-right",
+    "expression": "smile",
+    "gaze": "side",
+    "panel_shape": "arch",
+    "scale": "hero",
+    "kicker_pos": "above-number",
+    "number_pos": "left",
+    "card_style": "sticker",
+    "footer_pos": "bottom-center",
+    "flip": true,
+    "text_align": "center",
+    "hook_style": "highlight-band",
+    "type_scale": "poster",
+    "kicker_style": "underline",
+    "number_style": "accent-solid",
+    "highlight": "stabilo",
+    "outline_shadow": "flat",
+    "bubble_style": "sticker",
+    "border_style": "none",
+    "bg_pattern": "halftone",
+    "decor": "stars",
+    "edition_key": "2027-01-01-coba-dulu-decopy-ringkas-video-kuliah"
+  },
+  "title": "Coba Dulu #16: Decopy AI ringkas kuliah MIT 45 menit",
+  "link": "S.PEKA.AI.ID/DVULFD",
+  "slides": [
+    "threads-carousel-01.png",
+    "threads-carousel-02.png",
+    "threads-carousel-03.png",
+    "threads-carousel-04.png",
+    "threads-carousel-05.png"
+  ]
+}

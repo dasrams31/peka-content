@@ -620,8 +620,10 @@ def render_close(spec, scene, theme, idx, total, link=None):
 def build(spec_path, out_dir, theme_name=None, link=None):
     with open(spec_path) as fh:
         spec = json.load(fh)
-    theme = load_theme(theme_name or spec.get("theme_name") or spec.get("theme"))
+    # Variant first: load_theme stamps theme_signature onto it, and
+    # living_variant pins the outfit to that edition theme.
     variant = edition_variant(spec)
+    theme = load_theme(theme_name or spec.get("theme_name") or spec.get("theme"))
     scenes = spec["scenes"]
     total = len(scenes)
     os.makedirs(out_dir, exist_ok=True)

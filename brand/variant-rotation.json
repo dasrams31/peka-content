@@ -8,13 +8,13 @@
     "hm": "peek-right|proud|diagonal|hero|above-number|left|bottom-left|center|big-number-first|diagonal-stripes",
     "katalog": "float-near-number|excited|ticket|hero|top-left|bottom-band|bottom-left|staggered|split-lines|sparkles",
     "komik": "bottom-corner-right|confused|ticket|compact|rotated-edge|bottom-band|bottom-left|left|split-lines|dots",
-    "coba-dulu": "bottom-corner-left|smile|blob|hero|top-left|bottom-band|bottom-left|center|outline-shadow|halftone",
+    "coba-dulu": "peek-right|smile|arch|hero|above-number|left|bottom-center|center|highlight-band|halftone",
     "gratisan-ai": "right-panel|wink|shelf|compact|rotated-edge|right-of-kicker|bottom-center|right|big-number-first|dots",
     "reel": "right-panel|surprised|shelf|standard|above-number|left|bottom-left|center|highlight-band|diagonal-stripes",
     "model-watch": "float-near-number|surprised|shelf|standard|top-left|right-of-kicker|bottom-right|staggered|sticker-pop|plain"
   },
-  "last_global": "left-panel|excited|circle-ring|compact|top-left|bottom-band|bottom-center|staggered|outline-shadow|diagonal-stripes",
-  "last_at": 1798793076.0155697,
+  "last_global": "peek-right|smile|arch|hero|above-number|left|bottom-center|center|highlight-band|halftone",
+  "last_at": 1798797739.910207,
   "counter": {
     "story": 6,
     "katalog": 2

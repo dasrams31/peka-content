@@ -1,0 +1,7 @@
+Coba Dulu #16 trial record, 1 Jan 2027
+Tool: Decopy AI YouTube Video Summarizer (decopy.ai/youtube-video-summarizer), no login, no account, no payment.
+First candidate Summarize.tech was dead: 503 DEPLOYMENT_PAUSED on apex and www, verified twice, topic replaced.
+Video: MIT OpenCourseWare 6.006 Lecture 1 Algorithms and Computation, 45:38, youtube.com/watch?v=ZA-tUyM_y7s
+Settings: General summary default, language Indonesian selected.
+Result in about 20 seconds, full Indonesian summary: timeline 9 segments (00:00-45:31), 6 main points, 5 key insights, 5 FAQ, conclusion, mindmap root Pengantar Algoritma oleh Jason Ku with 14 branches. Transcript panel stayed English. No login/paywall/quota counter shown; only a New Year Sale banner.
+Official page claims read during trial: captioned videos use a shared monthly free allowance with no duration limit; videos without captions need transcription credits, max 4 hours; allowance size not stated. Third-party 50/day claim NOT used.
