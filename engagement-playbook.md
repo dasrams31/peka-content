@@ -573,5 +573,12 @@ Bukti: 22-28 Des vs 15-21 Des 2026 IG Views turun 16,5% dan Likes turun 20,7%; T
 5. Catat di laporan run jumlah edisi yang benar-benar tayang per platform berdasarkan verifikasi live, bukan hanya file penanda selesai. Penilaian 1 Jan 2027 memakai median views, median likes, dan jumlah edisi yang benar-benar tayang.
 Aturan terkunci tetap berlaku penuh: tanpa link di teks postingan platform mana pun, tanpa perintah install/terminal di caption, Threads carousel dengan tepat satu #AI dan root plus maks 4 balasan, story hanya untuk platform yang benar-benar tayang, satu edisi satu kirim per destinasi.
 
+## RECOVERY LANJUTAN 2027-01-01 (perintah user "Gass" sesudah penilaian 1 Jan 2027)
+Bukti penilaian 29-31 Des 2026: suplai pulih (Threads 16 edisi/3 hari) tapi median Threads 41 views/0 likes; pemenang Unity Pro mahasiswa Threads 882 views/9 likes, Groq 364 views, SPILL Khusus Skripsi IG 1.122 views/20 likes; yang datar Auth0 13 views, Resend 26, JetBrains 51 di Threads. Aturan RECOVERY ENGAGEMENT 2026-12-29 tetap berlaku, ditambah:
+1. Nama besar plus kuota/uang/nilai gratis lanjut tapi lebih selektif: wajib segmen bernama (mahasiswa game dev, anak skripsi, pengguna stack tertentu) plus nilai personal yang bisa dicek sendiri pembaca. Infra generik (auth, email, IDE, hosting) jangan dipilih cuma karena angka besar; hanya lolos bila ada segmen bernama, pain konkret, atau nilai personal yang terasa.
+2. SPILL di Threads: baris pertama caption dan hook visual pain dulu plus stack bernama, label seri (SPILL Repo #xx) sesudahnya, bukan pembuka. Pain kuota/konteks/install tetap fokus.
+3. Reel Instagram angka besar jujur 2 detik pertama lanjut, wajib layak disimpan (daftar/langkah/cheat sheet) dan topiknya tugas bernama yang dicari orang, bukan cuma angka besar.
+4. Bansos dan Gratisan dahulukan tawaran segmen bernama dibanding infra generik.
+
 ## DESAIN ANIME x AI + CAPTION FYP (perintah user 31 Desember 2026)
 Redesain total semua desain konten Peka: ala kombinasi AI dan anime, karakter anime original sebagai pemandu visual di latar kuning Peka, logo asli ditempel deterministik sesudah generate. Caption lebih menarik dan berpotensi FYP dengan formula hook nama besar plus angka, cerita relatable pendek, pertanyaan pilihan paksa. Detail wajib baca: ~/workspace/peka-content/ANIME-DESIGN-SYSTEM.md. Aturan terkunci lain tetap menang.
