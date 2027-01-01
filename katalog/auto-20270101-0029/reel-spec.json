@@ -1,5 +1,5 @@
 {
-  "date": "29 Desember 2026",
+  "date": "1 Januari 2027",
   "products": [
     {
       "sec": "CANVA",
@@ -12,12 +12,6 @@
       "name": "Outlook.com",
       "dur": "Lifetime",
       "price": "1K"
-    },
-    {
-      "sec": "WINK",
-      "name": "Wink",
-      "dur": "7 Hari",
-      "price": "9,2K"
     },
     {
       "sec": "ALIGHT MOTION",
@@ -99,12 +93,6 @@
     },
     {
       "sec": "GEMINI",
-      "name": "Gemini Plus AI (Head)",
-      "dur": "12 Bulan",
-      "price": "19K"
-    },
-    {
-      "sec": "GEMINI",
       "name": "Gemini Plus AI (Invite)",
       "dur": "2 Bulan",
       "price": "9K"
@@ -132,6 +120,12 @@
       "name": "Referral Muse 1 B",
       "dur": "Selamanya",
       "price": "1,7K"
+    },
+    {
+      "sec": "WINK",
+      "name": "Wink",
+      "dur": "7 Hari",
+      "price": "9,2K"
     }
   ]
 }
