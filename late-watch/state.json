@@ -1,1 +1,14 @@
-{"date": "2027-01-01", "slots": {}}
+{
+  "date": "2027-01-01",
+  "slots": {
+    "prompt-harian": {
+      "alerted": true,
+      "alerted_at": "13:45"
+    },
+    "katalog": {
+      "alerted": true,
+      "alerted_at": "13:45",
+      "note": "DITAHAN sekali saja 1 Jan 2027 atas perintah user (PremiBot libur); bukan telat, jangan alert hari ini"
+    }
+  }
+}
