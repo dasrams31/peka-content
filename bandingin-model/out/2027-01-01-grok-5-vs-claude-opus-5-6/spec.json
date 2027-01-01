@@ -21,7 +21,7 @@
   "text_align": "center",
   "hook_style": "outline-shadow",
   "type_scale": "poster",
-  "kicker_style": "underline",
+  "kicker_style": "pill",
   "number_style": "accent-solid",
   "highlight": "box",
   "outline_shadow": "outline",
@@ -59,7 +59,7 @@
  "scenes": [
   {
    "kind": "hook",
-   "badge": "BIAYA CODING BEDA 3X",
+   "badge": "BEDA 3X",
    "headline": [
     "GROK 5",
     "VS OPUS 5.6"
@@ -79,7 +79,7 @@
    "stat_label": "AA Intelligence Index, Grok 5",
    "bars": [
     {
-     "label": "Claude Opus 5.6",
+     "label": "Opus 5.6",
      "value": 65,
      "accent": true,
      "tag": "MENANG",
@@ -102,8 +102,8 @@
   },
   {
    "kind": "beat",
-   "stat": "67,5%",
-   "stat_label": "CodeBench 4.1, Grok 5",
+   "stat": "67,5",
+   "stat_label": "Persen CodeBench 4.1, Grok 5",
    "bars": [
     {
      "label": "Grok 5",
@@ -113,7 +113,7 @@
      "display": "67,5%"
     },
     {
-     "label": "Claude Opus 5.6",
+     "label": "Opus 5.6",
      "value": 63.9,
      "display": "63,9%"
     }
