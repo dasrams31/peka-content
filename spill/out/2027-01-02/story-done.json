@@ -3,7 +3,8 @@
     "at": "2027-01-02T16:02:33.225931+00:00",
     "result": "{\"_meta\":{\"data\":{\"fbids\":[18158593084554571],\"message_ids\":[]},\"tool_call_id\":\"call_01a2d723438275a79a197b1a77e2321a\"},\"media_fbid\":\"18158593084554571\"}"
   },
-  "fb_pending": {
-    "at": "2027-01-02T16:02:33.226267+00:00"
+  "fb": {
+    "at": "2027-01-02T16:08:16.533459+00:00",
+    "result": "{\"_meta\":{\"data\":{\"fbids\":[1180246594627288,1399217353266190,122132176965497807],\"message_ids\":[]},\"tool_call_id\":\"call_01a2d723438275a79a197b1a77e2321a\"},\"model_response_guidance\":\"The Page published this story as itself. story_id and story_url can be null: then say it was published without a link, and never invent one.\",\"page_id\":\"1399217353266190\",\"story_id\":\"1180246594627288\",\"story_url\":\"https://facebook.com/stories/122113236819497807/UzpfSVNDOjExODAyNDY1OTQ2MjcyODg=/?view_single=1\"}"
   }
 }
