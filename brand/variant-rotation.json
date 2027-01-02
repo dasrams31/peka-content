@@ -6,18 +6,18 @@
     "spill": "peek-right|wink|blob|hero|above-number|left|bottom-left|staggered|condensed-stack|speedlines",
     "prompt": "diagonal-panel|smile|blob|standard|top-center|left|bottom-center|left|big-number-first|sparkles",
     "hm": "peek-right|proud|diagonal|hero|above-number|left|bottom-left|center|big-number-first|diagonal-stripes",
-    "katalog": "float-near-number|excited|ticket|hero|top-left|bottom-band|bottom-left|staggered|split-lines|sparkles",
+    "katalog": "peek-left|smile|circle-ring|hero|top-center|bottom-band|bottom-right|left|big-number-first|speedlines",
     "komik": "bottom-corner-right|confused|ticket|compact|rotated-edge|bottom-band|bottom-left|left|split-lines|dots",
     "coba-dulu": "peek-right|smile|arch|hero|above-number|left|bottom-center|center|highlight-band|halftone",
     "gratisan-ai": "right-panel|wink|shelf|compact|rotated-edge|right-of-kicker|bottom-center|right|big-number-first|dots",
     "reel": "right-panel|surprised|shelf|standard|above-number|left|bottom-left|center|highlight-band|diagonal-stripes",
     "model-watch": "float-near-number|surprised|shelf|standard|top-left|right-of-kicker|bottom-right|staggered|sticker-pop|plain"
   },
-  "last_global": "diagonal-panel|surprised|arch|compact|top-left|right-of-kicker|bottom-right|right|sticker-pop|speedlines",
-  "last_at": 1798832328.8907418,
+  "last_global": "peek-left|smile|circle-ring|hero|top-center|bottom-band|bottom-right|left|big-number-first|speedlines",
+  "last_at": 1798850320.6466866,
   "counter": {
     "story": 10,
-    "katalog": 2,
+    "katalog": 4,
     "bansos": 3,
     "spill": 7
   }

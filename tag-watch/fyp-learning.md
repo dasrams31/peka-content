@@ -2,6 +2,17 @@
 
 Daily dated findings from the tag-watch collector. Patterns here are OBSERVED from sampled top posts, not rules. Caption decisions stay with the playbook + user approval.
 
+## 2027-01-02
+
+- TOP (n=17): day-counter 0%, question 18%, story 12%, hashtags avg 1.5, words avg 42.
+- REST (n=53): day-counter 2%, question 23%, story 9%, hashtags avg 2.5, words avg 32.
+- Top posts today:
+  - #BelajarAI @yoursixfeetbf (4890 likes): Gue sudah mulai risih dengan akun soal pengetahuan berbentuk video animasi yang dibuat dengan AI
+  - #AI @pisang.holeng (2681 likes): claude, please do ur magic🙏
+  - #BelajarAI @hansukagadget (919 likes): Vespa-nya sama, bedanya cuma 11 prompt 🛵 Stop nulis "bikin realistis", sebut efeknya satu-satu. Simpan dulu biar nggak l
+  - #AI @google (783 likes): We're introducing the Gemini Decisions API in Google AI Studio, powered by our new Gemini Decision 1 model ⚡  Instead of
+  - #Gemini @google (783 likes): We're introducing the Gemini Decisions API in Google AI Studio, powered by our new Gemini Decision 1 model ⚡  Instead of
+
 ## 2027-01-01
 
 - TOP (n=18): day-counter 0%, question 11%, story 6%, hashtags avg 2.0, words avg 47.
@@ -144,14 +155,3 @@ Daily dated findings from the tag-watch collector. Patterns here are OBSERVED fr
   - #AI @dimillian (3867 likes): Here is probably the most impressive demo you can experience right in your browser, built with GPT-6.3 Astra. My initial
   - #AI @google (1745 likes): Today we're introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber de
   - #AI @google (1711 likes): Say hi to Gemini Helium, rolling out to everyone globally today 🎈✨  At its default setting, it matches Gemini Hydrogen's
-
-## 2026-12-19
-
-- TOP (n=21): day-counter 0%, question 33%, story 10%, hashtags avg 1.0, words avg 47.
-- REST (n=63): day-counter 3%, question 29%, story 13%, hashtags avg 1.9, words avg 26.
-- Top posts today:
-  - #Belajar @citraashri (13046 likes): Kenapa belajar secandu itu?
-  - #AI @firerock31 (11418 likes): This is getting scarier. A video could give away your phone PIN even if the screen is completely hidden.  In a five vide
-  - #Mahasiswa @lalalalithaa (8417 likes): Sepinter-pinternya AI lu, lebih pinter AI nya dosen ITS REALL
-  - #AI @dimillian (3867 likes): Here is probably the most impressive demo you can experience right in your browser, built with GPT-6.3 Astra. My initial
-  - #AI @google (1745 likes): Today we're introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber de
