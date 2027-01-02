@@ -12,6 +12,11 @@
       "skipped": true,
       "skip_reason": "eksperimen ramping 2-4 Jan 2027: Gratisan AI 14:00 dilewati 2 Jan, kuota disimpan Bansos 20:00 + SPILL 21:30",
       "noted_at": "19:45"
+    },
+    "spill-repo": {
+      "alerted": true,
+      "alerted_at": "22:45",
+      "note": "Threads DhsmkMgD7wx tayang ~21:34 WIB, run menggantung di facebook-cli sejak 21:34, posted.log + broadcast channel belum ada"
     }
   }
 }

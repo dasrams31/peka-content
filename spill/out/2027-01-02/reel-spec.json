@@ -1,0 +1,81 @@
+{
+  "agent": "ANTIGRAVITY",
+  "episode": 73,
+  "next": "CLAUDE",
+  "theme_name": "anime-kampus",
+  "variant": {
+    "content_type": "spill",
+    "signature": "terminal repo card",
+    "motif": "terminal",
+    "role": "presenter pointing at repo card",
+    "position": "peek-right",
+    "expression": "excited",
+    "gaze": "viewer",
+    "panel_shape": "none-float",
+    "scale": "standard",
+    "kicker_pos": "above-number",
+    "number_pos": "bottom-band",
+    "card_style": "terminal",
+    "footer_pos": "bottom-center",
+    "flip": false,
+    "text_align": "left",
+    "hook_style": "highlight-band",
+    "type_scale": "hero-number",
+    "kicker_style": "ribbon",
+    "number_style": "shadow-pop",
+    "highlight": "none",
+    "outline_shadow": "hard-shadow",
+    "bubble_style": "tag",
+    "border_style": "corner-marks",
+    "bg_pattern": "halftone",
+    "decor": "sparkles",
+    "edition_key": "2027-01-02-spill-73-antigravity"
+  },
+  "repos": [
+    {
+      "name": "vinzdg/codenotch",
+      "stars": "3RB",
+      "install": "brew install --cask vinzdg/codenotch/codenotch",
+      "penjelasan": "Kuota Antigravity di Mac habis tanpa sisa kelihatan? codenotch nempelin batas pemakaian Antigravity, Claude Code, Cursor, dan Codex di tepi layar. Disukai 3.296 orang.",
+      "cocok": "Buat pengguna Antigravity di Mac yang capek kaget kuota habis.",
+      "shortlink": "https://s.peka.ai.id/LgITCJ",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2027-01-02/shots/vinzdg-codenotch.png"
+    },
+    {
+      "name": "tddworks/ClaudeBar",
+      "stars": "2RB",
+      "install": "brew install --cask claudebar",
+      "penjelasan": "Sisa kuota Antigravity harus dicek manual terus? ClaudeBar mantau kuota Claude, Codex, Antigravity, dan Gemini dari menu bar Mac. Disukai 1.628 orang.",
+      "cocok": "Buat pengguna Mac yang muter beberapa coding agent.",
+      "shortlink": "https://s.peka.ai.id/aMPzPF",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2027-01-02/shots/tddworks-ClaudeBar.png"
+    },
+    {
+      "name": "skainguyen1412/antigravity-usage",
+      "stars": "416",
+      "install": "npm install -g antigravity-usage",
+      "penjelasan": "Kuota model Antigravity nggak jelas sisanya? antigravity-usage alat terminal cepat dan ringan buat lacak kuota dan pemakaian modelmu. Disukai 416 orang.",
+      "cocok": "Buat pengguna Antigravity yang hidup di terminal.",
+      "shortlink": "https://s.peka.ai.id/43cD3y",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2027-01-02/shots/skainguyen1412-antigravity-usage.png"
+    },
+    {
+      "name": "aishadiaodeqishui/agy-monitor",
+      "stars": "237",
+      "install": "npx skills add aishadiaodeqishui/agy-monitor -g",
+      "penjelasan": "Konteks Antigravity penuh, kuota nggak kelihatan? agy-monitor HUD kuota dan konteks live, diklaim hemat token handoff 81%. Disukai 237 orang.",
+      "cocok": "Buat pengguna Antigravity sesi panjang yang pengin kuota dan konteks kelihatan live.",
+      "shortlink": "https://s.peka.ai.id/BAfXl5",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2027-01-02/shots/aishadiaodeqishui-agy-monitor.png"
+    },
+    {
+      "name": "Enzoo404/gravitybox",
+      "stars": "223",
+      "install": "brew install --cask enzoo404/tap/gravitybox",
+      "penjelasan": "Kuota 5 jam dan mingguan Antigravity susah dipantau? gravitybox nampilin kuota, konteks live, dan biaya API tanpa patch. Disukai 223 orang.",
+      "cocok": "Buat yang pengin kuota dan konteks dalam satu dashboard lokal.",
+      "shortlink": "https://s.peka.ai.id/Xoy7gx",
+      "shot": "/home/hatch/workspace/peka-content/spill/out/2027-01-02/shots/Enzoo404-gravitybox.png"
+    }
+  ]
+}

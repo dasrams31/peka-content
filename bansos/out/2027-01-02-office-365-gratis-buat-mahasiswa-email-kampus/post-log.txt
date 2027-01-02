@@ -7,3 +7,7 @@ threads: https://www.threads.com/@peka.ai.id/post/DhsmguGD_hp (retry sekali sesu
 instagram: https://www.instagram.com/reel/Dhsd7EUPU85/ (terverifikasi live 200)
 facebook: https://facebook.com/reel/1508989527984735/ (gate timeout ternyata tayang, terverifikasi live dari daftar postingan Page)
 blog: 200, links ditambal
+story ig: OK
+story fb: PENDING stamp, belum terverifikasi live, jangan retry buta
+archive: https://bansos.peka.ai.id/bansos/office-365-gratis-buat-mahasiswa-email-kampus (200)
+channel: https://t.me/peka_aichannel/532
