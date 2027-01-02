@@ -798,208 +798,310 @@ def cta_premium(args, n):
 
 
 # ---- anime theme (default since 31 December 2026, user order) ----
-# Reference card layout (31 December 2026, see ../ANIME-DESIGN-SYSTEM.md):
-# tall adult full-body character panel (long cream skirt, hugging the
-# P mascot, head to shoes) on the right third over a cream curved shape,
-# headline and body text narrowed to the left two thirds, giant orange
-# number or keyword, small real logo tile bottom left. No circle sticker.
-ANIME_YEL = "#FFD030"
-ANIME_ORANGE = "#E85D00"
-ANIME_CREAM = "#FFF6E0"
-CHARACTER = "/home/hatch/workspace/peka-content/brand/" + _theme_character_name()
-CHARACTER_PANEL = CHARACTER
+# HM BREAKING-NEWS GRID, redesigned 2 January 2027 (user order: neater,
+# no clashes). Strict zones on the 1080 logical canvas, never overlapping:
+#   margin 64 | text zone 552 wide | gap 48 | character zone 416 wide
+#   breaking bar 0..84 | content 116..956 | footer chip 972..1048
+# Text, cards, buttons, shortlink, logo and page number live ONLY in the
+# text zone; the character and her panel live ONLY in the character zone,
+# whole full body, shoes at the bottom edge, never cropped by the frame.
+# Sakura theme mirrors the zones (character left, text right).
+# Theme colours/character come from brand/peka_themes.py (5-theme rotation);
+# pin with --anime-theme, otherwise the edition key picks the zigzag theme.
+import sys as _sys
+_sys.path.insert(0, "/home/hatch/workspace/peka-content/brand")
+from peka_themes import THEMES as _ANIME_THEMES, pick_theme as _pick_anime_theme
+
+ANIME_THEME_NAME = None  # set in main() from --anime-theme / edition key
 LOGO_TILE = "/home/hatch/workspace/peka-content/brand/peka-avatar-1080.png"
 
-def _sparkle(d, cx, cy, r, fill=ANIME_ORANGE):
-    pts=[(cx,cy-r),(cx+r//4,cy-r//4),(cx+r,cy),(cx+r//4,cy+r//4),(cx,cy+r),(cx-r//4,cy+r//4),(cx-r,cy),(cx-r//4,cy-r//4)]
+# Grid constants (1080-space)
+G_MARGIN = 64
+G_TEXT_W = 552
+G_GAP = 48
+G_CHAR_W = 416
+G_BAR_H = 84
+G_CONTENT_TOP = 116
+G_CONTENT_BOT = 956
+G_FOOTER_Y = 972
+G_FOOTER_H = 76
+
+
+def _anime_theme(args=None):
+    name = ANIME_THEME_NAME
+    if not name and args is not None:
+        key = f"hm-{getattr(args, 'date', '') or datetime.date.today().isoformat()}-{args.headline[:48]}"
+        name = _pick_anime_theme(edition_key=key)
+    if name not in _ANIME_THEMES:
+        name = "anime-kampus"
+    return name, _ANIME_THEMES[name]
+
+
+def _zones(theme):
+    """(text_x, char_x) for the theme side; zones never overlap."""
+    if theme.get("side") == "left":
+        return G_MARGIN + G_CHAR_W + G_GAP, G_MARGIN
+    return G_MARGIN, G_MARGIN + G_TEXT_W + G_GAP
+
+
+def _sparkle(d, cx, cy, r, fill):
+    pts = [(cx, cy - r), (cx + r // 4, cy - r // 4), (cx + r, cy),
+           (cx + r // 4, cy + r // 4), (cx, cy + r), (cx - r // 4, cy + r // 4),
+           (cx - r, cy), (cx - r // 4, cy - r // 4)]
     d.polygon(pts, fill=fill)
 
-def anime_canvas():
-    img=Image.new("RGB",(W,H),ANIME_YEL); d=ImageDraw.Draw(img)
-    for gx in range(X(40),W,X(46)):
-        for gy in range(X(40),H,X(46)):
-            d.ellipse([gx,gy,gx+X(5),gy+X(5)],fill="#F2B705")
-    d.ellipse([X(-300),X(880),X(200),X(1380)],fill=ANIME_CREAM)
-    for cx,cy,r in [(640,140,18),(90,880,18)]:
-        _sparkle(d,X(cx),X(cy),X(r))
-    return img,d
-
-def anime_header(img,d,badge_label):
-    # Badge only: the character panel owns the top right, the small real
-    # logo tile lives bottom left in anime_footer (reference card layout).
-    font=f(34); tw=d.textlength(badge_label,font=font)
-    d.rounded_rectangle([X(70),X(60),X(70)+tw+X(60),X(130)],radius=X(35),fill=BLK)
-    d.text((X(100),X(76)),badge_label,font=font,fill=ANIME_YEL)
-    return d
-
-def anime_footer(img,d,i,n):
-    # Footer lives in the clean bottom-left column only (31 Dec 2026):
-    # the character panel bleeds to the bottom edge on the right, so the
-    # gabung line and page number never run across or cut the figure.
-    logo=Image.open(LOGO_TILE).convert("RGB").resize((X(74),X(74)),Image.LANCZOS)
-    mask=Image.new("L",logo.size,0)
-    ImageDraw.Draw(mask).rounded_rectangle([0,0,logo.width-1,logo.height-1],radius=X(14),fill=255)
-    img.paste(logo,(X(70),X(988)),mask)
-    d=ImageDraw.Draw(img)
-    d.text((X(162),X(986)),"GABUNG KE KOMUNITAS KAMI:",font=f(30),fill=BLK)
-    d.text((X(162),X(1026)),f"S.PEKA.AI.ID/GABUNG  \u00b7  {i}/{n}",font=f(30),fill=BLK)
-    return d
 
 _keyed_cache = {}
 
-def _keyed_character(path, flip=False):
-    """Character figure cut out of its yellow background.
 
-    The asset background is the same yellow family as the canvas, so the
-    figure is flood-fill keyed from the borders: enclosed yellow (the P
-    mascot body in the hug asset) survives, the canvas shows through
-    everywhere else, and the yellow blends into the canvas.
-    """
-    key=(path,flip)
+def _keyed_character(path, flip=False):
+    key = (path, flip)
     if key in _keyed_cache:
         return _keyed_cache[key]
-    src=Image.open(path)
-    if src.mode=="RGBA" and src.getchannel("A").getextrema()[0]<255:
-        # Already-transparent tall adult full-body asset: crop to bbox.
-        out=src.convert("RGBA")
-        out=out.crop(out.getchannel("A").getbbox())
-        if flip:
-            out=ImageOps.mirror(out)
-        _keyed_cache[key]=out
-        return out
-    im=src.convert("RGB")
-    r,g,b=im.split()
-    mask=r.point(lambda v: 255 if v>225 else 0)
-    mask=ImageChops.darker(mask,g.point(lambda v: 255 if v>185 else 0))
-    mask=ImageChops.darker(mask,b.point(lambda v: 255 if v<125 else 0))
-    mask=ImageChops.darker(mask,ImageChops.subtract(r,b).point(lambda v: 255 if v>125 else 0))
-    w,h=im.size
-    for xy in [(0,0),(w-1,0),(0,h-1),(w-1,h-1),(w//2,0),(0,h//2),(w-1,h//2),(w//2,h-1)]:
-        if mask.getpixel(xy)==255:
-            ImageDraw.floodfill(mask,xy,128)
-    alpha=mask.point(lambda v: 0 if v==128 else 255)
-    alpha=alpha.filter(ImageFilter.MinFilter(7)).filter(ImageFilter.GaussianBlur(1.0))
-    out=im.convert("RGBA"); out.putalpha(alpha)
-    out=out.crop(out.getchannel("A").getbbox())
+    src = Image.open(path).convert("RGBA")
+    out = src.crop(src.getchannel("A").getbbox())
     if flip:
-        out=ImageOps.mirror(out)
-    _keyed_cache[key]=out
+        out = ImageOps.mirror(out)
+    _keyed_cache[key] = out
     return out
 
-def character_panel(img,path,height,overflow=70,flip=False):
-    """Large character panel on the right third over a cream curve.
 
-    height/overflow are 1080-space. Full bleed (user order 31 Dec 2026):
-    the figure bottom is anchored to the canvas bottom edge, never cut
-    by a footer band, and the cream shape sweeps past the bottom right
-    corner. The tall figure is anchored to the right edge, shoes at
-    the bottom edge. Text and footer stay in the left column.
+def _fit_font(d, text, max_w, sizes, max_lines, bold=True):
+    """Largest size whose wrap fits max_w within max_lines; never truncates."""
+    for sz in sizes:
+        lines = wrap(d, text, f(sz, bold), max_w)
+        if len(lines) <= max_lines:
+            return sz, lines
+    sz = sizes[-1]
+    return sz, wrap(d, text, f(sz, bold), max_w)
+
+
+def anime_canvas(theme, char_x):
+    img = Image.new("RGB", (W, H), theme["bg"])
+    d = ImageDraw.Draw(img)
+    # Halftone only inside the character panel zone, never under text.
+    for gx in range(X(char_x + 24), X(char_x + G_CHAR_W), X(44)):
+        for gy in range(X(G_BAR_H + 28), H, X(44)):
+            d.ellipse([gx, gy, gx + X(5), gy + X(5)], fill=theme["halftone"])
+    # Panel: arch-topped shape filling the character zone to the bottom edge.
+    px0, px1 = X(char_x), X(char_x + G_CHAR_W)
+    d.rounded_rectangle([px0, X(G_BAR_H), px1, H + X(220)], radius=X(150),
+                        fill=theme["panel"])
+    d.rounded_rectangle([px0, X(G_BAR_H), px1, H + X(220)], radius=X(150),
+                        outline=theme["border"], width=X(5))
+    return img, d
+
+
+def anime_character(img, theme, char_x, slide_idx):
+    """Whole full-body figure inside the character zone, shoes at bottom.
+
+    Living variation per slide: height and horizontal offset shift inside
+    the zone only, so consecutive slides never share the exact spot and
+    the figure can never enter the text zone or leave the frame.
     """
-    top=1080-height
-    fig=_keyed_character(path,flip=flip)
-    fh=X(height); fw=int(fig.width*fh/fig.height)
-    fig=fig.resize((fw,fh),Image.LANCZOS)
-    x=W-fw+X(overflow); y=X(top)
-    d=ImageDraw.Draw(img)
-    d.ellipse([x+fw*0.28,y+fh*0.38,W+fw*0.50,y+fh*1.24],fill=ANIME_CREAM)
-    img.paste(fig,(x,y),fig)
+    path = "/home/hatch/workspace/peka-content/brand/" + theme["character"]
+    fig = _keyed_character(path)
+    heights = [884, 836, 864, 900]
+    offsets = [0, -18, 14, 0]
+    fh = X(heights[slide_idx % len(heights)])
+    fw = int(fig.width * fh / fig.height)
+    max_fw = X(G_CHAR_W - 80)
+    if fw > max_fw:  # uniform contain, never stretch, never crop
+        fh = int(fh * max_fw / fw)
+        fw = max_fw
+    fig = fig.resize((fw, fh), Image.LANCZOS)
+    cx = X(char_x + G_CHAR_W // 2 + offsets[slide_idx % len(offsets)])
+    x = max(X(char_x + 32), min(cx - fw // 2, X(char_x + G_CHAR_W - 32) - fw))
+    img.paste(fig, (x, H - fh), fig)
     return ImageDraw.Draw(img)
 
-def _headline_orange(d,headline,x,y,max_w,sizes=(76,68,60,52),max_lines=4):
-    # Shrink until the whole headline fits; never truncate a word.
-    for sz in sizes:
-        lines=wrap(d,headline,f(sz),max_w)
-        if len(lines)<=max_lines: break
-    lh=int(sz*1.18)
+
+def anime_bar(img, d, theme, badge_label):
+    """Breaking-news bar: badge left, small real logo + handle right."""
+    d.rectangle([0, 0, W, X(G_BAR_H)], fill=theme["chip_bg"])
+    d.rectangle([0, X(G_BAR_H), W, X(G_BAR_H + 6)], fill=theme["accent"])
+    label = badge_label.upper()
+    d.text((X(G_MARGIN), X(22)), label, font=f(38), fill=theme["chip_text"])
+    bw = d.textlength(label, font=f(38))
+    d.ellipse([X(G_MARGIN) + bw + X(22), X(34), X(G_MARGIN) + bw + X(38), X(50)],
+              fill=theme["accent"])
+    d.text((X(G_MARGIN) + bw + X(52), X(26)), "BREAKING", font=mono(30),
+           fill=theme["chip_text"])
+    logo = Image.open(LOGO_TILE).convert("RGB").resize((X(52), X(52)), Image.LANCZOS)
+    mask = Image.new("L", logo.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, logo.width - 1, logo.height - 1],
+                                           radius=X(10), fill=255)
+    handle = "peka.ai.id"
+    hw = d.textlength(handle, font=f(32))
+    hx = X(1080 - G_MARGIN) - hw
+    img.paste(logo, (int(hx - X(66)), X(16)), mask)
+    d = ImageDraw.Draw(img)
+    d.text((hx, X(24)), handle, font=f(32), fill=theme["chip_text"])
+    return d
+
+
+def anime_footer(img, d, theme, text_x, i, n):
+    """Footer chip inside the text zone only: logo, gabung line, page."""
+    y0, y1 = X(G_FOOTER_Y), X(G_FOOTER_Y + G_FOOTER_H)
+    d.rounded_rectangle([X(text_x), y0, X(text_x + G_TEXT_W), y1],
+                        radius=X(20), fill=theme["chip_bg"])
+    logo = Image.open(LOGO_TILE).convert("RGB").resize((X(52), X(52)), Image.LANCZOS)
+    mask = Image.new("L", logo.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle([0, 0, logo.width - 1, logo.height - 1],
+                                           radius=X(10), fill=255)
+    img.paste(logo, (X(text_x + 16), y0 + X(12)), mask)
+    d = ImageDraw.Draw(img)
+    d.text((X(text_x + 84), y0 + X(10)), "GABUNG KOMUNITAS KAMI",
+           font=f(23), fill=theme["chip_text"])
+    d.text((X(text_x + 84), y0 + X(40)), "S.PEKA.AI.ID/GABUNG",
+           font=f(24), fill=theme["accent"] if theme["chip_bg"] != theme["accent"] else theme["chip_text"])
+    pg = f"{i}/{n}"
+    d.text((X(text_x + G_TEXT_W - 20) - d.textlength(pg, font=f(28)), y0 + X(22)),
+           pg, font=f(28), fill=theme["chip_text"])
+    return d
+
+
+def _headline(d, theme, headline, x, y, max_w):
+    """Auto-fit headline, accent on number words, no orphan last line."""
+    for sz in (66, 60, 54, 48, 44, 40):
+        lines = wrap(d, headline, f(sz), max_w)
+        if len(lines) <= 4 and not (len(lines) > 1 and len(lines[-1].split()) == 1
+                                    and len(lines[-2].split()) > 2):
+            break
+    else:
+        sz, lines = 40, wrap(d, headline, f(40), max_w)
+    lh = int(sz * 1.16)
     for ln in lines:
-        cx=X(x)
+        cx = X(x)
         for wd in ln.split(" "):
-            col=ANIME_ORANGE if any(c.isdigit() for c in wd) else BLK
-            d.text((cx,y),wd,font=f(sz),fill=col)
-            cx+=d.textlength(wd+" ",font=f(sz))
-        y+=X(lh)
+            col = theme["accent"] if any(c.isdigit() for c in wd) else theme["text"]
+            d.text((cx, y), wd, font=f(sz), fill=col)
+            cx += d.textlength(wd + " ", font=f(sz))
+        y += X(lh)
     return y
 
-def cover_anime(args,n):
-    img,d=anime_canvas()
-    vis=load_visual(args.visual)
-    if vis:
-        # Denser cover: panel a little shorter so the pointing hand stays
-        # clear of the headline column.
-        d=character_panel(img,CHARACTER_PANEL,860,overflow=12)
-    else:
-        d=character_panel(img,CHARACTER_PANEL,960,overflow=12)
-    d=anime_header(img,d,args.badge)
-    d.text((X(70),X(180)),f"SUMBER: {args.source.upper()}",font=mono(26),fill=BLK)
-    if vis:
-        rounded_paste(img,vis,(X(70),X(225),X(500),X(465)),X(28))
-        d=ImageDraw.Draw(img)
-        d.rounded_rectangle([X(70),X(225),X(500),X(465)],radius=X(28),outline=BLK,width=X(6))
-        y=_headline_orange(d,args.headline,70,X(500),X(470),sizes=(56,50,46,42,38))
-        sub_y=max(y+X(18),X(730))
-    else:
-        y=_headline_orange(d,args.headline,70,X(260),X(440),sizes=(62,56,50,46,42))
-        # The pointing hand crosses the middle band; the sub starts below it.
-        sub_y=max(y+X(24),X(660))
+
+def _card(d, theme, x, y, w, lines, sz, pad=28, lh_ratio=1.38):
+    lh = int(sz * lh_ratio)
+    card_h = X(pad * 2 + len(lines) * lh)
+    d.rounded_rectangle([X(x), y, X(x + w), y + card_h], radius=X(24),
+                        fill=theme["card"], outline=theme["border"], width=X(4))
+    ty = y + X(pad)
+    for ln in lines:
+        d.text((X(x + pad), ty), ln, font=f(sz), fill=theme["text"])
+        ty += X(lh)
+    return y + card_h
+
+
+def cover_anime(args, n):
+    _, theme = _anime_theme(args)
+    text_x, char_x = _zones(theme)
+    img, d = anime_canvas(theme, char_x)
+    d = anime_character(img, theme, char_x, 0)
+    d = anime_bar(img, d, theme, args.badge)
+    y = X(G_CONTENT_TOP + 24)
+    d.text((X(text_x), y), f"SUMBER: {args.source.upper()}", font=mono(27),
+           fill=theme["dim"])
+    y += X(58)
+    y = _headline(d, theme, args.headline, text_x, y, X(G_TEXT_W))
+    y += X(30)
     if args.sub:
-        for sub_sz in (30,27,24):
-            sub_lines=wrap(d,args.sub,f(sub_sz),X(436))
-            bh=X(36)+len(sub_lines)*X(int(sub_sz*1.4))
-            if sub_y+bh<=X(905):
-                break
-        if sub_y+bh<=X(905):
-            d.rounded_rectangle([X(70),sub_y,X(570),sub_y+bh],radius=X(24),fill="#FFFFFF",outline=BLK,width=X(5))
-            ty=sub_y+X(18)
-            for ln in sub_lines:
-                d.text((X(102),ty),ln,font=f(sub_sz),fill=BLK); ty+=X(int(sub_sz*1.4))
-    swipe_button_ink(d,918)
-    anime_footer(img,d,1,n)
-    return img
-
-def detail_anime(args,points,idx,n):
-    img,d=anime_canvas()
-    d=character_panel(img,CHARACTER_PANEL,820,overflow=12)
-    d=anime_header(img,d,args.badge)
-    d.text((X(70),X(180)),"DETAIL BERITA",font=f(44),fill=BLK)
-    # Cards narrowed to the left column, clear of the character panel.
-    card_x1=610; text_w=X(card_x1-150)
-    for sz in (34,32,30,28):
-        wrapped=[wrap(d,p,f(sz,False),text_w) for p in points]
-        lh=int(sz*1.35)
-        total=sum(X(96)+len(lines)*X(lh)+X(28) for lines in wrapped)
-        total+=X(36)*max(0,len(points)-1)
-        if X(270)+total<=X(975):
+        sz, lines = _fit_font(d, args.sub, X(G_TEXT_W - 56), (32, 30, 28, 26), 4)
+        y = _card(d, theme, text_x, y, G_TEXT_W, lines, sz)
+        y += X(30)
+    # Fact rows from the first two points fill the band, still text zone only.
+    facts = [p.strip() for p in (args.points or "").split("|") if p.strip()][:2]
+    for fact in facts:
+        if y + X(120) > X(G_CONTENT_BOT - 100):
             break
-    y=X(270); base_num=(idx-2)*2
-    for j,lines in enumerate(wrapped):
-        card_h=X(96)+len(lines)*X(lh)+X(28)
-        d.rounded_rectangle([X(70),y,X(card_x1),y+card_h],radius=X(28),fill="#FFFFFF",outline=BLK,width=X(5))
-        d.text((X(108),y+X(26)),f"{base_num+j+1:02d}",font=f(44),fill=ANIME_ORANGE)
-        ty=y+X(92)
+        d.ellipse([X(text_x + 4), y + X(12), X(text_x + 24), y + X(32)], fill=theme["accent"])
+        sz, lines = _fit_font(d, fact, X(G_TEXT_W - 48), (28, 26, 24), 3, bold=False)
+        ty = y
         for ln in lines:
-            d.text((X(108),ty),ln,font=f(sz,False),fill=BLK); ty+=X(lh)
-        y+=card_h+X(36)
-    anime_footer(img,d,idx,n)
+            d.text((X(text_x + 48), ty), ln, font=f(sz, False), fill=theme["text"])
+            ty += X(int(sz * 1.35))
+        y = ty + X(26)
+    # Swipe button pinned above the footer chip, inside the text zone.
+    by = X(G_CONTENT_BOT - 72)
+    label = "GESER"
+    tw = d.textlength(label, font=f(32))
+    aw = d.textlength("\u2192", font=f(32))
+    bw = tw + aw + X(14) + X(60)
+    d.rounded_rectangle([X(text_x), by, X(text_x) + bw, by + X(72)],
+                        radius=X(18), fill=theme["accent"])
+    ink = "#FFFFFF" if theme["accent"] not in ("#FFD60A", "#22D3EE") else "#111111"
+    d.text((X(text_x + 30), by + X(17)), label, font=f(32), fill=ink)
+    d.text((X(text_x + 30) + tw + X(14), by + X(17)), "\u2192", font=f(32), fill=ink)
+    _sparkle(d, X(text_x + G_TEXT_W - 30), X(G_CONTENT_TOP + 30), X(16), theme["accent"])
+    anime_footer(img, d, theme, text_x, 1, n)
     return img
 
-def cta_anime(args,n):
-    img,d=anime_canvas()
-    d=character_panel(img,CHARACTER,920,overflow=12)
-    d=anime_header(img,d,args.badge)
-    y=X(250)
-    for ln in ["Jangan","ketinggalan","kabar AI","terbaru."]:
-        d.text((X(70),y),ln,font=f(58),fill=BLK); y+=X(74)
-    y+=X(26)
-    d.rounded_rectangle([X(70),y,X(470),y+X(92)],radius=X(24),fill=BLK)
-    lab="Follow @peka.ai.id"; tw=d.textlength(lab,font=f(36))
-    d.text((X(70)+(X(400)-tw)//2,y+X(24)),lab,font=f(36),fill=ANIME_YEL)
-    y+=X(128)
-    if getattr(args,"bloglink",""):
-        shown=args.bloglink.replace("https://","").replace("http://","")
-        for ln in wrap(d,"Link blog: "+shown,mono(26),X(400))[:2]:
-            d.text((X(70),y),ln,font=mono(26),fill=BLK); y+=X(38)
-    anime_footer(img,d,n,n)
+
+def detail_anime(args, points, idx, n):
+    _, theme = _anime_theme(args)
+    text_x, char_x = _zones(theme)
+    img, d = anime_canvas(theme, char_x)
+    d = anime_character(img, theme, char_x, idx - 1)
+    d = anime_bar(img, d, theme, args.badge)
+    y = X(G_CONTENT_TOP + 24)
+    d.text((X(text_x), y), "DETAIL BERITA", font=f(44), fill=theme["text"])
+    y += X(84)
+    points = points[:2]  # grid cap: two point cards per slide, no crowding
+    # Equal card slots in the remaining content band.
+    band_top, band_bot = y, X(G_CONTENT_BOT)
+    gap = X(28)
+    slot_h = (band_bot - band_top - gap * (len(points) - 1)) // max(1, len(points))
+    base_num = (idx - 2) * 2
+    for j, p in enumerate(points):
+        cy = band_top + j * (slot_h + gap)
+        d.rounded_rectangle([X(text_x), cy, X(text_x + G_TEXT_W), cy + slot_h],
+                            radius=X(24), fill=theme["card"],
+                            outline=theme["border"], width=X(4))
+        num = f"{base_num + j + 1:02d}"
+        d.ellipse([X(text_x + 28), cy + X(28), X(text_x + 104), cy + X(104)],
+                  fill=theme["accent"])
+        nw = d.textlength(num, font=f(36))
+        ink = "#FFFFFF" if theme["accent"] not in ("#FFD60A", "#22D3EE") else "#111111"
+        d.text((X(text_x + 66) - nw / 2, cy + X(44)), num, font=f(36), fill=ink)
+        text_w = X(G_TEXT_W - 56)
+        for sz in (36, 34, 32, 30, 28, 26):
+            lines = wrap(d, p, f(sz, False), text_w)
+            if X(140) + len(lines) * X(int(sz * 1.38)) + X(28) <= slot_h:
+                break
+        ty = cy + X(140)
+        for ln in lines:
+            d.text((X(text_x + 28), ty), ln, font=f(sz, False), fill=theme["text"])
+            ty += X(int(sz * 1.38))
+    anime_footer(img, d, theme, text_x, idx, n)
     return img
+
+
+def cta_anime(args, n):
+    _, theme = _anime_theme(args)
+    text_x, char_x = _zones(theme)
+    img, d = anime_canvas(theme, char_x)
+    d = anime_character(img, theme, char_x, 3)
+    d = anime_bar(img, d, theme, args.badge)
+    y = X(G_CONTENT_TOP + 64)
+    for ln in ["Jangan", "ketinggalan", "kabar AI", "terbaru."]:
+        d.text((X(text_x), y), ln, font=f(62), fill=theme["text"])
+        y += X(78)
+    y += X(36)
+    d.rounded_rectangle([X(text_x), y, X(text_x + G_TEXT_W), y + X(96)],
+                        radius=X(22), fill=theme["chip_bg"])
+    lab = "Follow @peka.ai.id"
+    tw = d.textlength(lab, font=f(40))
+    d.text((X(text_x) + (X(G_TEXT_W) - tw) / 2, y + X(26)), lab,
+           font=f(40), fill=theme["chip_text"])
+    y += X(96 + 32)
+    if getattr(args, "bloglink", ""):
+        shown = args.bloglink.replace("https://", "").replace("http://", "")
+        sz, lines = _fit_font(d, "Link blog: " + shown, X(G_TEXT_W - 56),
+                              (30, 28, 26), 2, bold=False)
+        y = _card(d, theme, text_x, y, G_TEXT_W, lines, sz)
+    anime_footer(img, d, theme, text_x, n, n)
+    return img
+
 
 # ---- detail styles ----
 
@@ -1217,12 +1319,17 @@ def main():
                     help="dim|cards|auto (auto rotates daily)")
     ap.add_argument("--badge-style", default="pill",
                     help="pill|sharp|brutal|ghost")
+    ap.add_argument("--anime-theme", default="",
+                    help="pin 5-theme rotation name for the anime template "
+                         "(anime-yellow|anime-cyberpunk|anime-kampus|anime-sakura|"
+                         "anime-astronaut); empty = zigzag pick by edition key")
     ap.add_argument("--theme", default=None,
                     help="anime|frame|koran|majalah|terminal|premium|auto (default anime; "
                          "mengabaikan --layout/--detail-style). layar dan premium = "
                          "tema eksplisit, tidak ikut rotasi auto")
     args = ap.parse_args()
-    global BADGE_STYLE, THEME
+    global BADGE_STYLE, THEME, ANIME_THEME_NAME
+    ANIME_THEME_NAME = args.anime_theme or None
     if args.theme:
         THEME = args.theme if args.theme in ("layar", "premium", "anime") else pick(args.theme, THEMES)
         BADGE_STYLE = {"frame": "ghost", "koran": "sharp",

@@ -7,177 +7,216 @@
   @font-face { font-family: PoppinsSB; src: url(assets/Poppins-SemiBold.ttf); }
   @font-face { font-family: DejaVu; src: url(assets/DejaVuSans.ttf); }
   @font-face { font-family: DejaVuMonoB; src: url(assets/DejaVuSansMono-Bold.ttf); }
-  @font-face { font-family: SerifB; src: url(assets/DejaVuSerif-Bold.ttf); }
-  @font-face { font-family: SerifR; src: url(assets/DejaVuSerif.ttf); }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { background: #f7f4ed; overflow: hidden; }
-  #stage { position: relative; width: 1080px; height: 1920px; background: #f7f4ed; overflow: hidden; }
-  .scene { position: absolute; inset: 0; padding: 96px 120px 0 120px; }
-  .top { display: flex; justify-content: space-between; align-items: flex-start; }
-  .kicker { font-family: DejaVuMonoB; font-size: 34px; color: #171713; letter-spacing: 4px; }
-  .lockup { display: flex; align-items: center; gap: 14px; }
-  .lockup img { width: 62px; height: 62px; }
-  .lockup span { font-family: PoppinsB; font-size: 36px; color: #171713; }
-  .rule { height: 3px; background: #ddd6c4; margin-top: 30px; position: relative; }
-  .rule b { position: absolute; left: 0; top: 0; height: 3px; width: 220px; background: #b9975b; }
-  .meta { display: flex; justify-content: space-between; font-family: DejaVuMonoB; font-size: 26px; color: #6b675e; margin-top: 26px; letter-spacing: 1px; }
-  .hero-wrap { margin-top: 36px; border: 2px solid #171713; overflow: hidden; height: 620px; }
-  .hero-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .cap { font-family: DejaVuMonoB; font-size: 26px; color: #6b675e; margin-top: 18px; letter-spacing: 3px; }
-  h1 { font-family: SerifB; font-size: 104px; line-height: 1.12; color: #171713; margin-top: 44px; }
-  .sub { font-family: SerifR; font-size: 46px; line-height: 1.4; color: #6b675e; margin-top: 36px; }
-  .geser { font-family: DejaVuMonoB; font-size: 34px; color: #171713; margin-top: 56px; letter-spacing: 2px; }
-  .geser i { font-style: normal; color: #b9975b; }
-  h2 { font-family: SerifB; font-size: 88px; line-height: 1.1; color: #171713; margin-top: 70px; }
-  .row { display: flex; gap: 30px; align-items: flex-start; margin-top: 58px; }
-  .num { flex: none; font-family: SerifB; font-size: 52px; color: #b9975b; }
-  .row p { font-family: DejaVu; font-size: 42px; line-height: 1.45; color: #171713; }
-  .card { background: #ffffff; border: 2px solid #171713; padding: 40px 40px 36px 40px; margin-top: 40px; }
-  .card .row { margin-top: 36px; }
-  .card .row:first-child { margin-top: 0; }
-  .card .num { width: 64px; height: 64px; background: #171713; border-radius: 50%; color: #f7f4ed; font-family: PoppinsB; font-size: 34px; display: flex; align-items: center; justify-content: center; }
-  .q { font-family: SerifB; font-size: 84px; line-height: 1.18; color: #171713; margin-top: 120px; }
-  .next { font-family: DejaVu; font-size: 42px; line-height: 1.5; color: #6b675e; margin-top: 52px; }
-  .shortlink { font-family: DejaVuMonoB; font-size: 40px; color: #171713; margin-top: 48px; letter-spacing: 1px; }
-  .band { background: #171713; color: #b9975b; font-family: DejaVuMonoB; font-size: 30px; letter-spacing: 2px; padding: 30px 36px; margin-top: 64px; text-align: center; }
-  .foot { position: absolute; left: 120px; right: 120px; bottom: 60px; font-family: DejaVu; font-size: 26px; color: #6b675e; }
-  #progress { position: absolute; left: 0; bottom: 0; height: 8px; background: #b9975b; width: 0; }
-
-/* ANIME LOCK 31 Dec 2026: every Peka reel uses the anime-yellow
-   reference-card layout, tall adult full-body character right third,
-   text narrowed left, no old dark/cream/navy template. */
-body,#stage{background:#FFD030!important}
-#stage{background-image:radial-gradient(rgba(232,93,0,.22) 5px,transparent 6px)!important;background-size:72px 72px!important}
-.scene{background:#FFD030!important;padding-right:430px!important}
-.black,.yellow{background:#FFD030!important}
-.foot{right:430px!important;bottom:36px!important}
-h1{font-size:70px!important} h2{font-size:68px!important} .q{font-size:70px!important;margin-top:70px!important} .next{font-size:38px!important;margin-top:36px!important} .row p{font-size:39px!important} .band{margin-top:40px!important} .shortlink{margin-top:34px!important;font-size:36px!important}
-.anime-cream{position:absolute;right:-260px;top:500px;width:660px;height:1500px;background:#FFF6E0;border-radius:50%;z-index:2;pointer-events:none}
-.anime-char{position:absolute;right:-20px;top:640px;width:420px;height:1100px;z-index:3;pointer-events:none;transform-origin:85% 100%}
-.anime-char img{width:100%;height:100%;object-fit:contain;display:block}
-.anime-spark{position:absolute;color:#E85D00;z-index:3;pointer-events:none}
-#progress{background:#E85D00!important;z-index:6!important}
-h1,h2,.q{font-family:PoppinsB!important}.rule b{background:#E85D00!important}.num{color:#E85D00!important}.band{background:#111!important;color:#FFD030!important}.sub,.next,.meta,.cap,.foot{color:#333!important}.hero-wrap{border:4px solid #111!important;height:460px!important}
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { overflow:hidden; }
+  /* HM BREAKING-NEWS GRID, redesigned 2 Jan 2027 (user order: neater, no
+     clashes). Strict zones on 1080x1920, never overlapping:
+       margin 64 | text zone 580 (64..644) | gap 48 | character zone 388
+       (692..1080) | breaking bar 0..96 | content 160..1728 |
+       footer chip 1760..1856 in the text zone only.
+     Text, cards, shortlink, band, logo, footer live ONLY in the text
+     zone; character + panel ONLY in the character zone, whole full body,
+     shoes at the bottom edge. Sakura mirrors the zones. */
+  #stage { position:relative; width:1080px; height:1920px; overflow:hidden;
+           background:var(--bg); font-family:PoppinsB; }
+  #panel { position:absolute; top:96px; bottom:0; width:388px;
+           background:var(--panel); border:5px solid var(--border);
+           border-bottom:none; border-radius:170px 170px 0 0; z-index:1; }
+  #panel-decor { position:absolute; top:180px; left:50%; transform:translateX(-50%);
+               writing-mode:vertical-rl; font-family:DejaVuMonoB; font-size:34px;
+               letter-spacing:10px; color:var(--accent); opacity:.55; white-space:nowrap; }
+  #char { position:absolute; bottom:0; width:356px; height:1180px; z-index:3;
+          pointer-events:none; transform-origin:50% 100%; }
+  #char img { width:100%; height:100%; object-fit:contain; object-position:bottom; display:block; }
+  #bar { position:absolute; left:0; right:0; top:0; height:96px; z-index:5;
+         background:var(--chip-bg); color:var(--chip-text);
+         display:flex; align-items:center; padding:0 64px; gap:20px; }
+  #bar .badge { font-size:40px; letter-spacing:1px; }
+  #bar .dot { width:18px; height:18px; border-radius:50%; background:var(--accent); }
+  #bar .breaking { font-family:DejaVuMonoB; font-size:32px; letter-spacing:3px; }
+  #bar .lockup { margin-left:auto; display:flex; align-items:center; gap:14px; }
+  #bar .lockup img { width:56px; height:56px; border-radius:12px; }
+  #bar .lockup span { font-size:34px; }
+  #accent-line { position:absolute; left:0; right:0; top:96px; height:7px;
+                 background:var(--accent); z-index:5; }
+  .scene { position:absolute; top:160px; left:64px; width:580px; height:1568px; z-index:4; display:flex; flex-direction:column; }
+  .meta { font-family:DejaVuMonoB; font-size:28px; color:var(--dim); letter-spacing:1px; }
+  .hero-wrap { margin-top:28px; width:580px; height:500px; flex:none; border:5px solid var(--border);
+               border-radius:28px; overflow:hidden; background:var(--card); }
+  .hero-wrap img { width:100%; height:100%; object-fit:cover; display:block; }
+  h1 { font-size:72px; line-height:1.14; color:var(--text); margin-top:40px; }
+  h1 .num { color:var(--accent); }
+  .sub-card { margin-top:36px; background:var(--card); border:4px solid var(--border);
+              border-radius:24px; padding:30px 32px; font-size:34px; line-height:1.38;
+              color:var(--text); }
+  .geser { margin-top:auto; align-self:flex-start; display:inline-block; background:var(--accent); color:#fff;
+           font-size:34px; padding:20px 34px; border-radius:18px; }
+  h2 { font-size:62px; line-height:1.12; color:var(--text); }
+  .cards { margin-top:44px; display:flex; flex-direction:column; gap:28px; flex:1; }
+  .pcard { background:var(--card); border:4px solid var(--border); border-radius:24px;
+           padding:36px 32px; flex:1; display:flex; flex-direction:column; justify-content:center; }
+  .pcard .num { width:76px; height:76px; border-radius:50%; background:var(--accent);
+                color:#fff; font-size:38px; display:flex; align-items:center;
+                justify-content:center; margin-bottom:24px; }
+  .pcard p { font-family:DejaVu; font-size:38px; line-height:1.42; color:var(--text); }
+  .q { font-size:68px; line-height:1.18; color:var(--text); }
+  .follow-card { margin-top:48px; background:var(--chip-bg); color:var(--chip-text);
+                 border-radius:22px; padding:34px; font-size:40px; text-align:center; }
+  .next { margin-top:36px; font-family:DejaVu; font-size:36px; line-height:1.45; color:var(--text); }
+  .shortlink { margin-top:36px; background:var(--card); border:4px solid var(--border);
+               border-radius:22px; padding:28px 32px; font-family:DejaVuMonoB;
+               font-size:34px; color:var(--text); word-break:break-all; }
+  .band { margin-top:auto; background:var(--chip-bg); color:var(--chip-text);
+          font-family:DejaVuMonoB; font-size:30px; letter-spacing:1px;
+          padding:28px 30px; border-radius:18px; text-align:center; line-height:1.35; }
+  #foot { position:absolute; left:64px; top:1760px; width:580px; height:96px; z-index:4;
+          background:var(--chip-bg); border-radius:20px; display:flex; align-items:center;
+          padding:0 20px; gap:18px; }
+  #foot img { width:56px; height:56px; border-radius:12px; }
+  #foot .t1 { color:var(--chip-text); font-size:25px; }
+  #foot .t2 { color:var(--accent); font-size:25px; }
+  #progress { position:absolute; left:0; bottom:0; height:8px; background:var(--accent); width:0; z-index:6; }
 </style>
 </head>
 <body>
 <div id="stage">
+  <div id="panel"><div id="panel-decor">BREAKING &#10022; AI NEWS</div></div>
+  <div id="char"><img id="charImg" src="assets/character-anime-kampus.png"></div>
+  <div id="bar">
+    <div class="badge">AI NEWS</div><div class="dot"></div>
+    <div class="breaking">BREAKING</div>
+    <div class="lockup"><img src="assets/peka-logo-tile.png"><span>peka.ai.id</span></div>
+  </div>
+  <div id="accent-line"></div>
+
   <div class="scene" id="s1">
-    <div class="top">
-      <div class="kicker" data-in="0.10,0.40,0,40">AI NEWS</div>
-      <div class="lockup" data-in="0.10,0.40,0,40">
-        <img src="assets/mascot-p-clear.png"><span>peka.ai.id</span>
-      </div>
-    </div>
-    <div class="rule"><b></b></div>
-    <div class="meta"><span id="date"></span><span id="source"></span></div>
-    <div class="hero-wrap"><img id="hero" data-zoom="1"></div>
-    <div class="cap" data-in="0.30,0.40,0,30">ILUSTRASI AI</div>
+    <div class="meta"><span id="date"></span> &middot; <span id="source"></span></div>
+    <div class="hero-wrap" id="heroWrap"><img id="hero"></div>
     <h1 id="headline"></h1>
-    <p class="sub" id="sub"></p>
-    <div class="geser" data-in="2.90,0.50,0,30">GESER <i>&rarr;</i></div>
+    <div class="sub-card" id="sub"></div>
+    <div class="geser">GESER &rarr;</div>
   </div>
   <div class="scene" id="s2" style="display:none">
-    <div class="top">
-      <div class="kicker" data-in="0.10,0.40,0,40">AI NEWS</div>
-      <div class="lockup" data-in="0.10,0.40,0,40">
-        <img src="assets/mascot-p-clear.png"><span>peka.ai.id</span>
-      </div>
-    </div>
-    <div class="rule"><b></b></div>
-    <h2 data-in="0.30,0.45,0,60">Yang berubah</h2>
-    <div id="points"></div>
+    <h2>Yang berubah</h2>
+    <div class="cards" id="points"></div>
   </div>
   <div class="scene" id="s3" style="display:none">
-    <div class="top">
-      <div class="kicker" data-in="0.10,0.40,0,40">AI NEWS</div>
-      <div class="lockup" data-in="0.10,0.40,0,40">
-        <img src="assets/mascot-p-clear.png"><span>peka.ai.id</span>
-      </div>
-    </div>
-    <div class="rule"><b></b></div>
-    <h2 data-in="0.30,0.45,0,60">Bisa langsung dicoba</h2>
-    <div class="card" id="steps"></div>
+    <h2>Bisa langsung dicoba</h2>
+    <div class="cards" id="steps"></div>
   </div>
   <div class="scene" id="s4" style="display:none">
-    <div class="top">
-      <div class="kicker" data-in="0.10,0.40,0,40">AI NEWS</div>
-      <div class="lockup" data-in="0.10,0.40,0,40">
-        <img src="assets/mascot-p-clear.png"><span>peka.ai.id</span>
-      </div>
-    </div>
-    <div class="rule"><b></b></div>
     <p class="q" id="question"></p>
-    <p class="next" data-in="1.20,0.50,0,40">Follow @peka.ai.id, gabung lewat s.peka.ai.id/gabung. Save dulu biar gampang dicari pas butuh.</p>
-    <p class="shortlink" data-in="1.50,0.50,0,40" id="shortlink"></p>
-    <div class="band" data-in="1.80,0.50,0,30" id="band"></div>
+    <div class="follow-card">Follow @peka.ai.id</div>
+    <p class="next">Gabung lewat s.peka.ai.id/gabung. Save dulu biar gampang dicari pas butuh.</p>
+    <p class="shortlink" id="shortlink"></p>
+    <div class="band" id="band"></div>
   </div>
-  <div class="foot">GABUNG KE KOMUNITAS KAMI: S.PEKA.AI.ID/GABUNG</div>
+
+  <div id="foot">
+    <img src="assets/peka-logo-tile.png">
+    <div><div class="t1">GABUNG KE KOMUNITAS KAMI</div>
+    <div class="t2">S.PEKA.AI.ID/GABUNG</div></div>
+  </div>
   <div id="progress"></div>
 </div>
 <script>
   const SCENE_DUR = 4.0, TOTAL = 16.0;
-  const easeOut = p => 1 - Math.pow(1 - p, 3);
-  function clamp01(x) { return Math.max(0, Math.min(1, x)); }
-  window.buildScene = function(spec) {
-    document.getElementById('date').textContent = spec.date;
-    document.getElementById('source').textContent = spec.source;
-    document.getElementById('hero').src = spec.hero;
-    document.getElementById('headline').innerHTML =
-      spec.headline.map((ln, i) => '<span data-in="' + (0.55 + i * 0.35).toFixed(2) + ',0.50,0,70" style="display:block">' + ln + '</span>').join('');
-    document.getElementById('sub').textContent = spec.sub;
-    document.getElementById('sub').setAttribute('data-in', '2.10,0.50,0,40');
-    document.getElementById('points').innerHTML =
-      spec.points.map((t, i) => '<div class="row" data-in="' + (0.70 + i * 0.55).toFixed(2) + ',0.50,80,0"><div class="num">' + (i + 1) + '</div><p>' + t + '</p></div>').join('');
-    document.getElementById('steps').innerHTML =
-      spec.steps.map((t, i) => '<div class="row" data-in="' + (0.70 + i * 0.55).toFixed(2) + ',0.50,80,0"><div class="num">' + (i + 1) + '</div><p>' + t + '</p></div>').join('');
-    const q = document.getElementById('question');
-    q.textContent = spec.question;
-    q.setAttribute('data-in', '0.30,0.50,0,60');
-    // Blog shortlink printed in the closing scene (no-link rule,
-    // 31 Okt 2026): the link lives in the video, not in any caption.
-    const sl = document.getElementById('shortlink');
-    if (spec.shortlink) {
-      sl.textContent = 'LINK BLOG: ' + spec.shortlink.replace(/^https?:\/\//, '');
-    } else sl.style.display = 'none';
-    document.getElementById('band').textContent = spec.band;
+  const THEMES = {
+    "anime-yellow":    {bg:"#FFD030",panel:"#FFF6E3",card:"#FFFFFF",border:"#111111",accent:"#E85D00",text:"#111111",dim:"#5A4300",chipBg:"#111111",chipText:"#FFD030",side:"right"},
+    "anime-cyberpunk": {bg:"#171233",panel:"#2A1F5C",card:"#241C4E",border:"#22D3EE",accent:"#22D3EE",text:"#FFFFFF",dim:"#C4B5FD",chipBg:"#22D3EE",chipText:"#171233",side:"right"},
+    "anime-kampus":    {bg:"#8FE3FF",panel:"#FFF7E8",card:"#FFFFFF",border:"#123B5C",accent:"#FF6B35",text:"#123B5C",dim:"#33617F",chipBg:"#123B5C",chipText:"#FFFFFF",side:"right"},
+    "anime-sakura":    {bg:"#FFD9E8",panel:"#FFF3F8",card:"#FFFFFF",border:"#7A1E44",accent:"#E8437A",text:"#4A1030",dim:"#8A4A66",chipBg:"#7A1E44",chipText:"#FFFFFF",side:"left"},
+    "anime-astronaut": {bg:"#073B4C",panel:"#0E4D64",card:"#0E4D64",border:"#2EC4B6",accent:"#FFD60A",text:"#FFFFFF",dim:"#A8DADC",chipBg:"#FFD60A",chipText:"#073B4C",side:"right"}
   };
+  const clamp01 = x => Math.max(0, Math.min(1, x));
+  const easeOut = p => 1 - Math.pow(1 - p, 3);
+  let SIDE = "right";
+
+  function applyTheme(name) {
+    const t = THEMES[name] || THEMES["anime-kampus"];
+    SIDE = t.side;
+    const st = document.getElementById('stage').style;
+    st.setProperty('--bg', t.bg); st.setProperty('--panel', t.panel);
+    st.setProperty('--card', t.card); st.setProperty('--border', t.border);
+    st.setProperty('--accent', t.accent); st.setProperty('--text', t.text);
+    st.setProperty('--dim', t.dim); st.setProperty('--chip-bg', t.chipBg);
+    st.setProperty('--chip-text', t.chipText);
+    document.getElementById('charImg').src = 'assets/character-' + (THEMES[name] ? name : 'anime-kampus') + '.png';
+    // Zone placement: character zone 692..1080 (right) or 0..388 (left);
+    // text zone is the opposite 580px column. Zones never overlap.
+    const panel = document.getElementById('panel'), char = document.getElementById('char');
+    const foot = document.getElementById('foot');
+    if (SIDE === 'left') {
+      panel.style.left = '0px'; panel.style.right = 'auto';
+      char.style.left = '16px'; char.style.right = 'auto';
+      document.querySelectorAll('.scene').forEach(s => s.style.left = '436px');
+      foot.style.left = '436px';
+    } else {
+      panel.style.right = '0px'; panel.style.left = 'auto';
+      char.style.right = '16px'; char.style.left = 'auto';
+      document.querySelectorAll('.scene').forEach(s => s.style.left = '64px');
+      foot.style.left = '64px';
+    }
+  }
+
+  function fit(el, maxH, minPx) {
+    // Auto-fit: shrink until the block fits its slot; never overflow.
+    let px = parseFloat(getComputedStyle(el).fontSize);
+    while (el.scrollHeight > maxH && px > minPx) {
+      px -= 2; el.style.fontSize = px + 'px';
+    }
+  }
+
+  window.buildScene = function(spec) {
+    applyTheme(spec.theme_name || 'anime-kampus');
+    document.getElementById('date').textContent = spec.date || '';
+    document.getElementById('source').textContent = spec.source || '';
+    if (spec.hero) document.getElementById('hero').src = spec.hero;
+    else document.getElementById('heroWrap').style.display = 'none';
+    document.getElementById('headline').innerHTML = spec.headline.map(ln =>
+      '<span style="display:block">' + ln.replace(/(\d[\d.,]*)/g, '<span class="num">$1</span>') + '</span>').join('');
+    document.getElementById('sub').textContent = spec.sub || '';
+    const card = (t, i) => '<div class="pcard"><div class="num">' + (i + 1) +
+      '</div><p>' + t + '</p></div>';
+    // Grid cap: exactly 3 point cards and 3 step cards, each in its slot.
+    document.getElementById('points').innerHTML = spec.points.slice(0, 3).map(card).join('');
+    document.getElementById('steps').innerHTML = spec.steps.slice(0, 3).map(card).join('');
+    document.getElementById('question').textContent = spec.question || '';
+    const sl = document.getElementById('shortlink');
+    if (spec.shortlink) sl.textContent = 'LINK BLOG: ' + spec.shortlink.replace(/^https?:\/\//, '');
+    else sl.style.display = 'none';
+    document.getElementById('band').textContent = spec.band || '';
+    fit(document.getElementById('headline'), 430, 44);
+    fit(document.getElementById('sub'), 240, 26);
+    fit(document.getElementById('question'), 420, 44);
+    document.querySelectorAll('.pcard p').forEach(p => fit(p, 210, 28));
+  };
+
   window.renderAt = function(t) {
     const si = Math.min(3, Math.floor(t / SCENE_DUR));
     const lt = t - si * SCENE_DUR;
     for (let i = 1; i <= 4; i++) {
       const el = document.getElementById('s' + i);
       if (i === si + 1) {
-        el.style.display = 'block';
-        const fadeIn = clamp01(lt / 0.3), fadeOut = clamp01((SCENE_DUR - lt) / 0.3);
-        el.style.opacity = Math.min(fadeIn, fadeOut);
+        el.style.display = 'flex';
+        el.style.opacity = Math.min(clamp01(lt / 0.3), clamp01((SCENE_DUR - lt) / 0.3));
       } else el.style.display = 'none';
     }
-    const scene = document.getElementById('s' + (si + 1));
-    scene.querySelectorAll('[data-in]').forEach(el => {
-      const [d, dur, dx, dy] = el.dataset.in.split(',').map(Number);
-      const p = easeOut(clamp01((lt - d) / dur));
-      el.style.opacity = p;
-      el.style.transform = `translate(${dx * (1 - p)}px, ${dy * (1 - p)}px)`;
-    });
-    const hero = document.getElementById('hero');
-    if (hero) hero.style.transform = 'scale(' + (1 + 0.10 * clamp01(lt / SCENE_DUR)) + ')';
     document.getElementById('progress').style.width = (t / TOTAL * 1080) + 'px';
+    // Living character: spring entrance, small jumps, sway, and a per-scene
+    // horizontal shift inside the character zone only (never into text).
+    const char = document.getElementById('char');
+    const shifts = [-12, 10, -8, 0];
+    const p = easeOut(clamp01((lt - 0.15) / 0.7));
+    const enter = (SIDE === 'left' ? -70 : 70) * (1 - p);
+    const jump = -Math.abs(Math.sin(lt * 2.4)) * 14 * p;
+    const sway = Math.sin(lt * 1.8) * 1.1 * p;
+    char.style.opacity = clamp01((lt - 0.15) / 0.4);
+    char.style.transform = 'translate(' + (enter + shifts[si] * p).toFixed(1) + 'px,' +
+      jump.toFixed(1) + 'px) rotate(' + sway.toFixed(2) + 'deg)';
   };
+  applyTheme('anime-kampus');
   renderAt(0);
-</script>
-
-<script>
-(function(){var st=document.getElementById('stage');if(!st||document.querySelector('.anime-char'))return;
-var d=document.createElement('div');d.innerHTML='<div class="anime-cream"></div><div class="anime-char" id="animeChar"><img src="assets/character-fullbody-adult-tall.png"></div><div class="anime-spark" style="right:430px;top:300px;font-size:64px">&#10022;</div><div class="anime-spark" style="right:90px;top:210px;font-size:48px">&#10022;</div>';
-while(d.firstChild)st.appendChild(d.firstChild);
-var orig=window.renderAt;
-window.renderAt=function(t){if(orig)orig(t);var el=document.getElementById('animeChar');if(!el)return;
-var lt=((t%4)+4)%4;var p=Math.max(0,Math.min(1,(lt-0.15)/0.7));var sp=1-Math.pow(1-p,3)+Math.sin(p*Math.PI)*0.06*(1-p);
-var bob=(Math.sin(lt*2.2)-1)*5;var br=1+Math.sin(lt*2.2)*0.004;
-el.style.opacity=Math.max(0,Math.min(1,(lt-0.15)/0.4));
-el.style.transform='translate('+(90*(1-sp)).toFixed(1)+'px,'+bob.toFixed(2)+'px) scale('+br.toFixed(4)+')';};
-})();
 </script>
 </body>
 </html>
