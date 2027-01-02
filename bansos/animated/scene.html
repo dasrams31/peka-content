@@ -146,6 +146,17 @@ h1{font-size:76px!important} h2{font-size:72px!important}
     if (spec.shortlink) {
       sl.textContent = (spec.shortlink_label || 'LINK: ') + spec.shortlink.replace(/^https?:\/\//, '');
     } else sl.style.display = 'none';
+    // One edition one theme (31 Dec 2026): panel character follows
+    // spec.theme_name, same theme as the carousel.
+    const themeChars = {
+      'anime-yellow': 'assets/character-fullbody-adult-tall.png',
+      'anime-cyberpunk': 'assets/character-cyberpunk.png',
+      'anime-kampus': 'assets/character-kampus.png',
+      'anime-sakura': 'assets/character-sakura.png',
+      'anime-astronaut': 'assets/character-astronaut.png'
+    };
+    const charImg = document.querySelector('.anime-char img');
+    if (charImg && themeChars[spec.theme_name]) charImg.src = themeChars[spec.theme_name];
   };
   window.renderAt = function(t) {
     const si = Math.min(3, Math.floor(t / SCENE_DUR));

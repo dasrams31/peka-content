@@ -1,11 +1,12 @@
 {
-  "next": 5,
-  "last": "anime-astronaut",
-  "last_at": 1798873380.0348766,
+  "next": 6,
+  "last": "anime-sakura",
+  "last_at": 1798894966.9629943,
   "editions": {
     "2027-01-01-grok-5-beta": "anime-astronaut",
     "2027-01-01-bandingin-grok-5-vs-claude-opus-5-6": "anime-sakura",
     "2027-01-01-prompt-47": "anime-cyberpunk",
-    "2027-01-01-coba-dulu-decopy-ringkas-video-kuliah": "anime-kampus"
+    "2027-01-01-coba-dulu-decopy-ringkas-video-kuliah": "anime-kampus",
+    "2027-01-02-office-365-gratis-buat-mahasiswa-email-kampus": "anime-sakura"
   }
 }

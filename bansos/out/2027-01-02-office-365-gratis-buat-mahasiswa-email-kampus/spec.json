@@ -1,0 +1,57 @@
+{
+  "band": "OFFICE 365 - CEK EMAIL KAMPUSMU",
+  "catch": "Jujur: yang gratis ini Office 365 A1 versi web, bukan aplikasi desktop penuh. Kampusmu harus eligible dan email kampusnya harus bisa menerima email dari luar. Verifikasi kadang instan, kadang bisa sampai sebulan kalau institusinya perlu dicek. Begitu kamu lulus atau tidak lagi terdaftar, dokumen cuma bisa dilihat dan layanan online dari email kampus berhenti.",
+  "category": "Kuliah / Skripsi / Mahasiswa",
+  "fields": {
+    "deadline": "Tidak dicantumkan resmi",
+    "nilai": "Gratis selama kuliah",
+    "sumber": "microsoft.com",
+    "untuk": "Mahasiswa + guru eligible"
+  },
+  "out_dir": "/home/hatch/workspace/peka-content/bansos/out/2027-01-02-office-365-gratis-buat-mahasiswa-email-kampus",
+  "program": "Office 365 Gratis Mahasiswa",
+  "shortlink": "https://s.peka.ai.id/5ijJf1",
+  "shortlink_label": "Link klaim: ",
+  "stamp": "100% GRATIS",
+  "steps": [
+    "Buka halaman Office 365 Education",
+    "Masukkan email kampusmu",
+    "Verifikasi dari inbox kampus",
+    "Login, buka Word atau Excel"
+  ],
+  "syarat": [
+    "Gratis selama masih mahasiswa aktif",
+    "Wajib email kampus yang eligible",
+    "Word, Excel, PowerPoint versi web",
+    "Bukan aplikasi desktop penuh"
+  ],
+  "theme_name": "anime-sakura",
+  "variant": {
+    "content_type": "bansos",
+    "signature": "ticket with stamp",
+    "motif": "ticket-stamp",
+    "role": "holding the claim ticket",
+    "position": "peek-right",
+    "expression": "excited",
+    "gaze": "viewer",
+    "panel_shape": "burst",
+    "scale": "hero",
+    "kicker_pos": "rotated-edge",
+    "number_pos": "left",
+    "card_style": "ticket",
+    "footer_pos": "bottom-left",
+    "flip": true,
+    "text_align": "left",
+    "hook_style": "big-number-first",
+    "type_scale": "poster",
+    "kicker_style": "burst",
+    "number_style": "accent-solid",
+    "highlight": "box",
+    "outline_shadow": "hard-shadow",
+    "bubble_style": "speech",
+    "border_style": "dashed",
+    "bg_pattern": "plain",
+    "decor": "confetti",
+    "edition_key": "2027-01-02-office-365-gratis-buat-mahasiswa-email-kampus"
+  }
+}
