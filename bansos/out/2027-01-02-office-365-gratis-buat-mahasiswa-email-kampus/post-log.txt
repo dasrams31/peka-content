@@ -3,3 +3,7 @@ instagram media: 18134024332863425
 facebook: 
 shortlink: https://s.peka.ai.id/5ijJf1
 blog: https://blog.peka.ai.id/p/office-365-gratis-buat-mahasiswa-email-kampus
+threads: https://www.threads.com/@peka.ai.id/post/DhsmguGD_hp (retry sekali sesudah caption dipendekkan ke bawah 500 karakter, terverifikasi live 200)
+instagram: https://www.instagram.com/reel/Dhsd7EUPU85/ (terverifikasi live 200)
+facebook: https://facebook.com/reel/1508989527984735/ (gate timeout ternyata tayang, terverifikasi live dari daftar postingan Page)
+blog: 200, links ditambal

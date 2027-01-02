@@ -1,0 +1,62 @@
+[
+ {
+  "name": "vinzdg/codenotch",
+  "stars": 3296,
+  "forks": 573,
+  "language": "Swift",
+  "license": "MIT",
+  "updated": "2027-01-02",
+  "desc": "Kuota Antigravity di Mac habis tanpa sisa kelihatan? codenotch nempelin batas pemakaian Antigravity, Claude Code, Cursor, dan Codex di tepi layar. Disukai 3.296 orang.",
+  "long": "Kuota Antigravity di Mac sering habis tanpa tanda yang gampang dilihat, apalagi kalau kamu juga pakai Claude Code, Cursor, dan Codex bergantian. codenotch adalah aplikasi macOS yang menempelkan batas pemakaian keempat coding agent itu di tepi layar, jadi sisa kuota selalu kelihatan sekilas tanpa buka dashboard satu satu. Kamu bisa berhenti atau ganti model sebelum sesi putus di tengah tugas, bukan sesudahnya. Repo ini disukai 3.296 orang di GitHub dan berlisensi MIT.",
+  "cocok": "Buat pengguna Antigravity di Mac yang capek kaget kuota habis.",
+  "shortlink": "https://s.peka.ai.id/LgITCJ"
+ },
+ {
+  "name": "tddworks/ClaudeBar",
+  "stars": 1628,
+  "forks": 173,
+  "language": "Swift",
+  "license": "Apache-2.0",
+  "updated": "2027-01-02",
+  "desc": "Sisa kuota Antigravity harus dicek manual terus? ClaudeBar mantau kuota Claude, Codex, Antigravity, dan Gemini dari menu bar Mac. Disukai 1.628 orang.",
+  "long": "Mengecek sisa kuota tiap coding agent satu satu itu makan waktu, dan biasanya baru ketahuan habis saat tugas sudah jalan. ClaudeBar adalah aplikasi menu bar macOS yang memantau kuota pemakaian Claude, Codex, Antigravity, dan Gemini dalam satu tempat, kelihatan sekilas dari menu bar. Jadi kamu bisa milih agent yang kuotanya masih longgar sebelum mulai, bukan nebak. Repo ini disukai 1.628 orang di GitHub dan berlisensi Apache-2.0.",
+  "cocok": "Buat pengguna Mac yang muter beberapa coding agent.",
+  "shortlink": "https://s.peka.ai.id/aMPzPF"
+ },
+ {
+  "name": "skainguyen1412/antigravity-usage",
+  "stars": 416,
+  "forks": 46,
+  "language": "TypeScript",
+  "license": "MIT",
+  "updated": "2026-12-30",
+  "desc": "Kuota model Antigravity nggak jelas sisanya? antigravity-usage alat terminal cepat dan ringan buat lacak kuota dan pemakaian modelmu. Disukai 416 orang.",
+  "long": "Kalau kamu lebih sering di terminal daripada buka aplikasi GUI, mengecek kuota Antigravity lewat antarmuka grafis terasa ribet. antigravity-usage adalah alat terminal yang cepat dan ringan khusus buat melacak kuota dan pemakaian model Antigravity, langsung dari tempat kamu kerja. Sisa kuota bisa dicek sebelum mulai sesi panjang, jadi nggak putus di tengah jalan. Repo ini disukai 416 orang di GitHub dan berlisensi MIT.",
+  "cocok": "Buat pengguna Antigravity yang hidup di terminal.",
+  "shortlink": "https://s.peka.ai.id/43cD3y"
+ },
+ {
+  "name": "aishadiaodeqishui/agy-monitor",
+  "stars": 237,
+  "forks": 13,
+  "language": "JavaScript",
+  "license": "MIT",
+  "updated": "2027-01-01",
+  "desc": "Konteks Antigravity penuh, kuota nggak kelihatan? agy-monitor HUD kuota dan konteks live, diklaim hemat token handoff 81%. Disukai 237 orang.",
+  "long": "Sesi Antigravity panjang bikin konteks cepat penuh dan sisa kuota susah ditebak dari dalam editor. agy-monitor adalah konsol Antigravity serba bisa dengan HUD kuota dan konteks live, plus fitur handoff yang diklaim menghemat token sampai 81% saat pindah sesi. Ada juga wallpaper, 12 gaya input, dan desktop pet, tapi nilai utamanya buat kerja adalah angka kuota dan konteks yang selalu kelihatan. Repo ini disukai 237 orang di GitHub dan berlisensi MIT.",
+  "cocok": "Buat pengguna Antigravity sesi panjang yang pengin kuota dan konteks kelihatan live.",
+  "shortlink": "https://s.peka.ai.id/BAfXl5"
+ },
+ {
+  "name": "Enzoo404/gravitybox",
+  "stars": 223,
+  "forks": 25,
+  "language": "JavaScript",
+  "license": "MIT",
+  "updated": "2026-12-31",
+  "desc": "Kuota 5 jam dan mingguan Antigravity susah dipantau? gravitybox nampilin kuota, konteks live, dan biaya API tanpa patch. Disukai 223 orang.",
+  "long": "Kuota Antigravity jalan di dua jendela sekaligus, 5 jam dan mingguan, plus konteks sesi yang terus berubah. gravitybox adalah aplikasi desktop local-first tanpa patch yang menampilkan kuota 5 jam dan mingguan, konteks live, kecepatan token, cache hit rate, dan biaya API, termasuk lewat SSH dan CLI. Semua data dipantau dari mesinmu sendiri. Repo ini disukai 223 orang di GitHub dan berlisensi MIT.",
+  "cocok": "Buat yang pengin kuota dan konteks dalam satu dashboard lokal.",
+  "shortlink": "https://s.peka.ai.id/Xoy7gx"
+ }
+]
