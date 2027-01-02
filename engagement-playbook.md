@@ -599,3 +599,13 @@ Urutan wajib sesudah build terverifikasi (dimensi slide, codec/durasi reel, shor
 9. Laporan akhir ke chat: link semua destinasi yang tayang + status story/broadcast apa adanya, termasuk parsial bila ada. Tanpa tawaran posting, tanpa tanya izin.
 
 Aturan terkunci tetap menang penuh: tanpa link di teks postingan platform mana pun (shortlink hanya di visual + satu kalimat instruksi), tanpa perintah install/terminal di caption, tanpa em-dash/en-dash, angka jujur termasuk kekalahan model baru, desain anime rotasi 5 tema layout kartu 2027, voiceover cewek natural id-ID-GadisNeural pitch +25Hz rate +15%, satu edisi satu tema dan satu kirim per destinasi.
+
+## EKSPERIMEN RAMPING 2027-01-02 (perintah user pilihan B, 2 Jan 2027)
+Bukti: IG views harian jatuh 4 hari (1.782, 1.313, 876, 590), median edisi 1 Jan 67 views/1 like, Threads likes 1, FB engagement nol. Pemenang pola segmen bernama: Unity Pro mahasiswa, Tableau mahasiswa, SPILL Khusus Skripsi.
+1. Uji ramping 3 hari mulai 2 Jan 2027 (2, 3, 4 Jan 2027): maksimal 3 edisi kuat per hari. Nilai sesudah 3 hari dari median views dan likes per edisi, bukan total volume.
+2. Fokus segmen bernama (mahasiswa, skripsi, fresh graduate, portofolio) dan tugas bernama yang dicari orang. Kurangi edisi model generik dan Bandingin tanpa taruhan uang/kuota personal yang bisa dicek sendiri.
+3. Threads dan FB wajib selesai di slotnya, bukan penyelesaian dini hari. Gate gagal: catat pending apa adanya, slot berikutnya tetap jalan, jangan menumpuk malam.
+4. Mekanisme: tiap run pilar cek jumlah edisi kuat yang sudah tayang hari itu dari ~/workspace/peka-content/posted.log (baris bertanggal hari itu, di luar pengecualian di bawah). Bila sudah 3, run berhenti dengan catatan eksperimen ramping, jangan riset/render/posting/broadcast, jangan naikkan series.
+5. Prioritas slot kuat: Bansos segmen bernama, SPILL pain stack bernama, Prompt/Coba Dulu/Gratisan tugas bernama. HM hanya bila lolos bar seleksi dan taruhan segmennya jelas.
+6. Pengecualian: edisi khusus model flagship terverifikasi resmi tetap boleh tayang di luar kuota (perintah user 1 Jan 2027, langsung posting). HM gated tidak dihitung edisi. Katalog Telegram dan laporan bukan edisi sosial, tidak dihitung kuota.
+Aturan terkunci lain tetap menang penuh.
