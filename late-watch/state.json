@@ -6,6 +6,12 @@
       "alerted_at": "10:45",
       "aired_late_noticed": true,
       "broadcast_checked": true
+    },
+    "gratisan-ai": {
+      "alerted": false,
+      "skipped": true,
+      "skip_reason": "eksperimen ramping 2-4 Jan 2027: Gratisan AI 14:00 dilewati 2 Jan, kuota disimpan Bansos 20:00 + SPILL 21:30",
+      "noted_at": "19:45"
     }
   }
 }
