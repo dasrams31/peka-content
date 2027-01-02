@@ -1,11 +1,11 @@
 {
   "last_by_type": {
     "bandingin": "bottom-corner-left|focused|none-float|compact|rotated-edge|bottom-band|bottom-left|center|outline-shadow|speedlines",
-    "story": "diagonal-panel|surprised|arch|compact|top-left|right-of-kicker|bottom-right|right|sticker-pop|speedlines",
+    "story": "diagonal-panel|surprised|circle-ring|compact|top-left|left|bottom-left|center|big-number-first|sparkles",
     "bansos": "right-panel|surprised|blob|standard|above-number|bottom-band|bottom-right|staggered|split-lines|speedlines",
     "spill": "peek-right|wink|blob|hero|above-number|left|bottom-left|staggered|condensed-stack|speedlines",
     "prompt": "diagonal-panel|smile|blob|standard|top-center|left|bottom-center|left|big-number-first|sparkles",
-    "hm": "peek-right|proud|diagonal|hero|above-number|left|bottom-left|center|big-number-first|diagonal-stripes",
+    "hm": "left-panel|excited|circle-ring|standard|top-left|bottom-band|bottom-center|center|big-number-first|plain",
     "katalog": "peek-left|smile|circle-ring|hero|top-center|bottom-band|bottom-right|left|big-number-first|speedlines",
     "komik": "bottom-corner-right|confused|ticket|compact|rotated-edge|bottom-band|bottom-left|left|split-lines|dots",
     "coba-dulu": "peek-right|smile|arch|hero|above-number|left|bottom-center|center|highlight-band|halftone",
@@ -13,12 +13,13 @@
     "reel": "right-panel|surprised|shelf|standard|above-number|left|bottom-left|center|highlight-band|diagonal-stripes",
     "model-watch": "float-near-number|surprised|shelf|standard|top-left|right-of-kicker|bottom-right|staggered|sticker-pop|plain"
   },
-  "last_global": "peek-left|smile|circle-ring|hero|top-center|bottom-band|bottom-right|left|big-number-first|speedlines",
-  "last_at": 1798850320.6466866,
+  "last_global": "diagonal-panel|surprised|circle-ring|compact|top-left|left|bottom-left|center|big-number-first|sparkles",
+  "last_at": 1798858946.3052309,
   "counter": {
-    "story": 10,
+    "story": 11,
     "katalog": 4,
     "bansos": 3,
-    "spill": 7
+    "spill": 7,
+    "hm": 4
   }
 }
